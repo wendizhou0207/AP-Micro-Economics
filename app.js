@@ -1013,6 +1013,7 @@
   }
 
   // ==================== AI ONLINE FRQ GRADING ====================
+  const AI_WORKER_URL = 'https://apmicro.wendizhou0207.workers.dev'.replace(/\/+$/, '');
   const AI_CFG_KEY = 'ap_micro_ai_cfg_v1';
   const AI_SECRET_KEY = 'ap_micro_ai_secret_v1';
   let lastAiReportMd = '';
@@ -1022,51 +1023,31 @@
       const cfg = JSON.parse(localStorage.getItem(AI_CFG_KEY) || '{}');
       const secret = sessionStorage.getItem(AI_SECRET_KEY) || localStorage.getItem(AI_SECRET_KEY) || '';
       return {
-        provider: cfg.provider || 'gemini',
-        endpoint: cfg.endpoint || '',
-        model: cfg.model || 'gpt-4o-mini',
         publicPc: !!cfg.publicPc,
         secret,
       };
     } catch (_) {
-      return { provider: 'gemini', endpoint: '', model: 'gpt-4o-mini', publicPc: false, secret: '' };
+      return { publicPc: false, secret: '' };
     }
   }
 
   function saveAiConfig() {
-    const provider = $('aiProviderSelect').value;
-    const endpoint = $('aiEndpointInput').value.trim();
-    const model = $('aiModelInput').value.trim() || 'gpt-4o-mini';
     const publicPc = $('aiPublicPcChk').checked;
     const secret = $('aiSecretInput').value.trim();
 
-    localStorage.setItem(AI_CFG_KEY, JSON.stringify({ provider, endpoint, model, publicPc }));
+    localStorage.setItem(AI_CFG_KEY, JSON.stringify({ publicPc }));
     if (publicPc) {
       localStorage.removeItem(AI_SECRET_KEY);
       if (secret) sessionStorage.setItem(AI_SECRET_KEY, secret);
+      else sessionStorage.removeItem(AI_SECRET_KEY);
     } else {
-      sessionStorage.setItem(AI_SECRET_KEY, secret);
-      if (secret) localStorage.setItem(AI_SECRET_KEY, secret);
-    }
-  }
-
-  function syncAiProviderFields() {
-    const p = $('aiProviderSelect').value;
-    $('aiEndpointGroup').classList.toggle('hidden', p === 'gemini');
-    $('aiModelGroup').classList.toggle('hidden', p !== 'openai');
-    if (p === 'worker') {
-      $('aiEndpointLabel').textContent = 'Cloudflare Worker URL';
-      $('aiEndpointInput').placeholder = 'https://ap-micro-grader.your-name.workers.dev';
-      $('aiSecretLabel').textContent = 'Access Passcode (可选)';
-      $('aiSecretInput').placeholder = '若 Worker 设置了口令请填写';
-    } else if (p === 'openai') {
-      $('aiEndpointLabel').textContent = 'API Base URL';
-      $('aiEndpointInput').placeholder = 'https://api.openai.com/v1';
-      $('aiSecretLabel').textContent = 'API Key';
-      $('aiSecretInput').placeholder = 'sk-...';
-    } else {
-      $('aiSecretLabel').textContent = 'Google Gemini API Key';
-      $('aiSecretInput').placeholder = 'AIza... (从 aistudio.google.com 获取)';
+      if (secret) {
+        sessionStorage.setItem(AI_SECRET_KEY, secret);
+        localStorage.setItem(AI_SECRET_KEY, secret);
+      } else {
+        sessionStorage.removeItem(AI_SECRET_KEY);
+        localStorage.removeItem(AI_SECRET_KEY);
+      }
     }
   }
 
@@ -1097,14 +1078,10 @@
     }
 
     const cfg = getAiConfig();
-    $('aiProviderSelect').value = cfg.provider;
-    $('aiEndpointInput').value = cfg.endpoint;
-    $('aiModelInput').value = cfg.model;
     $('aiPublicPcChk').checked = cfg.publicPc;
     $('aiSecretInput').value = cfg.secret;
-    syncAiProviderFields();
 
-    if (cfg.secret || (cfg.provider === 'worker' && cfg.endpoint)) {
+    if (cfg.secret) {
       $('aiSettingsBox').removeAttribute('open');
     } else {
       $('aiSettingsBox').setAttribute('open', '');
@@ -1118,83 +1095,15 @@
     $('aiGradeModal').classList.remove('hidden');
   }
 
-  function buildAiGradingPromptClient(frq, studentResp) {
-    const partsDesc = (frq.parts || [])
-      .map(
-        (p) =>
-          `Part (${p.part}) [${p.points || 1} pt(s)]: ${p.prompt}\n` +
-          `Official Rubric: ${p.scoringGuidelines || 'Standard AP Microeconomics rubric'}\n` +
-          `Student Answer: ${(studentResp && studentResp[p.part]) || '(blank)'}`
-      )
-      .join('\n\n');
-
-    return `You are an official College Board AP Microeconomics Exam Reader.
-Grade the student's Free-Response Question (FRQ) strictly against the official rubric and model answer.
-Apply official AP Microeconomics Reader Scoring Rules:
-- State & Explain: If a part asks to "explain", a correct conclusion without a valid economic explanation earns 0 pts for that point.
-- Graph/Shift Descriptions: When graphing is required, verify the student explicitly states the curve(s), shift direction, new equilibrium P/Q, and shaded areas (profit/loss/DWL).
-- Consistency Rule (Error Carried Forward): If a student makes an error in an earlier part, award full credit in subsequent parts if their reasoning/calculation is consistent with their earlier result.
-
-Exam: ${state.activeExam?.title || 'AP Microeconomics'}
-Question: FRQ ${frq.number} — ${frq.title} (${frq.type}, ${frq.points || 5} pts total)
-Prompt Context:
-${frq.promptIntro || ''}
-${frq.promptBody || ''}
-
-Official Model Answer:
-${frq.modelAnswer || 'See rubric per part.'}
-
-Student Responses by Part:
-${partsDesc || `Full Response: ${(studentResp && studentResp.full) || '(blank)'}`}
-
-Return ONLY valid JSON matching this exact schema:
-{
-  "total_earned": <number>,
-  "total_max": ${Number(frq.points || 5)},
-  "ap_band": "<e.g. 5 - Extremely Well Qualified | 4 - Well Qualified | 3 - Qualified | 2 - Possibly Qualified | 1 - No Recommendation>",
-  "summary_zh": "<2-3 sentence Chinese summary of overall performance, strengths, and key errors>",
-  "part_feedback": [
-    {
-      "part": "<a|b|c|...>",
-      "earned": <number>,
-      "max": <number>,
-      "status": "<correct|partial|incorrect>",
-      "student_quote": "<short quote or '(blank)'>",
-      "rubric_rule": "<specific AP Micro rule or calculation requirement>",
-      "explanation_en": "<why points were awarded or deducted>",
-      "explanation_zh": "<concise Chinese explanation of right/wrong>",
-      "expected_answer": "<concise correct answer / formula / graph shift>"
-    }
-  ],
-  "top_fixes": ["<fix 1>", "<fix 2>", "<fix 3>"],
-  "next_practice_focus": "<recommended Unit/topic to review next>"
-}`;
-  }
-
   async function testAiConnection() {
     saveAiConfig();
-    const cfg = getAiConfig();
     const st = $('aiHealthStatus');
     st.textContent = 'Testing...';
     try {
-      if (cfg.provider === 'worker') {
-        if (!cfg.endpoint) throw new Error('请填写 Cloudflare Worker URL');
-        const res = await fetch(`${cfg.endpoint.replace(/\/+$/, '')}/health`);
-        const data = await res.json();
-        if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
-        st.textContent = `✓ Worker OK (${data.default_model})`;
-      } else if (cfg.provider === 'gemini') {
-        if (!cfg.secret) throw new Error('请填写 Gemini API Key');
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash?key=${encodeURIComponent(cfg.secret)}`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        st.textContent = '✓ Gemini Key Valid';
-      } else {
-        if (!cfg.secret) throw new Error('请填写 API Key');
-        const base = (cfg.endpoint || 'https://api.openai.com/v1').replace(/\/+$/, '');
-        const res = await fetch(`${base}/models`, { headers: { Authorization: `Bearer ${cfg.secret}` } });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        st.textContent = '✓ OpenAI Endpoint OK';
-      }
+      const res = await fetch(`${AI_WORKER_URL}/health`);
+      const data = await res.json();
+      if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      st.textContent = `✓ Worker OK (${data.default_model || 'gemini'})`;
     } catch (err) {
       st.textContent = `✕ ${err.message}`;
     }
@@ -1214,68 +1123,26 @@ Return ONLY valid JSON matching this exact schema:
     $('aiRunGradeBtn').disabled = true;
 
     try {
-      let report;
-      if (cfg.provider === 'worker') {
-        if (!cfg.endpoint) throw new Error('请先在设置中填写 Cloudflare Worker URL，或切换为 Direct Gemini API Key。');
-        const res = await fetch(`${cfg.endpoint.replace(/\/+$/, '')}/grade`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            ...(cfg.secret ? { 'X-Passcode': cfg.secret } : {}),
-          },
-          body: JSON.stringify({
-            exam_id: state.activeExam?.id,
-            exam_title: state.activeExam?.title,
-            frq: f,
-            student_responses: resp,
-          }),
-        });
-        const data = await res.json();
-        if (res.status === 401) {
-          $('aiSettingsBox').setAttribute('open', '');
-          throw new Error('口令错误 (401 Unauthorized)，请检查 Access Passcode。');
-        }
-        if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
-        report = data.report;
-      } else if (cfg.provider === 'gemini') {
-        if (!cfg.secret) throw new Error('请先在设置中填写 Google Gemini API Key。');
-        const prompt = buildAiGradingPromptClient(f, resp);
-        const res = await fetch(
-          `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(cfg.secret)}`,
-          {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              contents: [{ role: 'user', parts: [{ text: prompt }] }],
-              generationConfig: { temperature: 0.2, responseMimeType: 'application/json' },
-            }),
-          }
-        );
-        const data = await res.json();
-        if (!res.ok) throw new Error(data?.error?.message || `Gemini HTTP ${res.status}`);
-        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
-        report = JSON.parse(rawText);
-      } else {
-        if (!cfg.secret) throw new Error('请先在设置中填写 API Key。');
-        const base = (cfg.endpoint || 'https://api.openai.com/v1').replace(/\/+$/, '');
-        const prompt = buildAiGradingPromptClient(f, resp);
-        const res = await fetch(`${base}/chat/completions`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            Authorization: `Bearer ${cfg.secret}`,
-          },
-          body: JSON.stringify({
-            model: cfg.model || 'gpt-4o-mini',
-            temperature: 0.2,
-            response_format: { type: 'json_object' },
-            messages: [{ role: 'user', content: prompt }],
-          }),
-        });
-        const data = await res.json();
-        if (!res.ok) throw new Error(data?.error?.message || `API HTTP ${res.status}`);
-        report = JSON.parse(data?.choices?.[0]?.message?.content || '{}');
+      const res = await fetch(`${AI_WORKER_URL}/grade`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(cfg.secret ? { 'X-Passcode': cfg.secret } : {}),
+        },
+        body: JSON.stringify({
+          exam_id: state.activeExam?.id,
+          exam_title: state.activeExam?.title,
+          frq: f,
+          student_responses: resp,
+        }),
+      });
+      const data = await res.json();
+      if (res.status === 401) {
+        $('aiSettingsBox').setAttribute('open', '');
+        throw new Error('口令错误 (401 Unauthorized)，请检查 Access Passcode。');
       }
+      if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
+      const report = data.report;
 
       $('aiSettingsBox').removeAttribute('open');
       renderAiReport(f, report);
@@ -1442,10 +1309,6 @@ Return ONLY valid JSON matching this exact schema:
     $('launchCustomBtn').addEventListener('click', launchCustomPractice);
 
     // AI Grading modal bindings
-    $('aiProviderSelect').addEventListener('change', () => {
-      syncAiProviderFields();
-      saveAiConfig();
-    });
     $('aiFrqSelect').addEventListener('change', updateAiMetaStrip);
     $('aiTestConnBtn').addEventListener('click', testAiConnection);
     $('aiRunGradeBtn').addEventListener('click', runAiGrade);

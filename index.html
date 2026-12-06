@@ -347,32 +347,16 @@
       </div>
 
       <details id="aiSettingsBox" class="ai-settings-box" open>
-        <summary>⚙️ AI 批改服务设置 (Cloudflare Worker 或 Direct API Key)</summary>
+        <summary>⚙️ AI 批改口令设置 (Access Passcode)</summary>
         <div class="ai-settings-grid">
-          <div class="form-group">
-            <label>接入方式 (Provider)</label>
-            <select id="aiProviderSelect" class="select-input">
-              <option value="gemini">Direct Gemini API Key (推荐个人直接填 Key)</option>
-              <option value="worker">Cloudflare Worker 代理 (团队/隐藏 Key)</option>
-              <option value="openai">OpenAI-Compatible API (DeepSeek / OpenAI / 中转)</option>
-            </select>
-          </div>
-          <div id="aiEndpointGroup" class="form-group">
-            <label id="aiEndpointLabel">Worker URL / API Base URL</label>
-            <input id="aiEndpointInput" class="select-input" type="url" placeholder="https://ap-micro-grader.your-name.workers.dev" />
-          </div>
-          <div class="form-group">
-            <label id="aiSecretLabel">Gemini API Key / Passcode</label>
-            <input id="aiSecretInput" class="select-input" type="password" placeholder="粘贴 API Key 或访问口令" />
-          </div>
-          <div id="aiModelGroup" class="form-group hidden">
-            <label>Model Name</label>
-            <input id="aiModelInput" class="select-input" type="text" value="gpt-4o-mini" placeholder="gpt-4o-mini / deepseek-chat" />
+          <div class="form-group" style="grid-column: 1 / -1;">
+            <label for="aiSecretInput">访问口令 (Access Passcode)</label>
+            <input id="aiSecretInput" class="select-input" type="password" placeholder="输入访问口令（若未设置口令可留空）" />
           </div>
         </div>
         <div class="ai-settings-actions">
           <label class="muted-sm" style="display:flex;align-items:center;gap:6px;cursor:pointer;">
-            <input id="aiPublicPcChk" type="checkbox" /> 公共电脑不保存 Key/口令
+            <input id="aiPublicPcChk" type="checkbox" /> 公共电脑不保存口令
           </label>
           <div style="display:flex;gap:8px;align-items:center;">
             <span id="aiHealthStatus" class="muted-sm"></span>
