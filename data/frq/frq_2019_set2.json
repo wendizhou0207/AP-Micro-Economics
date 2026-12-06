@@ -1,0 +1,343 @@
+{
+  "id": "frq-2019-set2",
+  "year": 2019,
+  "set": "Set 2",
+  "title": "2019 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2019-S2-Q1",
+      "examId": "frq-2019-set2",
+      "year": 2019,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2019-S2-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2019-S2-Q1.png",
+      "graphDescription": null,
+      "promptIntro": "Gigantic Pharmaceutical Corporation has a patent on a prescription drug, making it the only manufacturer\nof that prescription drug. Gigantic is currently earning a positive economic profit.",
+      "promptBody": "1. Gigantic Pharmaceutical Corporation has a patent on a prescription drug, making it the only manufacturer\nof that prescription drug. Gigantic is currently earning a positive economic profit.\n(a) Draw a correctly labeled graph for Gigantic and show each of the following.\n(i) The profit-maximizing quantity, labeled QG\n(ii) The profit-maximizing price, labeled PG\n(iii) The average total cost curve, labeled ATC\n(iv) The area representing the consumer surplus, shaded completely\n(b) Suppose the demand for the prescription drug increases, and Gigantic hires its warehouse workers in\na perfectly competitive labor market.\n(i) What will happen to Gigantic’s demand for warehouse workers? Explain.\n(ii) What will happen to the wage rate Gigantic pays its warehouse workers and the number of warehouse\nworkers it hires?\n(c) After Gigantic’s patent expires, another firm enters the prescription drug market and produces an identical\ndrug that sells for a lower price.\n(i) What will happen to Gigantic’s producer surplus?\n(ii) What will happen to the consumer surplus in this prescription drug market? Explain.\nVisit the College Board on the web: collegeboard.org.\n[Graph/Diagram]\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Gigantic and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity, labeled QG\n(ii) The profit-maximizing price, labeled PG\n(iii) The average total cost curve, labeled ATC\n(iv) The area representing the consumer surplus, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the demand for the prescription drug increases, and Gigantic hires its warehouse workers in\na perfectly competitive labor market.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What will happen to Gigantic’s demand for warehouse workers? Explain.\n(ii) What will happen to the wage rate Gigantic pays its warehouse workers and the number of warehouse\nworkers it hires?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "After Gigantic’s patent expires, another firm enters the prescription drug market and produces an identical\ndrug that sells for a lower price.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What will happen to Gigantic’s producer surplus?\n(ii) What will happen to the consumer surplus in this prescription drug market? Explain.\nVisit the College Board on the web: collegeboard.org.\n￼\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity, labeled QG, where MR=MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for both showing the profit-maximizing price, labeled PG, from the demand curve at",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the marginal cost (MC) curve rising and passing through the",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for completely shading the area of the consumer surplus.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for stating that Gigantic Pharmaceutical Corporation’s demand for warehouse",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the wage rate Gigantic pays to its warehouse workers will not",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for stating that Gigantic’s producer surplus will decrease.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the consumer surplus will increase and for explaining that because",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n9 points (5 + 2 + 2)\nAP® MICROECONOMICS\n(a) 5 points\n• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n• One point is earned for showing the profit-maximizing quantity, labeled QG, where MR=MC.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for both showing the profit-maximizing price, labeled PG, from the demand curve at\nQG, and above the average total cost (ATC) curve.\n• One point is earned for showing the marginal cost (MC) curve rising and passing through the\nminimum point of the ATC curve.\n\n• One point is earned for completely shading the area of the consumer surplus.\n\nVisit the College Board on the Web: collegeboard.org.\n(b) 2 points\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for stating that Gigantic Pharmaceutical Corporation’s demand for warehouse\nworkers will increase and for explaining that the marginal revenue product of labor increases because\nof the increase in the product price.\n• One point is earned for stating that the wage rate Gigantic pays to its warehouse workers will not\nchange and the number of workers hired will increase.\n(c) 2 points\n• One point is earned for stating that Gigantic’s producer surplus will decrease.\n• One point is earned for stating that the consumer surplus will increase and for explaining that because\nof the increased competition the price will decrease and the quantity will increase.\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S2-Q1):**\n\nQuestion 1\n9 points (5 + 2 + 2)\nAP® MICROECONOMICS\n(a) 5 points\n• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n• One point is earned for showing the profit-maximizing quantity, labeled QG, where MR=MC.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for both showing the profit-maximizing price, labeled PG, from the demand curve at\nQG, and above the average total cost (ATC) curve.\n• One point is earned for showing the marginal cost (MC) curve rising and passing through the\nminimum point of the ATC curve.\n\n• One point is earned for completely shading the area of the consumer surplus.\n\nVisit the College Board on the Web: collegeboard.org.\n(b) 2 points\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for stating that Gigantic Pharmaceutical Corporation’s demand for warehouse\nworkers will increase and for explaining that the marginal revenue product of labor increases because\nof the increase in the product price.\n• One point is earned for stating that the wage rate Gigantic pays to its warehouse workers will not\nchange and the number of workers hired will increase.\n(c) 2 points\n• One point is earned for stating that Gigantic’s producer surplus will decrease.\n• One point is earned for stating that the consumer surplus will increase and for explaining that because\nof the increased competition the price will decrease and the quantity will increase.\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 4, Unit 5）：Perfect Competition、Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2019-S2-Q2",
+      "examId": "frq-2019-set2",
+      "year": 2019,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Taxes & Tax Incidence, Perfect Competition (2019-S2-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Taxes & Tax Incidence",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2019-S2-Q2.png",
+      "graphDescription": "Per-unit sales tax on hats: Price (P1, P2, P3, P4) vs. Quantity (Q1..Q5). Demand & Supply intersect at W (Q3, P2). Supply + Tax intersects Demand at S (Q2, P3). At Q2: Supply is at Z (P1), Demand is at S (P3). Point R is (Q1, P4), T is (Q2, P2), X is (Q3, P4), Y is (Q5, P3), V is (Q4, P1).",
+      "promptIntro": "Hats are produced in a perfectly competitive industry, and the government imposes a per-unit sales tax on hats.",
+      "promptBody": "2. Hats are produced in a perfectly competitive industry, and the government imposes a per-unit sales tax on hats.\n(a) Using the labeling from the graph, identify each of the following.\n(i) The after-tax price paid by consumers and the after-tax quantity\n(ii) The area representing the total tax revenue received by the government\n(b) Now assume instead that the demand for hats is perfectly inelastic at Q3, while the supply and the per-unit\ntax remain unchanged.\n(i) Will the after-tax price paid by consumers be higher, lower, or the same compared to the price in your\nanswer to part (a)(i) ?\n(ii) Will the total tax revenue received by the government be higher, lower, or the same compared to the\ntax revenue in your answer to part (a)(ii) ? Explain.\n(c) If the demand for hats remains perfectly inelastic at Q3 and the per-unit sales tax is reduced, will producer\nsurplus increase, decrease, or stay the same? Explain.\nVisit the College Board on the web: collegeboard.org.\n[Graph/Diagram]\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using the labeling from the graph, identify each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The after-tax price paid by consumers and the after-tax quantity\n(ii) The area representing the total tax revenue received by the government",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Now assume instead that the demand for hats is perfectly inelastic at Q3, while the supply and the per-unit\ntax remain unchanged.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Will the after-tax price paid by consumers be higher, lower, or the same compared to the price in your\nanswer to part (a)(i) ?\n(ii) Will the total tax revenue received by the government be higher, lower, or the same compared to the\ntax revenue in your answer to part (a)(ii) ? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If the demand for hats remains perfectly inelastic at Q3 and the per-unit sales tax is reduced, will producer\nsurplus increase, decrease, or stay the same? Explain.\nVisit the College Board on the web: collegeboard.org.\n￼\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the after-tax price paid by consumers as P3 and the after-tax",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the area representing the total tax revenue as:",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the price paid by consumers will be higher.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the tax revenue received by the government will be higher because",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the producer surplus will stay the same, and for explaining that this",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (2 + 2 + 1)\n(a) 2 points\n• One point is earned for identifying the after-tax price paid by consumers as P3 and the after-tax\nquantity as Q2.\n• One point is earned for identifying the area representing the total tax revenue as:\nP1P3SZ, or\n(P3 x Q2) − (P1 x Q2), or\n(P3 − P1) x Q2\n(b) 2 points\n• One point is earned for stating that the price paid by consumers will be higher.\n• One point is earned for stating that the tax revenue received by the government will be higher because\nthe tax does not reduce the quantity purchased when the demand is perfectly inelastic, while the\nquantity does fall when demand is downward sloping (i.e., Q3 > Q2).\n(c) 1 point\n• One point is earned for stating that the producer surplus will stay the same, and for explaining that this\nis because both the price received by sellers (P2) and the quantity sold (Q3) do not change. It is also\nacceptable to explain that producer surplus stays the same because the consumer bears the full burden\nof the tax.\nVisit the College Board on the web: collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S2-Q2):**\n\nQuestion 2\n5 points (2 + 2 + 1)\n(a) 2 points\n• One point is earned for identifying the after-tax price paid by consumers as P3 and the after-tax\nquantity as Q2.\n• One point is earned for identifying the area representing the total tax revenue as:\nP1P3SZ, or\n(P3 x Q2) − (P1 x Q2), or\n(P3 − P1) x Q2\n(b) 2 points\n• One point is earned for stating that the price paid by consumers will be higher.\n• One point is earned for stating that the tax revenue received by the government will be higher because\nthe tax does not reduce the quantity purchased when the demand is perfectly inelastic, while the\nquantity does fall when demand is downward sloping (i.e., Q3 > Q2).\n(c) 1 point\n• One point is earned for stating that the producer surplus will stay the same, and for explaining that this\nis because both the price received by sellers (P2) and the quantity sold (Q3) do not change. It is also\nacceptable to explain that producer surplus stays the same because the consumer bears the full burden\nof the tax.\nVisit the College Board on the web: collegeboard.org.",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Taxes & Tax Incidence, Perfect Competition\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Taxes & Tax Incidence、Perfect Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2019-S2-Q3",
+      "examId": "frq-2019-set2",
+      "year": 2019,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2019-S2-Q3)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Jackpot Florist and Boulevard Gardens share the market for floral bouquets in Tuliptown. Jackpot is deciding\nwhether to close at 6:00 P.M. or to close at 9:00 P.M., and Boulevard is deciding whether to offer Delivery or\nNo Delivery. The payoff matrix above shows the annual profits for each combination of actions that the firms\ncan choose. The first entry shows Jackpot’s profit, and the second entry shows Boulevard’s profit.\nAssume that both firms know all the information in the matrix and act simultaneously and independently.",
+      "promptBody": "3. Jackpot Florist and Boulevard Gardens share the market for floral bouquets in Tuliptown. Jackpot is deciding\nwhether to close at 6:00 P.M. or to close at 9:00 P.M., and Boulevard is deciding whether to offer Delivery or\nNo Delivery. The payoff matrix above shows the annual profits for each combination of actions that the firms\ncan choose. The first entry shows Jackpot’s profit, and the second entry shows Boulevard’s profit.\nAssume that both firms know all the information in the matrix and act simultaneously and independently.\n(a) Is Jackpot’s dominant strategy to close at 6:00 P.M., to close at 9:00 P.M., or does it not have a dominant\nstrategy?\n(b) Suppose Jackpot chooses to close at 6:00 P.M. and Boulevard chooses No Delivery. Is this the\nprofit-maximizing action by Boulevard? Explain using values from the payoff matrix.\n(c) How much profit will Boulevard earn in the Nash equilibrium?\n(d) Suppose these two firms merge to form one company with two locations and still face the same actions\nand payoffs. Which strategies would the new company choose to maximize its combined profit?\n(e) Now assume that instead of merging, Jackpot proposes a plan to cooperate with Boulevard. Jackpot would\nagree to close at 9:00 P.M., and Boulevard would agree to No Delivery. If either firm breaks the agreement,\nit MUST subtract $12 from its profit that is then added to the other firm’s profit.\n(i) Assuming the agreement was in effect and enforced, redraw the matrix, including the players, actions,\nand payoffs.\n(ii) Assuming Boulevard is a profit-maximizing firm and there are no antitrust concerns, would Boulevard\nagree to Jackpot’s proposal? Explain using specific values from the redrawn payoff matrix.\nVisit the College Board on the web: collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Is Jackpot’s dominant strategy to close at 6:00 P.M., to close at 9:00 P.M., or does it not have a dominant\nstrategy?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose Jackpot chooses to close at 6:00 P.M. and Boulevard chooses No Delivery. Is this the\nprofit-maximizing action by Boulevard? Explain using values from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "How much profit will Boulevard earn in the Nash equilibrium?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose these two firms merge to form one company with two locations and still face the same actions\nand payoffs. Which strategies would the new company choose to maximize its combined profit?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Now assume that instead of merging, Jackpot proposes a plan to cooperate with Boulevard. Jackpot would\nagree to close at 9:00 P.M., and Boulevard would agree to No Delivery. If either firm breaks the agreement,\nit MUST subtract $12 from its profit that is then added to the other firm’s profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Assuming the agreement was in effect and enforced, redraw the matrix, including the players, actions,\nand payoffs.\n(ii) Assuming Boulevard is a profit-maximizing firm and there are no antitrust concerns, would Boulevard\nagree to Jackpot’s proposal? Explain using specific values from the redrawn payoff matrix.\nVisit the College Board on the web: collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point earned for stating that Jackpot Florist’s dominant strategy is to close at 6 p.m.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for stating that this is not the profit-maximizing action by Boulevard Gardens and",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the profit for Boulevard Gardens in the Nash equilibrium as $30.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for stating that they would choose to close at 9 p.m. and offer No Delivery.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for redrawing the payoff matrix showing the effect of the agreement.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for stating that Boulevard will agree to Jackpot’s proposal and for explaining that",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points (1 + 1 + 1 + 1 + 2)\n(a) 1 point\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\n• One point earned for stating that Jackpot Florist’s dominant strategy is to close at 6 p.m.\n(b) 1 point\n• One point is earned for stating that this is not the profit-maximizing action by Boulevard Gardens and\nfor explaining that Boulevard will earn $30 by choosing Delivery instead of $20 choosing No Delivery.\n(c) 1 point\n• One point is earned for identifying the profit for Boulevard Gardens in the Nash equilibrium as $30.\n(d) 1 point\n• One point is earned for stating that they would choose to close at 9 p.m. and offer No Delivery.\n(e) 2 points\n• One point is earned for redrawing the payoff matrix showing the effect of the agreement.\nBoulevard\nDelivery No Delivery\n6 p.m.\nJackpot\n9 p.m.\n$35,$30 $43,$32\n$37,$38 $45,$40\n• One point is earned for stating that Boulevard will agree to Jackpot’s proposal and for explaining that\nBoulevard will be better off because this will increase the payoff from $30 to $40.\nVisit the College Board on the Web: collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S2-Q3):**\n\nQuestion 3\n6 points (1 + 1 + 1 + 1 + 2)\n(a) 1 point\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\n• One point earned for stating that Jackpot Florist’s dominant strategy is to close at 6 p.m.\n(b) 1 point\n• One point is earned for stating that this is not the profit-maximizing action by Boulevard Gardens and\nfor explaining that Boulevard will earn $30 by choosing Delivery instead of $20 choosing No Delivery.\n(c) 1 point\n• One point is earned for identifying the profit for Boulevard Gardens in the Nash equilibrium as $30.\n(d) 1 point\n• One point is earned for stating that they would choose to close at 9 p.m. and offer No Delivery.\n(e) 2 points\n• One point is earned for redrawing the payoff matrix showing the effect of the agreement.\nBoulevard\nDelivery No Delivery\n6 p.m.\nJackpot\n9 p.m.\n$35,$30 $43,$32\n$37,$38 $45,$40\n• One point is earned for stating that Boulevard will agree to Jackpot’s proposal and for explaining that\nBoulevard will be better off because this will increase the payoff from $30 to $40.\nVisit the College Board on the Web: collegeboard.org.",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "id": "frq-2023-set1",
+  "year": 2023,
+  "set": "Set 1",
+  "title": "2023 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2023-S1-Q1",
+      "examId": "frq-2023-set1",
+      "year": 2023,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Price Controls, Perfect Competition (2023-S1-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "topics": [
+        "Price Controls",
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit5-factor-markets"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "is a profit-maximizing monopoly that produces a new, patented electronic device. is earning positive\neconomic profit.",
+      "promptBody": "1. is a profit-maximizing monopoly that produces a new, patented electronic device. is earning positive\neconomic profit.\n(a) Draw a correctly labeled graph for RKB, and show each of the following.\n(i) The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The average total cost curve consistent with (iv) The area representing the deadweight loss, shaded completely\nearning positive economic profit\n(b) The government wants to produce the allocatively efficient quantity. Would the government impose a\nbinding price ceiling, a binding price floor, a per-unit tax, or a lump-sum tax?\n(c) Suppose that the government does not impose the policy you identified in part (b). Consumers now become\naware of research that confirms the use of this new device harms users’ vision. Given widespread consumer\nawareness of this research, what will happen to RKB's profit-maximizing quantity in the short run? Explain.\n(d) Assume that hires workers in a perfectly competitive labor market.\n(i) Draw a correctly labeled graph for the labor market, showing the equilibrium wage and quantity of\nlabor, labeled and , respectively.\n(ii) Suppose immigration increases the number of workers in this labor market. On your graph in part\n(d)(i), show the new equilibrium wage and quantity of labor, labeled and , respectively.\n(iii) uses the optimal combination of capital and labor in its production process. The firm rents\ncapital at per unit, and the last unit of capital rented has a marginal product of units. If\nthe marginal product of the last unit of labor hired is units, calculate the wage rate. Show\nyour work.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for RKB, and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The average total cost curve consistent with (iv) The area representing the deadweight loss, shaded completely\nearning positive economic profit",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "The government wants to produce the allocatively efficient quantity. Would the government impose a\nbinding price ceiling, a binding price floor, a per-unit tax, or a lump-sum tax?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose that the government does not impose the policy you identified in part (b). Consumers now become\naware of research that confirms the use of this new device harms users’ vision. Given widespread consumer\nawareness of this research, what will happen to RKB's profit-maximizing quantity in the short run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume that hires workers in a perfectly competitive labor market.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Draw a correctly labeled graph for the labor market, showing the equilibrium wage and quantity of\nlabor, labeled and , respectively.\n(ii) Suppose immigration increases the number of workers in this labor market. On your graph in part\n(d)(i), show the new equilibrium wage and quantity of labor, labeled and , respectively.\n(iii) uses the optimal combination of capital and labor in its production process. The firm rents\ncapital at per unit, and the last unit of capital rented has a marginal product of units. If\nthe marginal product of the last unit of labor hired is units, calculate the wage rate. Show\nyour work.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of a monopoly with a downward-sloping demand",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "(D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve below the D curve. For the second point, the graph must show a marginal cost (MC) curve and the",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "profit-maximizing quantity, labeled QM, where MR = MC. For the third point, the graph must show the profit-maximizing price, labeled PM, from",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "the demand curve at QM. For the fourth point, the graph must show the average total cost (ATC) curve below PM",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "at QM and the MC curve passing through the minimum point of the ATC curve. For the fifth point, the graph must show the area of the deadweight loss,",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "State that the profit-maximizing quantity will decrease and explain that the demand",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "D",
+          "criterion": "Draw a correctly labeled graph of a perfectly competitive labor market with a",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "The graph from part (d)(i) must show a rightward shift in the labor supply curve,",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "Calculate the wage rate as $200 and show your work.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph of a monopoly with a downward-sloping demand\n1 point\n(D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve\nbelow the D curve.\n\nFor the second point, the graph must show a marginal cost (MC) curve and the\n1 point\nprofit-maximizing quantity, labeled QM, where MR = MC.\n\nFor the third point, the graph must show the profit-maximizing price, labeled PM, from\n1 point\nthe demand curve at QM.\n\nFor the fourth point, the graph must show the average total cost (ATC) curve below PM\n1 point\nat QM and the MC curve passing through the minimum point of the ATC curve.\n\nFor the fifth point, the graph must show the area of the deadweight loss,\n1 point\nshaded completely.\n\nTotal for part (a) 5 points\n(b) State that the government would impose a binding price ceiling. 1 point\n(c) State that the profit-maximizing quantity will decrease and explain that the demand\n1 point\nfor the device will decrease, causing the MR curve to shift to the left, intersecting the\nMC curve at a lower quantity.\n(d)(i) Draw a correctly labeled graph of a perfectly competitive labor market with a\n1 point\ndownward-sloping demand (D) curve and an upward-sloping supply (S) curve and\nshow the equilibrium wage and quantity of labor, labeled WE and QE, respectively.\n\n(d)(ii) The graph from part (d)(i) must show a rightward shift in the labor supply curve,\n1 point\nresulting in a lower equilibrium wage rate, labeled W2, and a higher equilibrium\nquantity of labor, labeled Q2.\n\n(d)(iii) Calculate the wage rate as $200 and show your work.\n1 point\nMarginal Product of Capital\nMarginal Product of Labor\n=\n2,500\nRental Price\n1,000\nWage Rate\n=\n$500\nWage Rate\nWage Rate = $200\nTotal for part (d) 3 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S1-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph of a monopoly with a downward-sloping demand\n1 point\n(D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve\nbelow the D curve.\n\nFor the second point, the graph must show a marginal cost (MC) curve and the\n1 point\nprofit-maximizing quantity, labeled QM, where MR = MC.\n\nFor the third point, the graph must show the profit-maximizing price, labeled PM, from\n1 point\nthe demand curve at QM.\n\nFor the fourth point, the graph must show the average total cost (ATC) curve below PM\n1 point\nat QM and the MC curve passing through the minimum point of the ATC curve.\n\nFor the fifth point, the graph must show the area of the deadweight loss,\n1 point\nshaded completely.\n\nTotal for part (a) 5 points\n(b) State that the government would impose a binding price ceiling. 1 point\n(c) State that the profit-maximizing quantity will decrease and explain that the demand\n1 point\nfor the device will decrease, causing the MR curve to shift to the left, intersecting the\nMC curve at a lower quantity.\n(d)(i) Draw a correctly labeled graph of a perfectly competitive labor market with a\n1 point\ndownward-sloping demand (D) curve and an upward-sloping supply (S) curve and\nshow the equilibrium wage and quantity of labor, labeled WE and QE, respectively.\n\n(d)(ii) The graph from part (d)(i) must show a rightward shift in the labor supply curve,\n1 point\nresulting in a lower equilibrium wage rate, labeled W2, and a higher equilibrium\nquantity of labor, labeled Q2.\n\n(d)(iii) Calculate the wage rate as $200 and show your work.\n1 point\nMarginal Product of Capital\nMarginal Product of Labor\n=\n2,500\nRental Price\n1,000\nWage Rate\n=\n$500\nWage Rate\nWage Rate = $200\nTotal for part (d) 3 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4, Unit 5 | **Topics:** Price Controls, Perfect Competition, Production & Cost Curves, Monopoly, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4, Unit 5）：Price Controls、Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2023-S1-Q2",
+      "examId": "frq-2023-set1",
+      "year": 2023,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Production Possibilities / Comparative Advantage, Perfect Competition (2023-S1-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Production Possibilities / Comparative Advantage",
+        "Perfect Competition",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2023-S1-Q2.png",
+      "graphDescription": "Linear Production Possibilities Curves (PPCs) for Northland and Southland: Vertical axis Wheat (bushels), Horizontal axis Cloth (yards). Both have vertical intercept at 100 bushels of Wheat. Northland horizontal intercept = 300 yards of Cloth; Southland horizontal intercept = 50 yards of Cloth.",
+      "promptIntro": "The graph shows the production possibilities curves for Northland and Southland.\n[Graph/Diagram]",
+      "promptBody": "2. The graph shows the production possibilities curves for Northland and Southland.\n[Graph/Diagram]\n(a) Which country has a comparative advantage in producing wheat? Explain using numbers.\n(b) Identify a specific number of yards of cloth that could be traded for 10 bushels of wheat and would be\nmutually beneficial to Northland and Southland.\n(c) Southland’s maximum possible output of wheat falls from 100 bushels to 75 bushels. Assuming no other\nchanges, will Southland have a comparative advantage in producing cloth? Explain using numbers.\n(d) Turnips are produced in a perfectly competitive market in Alderia, a third country, which does not engage in\ninternational trade. Runoff from turnip fields pollutes Alderia’s rivers, hurting its residents.\n(i) Does the turnip market equilibrium result in an efficient allocation of resources? Explain using\nmarginal analysis.\n(ii) In an effort to reduce pollution, Alderia’s government imposes a lump-sum tax on turnip production.\nWhat will be the impact on the turnip market equilibrium price and quantity in the short run?\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Which country has a comparative advantage in producing wheat? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Identify a specific number of yards of cloth that could be traded for 10 bushels of wheat and would be\nmutually beneficial to Northland and Southland.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Southland’s maximum possible output of wheat falls from 100 bushels to 75 bushels. Assuming no other\nchanges, will Southland have a comparative advantage in producing cloth? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Turnips are produced in a perfectly competitive market in Alderia, a third country, which does not engage in\ninternational trade. Runoff from turnip fields pollutes Alderia’s rivers, hurting its residents.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Does the turnip market equilibrium result in an efficient allocation of resources? Explain using\nmarginal analysis.\n(ii) In an effort to reduce pollution, Alderia’s government imposes a lump-sum tax on turnip production.\nWhat will be the impact on the turnip market equilibrium price and quantity in the short run?\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State that Southland has a comparative advantage in producing wheat and",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "State no and explain that Southland’s opportunity cost to produce one yard of cloth is",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "D",
+          "criterion": "ONE of the following: • The negative externality causes the marginal social cost to be greater than the marginal social benefit (MSC > MSB) at the market equilibrium. • The negative externality in production causes the marginal social cost to be greater than the marginal private cost (MSC > MPC) at the market equilibrium.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "(ii) State that a lump-sum tax will not change the market equilibrium price and quantity in",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) State that Southland has a comparative advantage in producing wheat and\n1 point\nexplain that the opportunity cost of producing one bushel of wheat in Southland is\n1/2 yard of cloth, which is less than the opportunity cost of producing one bushel of\nwheat in Northland, which is 3 yards of cloth.\n(b) Identify any specific number between 5 and 30 yards of cloth. 1 point\n(c) State no and explain that Southland’s opportunity cost to produce one yard of cloth is\n1 point\n1.5 bushels of wheat, which is greater than Northland’s opportunity cost of producing\ncloth, which is 1/3 of a bushel of wheat.\n(d)(i) State no, the market results in an inefficient allocation of resources and explain with\nONE of the following:\n• The negative externality causes the marginal social cost to be greater than\nthe marginal social benefit (MSC > MSB) at the market equilibrium.\n• The negative externality in production causes the marginal social cost to be\ngreater than the marginal private cost (MSC > MPC) at the market\nequilibrium.\n1 point\n(ii) State that a lump-sum tax will not change the market equilibrium price and quantity in\n1 point\nthe short run.\nTotal for part (d) 2 points\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S1-Q2):**\n\nQuestion 2: Short 5 points\n(a) State that Southland has a comparative advantage in producing wheat and\n1 point\nexplain that the opportunity cost of producing one bushel of wheat in Southland is\n1/2 yard of cloth, which is less than the opportunity cost of producing one bushel of\nwheat in Northland, which is 3 yards of cloth.\n(b) Identify any specific number between 5 and 30 yards of cloth. 1 point\n(c) State no and explain that Southland’s opportunity cost to produce one yard of cloth is\n1 point\n1.5 bushels of wheat, which is greater than Northland’s opportunity cost of producing\ncloth, which is 1/3 of a bushel of wheat.\n(d)(i) State no, the market results in an inefficient allocation of resources and explain with\nONE of the following:\n• The negative externality causes the marginal social cost to be greater than\nthe marginal social benefit (MSC > MSB) at the market equilibrium.\n• The negative externality in production causes the marginal social cost to be\ngreater than the marginal private cost (MSC > MPC) at the market\nequilibrium.\n1 point\n(ii) State that a lump-sum tax will not change the market equilibrium price and quantity in\n1 point\nthe short run.\nTotal for part (d) 2 points\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 6 | **Topics:** Production Possibilities / Comparative Advantage, Perfect Competition, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 6）：Production Possibilities / Comparative Advantage、Perfect Competition、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2023-S1-Q3",
+      "examId": "frq-2023-set1",
+      "year": 2023,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Elasticity, Perfect Competition (2023-S1-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2023-S1-Q3.png",
+      "graphDescription": "Perfectly competitive firm Hansel Hangout cost curves: Price/Cost ($) vs. Quantity. Horizontal d = MR at $14. MC intersects AVC min at (Q=4, $8), intersects d=MR at (Q=6, $14), intersects ATC min at (Q=8, $20). At Q=6: ATC=$21, AVC=$9. At Q=4: ATC=$26, AVC=$8. At Q=10: d=MR intersects AVC at $14.",
+      "promptIntro": "The graph provided shows the demand , marginal revenue ( ), average total cost ( ), average variable\ncost ( ), and marginal cost ( ) curves for Hansel Hangout, a typical profit-maximizing firm in a\nperfectly competitive market producing Good X.\n[Graph/Diagram]",
+      "promptBody": "3. The graph provided shows the demand , marginal revenue ( ), average total cost ( ), average variable\ncost ( ), and marginal cost ( ) curves for Hansel Hangout, a typical profit-maximizing firm in a\nperfectly competitive market producing Good X.\n[Graph/Diagram]\n(a) Calculate Hansel Hangout’s total fixed cost. Show your work.\n(b) Identify the price and Hansel Hangout’s profit-maximizing quantity of Good .\n(c) Calculate Hansel Hangout’s economic profit at the quantity identified in part (b). Show your work.\n(d) As the market for Good adjusts to the long-run equilibrium, what will happen to the price of Good\nExplain.\n(e) Assume the cross-price elasticity of demand between Good and Good is positive. Given the change in\nthe long-run price of Good in part (d), will the quantity demanded of Good increase, decrease, or remain\nthe same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate Hansel Hangout’s total fixed cost. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Identify the price and Hansel Hangout’s profit-maximizing quantity of Good .",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Calculate Hansel Hangout’s economic profit at the quantity identified in part (b). Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "As the market for Good adjusts to the long-run equilibrium, what will happen to the price of Good\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume the cross-price elasticity of demand between Good and Good is positive. Given the change in\nthe long-run price of Good in part (d), will the quantity demanded of Good increase, decrease, or remain\nthe same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the total fixed cost as $72 and show your work. Total Fixed Cost = (Average Total Cost− Average Variable Cost) × Quantity Total Fixed Cost = ($26− $8) × 4 = ($18 × 4) = $72 OR Total Fixed Cost = ($21− $9) × 6 = ($12 × 6) = $72 OR",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "and show your work. Economic Profit = (Price− Average Total Cost) × Quantity = ($14− $21) × 6 units = (−$7 × 6) =−$42 OR Economic Profit = Total Revenue− Total Cost = ($14 × 6)− ($21 × 6) = $84− $126 =−$42",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "D",
+          "criterion": "State that the market price of Good X will increase in the long run and explain that some firms will exit the market due to the negative economic profits, causing the market supply curve to shift to the left, increasing the market equilibrium price.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "E",
+          "criterion": "State that the quantity demanded of Good C will increase and explain that a positive cross-price elasticity of demand indicates that the two goods are substitutes in consumption, and an increase in the price of Good X will increase the demand for Good C, causing an increase in the quantity demanded of Good C.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) Calculate the total fixed cost as $72 and show your work.\nTotal Fixed Cost = (Average Total Cost− Average Variable Cost) × Quantity\nTotal Fixed Cost = ($26− $8) × 4 = ($18 × 4) = $72\nOR\nTotal Fixed Cost = ($21− $9) × 6 = ($12 × 6) = $72\nOR\n1 point\nTotal Fixed Cost = ($20− $11) × 8 = ($9 × 8) = $72\n(b) Identify the price as $14 and the profit-maximizing quantity as 6 units. 1 point\n(c) Calculate Hansel Hangout’s economic profit at the profit-maximizing quantity as −$42\nand show your work.\nEconomic Profit = (Price− Average Total Cost) × Quantity\n= ($14− $21) × 6 units = (−$7 × 6) =−$42\nOR\nEconomic Profit = Total Revenue− Total Cost\n= ($14 × 6)− ($21 × 6) = $84− $126 =−$42\n1 point\n(d) State that the market price of Good X will increase in the long run and explain that\nsome firms will exit the market due to the negative economic profits, causing the\nmarket supply curve to shift to the left, increasing the market equilibrium price.\n1 point\n(e) State that the quantity demanded of Good C will increase and explain that a positive\ncross-price elasticity of demand indicates that the two goods are substitutes in\nconsumption, and an increase in the price of Good X will increase the demand for\nGood C, causing an increase in the quantity demanded of Good C.\n1 point\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S1-Q3):**\n\nQuestion 3: Short 5 points\n(a) Calculate the total fixed cost as $72 and show your work.\nTotal Fixed Cost = (Average Total Cost− Average Variable Cost) × Quantity\nTotal Fixed Cost = ($26− $8) × 4 = ($18 × 4) = $72\nOR\nTotal Fixed Cost = ($21− $9) × 6 = ($12 × 6) = $72\nOR\n1 point\nTotal Fixed Cost = ($20− $11) × 8 = ($9 × 8) = $72\n(b) Identify the price as $14 and the profit-maximizing quantity as 6 units. 1 point\n(c) Calculate Hansel Hangout’s economic profit at the profit-maximizing quantity as −$42\nand show your work.\nEconomic Profit = (Price− Average Total Cost) × Quantity\n= ($14− $21) × 6 units = (−$7 × 6) =−$42\nOR\nEconomic Profit = Total Revenue− Total Cost\n= ($14 × 6)− ($21 × 6) = $84− $126 =−$42\n1 point\n(d) State that the market price of Good X will increase in the long run and explain that\nsome firms will exit the market due to the negative economic profits, causing the\nmarket supply curve to shift to the left, increasing the market equilibrium price.\n1 point\n(e) State that the quantity demanded of Good C will increase and explain that a positive\ncross-price elasticity of demand indicates that the two goods are substitutes in\nconsumption, and an increase in the price of Good X will increase the demand for\nGood C, causing an increase in the quantity demanded of Good C.\n1 point\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity、Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

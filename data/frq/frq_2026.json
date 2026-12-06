@@ -1,0 +1,302 @@
+{
+  "id": "frq-2026",
+  "year": 2026,
+  "set": null,
+  "title": "2026 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2026-Q1",
+      "examId": "frq-2026",
+      "year": 2026,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Production & Cost Curves, Oligopoly & Game Theory (2026-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Feram and Ocel are the only two steel manufacturers in the region. Feram is deciding whether\nto transport its steel with Truck or Rail. Ocel is deciding whether to produce its steel as Sheets\nor Beams. The payoff matrix shows the payoffs for each combination of strategies. The first\nentry in each cell shows Feram’s profit, and the second entry shows Ocel’s profit. Each firm\nindependently and simultaneously chooses its strategy. Assume that Feram and Ocel know all\nthe information in the matrix and do not cooperate.\nOcel\nSheets Beams\nFeram\nTruck $40 million, $95 million $20 million, $125 million\nRail $50 million, $75 million $30 million, $25 million",
+      "promptBody": "1. Feram and Ocel are the only two steel manufacturers in the region. Feram is deciding whether\nto transport its steel with Truck or Rail. Ocel is deciding whether to produce its steel as Sheets\nor Beams. The payoff matrix shows the payoffs for each combination of strategies. The first\nentry in each cell shows Feram’s profit, and the second entry shows Ocel’s profit. Each firm\nindependently and simultaneously chooses its strategy. Assume that Feram and Ocel know all\nthe information in the matrix and do not cooperate.\nOcel\nSheets Beams\nFeram\nTruck $40 million, $95 million $20 million, $125 million\nRail $50 million, $75 million $30 million, $25 million\nPart A\nWhat is Feram’s most profitable strategy if Ocel chooses to produce Sheets?\nPart B\nDoes Ocel have a dominant strategy? Explain using numbers from the payoff matrix.\nPart C\nIdentify the Nash equilibrium (or equilibria) for this game, or state that none exists.\nPart D\nSuppose Feram incurs a $20 million increase in the cost of Rail transport, with no change in the\ncost of Truck transport. Redraw the payoff matrix, including the firms, strategies, and payoffs,\nshowing how the $20 million increase in the cost of Rail transport affects the payoff matrix.\nPart E\nSuppose instead that Feram and Ocel now cooperate and merge into one new firm, Acier, which\nis now the only producer of steel in the region. Acier produces the profit-maximizing quantity\nof steel and is earning positive economic profit. Draw a correctly labeled graph for Acier, and\nshow each of the following.\ni. Acier’s profit-maximizing quantity, labeled Q1\nii. Acier’s profit-maximizing price, labeled P1\niii. The average total cost curve, labeled ATC, consistent with Acier earning positive\neconomic profit\niv. The area of deadweight loss, shaded completely\nPart F\nGovernment regulators impose a lump-sum tax on Acier. In the short run, will Acier’s profit-\nmaximizing price of steel increase, decrease, or remain the same as a result of the lump-sum\ntax? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What is Feram’s most profitable strategy if Ocel chooses to produce Sheets?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Does Ocel have a dominant strategy? Explain using numbers from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Identify the Nash equilibrium (or equilibria) for this game, or state that none exists.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose Feram incurs a $20 million increase in the cost of Rail transport, with no change in the\ncost of Truck transport. Redraw the payoff matrix, including the firms, strategies, and payoffs,\nshowing how the $20 million increase in the cost of Rail transport affects the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose instead that Feram and Ocel now cooperate and merge into one new firm, Acier, which\nis now the only producer of steel in the region. Acier produces the profit-maximizing quantity\nof steel and is earning positive economic profit. Draw a correctly labeled graph for Acier, and\nshow each of the following.\ni. Acier’s profit-maximizing quantity, labeled Q1\nii. Acier’s profit-maximizing price, labeled P1\niii. The average total cost curve, labeled ATC, consistent with Acier earning positive\neconomic profit\niv. The area of deadweight loss, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "F",
+          "prompt": "Government regulators impose a lump-sum tax on Acier. In the short run, will Acier’s profit-\nmaximizing price of steel increase, decrease, or remain the same as a result of the lump-sum\ntax? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State that to transport its steel with Rail is Feram’s most profitable strategy if Ocel chooses to produce Sheets.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State that no, Ocel does not have a dominant strategy and explain that when Feram chooses to transport its steel with Truck, Ocel’s profit is higher when it chooses to produce Beams, $125 million > $95 million, and when Feram chooses to transport its steel with Rail, Ocel’s profit is higher when it chooses to produce Sheets, $75 million > $25 million.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "Identify the Nash equilibrium for this game as Feram chooses to transport its steel with Rail, and Ocel chooses to produce Sheets.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "Redraw the payoff matrix showing how the increase in the cost of Rail transport affects the payoffs.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "Draw a correctly labeled graph of Acier with a downward-sloping demand (D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve below the D curve.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "quantity, labeled Q1, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "The graph must show the profit-maximizing price, labeled P1, from the D curve above MC at Q1.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "E",
+          "criterion": "The graph must show the average total cost (ATC) curve below P1 at Q1 and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "F",
+          "criterion": "State that Acier’s profit-maximizing price of steel will remain the same and explain that the lump-sum tax does not affect Acier’s marginal cost, and there would be no change to its profit-maximizing quantity.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\nA\nPoint 1\nState that to transport its steel with Rail is Feram’s most profitable strategy if Ocel\nchooses to produce Sheets.\n1 point\nB\nPoint 2\nState that no, Ocel does not have a dominant strategy and explain that when Feram\nchooses to transport its steel with Truck, Ocel’s profit is higher when it chooses to\nproduce Beams, $125 million > $95 million, and when Feram chooses to transport its\nsteel with Rail, Ocel’s profit is higher when it chooses to produce Sheets, $75 million >\n$25 million.\n1 point\nC\nPoint 3\nIdentify the Nash equilibrium for this game as Feram chooses to transport its steel\nwith Rail, and Ocel chooses to produce Sheets.\n1 point\nD\nPoint 4\nRedraw the payoff matrix showing how the increase in the cost of Rail transport\naffects the payoffs.\n1 point\n\nE\nPoint 5\nDraw a correctly labeled graph of Acier with a downward-sloping demand (D) curve\nand a downward-sloping marginal revenue (MR) curve with the MR curve below the\nD curve.\n1 point\n\nPoint 6 The graph must show a rising marginal cost (MC) curve and the profit-maximizing\nquantity, labeled Q1, where MR = MC.\n1 point\n\nPoint 7\nThe graph must show the profit-maximizing price, labeled P1, from the D curve above\nMC at Q1.\n1 point\n\nPoint 8\nThe graph must show the average total cost (ATC) curve below P1 at Q1 and show the\nMC curve passing through the minimum point of the ATC curve.\n1 point\n\nPoint 9\nThe graph must show the area of deadweight loss, shaded completely. 1 point\n\nF\nPoint 10\nState that Acier’s profit-maximizing price of steel will remain the same and explain\nthat the lump-sum tax does not affect Acier’s marginal cost, and there would be no\nchange to its profit-maximizing quantity.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2026-Q1):**\n\nQuestion 1: Long 10 points\nA\nPoint 1\nState that to transport its steel with Rail is Feram’s most profitable strategy if Ocel\nchooses to produce Sheets.\n1 point\nB\nPoint 2\nState that no, Ocel does not have a dominant strategy and explain that when Feram\nchooses to transport its steel with Truck, Ocel’s profit is higher when it chooses to\nproduce Beams, $125 million > $95 million, and when Feram chooses to transport its\nsteel with Rail, Ocel’s profit is higher when it chooses to produce Sheets, $75 million >\n$25 million.\n1 point\nC\nPoint 3\nIdentify the Nash equilibrium for this game as Feram chooses to transport its steel\nwith Rail, and Ocel chooses to produce Sheets.\n1 point\nD\nPoint 4\nRedraw the payoff matrix showing how the increase in the cost of Rail transport\naffects the payoffs.\n1 point\n\nE\nPoint 5\nDraw a correctly labeled graph of Acier with a downward-sloping demand (D) curve\nand a downward-sloping marginal revenue (MR) curve with the MR curve below the\nD curve.\n1 point\n\nPoint 6 The graph must show a rising marginal cost (MC) curve and the profit-maximizing\nquantity, labeled Q1, where MR = MC.\n1 point\n\nPoint 7\nThe graph must show the profit-maximizing price, labeled P1, from the D curve above\nMC at Q1.\n1 point\n\nPoint 8\nThe graph must show the average total cost (ATC) curve below P1 at Q1 and show the\nMC curve passing through the minimum point of the ATC curve.\n1 point\n\nPoint 9\nThe graph must show the area of deadweight loss, shaded completely. 1 point\n\nF\nPoint 10\nState that Acier’s profit-maximizing price of steel will remain the same and explain\nthat the lump-sum tax does not affect Acier’s marginal cost, and there would be no\nchange to its profit-maximizing quantity.\n1 point",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Production & Cost Curves, Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E, F) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Production & Cost Curves、Oligopoly & Game Theory。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2026-Q2",
+      "examId": "frq-2026",
+      "year": 2026,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2026-Q2)",
+      "unitTags": [
+        "Unit 3"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The table shows Protecto’s short-run cost schedule of producing helmets.\nQuantity of Helmets Total Cost ($) Marginal Cost ($)\n4 200 30\n5 235 35\n6 275 40\n7 320 45\n8 375 55\n9 440 65\n10 520 80\nProtecto produces and sells as many helmets as it wants at a market price of $60 each, and\nProtecto’s fixed cost is $80.",
+      "promptBody": "2. The table shows Protecto’s short-run cost schedule of producing helmets.\nQuantity of Helmets Total Cost ($) Marginal Cost ($)\n4 200 30\n5 235 35\n6 275 40\n7 320 45\n8 375 55\n9 440 65\n10 520 80\nProtecto produces and sells as many helmets as it wants at a market price of $60 each, and\nProtecto’s fixed cost is $80.\nPart A\nIdentify the market structure in which Protecto sells helmets.\nPart B\nCalculate Protecto’s average variable cost when it produces 4 helmets. Show your work.\nPart C\nCalculate Protecto’s economic profit when it sells 5 helmets. Show your work.\nPart D\nIdentify Protecto’s profit-maximizing quantity of helmets. Explain your answer using marginal\nanalysis and numbers.\nPart E\nProtecto is earning positive economic profit in the short run. As the market for helmets adjusts\nto long-run equilibrium, will the market price of helmets increase, decrease, or remain the\nsame? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the market structure in which Protecto sells helmets.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate Protecto’s average variable cost when it produces 4 helmets. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Calculate Protecto’s economic profit when it sells 5 helmets. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Identify Protecto’s profit-maximizing quantity of helmets. Explain your answer using marginal\nanalysis and numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Protecto is earning positive economic profit in the short run. As the market for helmets adjusts\nto long-run equilibrium, will the market price of helmets increase, decrease, or remain the\nsame? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "B",
+          "criterion": "Calculate Protecto’s average variable cost when it produces 4 helmets as $30 and show your work.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "Calculate Protecto’s economic profit when it sells 5 helmets as $65 and show your work.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "D",
+          "criterion": "Identify Protecto’s profit-maximizing quantity as 8 helmets and explain that the eighth helmet increases economic profit because the marginal revenue (price) of the eighth helmet, $60, is greater than the marginal cost of the eighth helmet, $55, while the ninth helmet decreases economic profit because the marginal revenue (price) of the ninth helmet, $60, is less than the marginal cost of the ninth helmet, $65.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "E",
+          "criterion": "State that the market price of helmets will decrease and explain that positive economic profits in the short run will encourage new firms to enter the market, increasing the market supply of helmets in the long run.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\nA\nPoint 1\nState that Protecto sells helmets in a perfectly competitive market. 1 point\nB\nPoint 2\nCalculate Protecto’s average variable cost when it produces 4 helmets as $30 and\nshow your work.\n1 point\nAverage Variable Cost =\nTotal Variable Cost\nQuantity of Output\n=\nTotal Cost− Total Fixed Cost\nQuantity of Output\n=\n$200− $80\n4\n=\n$120\n4\n= $30\nC\nPoint 3\nCalculate Protecto’s economic profit when it sells 5 helmets as $65 and show your\nwork.\n1 point\nEconomic Profit = Total Revenue− Total Cost\n= (Price × Quantity)− Total Cost = ($60 × 5)− $235\n= $300− $235 = $65\nD\nPoint 4\nIdentify Protecto’s profit-maximizing quantity as 8 helmets and explain that the eighth\nhelmet increases economic profit because the marginal revenue (price) of the eighth\nhelmet, $60, is greater than the marginal cost of the eighth helmet, $55, while the\nninth helmet decreases economic profit because the marginal revenue (price) of the\nninth helmet, $60, is less than the marginal cost of the ninth helmet, $65.\n1 point\nE\nPoint 5\nState that the market price of helmets will decrease and explain that positive\neconomic profits in the short run will encourage new firms to enter the market,\nincreasing the market supply of helmets in the long run.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2026-Q2):**\n\nQuestion 2: Short 5 points\nA\nPoint 1\nState that Protecto sells helmets in a perfectly competitive market. 1 point\nB\nPoint 2\nCalculate Protecto’s average variable cost when it produces 4 helmets as $30 and\nshow your work.\n1 point\nAverage Variable Cost =\nTotal Variable Cost\nQuantity of Output\n=\nTotal Cost− Total Fixed Cost\nQuantity of Output\n=\n$200− $80\n4\n=\n$120\n4\n= $30\nC\nPoint 3\nCalculate Protecto’s economic profit when it sells 5 helmets as $65 and show your\nwork.\n1 point\nEconomic Profit = Total Revenue− Total Cost\n= (Price × Quantity)− Total Cost = ($60 × 5)− $235\n= $300− $235 = $65\nD\nPoint 4\nIdentify Protecto’s profit-maximizing quantity as 8 helmets and explain that the eighth\nhelmet increases economic profit because the marginal revenue (price) of the eighth\nhelmet, $60, is greater than the marginal cost of the eighth helmet, $55, while the\nninth helmet decreases economic profit because the marginal revenue (price) of the\nninth helmet, $60, is less than the marginal cost of the ninth helmet, $65.\n1 point\nE\nPoint 5\nState that the market price of helmets will decrease and explain that positive\neconomic profits in the short run will encourage new firms to enter the market,\nincreasing the market supply of helmets in the long run.\n1 point",
+      "analysis": "**Units:** Unit 3 | **Topics:** Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3）：Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2026-Q3",
+      "examId": "frq-2026",
+      "year": 2026,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "International Trade & Tariffs (2026-Q3)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "International Trade & Tariffs"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-trade-tariffs"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "In Gurkeland, the domestic market for cucumbers is characterized by a downward-sloping\ndemand curve and an upward-sloping supply curve, and the market for cucumbers is currently\nin equilibrium at a price of $20 per bushel.",
+      "promptBody": "3. In Gurkeland, the domestic market for cucumbers is characterized by a downward-sloping\ndemand curve and an upward-sloping supply curve, and the market for cucumbers is currently\nin equilibrium at a price of $20 per bushel.\nPart A\nDraw a correctly labeled graph of the market for cucumbers and show the equilibrium price,\nlabeled $20, and the equilibrium quantity, labeled Q1.\nPart B\nSuppose that Gurkeland engages in free trade with other countries and that the world price of\ncucumbers is $10 per bushel.\ni. On your graph in part A, show the world price of cucumbers, labeled $10, and the\nquantity of cucumbers sold by domestic producers, labeled Q2.\nii. Will total economic surplus in Gurkeland increase, decrease, or remain the same after\nengaging in free trade?\nPart C\nNow suppose that the government of Gurkeland imposes a $5 tariff per bushel on the import of\ncucumbers.\ni. On your graph in part A, show the new quantity of cucumbers, labeled Q3, that will\nbe sold by domestic producers as a result of the $5 tariff imposed on the import of\ncucumbers.\nii. As compared with the free trade described in part B, will domestic producer surplus in\nthe market for cucumbers increase, decrease, or remain the same as a result of the $5\ntariff imposed on the import of cucumbers? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph of the market for cucumbers and show the equilibrium price,\nlabeled $20, and the equilibrium quantity, labeled Q1.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose that Gurkeland engages in free trade with other countries and that the world price of\ncucumbers is $10 per bushel.\ni. On your graph in part A, show the world price of cucumbers, labeled $10, and the\nquantity of cucumbers sold by domestic producers, labeled Q2.\nii. Will total economic surplus in Gurkeland increase, decrease, or remain the same after\nengaging in free trade?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now suppose that the government of Gurkeland imposes a $5 tariff per bushel on the import of\ncucumbers.\ni. On your graph in part A, show the new quantity of cucumbers, labeled Q3, that will\nbe sold by domestic producers as a result of the $5 tariff imposed on the import of\ncucumbers.\nii. As compared with the free trade described in part B, will domestic producer surplus in\nthe market for cucumbers increase, decrease, or remain the same as a result of the $5\ntariff imposed on the import of cucumbers? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of the market for cucumbers with a downward-sloping demand (D) curve and an upward-sloping supply (S) curve, and show the equilibrium price, labeled $20, and the equilibrium quantity, labeled Q1.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "I",
+          "criterion": "The graph from part A must show the world price of cucumbers, labeled $10, below the domestic equilibrium price, and the quantity of cucumbers sold by domestic producers, labeled Q2, where the world price ($10) intersects the supply curve.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "I",
+          "criterion": "The graph from part A must show the new quantity of cucumbers that will be sold by domestic producers as a result of the $5 tariff imposed on the import of cucumbers, labeled as Q3, where the world price with the $5 tariff intersects the supply curve.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "I",
+          "criterion": "(ii) State that domestic producer surplus will increase and explain that domestic producers will sell a larger quantity of cucumbers at a higher price.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\nA\nPoint 1\nDraw a correctly labeled graph of the market for cucumbers with a downward-sloping\ndemand (D) curve and an upward-sloping supply (S) curve, and show the equilibrium\nprice, labeled $20, and the equilibrium quantity, labeled Q1.\n1 point\n\nB\nPoint 2\n(i) The graph from part A must show the world price of cucumbers, labeled $10, below\nthe domestic equilibrium price, and the quantity of cucumbers sold by domestic\nproducers, labeled Q2, where the world price ($10) intersects the supply curve.\n1 point\n\nPoint 3\n(ii) State that the total economic surplus in Gurkeland will increase. 1 point\nC\nPoint 4\n(i) The graph from part A must show the new quantity of cucumbers that will be sold by\ndomestic producers as a result of the $5 tariff imposed on the import of cucumbers,\nlabeled as Q3, where the world price with the $5 tariff intersects the supply curve.\n1 point\n\nPoint 5\n(ii) State that domestic producer surplus will increase and explain that domestic\nproducers will sell a larger quantity of cucumbers at a higher price.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2026-Q3):**\n\nQuestion 3: Short 5 points\nA\nPoint 1\nDraw a correctly labeled graph of the market for cucumbers with a downward-sloping\ndemand (D) curve and an upward-sloping supply (S) curve, and show the equilibrium\nprice, labeled $20, and the equilibrium quantity, labeled Q1.\n1 point\n\nB\nPoint 2\n(i) The graph from part A must show the world price of cucumbers, labeled $10, below\nthe domestic equilibrium price, and the quantity of cucumbers sold by domestic\nproducers, labeled Q2, where the world price ($10) intersects the supply curve.\n1 point\n\nPoint 3\n(ii) State that the total economic surplus in Gurkeland will increase. 1 point\nC\nPoint 4\n(i) The graph from part A must show the new quantity of cucumbers that will be sold by\ndomestic producers as a result of the $5 tariff imposed on the import of cucumbers,\nlabeled as Q3, where the world price with the $5 tariff intersects the supply curve.\n1 point\n\nPoint 5\n(ii) State that domestic producer surplus will increase and explain that domestic\nproducers will sell a larger quantity of cucumbers at a higher price.\n1 point",
+      "analysis": "**Units:** Unit 2 | **Topics:** International Trade & Tariffs\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2）：International Trade & Tariffs。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

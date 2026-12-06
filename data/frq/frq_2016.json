@@ -1,0 +1,345 @@
+{
+  "id": "frq-2016",
+  "year": 2016,
+  "set": null,
+  "title": "2016 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2016-Q1",
+      "examId": "frq-2016",
+      "year": 2016,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Price Controls (2016-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity",
+        "Price Controls",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The markets for bananas, muffins, and coffee are interrelated, and each market is perfectly competitive.",
+      "promptBody": "1. The markets for bananas, muffins, and coffee are interrelated, and each market is perfectly competitive.\n(a) In the market for bananas, the equilibrium price is $1.00 per pound, and the equilibrium quantity is\n1,000 pounds per week. Suppose the government imposes a price floor on bananas at $1.20 per pound,\ncausing the quantity supplied to increase to 1,500 pounds per week.\n(i) Would the price floor result in a shortage, a surplus, or neither? Explain.\n(ii) Calculate the price elasticity of supply if the price increases from $1 to $1.20. Show your work.\n(iii) Between $1 and $1.20, is the supply elastic, unit elastic, or inelastic? Explain.\n(b) Bananas are an input for muffins.\n(i) Draw a correctly labeled graph of the market for muffins indicating the equilibrium price and quantity,\nlabeled and , respectively.\n(ii) On the graph drawn in part (b)(i), show the impact of an increase in the price of bananas on the muffin\nmarket, labeling the new equilibrium price and quantity and , respectively.\n(iii) On the same graph, completely shade the area that represents the change in the consumer surplus\ncaused by the increase in the price of bananas.\n(c) In the market for coffee, the equilibrium price is $3.00 per cup and the equilibrium quantity is 100 cups\nper week. The cross-price elasticity of coffee with respect to muffins is .\n(i) Are coffee and muffins normal goods, inferior goods, complementary goods, or substitute goods?\n(ii) Assume the supply of coffee is perfectly elastic. Using the equilibrium price and quantity given above,\ndraw a correctly labeled graph for the coffee market, and show the impact of an increase in the price of\nmuffins on the coffee market.\n(iii) Given the original quantity of 100 cups of coffee per week, if the increase in the price of muffins\nis 10%, calculate the new equilibrium quantity in the coffee market. Show your work.\nVisit the College Board on the Web: www.collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "In the market for bananas, the equilibrium price is $1.00 per pound, and the equilibrium quantity is\n1,000 pounds per week. Suppose the government imposes a price floor on bananas at $1.20 per pound,\ncausing the quantity supplied to increase to 1,500 pounds per week.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Would the price floor result in a shortage, a surplus, or neither? Explain.\n(ii) Calculate the price elasticity of supply if the price increases from $1 to $1.20. Show your work.\n(iii) Between $1 and $1.20, is the supply elastic, unit elastic, or inelastic? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Bananas are an input for muffins.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Draw a correctly labeled graph of the market for muffins indicating the equilibrium price and quantity,\nlabeled and , respectively.\n(ii) On the graph drawn in part (b)(i), show the impact of an increase in the price of bananas on the muffin\nmarket, labeling the new equilibrium price and quantity and , respectively.\n(iii) On the same graph, completely shade the area that represents the change in the consumer surplus\ncaused by the increase in the price of bananas.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "In the market for coffee, the equilibrium price is $3.00 per cup and the equilibrium quantity is 100 cups\nper week. The cross-price elasticity of coffee with respect to muffins is .",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Are coffee and muffins normal goods, inferior goods, complementary goods, or substitute goods?\n(ii) Assume the supply of coffee is perfectly elastic. Using the equilibrium price and quantity given above,\ndraw a correctly labeled graph for the coffee market, and show the impact of an increase in the price of\nmuffins on the coffee market.\n(iii) Given the original quantity of 100 cups of coffee per week, if the increase in the price of muffins\nis 10%, calculate the new equilibrium quantity in the coffee market. Show your work.\nVisit the College Board on the Web: www.collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the quantity supplied exceeds the quantity demanded at the",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for correctly calculating the price elasticity of supply.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the supply is elastic and for explaining that the percentage",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for drawing a correctly labeled graph and for showing the equilibrium price",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for shifting the supply curve to the left and for showing the new equilibrium",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for completely shading on the graph the area representing the change in",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that coffee and muffins are complementary goods.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for the coffee market and showing a",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "• One point is earned for shifting the demand curve to the left and for showing a decrease in the",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "C",
+          "criterion": "• One point is earned for correctly calculating the new equilibrium quantity and showing the work.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points (3+3+4)\n(a) 3 points:\n• One point is earned for stating that the quantity supplied exceeds the quantity demanded at the\nprice floor or the price floor would result in a surplus because the price floor is binding or\neffective.\n• One point is earned for correctly calculating the price elasticity of supply.\nStudents can use either the midpoint formula or the point elasticity formula.\nE = (500/1250) / (0.2/1.1) = 2.2\nE = (50%/20%) = 2.5\nE= (500/0.2) × (1/1000) = 2.5\nE = [(1500–1000)/1000]/[(1.2–1)/1] = 0.5/0.2 = 2.5\nE = (500/0.2) x (1.2/1500) = 2\n• One point is earned for stating that the supply is elastic and for explaining that the percentage\nchange in quantity supplied exceeds the percentage change in price or because price elasticity of\nsupply is greater than one. (Other equivalent explanations are accepted.)\n(b) 3 points:\n• One point is earned for drawing a correctly labeled graph and for showing the equilibrium price\nand quantity, labeled P0 and Q0, respectively.\n• One point is earned for shifting the supply curve to the left and for showing the new equilibrium\nprice and quantity, labeled P1 and Q1, respectively.\n• One point is earned for completely shading on the graph the area representing the change in\nconsumer surplus.\n\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n(c) 4 points:\n• One point is earned for stating that coffee and muffins are complementary goods.\n• One point is earned for drawing a correctly labeled graph for the coffee market and showing a\nhorizontal supply curve (S) and a downward sloping demand curve (D).\n• One point is earned for shifting the demand curve to the left and for showing a decrease in the\nequilibrium quantity and no change in the equilibrium price of coffee.\n• One point is earned for correctly calculating the new equilibrium quantity and showing the work.\n%ΔQ = (10% × –2) = –20%\nNew Equilibrium Quantity = 100 × (–20%) = 80\nOR\nNew Equilibrium Quantity = 100 – (0.2 × 100) = 80\n(Using the midpoint formula is also acceptable.)\n\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2016-Q1):**\n\nQuestion 1\n10 points (3+3+4)\n(a) 3 points:\n• One point is earned for stating that the quantity supplied exceeds the quantity demanded at the\nprice floor or the price floor would result in a surplus because the price floor is binding or\neffective.\n• One point is earned for correctly calculating the price elasticity of supply.\nStudents can use either the midpoint formula or the point elasticity formula.\nE = (500/1250) / (0.2/1.1) = 2.2\nE = (50%/20%) = 2.5\nE= (500/0.2) × (1/1000) = 2.5\nE = [(1500–1000)/1000]/[(1.2–1)/1] = 0.5/0.2 = 2.5\nE = (500/0.2) x (1.2/1500) = 2\n• One point is earned for stating that the supply is elastic and for explaining that the percentage\nchange in quantity supplied exceeds the percentage change in price or because price elasticity of\nsupply is greater than one. (Other equivalent explanations are accepted.)\n(b) 3 points:\n• One point is earned for drawing a correctly labeled graph and for showing the equilibrium price\nand quantity, labeled P0 and Q0, respectively.\n• One point is earned for shifting the supply curve to the left and for showing the new equilibrium\nprice and quantity, labeled P1 and Q1, respectively.\n• One point is earned for completely shading on the graph the area representing the change in\nconsumer surplus.\n\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n(c) 4 points:\n• One point is earned for stating that coffee and muffins are complementary goods.\n• One point is earned for drawing a correctly labeled graph for the coffee market and showing a\nhorizontal supply curve (S) and a downward sloping demand curve (D).\n• One point is earned for shifting the demand curve to the left and for showing a decrease in the\nequilibrium quantity and no change in the equilibrium price of coffee.\n• One point is earned for correctly calculating the new equilibrium quantity and showing the work.\n%ΔQ = (10% × –2) = –20%\nNew Equilibrium Quantity = 100 × (–20%) = 80\nOR\nNew Equilibrium Quantity = 100 – (0.2 × 100) = 80\n(Using the midpoint formula is also acceptable.)\n\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity, Price Controls, Perfect Competition\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity、Price Controls、Perfect Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2016-Q2",
+      "examId": "frq-2016",
+      "year": 2016,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice (2016-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Martha has a fixed budget of $20, and she spends it all on two goods, X and Y. The price of X is $4 per unit, and\nthe price of Y is $2 per unit. The table below shows the total benefit, measured in dollars, Martha receives from\nthe consumption of each good.\nQuantity of X Total Benefit from X Quantity of Y Total Benefit from Y\n0 $0 0 $0\n1 $16 1 $10\n2 $28 2 $18\n3 $36 3 $24\n4 $40 4 $28\n5 $41 5 $30",
+      "promptBody": "2. Martha has a fixed budget of $20, and she spends it all on two goods, X and Y. The price of X is $4 per unit, and\nthe price of Y is $2 per unit. The table below shows the total benefit, measured in dollars, Martha receives from\nthe consumption of each good.\nQuantity of X Total Benefit from X Quantity of Y Total Benefit from Y\n0 $0 0 $0\n1 $16 1 $10\n2 $28 2 $18\n3 $36 3 $24\n4 $40 4 $28\n5 $41 5 $30\n(a) What is Martha’s marginal benefit of the fifth unit of good X?\n(b) Calculate the total consumer surplus if Martha consumes 5 units of X. Show your work.\n(c) Martha is currently consuming 4 units of X and 2 units of Y. Use marginal analysis to explain why this\ncombination is not optimal for Martha.\n(d) What is Martha’s optimal combination of goods X and Y?\n(e) Indicate whether each of the following will cause the optimal quantity of good Y to increase, decrease, or\nstay the same.\n(i) The price of good Y doubles.\n(ii) Martha’s income falls to $10 with no changes in prices.\n(iii) Martha’s income doubles, and the price of both goods double.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What is Martha’s marginal benefit of the fifth unit of good X?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the total consumer surplus if Martha consumes 5 units of X. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Martha is currently consuming 4 units of X and 2 units of Y. Use marginal analysis to explain why this\ncombination is not optimal for Martha.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "What is Martha’s optimal combination of goods X and Y?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Indicate whether each of the following will cause the optimal quantity of good Y to increase, decrease, or\nstay the same.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The price of good Y doubles.\n(ii) Martha’s income falls to $10 with no changes in prices.\n(iii) Martha’s income doubles, and the price of both goods double.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the marginal benefit is $1.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the total consumer surplus from consuming 5 units",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for explaining that this combination of X and Y is not optimal because the",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for stating that Martha’s optimal combination is 3 units of X and 4 units of Y.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the optimal quantity of good Y will decrease.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the optimal quantity of good Y will decrease.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the optimal quantity of good Y will stay the same.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n7 points (1+1+1+1+3)\n(a) 1 point:\n• One point is earned for stating that the marginal benefit is $1.\n(b) 1 point:\n• One point is earned for correctly calculating the total consumer surplus from consuming 5 units\nof X.\nCS = ($16 − $4) + ($12 − $4) + ($8 − $4) + ($4 − $4) + ($1− $4) = $21\nOR\nCS = $41− $20 = $21\n(c) 1 point:\n• One point is earned for explaining that this combination of X and Y is not optimal because the\nmarginal benefit per dollar of good X (MBx/Px=$4/$4 =1) is less than the marginal benefit per\ndollar of good Y (MBy/Py=$8/$2=4). (This can also be stated as MBx/MBy< Px/Py.)\n(MBx/Px = 1) is not equal to (MBy/Py = 4) is acceptable.\nMBx/Px is less than MBy/Py is acceptable.\nMBy/Py is greater than MBx/Px is acceptable.\n(d) 1 point:\n• One point is earned for stating that Martha’s optimal combination is 3 units of X and 4 units of Y.\n(e) 3 points:\n• One point is earned for stating that the optimal quantity of good Y will decrease.\n• One point is earned for stating that the optimal quantity of good Y will decrease.\n• One point is earned for stating that the optimal quantity of good Y will stay the same.\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\n",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2016-Q2):**\n\nQuestion 2\n7 points (1+1+1+1+3)\n(a) 1 point:\n• One point is earned for stating that the marginal benefit is $1.\n(b) 1 point:\n• One point is earned for correctly calculating the total consumer surplus from consuming 5 units\nof X.\nCS = ($16 − $4) + ($12 − $4) + ($8 − $4) + ($4 − $4) + ($1− $4) = $21\nOR\nCS = $41− $20 = $21\n(c) 1 point:\n• One point is earned for explaining that this combination of X and Y is not optimal because the\nmarginal benefit per dollar of good X (MBx/Px=$4/$4 =1) is less than the marginal benefit per\ndollar of good Y (MBy/Py=$8/$2=4). (This can also be stated as MBx/MBy< Px/Py.)\n(MBx/Px = 1) is not equal to (MBy/Py = 4) is acceptable.\nMBx/Px is less than MBy/Py is acceptable.\nMBy/Py is greater than MBx/Px is acceptable.\n(d) 1 point:\n• One point is earned for stating that Martha’s optimal combination is 3 units of X and 4 units of Y.\n(e) 3 points:\n• One point is earned for stating that the optimal quantity of good Y will decrease.\n• One point is earned for stating that the optimal quantity of good Y will decrease.\n• One point is earned for stating that the optimal quantity of good Y will stay the same.\nAP® MICROECONOMICS\n2016 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\n",
+      "analysis": "**Units:** Unit 1, Unit 2 | **Topics:** Marginal Analysis & Consumer Choice\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 2）：Marginal Analysis & Consumer Choice。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2016-Q3",
+      "examId": "frq-2016",
+      "year": 2016,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Production & Cost Curves (2016-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Camden’s Cakery is one of many dessert cafés serving a local community. Each café produces a slightly\ndifferentiated product, there are no barriers to entry or exit, and the firm is in long-run equilibrium.\nVisit the College Board on the Web: www.collegeboard.org.",
+      "promptBody": "3. Camden’s Cakery is one of many dessert cafés serving a local community. Each café produces a slightly\ndifferentiated product, there are no barriers to entry or exit, and the firm is in long-run equilibrium.\nVisit the College Board on the Web: www.collegeboard.org.\n(a) Draw a correctly labeled graph showing Camden’s demand curve, marginal revenue curve, marginal cost\ncurve, and long-run average total cost curve. Label Camden’s profit-maximizing output and its price .\n(b) On your graph in part (a), label the output at which total revenue is maximized .\n(c) Do firms in this market experience economies of scale, diseconomies of scale, or neither in long-run\nequilibrium? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph showing Camden’s demand curve, marginal revenue curve, marginal cost\ncurve, and long-run average total cost curve. Label Camden’s profit-maximizing output and its price .",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "On your graph in part (a), label the output at which total revenue is maximized .",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Do firms in this market experience economies of scale, diseconomies of scale, or neither in long-run\nequilibrium? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph showing a downward sloping demand",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing the quantity, Qm, at MC=MR",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the price, Pm, on the demand curve above Qm",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the long-run average total cost tangent to the demand curve at",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for showing QR at MR=0.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for stating that firms in this market are experiencing economies of scale in",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points (4+1+1)\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph showing a downward sloping demand\ncurve with MR curve below the demand curve.\n• One point is earned for showing the quantity, Qm, at MC=MR\n• One point is earned for showing the price, Pm, on the demand curve above Qm\n• One point is earned for showing the long-run average total cost tangent to the demand curve at\nQm.\n(b) 1 point:\n• One point is earned for showing QR at MR=0.\n(c) 1 point:\n• One point is earned for stating that firms in this market are experiencing economies of scale in\nlong-run equilibrium because LRATC is decreasing OR because Qm is to the left of the minimum\npoint of the LRATC.\n\n\nPRICE",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2016-Q3):**\n\nQuestion 3\n6 points (4+1+1)\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph showing a downward sloping demand\ncurve with MR curve below the demand curve.\n• One point is earned for showing the quantity, Qm, at MC=MR\n• One point is earned for showing the price, Pm, on the demand curve above Qm\n• One point is earned for showing the long-run average total cost tangent to the demand curve at\nQm.\n(b) 1 point:\n• One point is earned for showing QR at MR=0.\n(c) 1 point:\n• One point is earned for stating that firms in this market are experiencing economies of scale in\nlong-run equilibrium because LRATC is decreasing OR because Qm is to the left of the minimum\npoint of the LRATC.\n\n\nPRICE",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "frq-2025-set2",
+  "year": 2025,
+  "set": "Set 2",
+  "title": "2025 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2025-S2-Q1",
+      "examId": "frq-2025-set2",
+      "year": 2025,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Price Controls, Perfect Competition (2025-S2-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Price Controls",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Deskward is a typical profit-maximizing firm that produces and sells wooden desks in a\nconstant-cost, perfectly competitive market that is in long-run equilibrium.",
+      "promptBody": "1. Deskward is a typical profit-maximizing firm that produces and sells wooden desks in a\nconstant-cost, perfectly competitive market that is in long-run equilibrium.\nA. Draw correctly labeled side-by-side graphs for the wooden desk market and for Deskward\nand show each of the following.\ni. The market equilibrium price and quantity, labeled and , respectively\nii. Deskward’s profit-maximizing price and quantity, labeled and , respectively\niii. Deskward’s average total cost curve consistent with long-run equilibrium, labeled ATC\nB. If the monthly rent, a fixed cost, on Deskward’s factory building increases, what will happen\nto the firm’s profit-maximizing quantity in the short run? Explain.\nC. Suppose the government is considering granting a per-unit subsidy to producers of wooden\ndesks. On your market graph in part A, show the short-run effect of a per-unit subsidy on\neach of the following.\ni. The new market equilibrium price and quantity of wooden desks, labeled P* and Q*,\nrespectively\nii. The area representing the total cost of the subsidy to the government, shaded completely\nD. Instead of the per-unit subsidy, suppose the government imposes a binding price floor in the\nmarket for wooden desks. Will the price floor result in a shortage of wooden desks, a surplus\nof wooden desks, or neither? Explain.\nE. Deskward also produces chairs. Deskward increases its production from 500 chairs to 600\nchairs, and its long-run total cost increases from $80,000 to $108,000.\ni. Calculate Deskward’s long-run average total cost of producing 500 chairs. Show your\nwork.\nii. As Deskward increases production from 500 chairs to 600 chairs, is Deskward\nexperiencing economies of scale, diseconomies of scale, or the efficient scale? Explain\nusing numbers.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the wooden desk market and for Deskward\nand show each of the following.\ni. The market equilibrium price and quantity, labeled and , respectively\nii. Deskward’s profit-maximizing price and quantity, labeled and , respectively\niii. Deskward’s average total cost curve consistent with long-run equilibrium, labeled ATC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "If the monthly rent, a fixed cost, on Deskward’s factory building increases, what will happen\nto the firm’s profit-maximizing quantity in the short run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose the government is considering granting a per-unit subsidy to producers of wooden\ndesks. On your market graph in part A, show the short-run effect of a per-unit subsidy on\neach of the following.\ni. The new market equilibrium price and quantity of wooden desks, labeled P* and Q*,\nrespectively\nii. The area representing the total cost of the subsidy to the government, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Instead of the per-unit subsidy, suppose the government imposes a binding price floor in the\nmarket for wooden desks. Will the price floor result in a shortage of wooden desks, a surplus\nof wooden desks, or neither? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Deskward also produces chairs. Deskward increases its production from 500 chairs to 600\nchairs, and its long-run total cost increases from $80,000 to $108,000.\ni. Calculate Deskward’s long-run average total cost of producing 500 chairs. Show your\nwork.\nii. As Deskward increases production from 500 chairs to 600 chairs, is Deskward\nexperiencing economies of scale, diseconomies of scale, or the efficient scale? Explain\nusing numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of the market for wooden desks with a downward- sloping demand (D) curve and an upward-sloping supply (S1) curve and label the market equilibrium price as PM and the market equilibrium quantity as QM.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "and marginal revenue (d = MR) curve extended from the market equilibrium price (PM) and label the firm’s price as PF.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "profit-maximizing quantity, labeled QF, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "1 poi nt The firm’s graph must show the average total cost (ATC) curve tangent to the firm’s d = MR curve at QF and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "State that Deskward’s profit-maximizing quantity will not change in the short run and explain that a change in a fixed cost does not affect the firm’s marginal cost or marginal revenue.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "I",
+          "criterion": "The market graph from part A must show a rightward shift of the market supply curve and show the new market equilibrium price of wooden desks, labeled P*, and the new market equilibrium quantity of wooden desks, labeled Q*.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "D",
+          "criterion": "500 = $160 State that the price floor will result in a surplus of wooden desks and explain that the binding price floor is set above the market equilibrium price, which causes the quantity supplied of wooden desks to be greater than the quantity demanded of wooden desks.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "I",
+          "criterion": "Calculate the long-run average total cost (LRATC) as $160 per chair and show your work.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "I",
+          "criterion": "(ii) State that Deskward is experiencing diseconomies of scale and explain that as output increases from 500 to 600 chairs, its LRATC increases from $160 to $180 (=$108,000/600) per chair.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\nA\nPoint 1\nDraw a correctly labeled graph of the market for wooden desks with a downward-\nsloping demand (D) curve and an upward-sloping supply (S1) curve and label the\nmarket equilibrium price as PM and the market equilibrium quantity as QM.\n1 point\n\nPoint 2 Draw a correctly labeled graph for Deskward that shows the firm’s horizontal demand\nand marginal revenue (d = MR) curve extended from the market equilibrium price (PM)\nand label the firm’s price as PF.\n1 point\n\n\nPoint 3 The firm’s graph must show a rising marginal cost (MC) curve, and show the firm’s\nprofit-maximizing quantity, labeled QF, where MR = MC.\n1 point\n\n\nPoint 4\n1 poi nt\nThe firm’s graph must show the average total cost (ATC) curve tangent to the firm’s\nd = MR curve at QF and show the MC curve passing through the minimum point of the\nATC curve.\n1 point\n\n\nB\nPoint 5\nState that Deskward’s profit-maximizing quantity will not change in the short run and\nexplain that a change in a fixed cost does not affect the firm’s marginal cost or\nmarginal revenue.\n1 point\nC\nPoint 6\n(i) The market graph from part A must show a rightward shift of the market supply curve\nand show the new market equilibrium price of wooden desks, labeled P*, and the new\nmarket equilibrium quantity of wooden desks, labeled Q*.\n1 point\n\n\n(ii)\nPoint 7\nThe market graph from part A must show the area representing the total cost of the\nsubsidy to the government, shaded completely.\n\n\nD\nLRATC at 500 chairs =\n$80,000\n500\n= $160\nPoint 8\nState that the price floor will result in a surplus of wooden desks and explain that the\nbinding price floor is set above the market equilibrium price, which causes the\nquantity supplied of wooden desks to be greater than the quantity demanded of\nwooden desks.\n1 point\nE\nPoint 9\n(i) Calculate the long-run average total cost (LRATC) as $160 per chair and show\nyour work.\n1 point\n\n(ii)\nPoint 10\nState that Deskward is experiencing diseconomies of scale and explain that as output\nincreases from 500 to 600 chairs, its LRATC increases from $160 to $180\n(=$108,000/600) per chair.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S2-Q1):**\n\nQuestion 1: Long 10 points\nA\nPoint 1\nDraw a correctly labeled graph of the market for wooden desks with a downward-\nsloping demand (D) curve and an upward-sloping supply (S1) curve and label the\nmarket equilibrium price as PM and the market equilibrium quantity as QM.\n1 point\n\nPoint 2 Draw a correctly labeled graph for Deskward that shows the firm’s horizontal demand\nand marginal revenue (d = MR) curve extended from the market equilibrium price (PM)\nand label the firm’s price as PF.\n1 point\n\n\nPoint 3 The firm’s graph must show a rising marginal cost (MC) curve, and show the firm’s\nprofit-maximizing quantity, labeled QF, where MR = MC.\n1 point\n\n\nPoint 4\n1 poi nt\nThe firm’s graph must show the average total cost (ATC) curve tangent to the firm’s\nd = MR curve at QF and show the MC curve passing through the minimum point of the\nATC curve.\n1 point\n\n\nB\nPoint 5\nState that Deskward’s profit-maximizing quantity will not change in the short run and\nexplain that a change in a fixed cost does not affect the firm’s marginal cost or\nmarginal revenue.\n1 point\nC\nPoint 6\n(i) The market graph from part A must show a rightward shift of the market supply curve\nand show the new market equilibrium price of wooden desks, labeled P*, and the new\nmarket equilibrium quantity of wooden desks, labeled Q*.\n1 point\n\n\n(ii)\nPoint 7\nThe market graph from part A must show the area representing the total cost of the\nsubsidy to the government, shaded completely.\n\n\nD\nLRATC at 500 chairs =\n$80,000\n500\n= $160\nPoint 8\nState that the price floor will result in a surplus of wooden desks and explain that the\nbinding price floor is set above the market equilibrium price, which causes the\nquantity supplied of wooden desks to be greater than the quantity demanded of\nwooden desks.\n1 point\nE\nPoint 9\n(i) Calculate the long-run average total cost (LRATC) as $160 per chair and show\nyour work.\n1 point\n\n(ii)\nPoint 10\nState that Deskward is experiencing diseconomies of scale and explain that as output\nincreases from 500 to 600 chairs, its LRATC increases from $160 to $180\n(=$108,000/600) per chair.\n1 point",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Price Controls, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Price Controls、Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2025-S2-Q2",
+      "examId": "frq-2025-set2",
+      "year": 2025,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls, Factor / Labor Markets (2025-S2-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 5"
+      ],
+      "topics": [
+        "Price Controls",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2025-S2-Q2.png",
+      "graphDescription": "Monopsony labor market for Quartz Excavations: Wage Rate ($) from $0 to $50 vs. Number of Miners from 0 to 10. Marginal Factor Cost of Labor (MFC): linear from (0, $0) through (4, $20) to (10, $50). Supply of Labor (S): linear from (0, $0) through (4, $10), (6, $15), to (10, $25). Marginal Revenue Product of Labor (MRP): linear from (0, $30) through (4, $20), (6, $15), to (10, $5). MFC = MRP at 4 miners ($20).",
+      "promptIntro": "Quartz Excavations is a profit-maximizing firm and the only employer of miners of quartz in a\nsmall town. The graph provided shows the labor market for miners.\n[Graph/Diagram]",
+      "promptBody": "2. Quartz Excavations is a profit-maximizing firm and the only employer of miners of quartz in a\nsmall town. The graph provided shows the labor market for miners.\n[Graph/Diagram]\nA. Identify Quartz Excavations’ profit-maximizing number of miners to hire.\nB. Will Quartz Excavations pay its profit-maximizing number of miners a wage rate that is\nequal to $15, greater than $15, or less than $15? Explain using numbers.\nC. Suppose the government sets a minimum wage (a price floor on wages) at $25. Calculate the\ntotal wage bill for Quartz Excavations at the resulting profit-maximizing number of miners.\nShow your work.\nD. Suppose that instead of a minimum wage, there is now an increase in the demand for quartz.\ni. Will the marginal revenue product of miners increase, decrease, or remain the same?\nExplain.\nii. After the demand for quartz increases, Quartz Excavations hires the new\nprofit-maximizing number of miners. Will the marginal factor cost of the last\nminer hired be greater than, less than, or equal to the marginal factor cost of the\nlast miner hired before the demand for quartz increased?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify Quartz Excavations’ profit-maximizing number of miners to hire.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Will Quartz Excavations pay its profit-maximizing number of miners a wage rate that is\nequal to $15, greater than $15, or less than $15? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose the government sets a minimum wage (a price floor on wages) at $25. Calculate the\ntotal wage bill for Quartz Excavations at the resulting profit-maximizing number of miners.\nShow your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose that instead of a minimum wage, there is now an increase in the demand for quartz.\ni. Will the marginal revenue product of miners increase, decrease, or remain the same?\nExplain.\nii. After the demand for quartz increases, Quartz Excavations hires the new\nprofit-maximizing number of miners. Will the marginal factor cost of the last\nminer hired be greater than, less than, or equal to the marginal factor cost of the\nlast miner hired before the demand for quartz increased?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "B",
+          "criterion": "State that Quartz Excavations will pay a wage rate that is less than $15 and explain that the wage rate paid by a monopsonist is determined by the supply of labor at the quantity of labor hired. Thus, the wage rate associated with the hiring of 4 miners is $10.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "I",
+          "criterion": "State that the marginal revenue product of miners will increase and explain that the increase in demand for quartz will increase the price and marginal revenue of quartz.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "I",
+          "criterion": "(ii) State that the marginal factor cost of the last miner hired will be greater than the marginal factor cost of the last miner hired before the increase in the demand for quartz.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short\nTotal Wage Bill = $25 × 2 = $50\n5 points\nA\nPoint 1\nState that the profit-maximizing number of miners is 4. 1 point\nB\nPoint 2\nState that Quartz Excavations will pay a wage rate that is less than $15 and explain\nthat the wage rate paid by a monopsonist is determined by the supply of labor at the\nquantity of labor hired. Thus, the wage rate associated with the hiring of 4 miners\nis $10.\n1 point\nC\nPoint 3\nCalculate the total wage bill as $50 and show your work. 1 point\n\nD\nPoint 4\n(i) State that the marginal revenue product of miners will increase and explain that the\nincrease in demand for quartz will increase the price and marginal revenue of quartz.\n1 point\n(ii)\nPoint 5\nState that the marginal factor cost of the last miner hired will be greater than the\nmarginal factor cost of the last miner hired before the increase in the demand\nfor quartz.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S2-Q2):**\n\nQuestion 2: Short\nTotal Wage Bill = $25 × 2 = $50\n5 points\nA\nPoint 1\nState that the profit-maximizing number of miners is 4. 1 point\nB\nPoint 2\nState that Quartz Excavations will pay a wage rate that is less than $15 and explain\nthat the wage rate paid by a monopsonist is determined by the supply of labor at the\nquantity of labor hired. Thus, the wage rate associated with the hiring of 4 miners\nis $10.\n1 point\nC\nPoint 3\nCalculate the total wage bill as $50 and show your work. 1 point\n\nD\nPoint 4\n(i) State that the marginal revenue product of miners will increase and explain that the\nincrease in demand for quartz will increase the price and marginal revenue of quartz.\n1 point\n(ii)\nPoint 5\nState that the marginal factor cost of the last miner hired will be greater than the\nmarginal factor cost of the last miner hired before the increase in the demand\nfor quartz.\n1 point",
+      "analysis": "**Units:** Unit 2, Unit 5 | **Topics:** Price Controls, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 5）：Price Controls、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2025-S2-Q3",
+      "examId": "frq-2025-set2",
+      "year": 2025,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Elasticity (2025-S2-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Elasticity"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit2-elasticity"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The table provided shows the marginal utility for Lucy when she consumes Good X and Good Y.\nQuantity of\nGood X\nMarginal Utility of Good\nX (utils)\nQuantity of\nGood Y\nMarginal Utility of Good\nY (utils)\n1 20 1 28\n2 16 2 24\n3 12 3 16\n4 8 4 8\n5 4 5−4\n6−2 6−8",
+      "promptBody": "3. The table provided shows the marginal utility for Lucy when she consumes Good X and Good Y.\nQuantity of\nGood X\nMarginal Utility of Good\nX (utils)\nQuantity of\nGood Y\nMarginal Utility of Good\nY (utils)\n1 20 1 28\n2 16 2 24\n3 12 3 16\n4 8 4 8\n5 4 5−4\n6−2 6−8\nA. If Good X and Good Y are free, how many units of each good will maximize Lucy’s total\nutility?\nB. Calculate Lucy’s total utility if she consumes 2 units of Good X and 2 units of Good Y. Show\nyour work.\nC. Suppose instead that the price of each unit of Good X is $2 and the price of each unit of Good\nY is $4. Lucy has a budget of $20 to spend on the two goods.\ni. If Lucy purchases 2 units of Good X, what is the maximum quantity of Good Y Lucy can\npurchase?\nii. What is Lucy’s optimal combination of Good X and Good Y? Explain your answer using\nmarginal analysis and numbers.\nD. Suppose the price elasticity of demand for Good X is −20. , the price elasticity of demand\nfor Good Y is −08. , and the cross-price elasticity of demand between Good X and Good Y is\n+16. . Are goods X and Y complementary goods, substitute goods, normal goods, or inferior\ngoods? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "If Good X and Good Y are free, how many units of each good will maximize Lucy’s total\nutility?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate Lucy’s total utility if she consumes 2 units of Good X and 2 units of Good Y. Show\nyour work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose instead that the price of each unit of Good X is $2 and the price of each unit of Good\nY is $4. Lucy has a budget of $20 to spend on the two goods.\ni. If Lucy purchases 2 units of Good X, what is the maximum quantity of Good Y Lucy can\npurchase?\nii. What is Lucy’s optimal combination of Good X and Good Y? Explain your answer using\nmarginal analysis and numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose the price elasticity of demand for Good X is −20. , the price elasticity of demand\nfor Good Y is −08. , and the cross-price elasticity of demand between Good X and Good Y is\n+16. . Are goods X and Y complementary goods, substitute goods, normal goods, or inferior\ngoods? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State that Lucy will maximize her total utility by consuming 5 units of Good X and 4 units of Good Y.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "Calculate Lucy’s total utility of consuming 2 units of Good X and 2 units of Good Y as 88 utils and show your work.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "I",
+          "criterion": "(ii) State that Lucy’s optimal consumption is 4 units of Good X and 3 units of Good Y and explain that at this combination, the marginal utility per dollar spent on the last unit of Good X is 4 utils/$ (= 8 utils/$2), and the marginal utility per dollar spent on the last unit of Good Y is 4 utils/$ (= 16 utils/$4) when Lucy spends her entire budget of $20 (= $2 × 4 units of Good X + $4 × 3 units of Good Y).",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "State that goods X and Y are substitute goods and explain that the cross-price elasticity of demand between Good X and Good Y is positive. A positive cross-price elasticity indicates that an increase (a decrease) in the price of Good X will increase (decrease) the demand; therefore, the quantity demanded of a substitute good, Good Y.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\nA\nPoint 1\nState that Lucy will maximize her total utility by consuming 5 units of Good X and\n4 units of Good Y.\n1 point\nB\nPoint 2\nCalculate Lucy’s total utility of consuming 2 units of Good X and 2 units of Good Y as\n88 utils and show your work.\n1 point\nTotal Utility from consuming 2 units of Good X = 20 utils + 16 utils = 36 utils\nTotal Utility from consuming 2 units of Good Y = 28 utils + 24 utils = 52 utils\nTotal Utility from consuming 2 units of Good X and 2 units of Good Y\n= 36 utils + 52 utils = 88 utils\nC\nPoint 3\n(i) State that Lucy can purchase a maximum of 4 units of Good Y. 1 point\n(ii)\nPoint 4\nState that Lucy’s optimal consumption is 4 units of Good X and 3 units of Good Y and\nexplain that at this combination, the marginal utility per dollar spent on the last unit of\nGood X is 4 utils/$ (= 8 utils/$2), and the marginal utility per dollar spent on the last\nunit of Good Y is 4 utils/$ (= 16 utils/$4) when Lucy spends her entire budget of $20\n(= $2 × 4 units of Good X + $4 × 3 units of Good Y).\n1 point\nD\nPoint 5\nState that goods X and Y are substitute goods and explain that the cross-price elasticity\nof demand between Good X and Good Y is positive. A positive cross-price elasticity\nindicates that an increase (a decrease) in the price of Good X will increase (decrease)\nthe demand; therefore, the quantity demanded of a substitute good, Good Y.\n1 point\nState that Lucy can purchase a maximum of 4 units of Good Y.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S2-Q3):**\n\nQuestion 3: Short 5 points\nA\nPoint 1\nState that Lucy will maximize her total utility by consuming 5 units of Good X and\n4 units of Good Y.\n1 point\nB\nPoint 2\nCalculate Lucy’s total utility of consuming 2 units of Good X and 2 units of Good Y as\n88 utils and show your work.\n1 point\nTotal Utility from consuming 2 units of Good X = 20 utils + 16 utils = 36 utils\nTotal Utility from consuming 2 units of Good Y = 28 utils + 24 utils = 52 utils\nTotal Utility from consuming 2 units of Good X and 2 units of Good Y\n= 36 utils + 52 utils = 88 utils\nC\nPoint 3\n(i) State that Lucy can purchase a maximum of 4 units of Good Y. 1 point\n(ii)\nPoint 4\nState that Lucy’s optimal consumption is 4 units of Good X and 3 units of Good Y and\nexplain that at this combination, the marginal utility per dollar spent on the last unit of\nGood X is 4 utils/$ (= 8 utils/$2), and the marginal utility per dollar spent on the last\nunit of Good Y is 4 utils/$ (= 16 utils/$4) when Lucy spends her entire budget of $20\n(= $2 × 4 units of Good X + $4 × 3 units of Good Y).\n1 point\nD\nPoint 5\nState that goods X and Y are substitute goods and explain that the cross-price elasticity\nof demand between Good X and Good Y is positive. A positive cross-price elasticity\nindicates that an increase (a decrease) in the price of Good X will increase (decrease)\nthe demand; therefore, the quantity demanded of a substitute good, Good Y.\n1 point\nState that Lucy can purchase a maximum of 4 units of Good Y.",
+      "analysis": "**Units:** Unit 1, Unit 2 | **Topics:** Marginal Analysis & Consumer Choice, Elasticity\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 2）：Marginal Analysis & Consumer Choice、Elasticity。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

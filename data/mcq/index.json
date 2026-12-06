@@ -1,0 +1,48 @@
+{
+  "totalQuestions": 590,
+  "unitDistribution": {
+    "Unit 1": 116,
+    "Unit 2": 126,
+    "Unit 3": 119,
+    "Unit 4": 111,
+    "Unit 5": 70,
+    "Unit 6": 48
+  },
+  "sets": [
+    {
+      "id": "ced_sample_2026",
+      "title": "College Board AP Microeconomics CED Sample Exam Questions",
+      "file": "data/mcq/ced_sample_mcqs.json",
+      "source": "College Board AP Microeconomics Course and Exam Description (V.1, 2026)",
+      "questionCount": 15,
+      "hasFullExplanations": true
+    },
+    {
+      "id": "cb_2012",
+      "title": "2012 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2012_mcqs.json",
+      "source": "College Board 2012 AP Microeconomics Practice Exam",
+      "year": 2012,
+      "questionCount": 60,
+      "hasFullExplanations": false
+    },
+    {
+      "id": "cb_2017",
+      "title": "2017 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2017_mcqs.json",
+      "source": "College Board 2017 AP Microeconomics Practice Exam",
+      "year": 2017,
+      "questionCount": 59,
+      "hasFullExplanations": false
+    },
+    {
+      "id": "crackap_ap_micro",
+      "title": "CrackAP AP Microeconomics Practice Tests (Tests 1–48)",
+      "file": "data/mcq/crackap_mcqs.json",
+      "source": "https://www.crackap.com/ap/microeconomics/",
+      "testCount": 48,
+      "questionCount": 456,
+      "hasFullExplanations": true
+    }
+  ]
+}

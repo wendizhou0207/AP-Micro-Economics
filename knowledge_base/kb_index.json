@@ -1,0 +1,86 @@
+{
+  "course": "AP Microeconomics",
+  "ced_version": "College Board AP Microeconomics CED",
+  "exam_format": {
+    "mcq_count": 60,
+    "mcq_minutes": 70,
+    "mcq_weight_percent": 66.65,
+    "frq_count": 3,
+    "frq_minutes": 60,
+    "frq_reading_minutes": 10,
+    "frq_weight_percent": 33.35,
+    "calculator_policy": "Four-function calculator permitted on both sections"
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Basic Economic Concepts",
+      "exam_weighting": "12-15%",
+      "file": "knowledge_base/unit1_basic_economic_concepts.md",
+      "concepts": [
+        { "id": "u1-scarcity", "topic": "1.1", "title": "Scarcity & Opportunity Cost", "formulas": ["Opportunity Cost = Value of next best alternative forgone"] },
+        { "id": "u1-ppc", "topic": "1.3", "title": "Production Possibilities Curve (PPC)", "formulas": ["Bowed-out = Increasing OC; Linear = Constant OC"] },
+        { "id": "u1-comp-adv", "topic": "1.4", "title": "Comparative Advantage & Terms of Trade", "formulas": ["Output OC_X = Y_given_up / X_gained", "Input OC_X = Inputs_X / Inputs_Y"] },
+        { "id": "u1-marginal", "topic": "1.5-1.6", "title": "Marginal Analysis & Utility Maximization", "formulas": ["MB = MC", "MU_X / P_X = MU_Y / P_Y"] }
+      ]
+    },
+    {
+      "unit": 2,
+      "title": "Supply and Demand",
+      "exam_weighting": "20-25%",
+      "file": "knowledge_base/unit2_supply_and_demand.md",
+      "concepts": [
+        { "id": "u2-eq", "topic": "2.1-2.2", "title": "Demand, Supply & Market Equilibrium", "formulas": ["Qd = Qs at equilibrium"] },
+        { "id": "u2-surplus", "topic": "2.6", "title": "Consumer, Producer & Total Surplus", "formulas": ["CS = 1/2 * b * h", "PS = 1/2 * b * h", "TS = CS + PS"] },
+        { "id": "u2-elasticity", "topic": "2.3-2.5", "title": "Elasticities (PED, PES, YED, XED)", "formulas": ["PED = |%dQ / %dP|", "TR = P * Q", "YED = %dQ / %dY", "XED = %dQx / %dPy"] },
+        { "id": "u2-gov", "topic": "2.8-2.9", "title": "Price Controls, Excise Taxes & International Trade", "formulas": ["Tax Revenue = t * Q_tax", "DWL = 1/2 * (Q* - Q_tax) * t"] }
+      ]
+    },
+    {
+      "unit": 3,
+      "title": "Production, Cost, and the Perfect Competition Model",
+      "exam_weighting": "22-25%",
+      "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+      "concepts": [
+        { "id": "u3-prod", "topic": "3.1", "title": "Short-Run Production Function", "formulas": ["MP_L = dTP / dL", "AP_L = TP / L"] },
+        { "id": "u3-costs", "topic": "3.2-3.3", "title": "Short-Run & Long-Run Costs", "formulas": ["TC = FC + VC", "ATC = AFC + AVC", "MC = dTC / dQ = dVC / dQ"] },
+        { "id": "u3-profit", "topic": "3.4-3.5", "title": "Profit Maximization & Shut-Down Rule", "formulas": ["MR = MC", "Shut down if P < AVC_min"] },
+        { "id": "u3-perf-comp", "topic": "3.6-3.7", "title": "Perfect Competition Short-Run & Long-Run", "formulas": ["P = D = MR = AR", "LR Eq: P = MR = MC = ATC_min"] }
+      ]
+    },
+    {
+      "unit": 4,
+      "title": "Imperfect Competition",
+      "exam_weighting": "15-22%",
+      "file": "knowledge_base/unit4_imperfect_competition.md",
+      "concepts": [
+        { "id": "u4-monopoly", "topic": "4.2", "title": "Monopoly & Natural Monopoly Regulation", "formulas": ["MR = MC, P from D", "Socially Optimal: P = MC", "Fair-Return: P = ATC"] },
+        { "id": "u4-price-disc", "topic": "4.3", "title": "Price Discrimination", "formulas": ["Perfect Price Discrimination: MR = D, DWL = 0"] },
+        { "id": "u4-mon-comp", "topic": "4.4", "title": "Monopolistic Competition", "formulas": ["LR Eq: P = ATC (tangent), P > MC, Excess Capacity"] },
+        { "id": "u4-oligopoly", "topic": "4.5", "title": "Oligopoly & Game Theory", "formulas": ["Dominant Strategy", "Nash Equilibrium", "Prisoner's Dilemma"] }
+      ]
+    },
+    {
+      "unit": 5,
+      "title": "Factor Markets",
+      "exam_weighting": "10-13%",
+      "file": "knowledge_base/unit5_factor_markets.md",
+      "concepts": [
+        { "id": "u5-mrp", "topic": "5.1-5.3", "title": "Competitive Factor Markets & MRP", "formulas": ["MRP_L = MP_L * MR (= MP_L * P)", "Hire where MRP = MRC = W"] },
+        { "id": "u5-least-cost", "topic": "5.3", "title": "Least-Cost Input Combination", "formulas": ["MP_L / P_L = MP_K / P_K", "Profit-Max: MRP_L / P_L = MRP_K / P_K = 1"] },
+        { "id": "u5-monopsony", "topic": "5.4", "title": "Monopsony", "formulas": ["MRC > S_L", "Hire where MRP = MRC, Wage from S_L"] }
+      ]
+    },
+    {
+      "unit": 6,
+      "title": "Market Failure and the Role of Government",
+      "exam_weighting": "8-13%",
+      "file": "knowledge_base/unit6_market_failure_government.md",
+      "concepts": [
+        { "id": "u6-ext", "topic": "6.1-6.2", "title": "Externalities & Pigouvian Policy", "formulas": ["Socially Optimal: MSB = MSC", "Tax = MEC at Q_soc", "Subsidy = MEB at Q_soc"] },
+        { "id": "u6-goods", "topic": "6.3", "title": "Public, Private, Club & Common Goods", "formulas": ["Public Goods: Sum(MB) = MC"] },
+        { "id": "u6-ineq", "topic": "6.5", "title": "Income Inequality (Lorenz & Gini)", "formulas": ["Gini = A / (A + B)"] }
+      ]
+    }
+  ]
+}

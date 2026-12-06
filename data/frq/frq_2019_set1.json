@@ -1,0 +1,332 @@
+{
+  "id": "frq-2019-set1",
+  "year": 2019,
+  "set": "Set 1",
+  "title": "2019 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2019-S1-Q1",
+      "examId": "frq-2019-set1",
+      "year": 2019,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Production & Cost Curves, Monopoly (2019-S1-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "As the only gas station in a small town, FillUp has a local monopoly on the sale of gasoline. FillUp is currently\nearning positive economic profit.",
+      "promptBody": "1. As the only gas station in a small town, FillUp has a local monopoly on the sale of gasoline. FillUp is currently\nearning positive economic profit.\n(a) Draw a correctly labeled graph for FillUp and show each of the following.\n(i) FillUp’s profit-maximizing quantity, labeled QF\n(ii) FillUp’s profit-maximizing price, labeled PF\n(iii) The deadweight loss associated with FillUp’s profit-maximizing quantity, shaded completely\n(iv) The maximum quantity at which FillUp would earn zero economic profit, labeled QZ\n(b) Assume that FillUp’s fixed costs increase because of a new lease on its property and FillUp stays in\nbusiness. Will each of the following increase, decrease, or remain unchanged at FillUp’s profit-maximizing\nquantity?\n(i) The deadweight loss. Explain.\n(ii) FillUp’s economic profit\n(c) Assume the demand for gasoline decreases because people bike to work more often.\n(i) What must be true for FillUp to continue to operate in the short run?\n(ii) What happens to FillUp’s profit-maximizing quantity and price in the short run assuming the firm\ncontinues to operate?\nVisit the College Board on the web: collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for FillUp and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "FillUp’s profit-maximizing quantity, labeled QF\n(ii) FillUp’s profit-maximizing price, labeled PF\n(iii) The deadweight loss associated with FillUp’s profit-maximizing quantity, shaded completely\n(iv) The maximum quantity at which FillUp would earn zero economic profit, labeled QZ",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume that FillUp’s fixed costs increase because of a new lease on its property and FillUp stays in\nbusiness. Will each of the following increase, decrease, or remain unchanged at FillUp’s profit-maximizing\nquantity?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The deadweight loss. Explain.\n(ii) FillUp’s economic profit",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume the demand for gasoline decreases because people bike to work more often.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What must be true for FillUp to continue to operate in the short run?\n(ii) What happens to FillUp’s profit-maximizing quantity and price in the short run assuming the firm\ncontinues to operate?\nVisit the College Board on the web: collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity, labeled QF, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing price, labeled PF, from the demand curve at QF,",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for completely shading the area representing the deadweight loss.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for showing the quantity where economic profits are zero, labeled QZ, where ATC",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for stating the deadweight loss will remain unchanged, and for explaining that",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "B",
+          "criterion": "• One point is earned for stating that FillUp’s economic profit will decrease.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the price must be greater than AVC at the profit-maximizing level of",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the profit-maximizing quantity and price will both decrease.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n9 points (5 + 2 + 2)\n(a) 5 points\nAP® MICROECONOMICS\n• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n• One point is earned for showing the profit-maximizing quantity, labeled QF, where MR = MC.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for showing the profit-maximizing price, labeled PF, from the demand curve at QF,\nand above the average total cost curve (ATC).\n\n• One point is earned for completely shading the area representing the deadweight loss.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for showing the quantity where economic profits are zero, labeled QZ, where ATC\nintersects the demand curve.\n\n(b) 2 points\n• One point is earned for stating the deadweight loss will remain unchanged, and for explaining that\nchanges in fixed costs do not affect MC or do not change the profit-maximizing quantity of the firm.\n• One point is earned for stating that FillUp’s economic profit will decrease.\n(c) 2 points\n• One point is earned for stating that the price must be greater than AVC at the profit-maximizing level of\noutput.\n• One point is earned for stating that the profit-maximizing quantity and price will both decrease.\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S1-Q1):**\n\nQuestion 1\n9 points (5 + 2 + 2)\n(a) 5 points\nAP® MICROECONOMICS\n• One point is earned for drawing a correctly labeled graph of the monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n• One point is earned for showing the profit-maximizing quantity, labeled QF, where MR = MC.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for showing the profit-maximizing price, labeled PF, from the demand curve at QF,\nand above the average total cost curve (ATC).\n\n• One point is earned for completely shading the area representing the deadweight loss.\n\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\n• One point is earned for showing the quantity where economic profits are zero, labeled QZ, where ATC\nintersects the demand curve.\n\n(b) 2 points\n• One point is earned for stating the deadweight loss will remain unchanged, and for explaining that\nchanges in fixed costs do not affect MC or do not change the profit-maximizing quantity of the firm.\n• One point is earned for stating that FillUp’s economic profit will decrease.\n(c) 2 points\n• One point is earned for stating that the price must be greater than AVC at the profit-maximizing level of\noutput.\n• One point is earned for stating that the profit-maximizing quantity and price will both decrease.\nVisit the College Board on the Web: collegeboard.org.\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2019-S1-Q2",
+      "examId": "frq-2019-set1",
+      "year": 2019,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Elasticity (2019-S1-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Elasticity"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit2-elasticity"
+      ],
+      "graphImage": "data/frq/assets/2019-S1-Q2.png",
+      "graphDescription": "Dana's Marginal Benefit table for Water (bottles) and Good X (units): For both goods, Q=1->MB $24, Q=2->MB $18, Q=3->MB $12, Q=4->MB $6, Q=5->MB $3.",
+      "promptIntro": "The following is a table showing Dana’s marginal benefit from purchasing bottles of water and good X from a\ngrocery store.\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nQuantity of\nWater\n(in bottles)\nMarginal Benefit\nof Water\n(in dollars)\n1 24\n2 18\n3 12\n4 6\n5 3\nQuantity of\nGood X\n(in units)\nMarginal Benefit\nof Good X\n(in dollars)\n1 24\n2 18\n3 12\n4 6\n5 3",
+      "promptBody": "2. The following is a table showing Dana’s marginal benefit from purchasing bottles of water and good X from a\ngrocery store.\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nQuantity of\nWater\n(in bottles)\nMarginal Benefit\nof Water\n(in dollars)\n1 24\n2 18\n3 12\n4 6\n5 3\nQuantity of\nGood X\n(in units)\nMarginal Benefit\nof Good X\n(in dollars)\n1 24\n2 18\n3 12\n4 6\n5 3\n(a) What is Dana’s total benefit from purchasing 2 bottles of water and 1 unit of good X? Show your work.\n(b) Assume the price of a unit of good X is $5. Calculate the total consumer surplus if Dana purchases 3 units of\ngood X. Show your work.\n(c) Now assume the price of a bottle of water is $3 and the price of a unit of good X is $6. Dana spends her\nentire budget of $30 on bottles of water and good X.\n(i) Explain why Dana does not maximize her benefit when she purchases 2 bottles of water and 4 units of\ngood X. Use marginal analysis to explain your answer.\n(ii) What are the optimal quantities of good X and bottles of water at these prices?\n(iii) Suppose the price of a unit of good X drops to $3. Calculate Dana’s cross-price elasticity of demand\nfor bottles of water with respect to the price of good X, and state whether the two goods are substitutes\nor complements. Show your work.\nVisit the College Board on the web: collegeboard.org.\n[Graph/Diagram]",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What is Dana’s total benefit from purchasing 2 bottles of water and 1 unit of good X? Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the price of a unit of good X is $5. Calculate the total consumer surplus if Dana purchases 3 units of\ngood X. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now assume the price of a bottle of water is $3 and the price of a unit of good X is $6. Dana spends her\nentire budget of $30 on bottles of water and good X.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Explain why Dana does not maximize her benefit when she purchases 2 bottles of water and 4 units of\ngood X. Use marginal analysis to explain your answer.\n(ii) What are the optimal quantities of good X and bottles of water at these prices?\n(iii) Suppose the price of a unit of good X drops to $3. Calculate Dana’s cross-price elasticity of demand\nfor bottles of water with respect to the price of good X, and state whether the two goods are substitutes\nor complements. Show your work.\nVisit the College Board on the web: collegeboard.org.\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for calculating Dana’s total benefit from purchasing 2 bottles of water and 1 unit of",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for calculating Dana’s total consumer surplus from purchasing 3 units of good X",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for explaining that Dana does not maximize her benefit because the marginal",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the optimal quantities of good X and bottles of water are 3 units",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for correctly determining the optimal quantity of water, calculating the cross-price",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (1 + 1 + 3)\n(a) 1 point:\n• One point is earned for calculating Dana’s total benefit from purchasing 2 bottles of water and 1 unit of\ngood X as $66 and for showing the work.\n$24 + $18 + $24 = $66 OR $42 + $24 = $66\n(b) 1 point:\n• One point is earned for calculating Dana’s total consumer surplus from purchasing 3 units of good X\nas $39 and for showing the work.\n($24 – $5) + ($18 – $5) + ($12 – $5) = $39 OR $54 – $15 = $39\n(c) 3 points:\n• One point is earned for explaining that Dana does not maximize her benefit because the marginal\nbenefit per dollar spent on bottles of water is greater than the marginal benefit per dollar spent on\ngood X.\n(18/$3 > 6/$6; OR 6 > 1; OR 6≠1; OR MBw/Pw > MBx/Px)\n• One point is earned for stating that the optimal quantities of good X and bottles of water are 3 units\nand 4 bottles respectively.\n• One point is earned for correctly determining the optimal quantity of water, calculating the cross-price\nelasticity of demand for bottles of water with respect to the price of good X, showing the work, and for\nstating that the goods are complements. Answer must be consistent with (c)(ii).\n(% change in the quantity of bottles of water)/(% change in the price of good X)\n= (25%/–50%) = –0.5\n(Using the midpoint formula is also acceptable: (1/4.5)/(–3/4.5) = –0.33)\nVisit the College Board on the Web: collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S1-Q2):**\n\nQuestion 2\n5 points (1 + 1 + 3)\n(a) 1 point:\n• One point is earned for calculating Dana’s total benefit from purchasing 2 bottles of water and 1 unit of\ngood X as $66 and for showing the work.\n$24 + $18 + $24 = $66 OR $42 + $24 = $66\n(b) 1 point:\n• One point is earned for calculating Dana’s total consumer surplus from purchasing 3 units of good X\nas $39 and for showing the work.\n($24 – $5) + ($18 – $5) + ($12 – $5) = $39 OR $54 – $15 = $39\n(c) 3 points:\n• One point is earned for explaining that Dana does not maximize her benefit because the marginal\nbenefit per dollar spent on bottles of water is greater than the marginal benefit per dollar spent on\ngood X.\n(18/$3 > 6/$6; OR 6 > 1; OR 6≠1; OR MBw/Pw > MBx/Px)\n• One point is earned for stating that the optimal quantities of good X and bottles of water are 3 units\nand 4 bottles respectively.\n• One point is earned for correctly determining the optimal quantity of water, calculating the cross-price\nelasticity of demand for bottles of water with respect to the price of good X, showing the work, and for\nstating that the goods are complements. Answer must be consistent with (c)(ii).\n(% change in the quantity of bottles of water)/(% change in the price of good X)\n= (25%/–50%) = –0.5\n(Using the midpoint formula is also acceptable: (1/4.5)/(–3/4.5) = –0.33)\nVisit the College Board on the Web: collegeboard.org.",
+      "analysis": "**Units:** Unit 1, Unit 2 | **Topics:** Marginal Analysis & Consumer Choice, Elasticity\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 2）：Marginal Analysis & Consumer Choice、Elasticity。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2019-S1-Q3",
+      "examId": "frq-2019-set1",
+      "year": 2019,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2019-S1-Q3)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Patrick’s Pie is currently the only pizzeria in College Town. It can either advertise or not advertise. Dee’s\nPizzeria is contemplating whether to enter or stay out of the College Town market. Each pizza establishment\nindependently and simultaneously makes its decision. The payoff matrix above shows the profits for each\ncombination of decisions, and both players have complete information. The first entries in the payoff matrix are\nPatrick’s profit, and the second entries are Dee’s profit.\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+      "promptBody": "3. Patrick’s Pie is currently the only pizzeria in College Town. It can either advertise or not advertise. Dee’s\nPizzeria is contemplating whether to enter or stay out of the College Town market. Each pizza establishment\nindependently and simultaneously makes its decision. The payoff matrix above shows the profits for each\ncombination of decisions, and both players have complete information. The first entries in the payoff matrix are\nPatrick’s profit, and the second entries are Dee’s profit.\n2019 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\n(a) What actions maximize the combined total profits for Patrick’s Pie and Dee’s Pizzeria?\n(b) Conditional on your response in part (a), does either Patrick’s Pie or Dee’s Pizzeria have an incentive to\ncheat on this combination of actions that maximize the combined total profits? Explain using numbers from\nthe matrix for each pizzeria.\n(c) Does Patrick’s Pie have a dominant strategy?\n(d) Identify the Nash equilibrium or equilibria actions for this game.\n(e) Ignoring antitrust considerations, suppose that Patrick pays Dee’s Pizzeria $20 if Dee chooses to “Stay Out.”\n(i) Redraw this matrix including players, actions, and payoffs, showing how Patrick’s Pie payment to Dee\naffected the payoffs.\n(ii) Identify the Nash equilibrium for the redrawn matrix.\nVisit the College Board on the web: collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What actions maximize the combined total profits for Patrick’s Pie and Dee’s Pizzeria?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Conditional on your response in part (a), does either Patrick’s Pie or Dee’s Pizzeria have an incentive to\ncheat on this combination of actions that maximize the combined total profits? Explain using numbers from\nthe matrix for each pizzeria.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Does Patrick’s Pie have a dominant strategy?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Identify the Nash equilibrium or equilibria actions for this game.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Ignoring antitrust considerations, suppose that Patrick pays Dee’s Pizzeria $20 if Dee chooses to “Stay Out.”",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Redraw this matrix including players, actions, and payoffs, showing how Patrick’s Pie payment to Dee\naffected the payoffs.\n(ii) Identify the Nash equilibrium for the redrawn matrix.\nVisit the College Board on the web: collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating the actions that maximize the combined profits are for Patrick’s Pie to",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for stating that neither firm has an incentive to cheat and for explaining that Dee’s",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that Patrick’s Pie does not have a dominant strategy.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for stating two Nash equilibria as:",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for correctly redrawing the payoff matrix and showing the effect of the side",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the Nash equilibrium is for Patrick’s Pie to “Advertise” and for",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points (1 + 1 + 1 + 1 + 2)\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\n(a) 1 point\n• One point is earned for stating the actions that maximize the combined profits are for Patrick’s Pie to\n“Advertise” and for Dee’s Pizzeria to “Stay Out.”\n(b) 1 point\n• One point is earned for stating that neither firm has an incentive to cheat and for explaining that Dee’s\nPizzeria profits would decrease from $0 to –$2 if Dee cheated and that Patrick’s Pie’s profits would\ndecrease from $175 to $100 if Patrick cheated.\n(c) 1 point\n• One point is earned for stating that Patrick’s Pie does not have a dominant strategy.\n(d) 1 point\n• One point is earned for stating two Nash equilibria as:\n- Patrick’s Pie “Do Not Advertise” and Dee’s Pizzeria “Enter”\n- Patrick’s Pie “Advertise” and Dee’s Pizzeria “Stay Out”\n(e) 2 points\n• One point is earned for correctly redrawing the payoff matrix and showing the effect of the side\npayment.\nDee’s Pizzeria\nEnter Stay Out\nPatrick’s Pie Advertise $50, –$2 $155, $20\nDo Not Advertise $150, $15 $80, $20\n• One point is earned for stating that the Nash equilibrium is for Patrick’s Pie to “Advertise” and for\nDee’s Pizzeria to “Stay Out.”\nVisit the College Board on the Web: collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2019-S1-Q3):**\n\nQuestion 3\n6 points (1 + 1 + 1 + 1 + 2)\nAP® MICROECONOMICS\n2019 SCORING GUIDELINES\n(a) 1 point\n• One point is earned for stating the actions that maximize the combined profits are for Patrick’s Pie to\n“Advertise” and for Dee’s Pizzeria to “Stay Out.”\n(b) 1 point\n• One point is earned for stating that neither firm has an incentive to cheat and for explaining that Dee’s\nPizzeria profits would decrease from $0 to –$2 if Dee cheated and that Patrick’s Pie’s profits would\ndecrease from $175 to $100 if Patrick cheated.\n(c) 1 point\n• One point is earned for stating that Patrick’s Pie does not have a dominant strategy.\n(d) 1 point\n• One point is earned for stating two Nash equilibria as:\n- Patrick’s Pie “Do Not Advertise” and Dee’s Pizzeria “Enter”\n- Patrick’s Pie “Advertise” and Dee’s Pizzeria “Stay Out”\n(e) 2 points\n• One point is earned for correctly redrawing the payoff matrix and showing the effect of the side\npayment.\nDee’s Pizzeria\nEnter Stay Out\nPatrick’s Pie Advertise $50, –$2 $155, $20\nDo Not Advertise $150, $15 $80, $20\n• One point is earned for stating that the Nash equilibrium is for Patrick’s Pie to “Advertise” and for\nDee’s Pizzeria to “Stay Out.”\nVisit the College Board on the Web: collegeboard.org.",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

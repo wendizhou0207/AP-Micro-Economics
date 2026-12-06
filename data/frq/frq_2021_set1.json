@@ -1,0 +1,310 @@
+{
+  "id": "frq-2021-set1",
+  "year": 2021,
+  "set": "Set 1",
+  "title": "2021 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2021-S1-Q1",
+      "examId": "frq-2021-set1",
+      "year": 2021,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Price Controls (2021-S1-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 5",
+        "Unit 6"
+      ],
+      "topics": [
+        "Elasticity",
+        "Price Controls",
+        "Monopoly",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit5-factor-markets",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The government of an island nation grants SkyRunner Airlines exclusive monopoly rights to serve the island.\nSkyRunner is earning positive economic profits.",
+      "promptBody": "1. The government of an island nation grants SkyRunner Airlines exclusive monopoly rights to serve the island.\nSkyRunner is earning positive economic profits.\n(a) Draw a correctly labeled graph for SkyRunner, and show each of the following.\n(i) The profit-maximizing quantity of tickets, labeled QM\n(ii) The profit-maximizing price of a ticket, labeled PM\n(iii) The area representing profits, shaded completely\nNow the island’s tourist bureau asks the government to consider the following two proposals.\n• Proposal I: Set a price ceiling on tickets that eliminates all deadweight loss.\n• Proposal II: Eliminate SkyRunner’s monopoly rights, which will remove all barriers to entry.\n(b) Suppose the government adopts proposal I. On your graph in part (a), indicate the quantity of tickets sold in\nthe short run, labeled QC.\n(c) Suppose instead the government adopts proposal II. How will each of the following be affected in the long\nrun compared to the market conditions in part (a) ?\n(i) The quantity of tickets sold by SkyRunner. Explain.\n(ii) The price elasticity of demand for SkyRunner’s airline service. Explain.\n(iii) SkyRunner’s profits\n(iv) The deadweight loss in the market. Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3\n__________________________________________________________\nNumber of\nWorkers\nNumber of\nParked Cars\n0 0\n1 8\n2 20\n3 34\n4 45\n5 54\n6 60\n7 63",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for SkyRunner, and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity of tickets, labeled QM\n(ii) The profit-maximizing price of a ticket, labeled PM\n(iii) The area representing profits, shaded completely\nNow the island’s tourist bureau asks the government to consider the following two proposals.\n• Proposal I: Set a price ceiling on tickets that eliminates all deadweight loss.\n• Proposal II: Eliminate SkyRunner’s monopoly rights, which will remove all barriers to entry.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the government adopts proposal I. On your graph in part (a), indicate the quantity of tickets sold in\nthe short run, labeled QC.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose instead the government adopts proposal II. How will each of the following be affected in the long\nrun compared to the market conditions in part (a) ?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The quantity of tickets sold by SkyRunner. Explain.\n(ii) The price elasticity of demand for SkyRunner’s airline service. Explain.\n(iii) SkyRunner’s profits\n(iv) The deadweight loss in the market. Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3\n__________________________________________________________\nNumber of\nWorkers\nNumber of\nParked Cars\n0 0\n1 8\n2 20\n3 34\n4 45\n5 54\n6 60\n7 63",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph for SkyRunner Airlines showing downward sloping demand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show the marginal cost (MC) curve and the profit- maximizing quantity, labeled QM, where MR=MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the graph must show the profit-maximizing price, labeled PM, from the demand curve at QM.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the graph must show the ATC curve below the demand curve at QM with the MC curve rising and intersecting the ATC at its minimum point.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "For the fifth point, the graph must show a completely shaded area of profit representing (PM – ATC at QM) × QM.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "On your graph from part (a), show the quantity that is consistent with the goal of eliminating all deadweight loss as QC.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "(i) State that the number of tickets SkyRunner sells will decrease and explain that the entry of new firms will reduce the demand for SkyRunner’s service.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "(ii) State that the price elasticity of demand for SkyRunner Airlines’ service will increase and explain that the entry of new firms will increase the number of substitutes available to consumers.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "(iii) State that SkyRunner Airlines’ profit will be zero or decrease toward zero. 1 point (iv) State that the deadweight loss will decrease and explain that the entry of new firms increases the total market output (services provided) and moves the output closer to the socially optimal output.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph for SkyRunner Airlines showing downward sloping demand\n(D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the profit-\nmaximizing quantity, labeled QM, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled PM, from the\ndemand curve at QM.\n\n1 point\nFor the fourth point, the graph must show the ATC curve below the demand curve at QM\nwith the MC curve rising and intersecting the ATC at its minimum point.\n\n1 point\nFor the fifth point, the graph must show a completely shaded area of profit representing\n(PM – ATC at QM) × QM.\n\n1 point\nTotal for part (a) 5 points\n(b) On your graph from part (a), show the quantity that is consistent with the goal of\neliminating all deadweight loss as QC.\n\n1 point\n(c) (i) State that the number of tickets SkyRunner sells will decrease and explain that the entry\nof new firms will reduce the demand for SkyRunner’s service.\n1 point\n(ii) State that the price elasticity of demand for SkyRunner Airlines’ service will increase and\nexplain that the entry of new firms will increase the number of substitutes available to\nconsumers.\n1 point\n(iii) State that SkyRunner Airlines’ profit will be zero or decrease toward zero. 1 point\n(iv) State that the deadweight loss will decrease and explain that the entry of new firms\nincreases the total market output (services provided) and moves the output closer to the\nsocially optimal output.\n1 point\nTotal for part (c) 4 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S1-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph for SkyRunner Airlines showing downward sloping demand\n(D) and marginal revenue (MR) curves with the MR curve below the demand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the profit-\nmaximizing quantity, labeled QM, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled PM, from the\ndemand curve at QM.\n\n1 point\nFor the fourth point, the graph must show the ATC curve below the demand curve at QM\nwith the MC curve rising and intersecting the ATC at its minimum point.\n\n1 point\nFor the fifth point, the graph must show a completely shaded area of profit representing\n(PM – ATC at QM) × QM.\n\n1 point\nTotal for part (a) 5 points\n(b) On your graph from part (a), show the quantity that is consistent with the goal of\neliminating all deadweight loss as QC.\n\n1 point\n(c) (i) State that the number of tickets SkyRunner sells will decrease and explain that the entry\nof new firms will reduce the demand for SkyRunner’s service.\n1 point\n(ii) State that the price elasticity of demand for SkyRunner Airlines’ service will increase and\nexplain that the entry of new firms will increase the number of substitutes available to\nconsumers.\n1 point\n(iii) State that SkyRunner Airlines’ profit will be zero or decrease toward zero. 1 point\n(iv) State that the deadweight loss will decrease and explain that the entry of new firms\nincreases the total market output (services provided) and moves the output closer to the\nsocially optimal output.\n1 point\nTotal for part (c) 4 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4, Unit 5, Unit 6 | **Topics:** Elasticity, Price Controls, Monopoly, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4, Unit 5, Unit 6）：Elasticity、Price Controls、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2021-S1-Q2",
+      "examId": "frq-2021-set1",
+      "year": 2021,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Factor / Labor Markets (2021-S1-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2021-S1-Q2.png",
+      "graphDescription": "Production schedule table for Schmitt Inc. (car parking, P=$10/car, wage=$100/day, FC=$50/day): Workers 0->0, 1->8, 2->20, 3->34, 4->45, 5->54, 6->60, 7->63 cars.",
+      "promptIntro": "Assume that Schmitt Inc. provides car parking services in a perfectly competitive output market and hires labor\nin a perfectly competitive input market. The market price per car parked is $10, the daily market wage per\nworker is $100, and fixed costs are $50 per day. The table above shows the number of workers required to\npark different quantities of cars per day.",
+      "promptBody": "2. Assume that Schmitt Inc. provides car parking services in a perfectly competitive output market and hires labor\nin a perfectly competitive input market. The market price per car parked is $10, the daily market wage per\nworker is $100, and fixed costs are $50 per day. The table above shows the number of workers required to\npark different quantities of cars per day.\n(a) Calculate the marginal revenue product of the second worker. Show your work.\n(b) How many workers will Schmitt Inc. hire to maximize profit? Relative to this number of hired workers,\nexplain why Schmitt Inc. will not hire one additional worker. Your answer must use marginal analysis and\nnumbers from the table.\n(c) Calculate the daily profit for Schmitt Inc. at the profit-maximizing quantity identified in part (b).\nShow your work.\n(d) Suppose new legislation requires each worker in the parking industry to purchase an individual insurance\npolicy at the worker’s expense in order to legally park cars.\n(i) Will the market wage paid by a typical firm in this industry increase, decrease, or stay the same in\nthe long run?\n(ii) For a typical firm in the industry, will the number of workers hired in the short run increase,\ndecrease, or stay the same? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n__________________________________________________________\n[Graph/Diagram]",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the marginal revenue product of the second worker. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "How many workers will Schmitt Inc. hire to maximize profit? Relative to this number of hired workers,\nexplain why Schmitt Inc. will not hire one additional worker. Your answer must use marginal analysis and\nnumbers from the table.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Calculate the daily profit for Schmitt Inc. at the profit-maximizing quantity identified in part (b).\nShow your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose new legislation requires each worker in the parking industry to purchase an individual insurance\npolicy at the worker’s expense in order to legally park cars.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Will the market wage paid by a typical firm in this industry increase, decrease, or stay the same in\nthe long run?\n(ii) For a typical firm in the industry, will the number of workers hired in the short run increase,\ndecrease, or stay the same? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n__________________________________________________________\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the marginal revenue product of the second worker as $120 and show your work. Marginal Revenue Product = (20–8)/(2–1) × $10 or ($200–$80)/(2–1) = $120",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State that Schmitt Inc. will hire 4 workers and explain that Schmitt will not hire the 5th worker because the marginal revenue product of the 5th worker is $90 ((54-45) × $10) which is less than the wage of $100.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "Calculate Schmitt’s daily profit as $0 and show your work. Profit = (TR – TC) = ($10 × 45) – ($50 + (4 × $100)) = $450 – $450 = $0",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "(i) State that the wage will increase. 1 point (ii) State that the number of workers employed by a typical firm will decrease and explain that the market supply of workers will decrease, which causes the marginal factor cost (marginal resource cost) to increase, leading to a lower quantity of workers for the typical firm where MRP = MFC.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 Points\n(a) Calculate the marginal revenue product of the second worker as $120 and show your\nwork.\nMarginal Revenue Product = (20–8)/(2–1) × $10 or ($200–$80)/(2–1) = $120\n1 point\n(b) State that Schmitt Inc. will hire 4 workers and explain that Schmitt will not hire the 5th\nworker because the marginal revenue product of the 5th worker is $90 ((54-45) × $10)\nwhich is less than the wage of $100.\n1 point\n(c) Calculate Schmitt’s daily profit as $0 and show your work.\nProfit = (TR – TC) = ($10 × 45) – ($50 + (4 × $100)) = $450 – $450 = $0\n1 point\n(d) (i) State that the wage will increase. 1 point\n(ii) State that the number of workers employed by a typical firm will decrease and explain that\nthe market supply of workers will decrease, which causes the marginal factor cost\n(marginal resource cost) to increase, leading to a lower quantity of workers for the typical\nfirm where MRP = MFC.\n1 point\nTotal for part (d) 2 points\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S1-Q2):**\n\nQuestion 2: Short 5 Points\n(a) Calculate the marginal revenue product of the second worker as $120 and show your\nwork.\nMarginal Revenue Product = (20–8)/(2–1) × $10 or ($200–$80)/(2–1) = $120\n1 point\n(b) State that Schmitt Inc. will hire 4 workers and explain that Schmitt will not hire the 5th\nworker because the marginal revenue product of the 5th worker is $90 ((54-45) × $10)\nwhich is less than the wage of $100.\n1 point\n(c) Calculate Schmitt’s daily profit as $0 and show your work.\nProfit = (TR – TC) = ($10 × 45) – ($50 + (4 × $100)) = $450 – $450 = $0\n1 point\n(d) (i) State that the wage will increase. 1 point\n(ii) State that the number of workers employed by a typical firm will decrease and explain that\nthe market supply of workers will decrease, which causes the marginal factor cost\n(marginal resource cost) to increase, leading to a lower quantity of workers for the typical\nfirm where MRP = MFC.\n1 point\nTotal for part (d) 2 points\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 5 | **Topics:** Perfect Competition, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 5）：Perfect Competition、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2021-S1-Q3",
+      "examId": "frq-2021-set1",
+      "year": 2021,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls, Perfect Competition (2021-S1-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Price Controls",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The diagram above shows the market for corn in the country of Microland. Corn is produced and sold in a\nconstant-cost, perfectly competitive market.",
+      "promptBody": "3. The diagram above shows the market for corn in the country of Microland. Corn is produced and sold in a\nconstant-cost, perfectly competitive market.\n(a) Calculate the total revenue earned by corn farmers at the market equilibrium price. Show your work.\n(b) In an attempt to assist corn farmers in Microland, the government sets a $7 price floor on corn.\n(i) How many bushels of corn will be exchanged at the price floor?\n(ii) Calculate the deadweight loss associated with the price floor. Show your work.\n(iii) Assume the government agrees to buy the unsold quantity at $7. Calculate the producer surplus.\nShow your work.\n(iv) Assume the price floor and the government buying program remain in effect. In addition, assume\nthe demand for corn does not change. In the long run, will the quantity of corn purchased by the\ngovernment increase, decrease, or remain the same? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the total revenue earned by corn farmers at the market equilibrium price. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "In an attempt to assist corn farmers in Microland, the government sets a $7 price floor on corn.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "How many bushels of corn will be exchanged at the price floor?\n(ii) Calculate the deadweight loss associated with the price floor. Show your work.\n(iii) Assume the government agrees to buy the unsold quantity at $7. Calculate the producer surplus.\nShow your work.\n(iv) Assume the price floor and the government buying program remain in effect. In addition, assume\nthe demand for corn does not change. In the long run, will the quantity of corn purchased by the\ngovernment increase, decrease, or remain the same? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the total revenue at the market price as $250 and show your work. Total Revenue = (P × Q) = ($5 × 50) = $250",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "(i) State that the quantity exchanged at the price floor will be 30 bushels. 1 point (ii) Calculate the deadweight loss as $40 and show your work. ($7 − $3) (50 × − 30) $80 Deadweight loss = = = $40 2 2",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "(iii) Calculate the producer surplus as $245 and show your work. ($7 − $0) (70 × − 0) $490 Producer surplus = = = $245 2 2",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "(iv) State that the quantity of corn purchased by the government will increase and explain that this happens because the price floor leads to short-run economic profits for typical firms, which incentivize new firms to enter the market, leading to an increase in the market supply of corn and/or because the market supply becomes more elastic in the long run.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) Calculate the total revenue at the market price as $250 and show your work.\nTotal Revenue = (P × Q) = ($5 × 50) = $250\n1 point\n(b) (i) State that the quantity exchanged at the price floor will be 30 bushels. 1 point\n(ii) Calculate the deadweight loss as $40 and show your work.\n($7 − $3) (50\n× − 30) $80\nDeadweight loss = = = $40\n2 2\n1 point\n(iii) Calculate the producer surplus as $245 and show your work.\n($7 − $0) (70\n× − 0) $490\nProducer surplus = = = $245\n2 2\n1 point\n(iv) State that the quantity of corn purchased by the government will increase and explain that\nthis happens because the price floor leads to short-run economic profits for typical firms,\nwhich incentivize new firms to enter the market, leading to an increase in the market\nsupply of corn and/or because the market supply becomes more elastic in the long run.\n1 point\nTotal for part (b) 4 points\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S1-Q3):**\n\nQuestion 3: Short 5 points\n(a) Calculate the total revenue at the market price as $250 and show your work.\nTotal Revenue = (P × Q) = ($5 × 50) = $250\n1 point\n(b) (i) State that the quantity exchanged at the price floor will be 30 bushels. 1 point\n(ii) Calculate the deadweight loss as $40 and show your work.\n($7 − $3) (50\n× − 30) $80\nDeadweight loss = = = $40\n2 2\n1 point\n(iii) Calculate the producer surplus as $245 and show your work.\n($7 − $0) (70\n× − 0) $490\nProducer surplus = = = $245\n2 2\n1 point\n(iv) State that the quantity of corn purchased by the government will increase and explain that\nthis happens because the price floor leads to short-run economic profits for typical firms,\nwhich incentivize new firms to enter the market, leading to an increase in the market\nsupply of corn and/or because the market supply becomes more elastic in the long run.\n1 point\nTotal for part (b) 4 points\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Price Controls, Perfect Competition\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Price Controls、Perfect Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

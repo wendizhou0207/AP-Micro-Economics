@@ -1,0 +1,332 @@
+{
+  "id": "frq-2024-set1",
+  "year": 2024,
+  "set": "Set 1",
+  "title": "2024 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2024-S1-Q1",
+      "examId": "frq-2024-set1",
+      "year": 2024,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Perfect Competition (2024-S1-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Soja Farm is a typical profit-maximizing firm that produces and sells soybeans in a constant-cost, perfectly\ncompetitive market that is in long-run equilibrium. The market equilibrium price of soybeans is $14 per bushel.",
+      "promptBody": "1. Soja Farm is a typical profit-maximizing firm that produces and sells soybeans in a constant-cost, perfectly\ncompetitive market that is in long-run equilibrium. The market equilibrium price of soybeans is $14 per bushel.\n(a) Draw correctly labeled side-by-side graphs for the soybean market and for Soja Farm, and show each of the\nfollowing.\n(i) The market equilibrium price and quantity, labeled $14 and QM, respectively\n(ii) Soja Farm’s profit-maximizing price and quantity, labeled PF and QF, respectively\n(iii) Soja Farm’s average total cost curve consistent with a long-run equilibrium, labeled ATC\n(b) If Soja Farm is the only firm in the market that chooses to increase its price of soybeans to $15 per bushel,\nwill Soja Farm’s total revenue increase by $1, remain the same, or decrease to $0 ? Explain.\n(c) Soybeans are used as an input in the production of tofu. Tofu now becomes a more popular food option\namong consumers. On your graphs in part (a), show the short-run effect of the increased popularity of tofu on\neach of the following.\n(i) The new market equilibrium price and quantity of soybeans, labeled P2 and Q2, respectively\n(ii) Soja Farm’s new profit-maximizing quantity, labeled Q*\n(d) Given the increase in popularity of tofu in part (c), what will happen to the number of firms in the soybean\nmarket in the long run? Explain.\n(e) Suppose a 25% increase in the market price of quinoa causes a 5% decrease in the quantity demanded of\nquinoa and a 10% increase in the quantity demanded for tofu.\n(i) Is the demand for quinoa elastic, inelastic, or unit elastic? Explain using numbers.\n(ii) Calculate the cross-price elasticity of demand between quinoa and tofu. Show your work.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the soybean market and for Soja Farm, and show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium price and quantity, labeled $14 and QM, respectively\n(ii) Soja Farm’s profit-maximizing price and quantity, labeled PF and QF, respectively\n(iii) Soja Farm’s average total cost curve consistent with a long-run equilibrium, labeled ATC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "If Soja Farm is the only firm in the market that chooses to increase its price of soybeans to $15 per bushel,\nwill Soja Farm’s total revenue increase by $1, remain the same, or decrease to $0 ? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Soybeans are used as an input in the production of tofu. Tofu now becomes a more popular food option\namong consumers. On your graphs in part (a), show the short-run effect of the increased popularity of tofu on\neach of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The new market equilibrium price and quantity of soybeans, labeled P2 and Q2, respectively\n(ii) Soja Farm’s new profit-maximizing quantity, labeled Q*",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Given the increase in popularity of tofu in part (c), what will happen to the number of firms in the soybean\nmarket in the long run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose a 25% increase in the market price of quinoa causes a 5% decrease in the quantity demanded of\nquinoa and a 10% increase in the quantity demanded for tofu.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Is the demand for quinoa elastic, inelastic, or unit elastic? Explain using numbers.\n(ii) Calculate the cross-price elasticity of demand between quinoa and tofu. Show your work.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of the market for soybeans with a downward-sloping demand (D1) curve and an upward-sloping supply (S) curve and label the market equilibrium price as $14 and the market equilibrium quantity as QM.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, draw a correctly labeled graph of Soja Farm and show the firm’s horizontal demand and marginal revenue (d1=MR1) curve extended from the market equilibrium price and label the firm’s price as PF.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the firm’s graph must show a rising marginal cost (MC) curve, and show the profit-maximizing quantity, labeled QF where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the firm’s graph must show the average total cost (ATC) curve tangent to the firm’s demand curve at QF and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "State that Soja Farm’s total revenues would decrease to $0 and explain that all consumers of soybeans would buy soybeans from other sellers who charge the market price of $14.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "(i) The market graph from part (a) must show a rightward shift of the market demand curve and the new equilibrium price labeled P2 and the new equilibrium quantity labeled Q2.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "(ii) The firm’s graph from part (a) must show an upward shift in the firm’s marginal revenue (demand) curve at P2 and the new profit-maximizing quantity for Soja Farms, labeled Q*.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "State that the number of firms will increase in the long run and explain that the positive economic profits earned by soybean producers will encourage new firms to enter the market.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "E",
+          "criterion": "(i) State that demand for quinoa is inelastic and explain with ONE of the following. • The absolute value of the price elasticity of demand for quinoa is 0.2. • The 5% decrease in the quantity demanded of quinoa is less than the 25% increase in the price of quinoa.",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "E",
+          "criterion": "(ii) Calculate the cross-price elasticity of demand as 0.4 and show your work. % Change in QD of Tofu Cross Price Elasticity of Demand=",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph of the market for soybeans with a downward-sloping\ndemand (D1) curve and an upward-sloping supply (S) curve and label the market\nequilibrium price as $14 and the market equilibrium quantity as QM.\n\n1 point\nFor the second point, draw a correctly labeled graph of Soja Farm and show the firm’s\nhorizontal demand and marginal revenue (d1=MR1) curve extended from the market\nequilibrium price and label the firm’s price as PF.\n\n1 point\nFor the third point, the firm’s graph must show a rising marginal cost (MC) curve, and\nshow the profit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve\ntangent to the firm’s demand curve at QF and show the MC curve passing through the\nminimum point of the ATC curve.\n\n1 point\nTotal for part (a) 4 points\n(b) State that Soja Farm’s total revenues would decrease to $0 and explain that all\nconsumers of soybeans would buy soybeans from other sellers who charge the market\nprice of $14.\n1 point\n(c) (i) The market graph from part (a) must show a rightward shift of the market demand curve\nand the new equilibrium price labeled P2 and the new equilibrium quantity labeled Q2.\n\n1 point\n(ii) The firm’s graph from part (a) must show an upward shift in the firm’s marginal revenue\n(demand) curve at P2 and the new profit-maximizing quantity for Soja Farms, labeled Q*.\n\n1 point\nTotal for part (c) 2 points\n(d) State that the number of firms will increase in the long run and explain that the positive\neconomic profits earned by soybean producers will encourage new firms to enter the\nmarket.\n1 point\n(e) (i) State that demand for quinoa is inelastic and explain with ONE of the following.\n• The absolute value of the price elasticity of demand for quinoa is 0.2.\n• The 5% decrease in the quantity demanded of quinoa is less than the 25%\nincrease in the price of quinoa.\n1 point\n(ii) Calculate the cross-price elasticity of demand as 0.4 and show your work.\n% Change in QD of Tofu\nCross Price Elasticity of Demand=\n1 point\n=\n% Change in Pr i ce of Quinoa\n10%\n25% = 0.4\nTotal for part (e) 2 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S1-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph of the market for soybeans with a downward-sloping\ndemand (D1) curve and an upward-sloping supply (S) curve and label the market\nequilibrium price as $14 and the market equilibrium quantity as QM.\n\n1 point\nFor the second point, draw a correctly labeled graph of Soja Farm and show the firm’s\nhorizontal demand and marginal revenue (d1=MR1) curve extended from the market\nequilibrium price and label the firm’s price as PF.\n\n1 point\nFor the third point, the firm’s graph must show a rising marginal cost (MC) curve, and\nshow the profit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve\ntangent to the firm’s demand curve at QF and show the MC curve passing through the\nminimum point of the ATC curve.\n\n1 point\nTotal for part (a) 4 points\n(b) State that Soja Farm’s total revenues would decrease to $0 and explain that all\nconsumers of soybeans would buy soybeans from other sellers who charge the market\nprice of $14.\n1 point\n(c) (i) The market graph from part (a) must show a rightward shift of the market demand curve\nand the new equilibrium price labeled P2 and the new equilibrium quantity labeled Q2.\n\n1 point\n(ii) The firm’s graph from part (a) must show an upward shift in the firm’s marginal revenue\n(demand) curve at P2 and the new profit-maximizing quantity for Soja Farms, labeled Q*.\n\n1 point\nTotal for part (c) 2 points\n(d) State that the number of firms will increase in the long run and explain that the positive\neconomic profits earned by soybean producers will encourage new firms to enter the\nmarket.\n1 point\n(e) (i) State that demand for quinoa is inelastic and explain with ONE of the following.\n• The absolute value of the price elasticity of demand for quinoa is 0.2.\n• The 5% decrease in the quantity demanded of quinoa is less than the 25%\nincrease in the price of quinoa.\n1 point\n(ii) Calculate the cross-price elasticity of demand as 0.4 and show your work.\n% Change in QD of Tofu\nCross Price Elasticity of Demand=\n1 point\n=\n% Change in Pr i ce of Quinoa\n10%\n25% = 0.4\nTotal for part (e) 2 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, I, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity、Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2024-S1-Q2",
+      "examId": "frq-2024-set1",
+      "year": 2024,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls, Taxes & Tax Incidence (2024-S1-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Price Controls",
+        "Taxes & Tax Incidence",
+        "Perfect Competition",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2024-S1-Q2.png",
+      "graphDescription": "Market for Good X (positive consumption externality): Price ($) vs. Quantity. MSC = MPC upward-sloping from (0, $0) through (200, $10), (300, $15), (400, $20). MPB downward-sloping from (0, $30) through (300, $15), (500, $5). MSB downward-sloping parallel above MPB by $10 per unit, passing through (200, $30), (400, $20), (600, $10). Market equilibrium (MPC=MPB) at Q=300, P=$15; socially optimal (MSC=MSB) at Q=400, P=$20.",
+      "promptIntro": "Good X is produced and sold in a perfectly competitive market. The provided graph shows the market for\nGood X.\n[Graph/Diagram]",
+      "promptBody": "2. Good X is produced and sold in a perfectly competitive market. The provided graph shows the market for\nGood X.\n[Graph/Diagram]\n(a) Identify the market equilibrium price and quantity.\n(b) Calculate the deadweight loss at the market equilibrium. Show your work.\n(c) Suppose the government wants to eliminate the deadweight loss in the market for Good X.\n(i) Which of the following will achieve the government’s objective: a per-unit tax on consumers or a\nper-unit subsidy to consumers? Explain.\n(ii) What is the dollar value of the per-unit tax or per-unit subsidy identified in part (c)(i) ?\n(d) Suppose instead the government imposes a price ceiling of $10. Will the price ceiling achieve the socially\noptimal quantity of Good X? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n[Graph/Diagram]",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the market equilibrium price and quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the deadweight loss at the market equilibrium. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose the government wants to eliminate the deadweight loss in the market for Good X.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Which of the following will achieve the government’s objective: a per-unit tax on consumers or a\nper-unit subsidy to consumers? Explain.\n(ii) What is the dollar value of the per-unit tax or per-unit subsidy identified in part (c)(i) ?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose instead the government imposes a price ceiling of $10. Will the price ceiling achieve the socially\noptimal quantity of Good X? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State that the market equilibrium price is $15, and the market equilibrium quantity is 300",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "Calculate the deadweight loss as $500 and show your work. 1 1 Deadweight loss = × ($25− $15) × (400− 300) =",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• A per-unit subsidy to consumers equal to the marginal external benefit increases consumption to the socially optimal quantity (400), by lowering the price paid by the consumer. • A per-unit subsidy to consumers equal to the difference between marginal social benefit and marginal private benefit increases the quantity exchanged to the socially optimal quantity (400).",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "State no, the price ceiling will not achieve the socially optimal quantity of Good X and explain that the price ceiling will cause the quantity exchanged in the market, which is limited by the quantity supplied (200), to be less than the socially optimal quantity (400).",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) State that the market equilibrium price is $15, and the market equilibrium quantity is 300\n1 point\nunits.\n(b) Calculate the deadweight loss as $500 and show your work.\n1\n1\nDeadweight loss =\n× ($25− $15) × (400− 300) =\n1 point\n× $10 × 100 = $500\n2\n2\n(c) (i) State that the government will grant a per-unit subsidy to consumers to achieve the\nsocially optimal quantity of Good X and explain with ONE of the following:\n• A per-unit subsidy to consumers that internalizes external benefits increases the\nincentive and ability of consumers to buy the socially optimal quantity (400).\n• A per-unit subsidy to consumers equal to the marginal external benefit increases\nconsumption to the socially optimal quantity (400), by lowering the price paid by\nthe consumer.\n• A per-unit subsidy to consumers equal to the difference between marginal social\nbenefit and marginal private benefit increases the quantity exchanged to the\nsocially optimal quantity (400).\n1 point\n(ii) State that the dollar value of the per-unit subsidy is $10. 1 point\nTotal for part (c) 2 points\n(d) State no, the price ceiling will not achieve the socially optimal quantity of Good X and\nexplain that the price ceiling will cause the quantity exchanged in the market, which is\nlimited by the quantity supplied (200), to be less than the socially optimal quantity (400).\n1 point\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S1-Q2):**\n\nQuestion 2: Short 5 points\n(a) State that the market equilibrium price is $15, and the market equilibrium quantity is 300\n1 point\nunits.\n(b) Calculate the deadweight loss as $500 and show your work.\n1\n1\nDeadweight loss =\n× ($25− $15) × (400− 300) =\n1 point\n× $10 × 100 = $500\n2\n2\n(c) (i) State that the government will grant a per-unit subsidy to consumers to achieve the\nsocially optimal quantity of Good X and explain with ONE of the following:\n• A per-unit subsidy to consumers that internalizes external benefits increases the\nincentive and ability of consumers to buy the socially optimal quantity (400).\n• A per-unit subsidy to consumers equal to the marginal external benefit increases\nconsumption to the socially optimal quantity (400), by lowering the price paid by\nthe consumer.\n• A per-unit subsidy to consumers equal to the difference between marginal social\nbenefit and marginal private benefit increases the quantity exchanged to the\nsocially optimal quantity (400).\n1 point\n(ii) State that the dollar value of the per-unit subsidy is $10. 1 point\nTotal for part (c) 2 points\n(d) State no, the price ceiling will not achieve the socially optimal quantity of Good X and\nexplain that the price ceiling will cause the quantity exchanged in the market, which is\nlimited by the quantity supplied (200), to be less than the socially optimal quantity (400).\n1 point\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Price Controls, Taxes & Tax Incidence, Perfect Competition, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Price Controls、Taxes & Tax Incidence、Perfect Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2024-S1-Q3",
+      "examId": "frq-2024-set1",
+      "year": 2024,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2024-S1-Q3)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Nice Ride and Field Cruiser are the only two producers of vehicles. Nice Ride is deciding whether to improve\nSafety or Comfort. Field Cruiser is deciding whether to improve Reliability or Power. The payoff matrix shows\nthe payoffs for each combination of strategies. The first entry in each cell shows Nice Ride’s profit, and the\nsecond entry shows Field Cruiser’s profit. Each firm independently and simultaneously chooses its strategy.\nAssume the two firms know all the information in the matrix and do not cooperate.",
+      "promptBody": "3. Nice Ride and Field Cruiser are the only two producers of vehicles. Nice Ride is deciding whether to improve\nSafety or Comfort. Field Cruiser is deciding whether to improve Reliability or Power. The payoff matrix shows\nthe payoffs for each combination of strategies. The first entry in each cell shows Nice Ride’s profit, and the\nsecond entry shows Field Cruiser’s profit. Each firm independently and simultaneously chooses its strategy.\nAssume the two firms know all the information in the matrix and do not cooperate.\n(a) What is Field Cruiser’s most profitable strategy if Nice Ride chooses to improve Safety?\n(b) Does Nice Ride have a dominant strategy? Explain using numbers from the payoff matrix.\n(c) Is Nice Ride choosing to improve Safety and Field Cruiser choosing to improve Power a Nash equilibrium?\nExplain using numbers from the payoff matrix.\n(d) Suppose Nice Ride and Field Cruiser decide to merge to maximize combined profits and choose to keep\nproducing both Nice Ride and Field Cruiser vehicles. Assuming the values in the payoff matrix do not change,\nwhat would be the new firm’s total profit?\n(e) Suppose instead that a change in fuel prices reduces the profitability of choosing to improve Power by\n$10 million for Field Cruiser. Identify each firm’s profit at the Nash equilibrium.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What is Field Cruiser’s most profitable strategy if Nice Ride chooses to improve Safety?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Does Nice Ride have a dominant strategy? Explain using numbers from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Is Nice Ride choosing to improve Safety and Field Cruiser choosing to improve Power a Nash equilibrium?\nExplain using numbers from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose Nice Ride and Field Cruiser decide to merge to maximize combined profits and choose to keep\nproducing both Nice Ride and Field Cruiser vehicles. Assuming the values in the payoff matrix do not change,\nwhat would be the new firm’s total profit?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose instead that a change in fuel prices reduces the profitability of choosing to improve Power by\n$10 million for Field Cruiser. Identify each firm’s profit at the Nash equilibrium.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "B",
+          "criterion": "State no, Nice Ride does not have a dominant strategy and explain that if Field Cruiser chooses Reliability, then Nice Ride will choose Comfort since $30 million is greater than $10 million, and if Field Cruiser chooses Power, then Nice Ride will choose Safety since $32 million is greater than $25 million.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "State yes, the combination of strategies is a Nash Equilibrium and explain that if Field Cruiser unilaterally chooses Reliability, its profits will decrease from $35 million to $28 million and if Nice Ride unilaterally chooses Comfort, its profits will decrease from $32 million to $25 million.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "E",
+          "criterion": "State that Nice Ride’s profit will be $30 million and Field Cruiser’s profit will be $40 million at the Nash equilibrium.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) State that Field Cruiser’s most profitable strategy is to improve Power. 1 point\n(b) State no, Nice Ride does not have a dominant strategy and explain that if Field Cruiser\nchooses Reliability, then Nice Ride will choose Comfort since $30 million is greater than\n$10 million, and if Field Cruiser chooses Power, then Nice Ride will choose Safety since\n$32 million is greater than $25 million.\n1 point\n(c) State yes, the combination of strategies is a Nash Equilibrium and explain that if Field\nCruiser unilaterally chooses Reliability, its profits will decrease from $35 million to $28\nmillion and if Nice Ride unilaterally chooses Comfort, its profits will decrease from $32\nmillion to $25 million.\n1 point\n(d) State that the new firm’s total profit will be $70 million. 1 point\n(e) State that Nice Ride’s profit will be $30 million and Field Cruiser’s profit will be $40\nmillion at the Nash equilibrium.\n1 point\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S1-Q3):**\n\nQuestion 3: Short 5 points\n(a) State that Field Cruiser’s most profitable strategy is to improve Power. 1 point\n(b) State no, Nice Ride does not have a dominant strategy and explain that if Field Cruiser\nchooses Reliability, then Nice Ride will choose Comfort since $30 million is greater than\n$10 million, and if Field Cruiser chooses Power, then Nice Ride will choose Safety since\n$32 million is greater than $25 million.\n1 point\n(c) State yes, the combination of strategies is a Nash Equilibrium and explain that if Field\nCruiser unilaterally chooses Reliability, its profits will decrease from $35 million to $28\nmillion and if Nice Ride unilaterally chooses Comfort, its profits will decrease from $32\nmillion to $25 million.\n1 point\n(d) State that the new firm’s total profit will be $70 million. 1 point\n(e) State that Nice Ride’s profit will be $30 million and Field Cruiser’s profit will be $40\nmillion at the Nash equilibrium.\n1 point\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

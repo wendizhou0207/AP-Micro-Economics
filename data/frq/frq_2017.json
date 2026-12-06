@@ -1,0 +1,362 @@
+{
+  "id": "frq-2017",
+  "year": 2017,
+  "set": null,
+  "title": "2017 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2017-Q1",
+      "examId": "frq-2017",
+      "year": 2017,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Price Controls, Perfect Competition (2017-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Price Controls",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Corn is used as food and as an input in the production of ethanol, an alternative fuel. Assume corn is produced in\na perfectly competitive market.",
+      "promptBody": "1. Corn is used as food and as an input in the production of ethanol, an alternative fuel. Assume corn is produced in\na perfectly competitive market.\n(a) Draw correctly labeled side-by-side graphs for the corn market and a representative corn farmer. On your\ngraphs show each of the following.\n(i) The equilibrium price and quantity in the corn market, labeled PM and QM, respectively\n(ii) The profit-maximizing quantity of corn produced by the representative farmer earning zero economic\nprofit, labeled QF\n(b) Assume the demand for ethanol increases. On your graphs in part (a) show what will happen to each of the\nfollowing in the short run.\n(i) The market price and quantity of corn, labeled P* and Q*\n(ii) The area of the profit or loss earned by the representative corn farmer, shaded completely\n(c) Relative to your answer in part (b), state what will happen to the market equilibrium price and quantity of\ncorn in the long run. Explain.\n(d) Soybeans are produced in a perfectly competitive market. Assume farmers can grow either corn or soybeans\non the same land. What happens to the price of soybeans in the next planting season if the price of corn\nincreases? Explain.\n(e) Assume instead that the government sets a binding price ceiling in the corn market. Draw a new correctly\nlabeled graph for the corn market and show each of the following.\n(i) The binding price ceiling, labeled Pc\n(ii) The quantity purchased by consumers in the corn market, labeled Qp\n2017 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nVisit the College Board on the Web: www.collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the corn market and a representative corn farmer. On your\ngraphs show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The equilibrium price and quantity in the corn market, labeled PM and QM, respectively\n(ii) The profit-maximizing quantity of corn produced by the representative farmer earning zero economic\nprofit, labeled QF",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the demand for ethanol increases. On your graphs in part (a) show what will happen to each of the\nfollowing in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market price and quantity of corn, labeled P* and Q*\n(ii) The area of the profit or loss earned by the representative corn farmer, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Relative to your answer in part (b), state what will happen to the market equilibrium price and quantity of\ncorn in the long run. Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Soybeans are produced in a perfectly competitive market. Assume farmers can grow either corn or soybeans\non the same land. What happens to the price of soybeans in the next planting season if the price of corn\nincreases? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume instead that the government sets a binding price ceiling in the corn market. Draw a new correctly\nlabeled graph for the corn market and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The binding price ceiling, labeled Pc\n(ii) The quantity purchased by consumers in the corn market, labeled Qp\n2017 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nVisit the College Board on the Web: www.collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the corn market with PM and QM. The",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing a horizontal demand curve on the firm’s graph extended from the",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the firm’s profit-maximizing quantity, QF, at marginal cost equal",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the firm’s average total cost (ATC) curve and marginal cost (MC)",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for showing a rightward shift of the market demand curve and a higher price",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for completely shading the area representing the profit for a representative",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the market quantity will increase and the market’s price will",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the price of soybeans in the next planting season will increase,",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "E",
+          "criterion": "• One point is earned for showing a correctly labeled graph of the corn market, with the price ceiling,",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "E",
+          "criterion": "• One point is earned for showing the quantity purchased by consumers in the corn market labeled",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points (4 + 2 + 1 + 1 + 2)\n\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph of the corn market with PM and QM. The\nmarket demand curve must be downward sloping and the market supply curve must be upward\nsloping.\n• One point is earned for showing a horizontal demand curve on the firm’s graph extended from the\nmarket equilibrium price, PM.\n• One point is earned for identifying the firm’s profit-maximizing quantity, QF, at marginal cost equal\nto marginal revenue (MC=MR1).\n• One point is earned for showing the firm’s average total cost (ATC) curve and marginal cost (MC)\npassing through the minimum point of ATC, and P = ATC = MC at QF.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection points\nby dashed lines.\n(b) 2 points:\n• One point is earned for showing a rightward shift of the market demand curve and a higher price\nand quantity, P* and Q*\n.\n• One point is earned for completely shading the area representing the profit for a representative\ncorn farmer.\n(c) 1 point:\n• One point is earned for stating that the market quantity will increase and the market’s price will\ndecrease in the long run, and for explaining that new corn farmers will enter the market, which will\nincrease the market supply curve.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n(d) 1 point:\n• One point is earned for stating that the price of soybeans in the next planting season will increase,\nand for explaining that the supply of soybeans will decrease because the higher price of corn\nencourages farmers to substitute corn for soybeans in production.\n\n(e) 2 points:\n• One point is earned for showing a correctly labeled graph of the corn market, with the price ceiling,\nPC, below the equilibrium price of corn.\n• One point is earned for showing the quantity purchased by consumers in the corn market labeled\nas QP where PC intersects the supply curve.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2017-Q1):**\n\nQuestion 1\n10 points (4 + 2 + 1 + 1 + 2)\n\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph of the corn market with PM and QM. The\nmarket demand curve must be downward sloping and the market supply curve must be upward\nsloping.\n• One point is earned for showing a horizontal demand curve on the firm’s graph extended from the\nmarket equilibrium price, PM.\n• One point is earned for identifying the firm’s profit-maximizing quantity, QF, at marginal cost equal\nto marginal revenue (MC=MR1).\n• One point is earned for showing the firm’s average total cost (ATC) curve and marginal cost (MC)\npassing through the minimum point of ATC, and P = ATC = MC at QF.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection points\nby dashed lines.\n(b) 2 points:\n• One point is earned for showing a rightward shift of the market demand curve and a higher price\nand quantity, P* and Q*\n.\n• One point is earned for completely shading the area representing the profit for a representative\ncorn farmer.\n(c) 1 point:\n• One point is earned for stating that the market quantity will increase and the market’s price will\ndecrease in the long run, and for explaining that new corn farmers will enter the market, which will\nincrease the market supply curve.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n(d) 1 point:\n• One point is earned for stating that the price of soybeans in the next planting season will increase,\nand for explaining that the supply of soybeans will decrease because the higher price of corn\nencourages farmers to substitute corn for soybeans in production.\n\n(e) 2 points:\n• One point is earned for showing a correctly labeled graph of the corn market, with the price ceiling,\nPC, below the equilibrium price of corn.\n• One point is earned for showing the quantity purchased by consumers in the corn market labeled\nas QP where PC intersects the supply curve.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Price Controls, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Price Controls、Perfect Competition、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2017-Q2",
+      "examId": "frq-2017",
+      "year": 2017,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2017-Q2)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The table below shows the output a firm produces using different amounts of capital (K) and labor (L). The\nmarkets for capital and labor are perfectly competitive. The rental rate of capital is $75 per unit, and the wage\nrate is $200 per unit. In the short run, capital is fixed and labor is variable.\nLabor Output with K=1 Output with K=2\n0 0 0\n1 10 20\n2 25 50\n3 38 75",
+      "promptBody": "2. The table below shows the output a firm produces using different amounts of capital (K) and labor (L). The\nmarkets for capital and labor are perfectly competitive. The rental rate of capital is $75 per unit, and the wage\nrate is $200 per unit. In the short run, capital is fixed and labor is variable.\nLabor Output with K=1 Output with K=2\n0 0 0\n1 10 20\n2 25 50\n3 38 75\n(a) If the firm uses one unit of capital and one unit of labor, will it be operating with constant, increasing,\nor decreasing returns to scale? Explain using numbers from the table.\n(b) Assume now that the firm currently has two units of capital and is using three units of labor.\n(i) Calculate the marginal product for the third unit of labor. Show your work.\n(ii) Did the firm experience diminishing marginal returns with the addition of the third unit of labor?\nExplain using numbers from the table.\n(iii) Calculate the firm’s average total cost for its current level of production. Show your work.\n(iv) If the firm’s output is sold in a competitive market, what is the lowest output price at which the\nthird unit of labor would be hired?\n2017 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nVisit the College Board on the Web: www.collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "If the firm uses one unit of capital and one unit of labor, will it be operating with constant, increasing,\nor decreasing returns to scale? Explain using numbers from the table.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume now that the firm currently has two units of capital and is using three units of labor.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the marginal product for the third unit of labor. Show your work.\n(ii) Did the firm experience diminishing marginal returns with the addition of the third unit of labor?\nExplain using numbers from the table.\n(iii) Calculate the firm’s average total cost for its current level of production. Show your work.\n(iv) If the firm’s output is sold in a competitive market, what is the lowest output price at which the\nthird unit of labor would be hired?\n2017 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS\nVisit the College Board on the Web: www.collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the firm would be operating with increasing returns to scale",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the marginal product (MP) for the third unit of labor as",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for answering yes and for explaining that the MP of the third unit of labor (25",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the firm’s average total cost (ATC) and showing the",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for identifying the lowest output price as $8 at which the third unit of labor",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (1 + 4)\n(a) 1 point:\n• One point is earned for stating that the firm would be operating with increasing returns to scale\nand for explaining that doubling inputs will more than double output (output increases from 10\nunits to 50 units as a result of doubling labor and capital) or for explaining that average total cost\ndecreases from $27.50 to $11 when labor and capital double.\n(b) 4 points:\n• One point is earned for correctly calculating the marginal product (MP) for the third unit of labor as\n25 units and showing the work: 75−50\n= 25\n3−2.\n• One point is earned for answering yes and for explaining that the MP of the third unit of labor (25\nunits) is less than the MP of the second unit of labor (30 units).\n• One point is earned for correctly calculating the firm’s average total cost (ATC) and showing the\nwork: 75∗2 200∗3+ = 2 + 8 = $10\n75 75\nor (75∗2)+(200∗3) 750= = $10\n75 75.\n• One point is earned for identifying the lowest output price as $8 at which the third unit of labor\nwould be hired.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2017-Q2):**\n\nQuestion 2\n5 points (1 + 4)\n(a) 1 point:\n• One point is earned for stating that the firm would be operating with increasing returns to scale\nand for explaining that doubling inputs will more than double output (output increases from 10\nunits to 50 units as a result of doubling labor and capital) or for explaining that average total cost\ndecreases from $27.50 to $11 when labor and capital double.\n(b) 4 points:\n• One point is earned for correctly calculating the marginal product (MP) for the third unit of labor as\n25 units and showing the work: 75−50\n= 25\n3−2.\n• One point is earned for answering yes and for explaining that the MP of the third unit of labor (25\nunits) is less than the MP of the second unit of labor (30 units).\n• One point is earned for correctly calculating the firm’s average total cost (ATC) and showing the\nwork: 75∗2 200∗3+ = 2 + 8 = $10\n75 75\nor (75∗2)+(200∗3) 750= = $10\n75 75.\n• One point is earned for identifying the lowest output price as $8 at which the third unit of labor\nwould be hired.\nAP® MICROECONOMICS\n2017 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2017-Q3",
+      "examId": "frq-2017",
+      "year": 2017,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Taxes & Tax Incidence, Monopoly (2017-Q3)",
+      "unitTags": [
+        "Unit 4",
+        "Unit 6"
+      ],
+      "topics": [
+        "Taxes & Tax Incidence",
+        "Monopoly",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2017-Q3.png",
+      "graphDescription": "Monopoly with negative production externality: Price (P1..P6) vs. Quantity (Q1..Q6). MR intersects MSC at (Q2, P2) -> D price P5; MR intersects MPC at (Q3, P1) -> D price P4. MSC intersects D=MSB at (Q3, P4)? Wait: MSC intersects D=MSB at (Q3? No: at Q3, MPC=P1, MSC=P4 on D=MSB). Let's check exact SG: MPC=MSB at (Q5, P3), MSC=MR at Q2, MPC=MR at Q3.",
+      "promptIntro": "The graph below shows the marginal social cost (MSC), marginal private cost (MPC), marginal social benefit\n(MSB), demand (D), and marginal revenue (MR) curves for a monopoly.\n[Graph/Diagram]",
+      "promptBody": "3. The graph below shows the marginal social cost (MSC), marginal private cost (MPC), marginal social benefit\n(MSB), demand (D), and marginal revenue (MR) curves for a monopoly.\n[Graph/Diagram]\n(a) Identify the monopolist’s\n(i) profit-maximizing quantity\n(ii) profit-maximizing price\n(b) What information in the graph indicates that there is a negative externality?\n(c) Identify the socially optimal quantity.\n(d) In the case in which the government imposes a per-unit tax equal to the marginal external cost, identify each\nof the following.\n(i) The dollar value of the tax, using the price labels from the graph\n(ii) The profit-maximizing quantity associated with the tax\n(e) Given the monopoly facing the negative externality, would the deadweight loss increase, decrease, or stay\nthe same as a result of imposing the per-unit tax? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the monopolist’s",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "profit-maximizing quantity\n(ii) profit-maximizing price",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "What information in the graph indicates that there is a negative externality?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Identify the socially optimal quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "In the case in which the government imposes a per-unit tax equal to the marginal external cost, identify each\nof the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The dollar value of the tax, using the price labels from the graph\n(ii) The profit-maximizing quantity associated with the tax",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Given the monopoly facing the negative externality, would the deadweight loss increase, decrease, or stay\nthe same as a result of imposing the per-unit tax? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for correctly identifying the monopolist’s profit-maximizing quantity, Q3.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for correctly identifying the monopolist’s profit-maximizing price, P4.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating that MSC > MPC or that the MSC curve exceeds, is above, or is",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for correctly identifying the socially optimal quantity, Q3.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "D",
+          "criterion": "• One point is earned for correctly identifying the dollar value of the tax, P4–P1.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "D",
+          "criterion": "• One point is earned for correctly identifying the profit-maximizing quantity associated with the",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "• One point is earned for correctly stating that the deadweight loss increases because the",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n7 points (2 + 1 + 1 + 2 + 1)\n(a) 2 points:\n• One point is earned for correctly identifying the monopolist’s profit-maximizing quantity, Q3.\n• One point is earned for correctly identifying the monopolist’s profit-maximizing price, P4.\n(b) 1 point:\n• One point is earned for stating that MSC > MPC or that the MSC curve exceeds, is above, or is\ngreater than the MPC curve.\n(c) 1 point:\n• One point is earned for correctly identifying the socially optimal quantity, Q3.\n(d) 2 points:\n• One point is earned for correctly identifying the dollar value of the tax, P4–P1.\n• One point is earned for correctly identifying the profit-maximizing quantity associated with the\ntax, Q2.\n(e) 1 point:\n• One point is earned for correctly stating that the deadweight loss increases because the\nmonopolist’s profit-maximizing quantity is equal to the socially optimal quantity before the tax and\nis less than the socially optimal quantity after the tax.\nVisit the College Board on the Web: www.collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2017-Q3):**\n\nQuestion 3\n7 points (2 + 1 + 1 + 2 + 1)\n(a) 2 points:\n• One point is earned for correctly identifying the monopolist’s profit-maximizing quantity, Q3.\n• One point is earned for correctly identifying the monopolist’s profit-maximizing price, P4.\n(b) 1 point:\n• One point is earned for stating that MSC > MPC or that the MSC curve exceeds, is above, or is\ngreater than the MPC curve.\n(c) 1 point:\n• One point is earned for correctly identifying the socially optimal quantity, Q3.\n(d) 2 points:\n• One point is earned for correctly identifying the dollar value of the tax, P4–P1.\n• One point is earned for correctly identifying the profit-maximizing quantity associated with the\ntax, Q2.\n(e) 1 point:\n• One point is earned for correctly stating that the deadweight loss increases because the\nmonopolist’s profit-maximizing quantity is equal to the socially optimal quantity before the tax and\nis less than the socially optimal quantity after the tax.\nVisit the College Board on the Web: www.collegeboard.org.",
+      "analysis": "**Units:** Unit 4, Unit 6 | **Topics:** Taxes & Tax Incidence, Monopoly, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, D, I, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 4, Unit 6）：Taxes & Tax Incidence、Monopoly、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "frq-2024-set2",
+  "year": 2024,
+  "set": "Set 2",
+  "title": "2024 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2024-S2-Q1",
+      "examId": "frq-2024-set2",
+      "year": 2024,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2024-S2-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Arzeye Pharma has a patent, a legal barrier to entry, on its newly developed eye treatment that cures common\neye problems. Arzeye Pharma is currently earning positive economic profit and is producing the\nprofit-maximizing quantity of eye treatments.",
+      "promptBody": "1. Arzeye Pharma has a patent, a legal barrier to entry, on its newly developed eye treatment that cures common\neye problems. Arzeye Pharma is currently earning positive economic profit and is producing the\nprofit-maximizing quantity of eye treatments.\n(a) Draw a correctly labeled graph for Arzeye Pharma and show each of the following.\n(i) The profit-maximizing quantity of eye treatments, labeled Q*\n(ii) The profit-maximizing price, labeled P*\n(iii) The average total cost curve consistent with positive economic profit, labeled ATC\n(iv) The area representing consumer surplus, shaded completely\n(b) Suppose Arzeye Pharma wants to charge a price that maximizes its total revenue rather than its profit.\n(i) On your graph in part (a), show the revenue-maximizing quantity, labeled QR.\n(ii) At quantity QR identified in part (b)(i), is the demand for eye treatments elastic, inelastic, or unit\nelastic?\n(c) Suppose now that Arzeye Pharma engages in perfect price discrimination.\n(i) On your graph in part (a), show the lowest price that Arzeye Pharma would charge, labeled P2.\n(ii) What would happen to consumer surplus? Explain.\n(d) Suppose instead that Arzeye Pharma’s patent expires. Will the demand for Arzeye Pharma’s treatment\nbecome more elastic, become less elastic, or not change? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Arzeye Pharma and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity of eye treatments, labeled Q*\n(ii) The profit-maximizing price, labeled P*\n(iii) The average total cost curve consistent with positive economic profit, labeled ATC\n(iv) The area representing consumer surplus, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose Arzeye Pharma wants to charge a price that maximizes its total revenue rather than its profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "On your graph in part (a), show the revenue-maximizing quantity, labeled QR.\n(ii) At quantity QR identified in part (b)(i), is the demand for eye treatments elastic, inelastic, or unit\nelastic?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose now that Arzeye Pharma engages in perfect price discrimination.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "On your graph in part (a), show the lowest price that Arzeye Pharma would charge, labeled P2.\n(ii) What would happen to consumer surplus? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose instead that Arzeye Pharma’s patent expires. Will the demand for Arzeye Pharma’s treatment\nbecome more elastic, become less elastic, or not change? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of Arzeye Pharma with a downward-sloping demand (D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve below the D curve.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show a rising marginal cost (MC) curve and the profit-maximizing quantity, labeled Q*, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the graph must show the profit-maximizing price, labeled P*, from the downward-sloping demand curve at Q*.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the graph must show the average total cost (ATC) curve below P* at Q* and the marginal cost curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "For the fifth point, the graph must show the area of consumer surplus, shaded completely.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "(i) The graph from part (a) must show the quantity that maximizes total revenue, labeled QR, where marginal revenue equals 0.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "(i) The graph from part (a) must show the lowest price that Arzeye Pharma would charge if it engaged in perfect price discrimination, labeled P2, from the intersection of the demand and marginal cost curves.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "(ii) State that consumer surplus would decrease to $0 and explain that Arzeye is able to charge the maximum price each consumer is willing to pay.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "State that Arzeye Pharma’s demand will become more elastic and explain that as the patent expires more firms will enter the market which increases the number and availability of substitutes, causing consumers to be more responsive to changes in the price of eye treatments.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph of Arzeye Pharma with a downward-sloping demand (D)\ncurve and a downward-sloping marginal revenue (MR) curve with the MR curve below\nthe D curve.\n\n1 point\nFor the second point, the graph must show a rising marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled Q*, where MR = MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled P*, from the\ndownward-sloping demand curve at Q*.\n\n1 point\nFor the fourth point, the graph must show the average total cost (ATC) curve below P* at\nQ* and the marginal cost curve passing through the minimum point of the ATC curve.\n\n1 point\nFor the fifth point, the graph must show the area of consumer surplus, shaded\ncompletely.\n\n1 point\nTotal for part (a) 5 points\n(b) (i) The graph from part (a) must show the quantity that maximizes total revenue, labeled QR,\nwhere marginal revenue equals 0.\n\n1 point\n(ii) State that demand is unit elastic. 1 point\nTotal for part (b) 2 points\n(c) (i) The graph from part (a) must show the lowest price that Arzeye Pharma would charge if it\nengaged in perfect price discrimination, labeled P2, from the intersection of the demand\nand marginal cost curves.\n\n1 point\n(ii) State that consumer surplus would decrease to $0 and explain that Arzeye is able to\ncharge the maximum price each consumer is willing to pay.\n1 point\nTotal for part (c) 2 points\n(d) State that Arzeye Pharma’s demand will become more elastic and explain that as the\npatent expires more firms will enter the market which increases the number and\navailability of substitutes, causing consumers to be more responsive to changes in the\nprice of eye treatments.\n1 point\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S2-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph of Arzeye Pharma with a downward-sloping demand (D)\ncurve and a downward-sloping marginal revenue (MR) curve with the MR curve below\nthe D curve.\n\n1 point\nFor the second point, the graph must show a rising marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled Q*, where MR = MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled P*, from the\ndownward-sloping demand curve at Q*.\n\n1 point\nFor the fourth point, the graph must show the average total cost (ATC) curve below P* at\nQ* and the marginal cost curve passing through the minimum point of the ATC curve.\n\n1 point\nFor the fifth point, the graph must show the area of consumer surplus, shaded\ncompletely.\n\n1 point\nTotal for part (a) 5 points\n(b) (i) The graph from part (a) must show the quantity that maximizes total revenue, labeled QR,\nwhere marginal revenue equals 0.\n\n1 point\n(ii) State that demand is unit elastic. 1 point\nTotal for part (b) 2 points\n(c) (i) The graph from part (a) must show the lowest price that Arzeye Pharma would charge if it\nengaged in perfect price discrimination, labeled P2, from the intersection of the demand\nand marginal cost curves.\n\n1 point\n(ii) State that consumer surplus would decrease to $0 and explain that Arzeye is able to\ncharge the maximum price each consumer is willing to pay.\n1 point\nTotal for part (c) 2 points\n(d) State that Arzeye Pharma’s demand will become more elastic and explain that as the\npatent expires more firms will enter the market which increases the number and\navailability of substitutes, causing consumers to be more responsive to changes in the\nprice of eye treatments.\n1 point\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Perfect Competition、Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2024-S2-Q2",
+      "examId": "frq-2024-set2",
+      "year": 2024,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Production & Cost Curves, Factor / Labor Markets (2024-S2-Q2)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit5-factor-markets"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The table provided shows the short-run production function for Lowen Feline, a profit-maximizing firm that\nproduces cat food.\nLowen Feline sells as many bags of cat food as it wants at a market price of $10 per bag and hires as many\nworkers as it wants at a market wage of $18.",
+      "promptBody": "2. The table provided shows the short-run production function for Lowen Feline, a profit-maximizing firm that\nproduces cat food.\nLowen Feline sells as many bags of cat food as it wants at a market price of $10 per bag and hires as many\nworkers as it wants at a market wage of $18.\n(a) Lowen Feline’s fixed cost is $90. Calculate the average fixed cost if Lowen Feline hires 6 workers. Show\nyour work.\n(b) Assume labor is the only variable input to Lowen Feline. Calculate the marginal cost if Lowen Feline\nincreases output from 27 to 30 units. Show your work.\n(c) With the hiring of which worker do diminishing marginal returns begin? Explain using numbers.\n(d) Determine the profit-maximizing number of workers Lowen Feline will hire. Explain using marginal\nanalysis.\n(e) In the long run, a rival company, Gato Food, increases its production from 40 to 50 units, and its total cost\nincreases from $600 to $900. Over the output range of 40 to 50 units, is Gato Food experiencing economies of\nscale, diseconomies of scale, or constant returns to scale? Explain using numbers.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\nNumber of Workers Total Quantity of Cat Food\n(bags)\n0 0\n1 5\n2 12\n3 18\n4 23\n5 27\n6 30\n7 32\n8 33\n9 32\n4",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Lowen Feline’s fixed cost is $90. Calculate the average fixed cost if Lowen Feline hires 6 workers. Show\nyour work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume labor is the only variable input to Lowen Feline. Calculate the marginal cost if Lowen Feline\nincreases output from 27 to 30 units. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "With the hiring of which worker do diminishing marginal returns begin? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Determine the profit-maximizing number of workers Lowen Feline will hire. Explain using marginal\nanalysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "In the long run, a rival company, Gato Food, increases its production from 40 to 50 units, and its total cost\nincreases from $600 to $900. Over the output range of 40 to 50 units, is Gato Food experiencing economies of\nscale, diseconomies of scale, or constant returns to scale? Explain using numbers.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\nNumber of Workers Total Quantity of Cat Food\n(bags)\n0 0\n1 5\n2 12\n3 18\n4 23\n5 27\n6 30\n7 32\n8 33\n9 32\n4",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the average fixed cost of $3 and show the work. Total Fixed Cost Average Fixed Cost =",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "Calculate the marginal cost as $6 and show the work. Change in Total Variable Cost Marginal Cost =",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "State that diminishing marginal returns to labor begin with the hiring of the 3rd worker and explain that the marginal product of the 1st worker is 5 bags, the marginal product of the 2nd worker increases to 7 bags, and the marginal product of the 3rd worker decreases to 6 bags.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "State that the profit-maximizing number of workers is 7 and explain that the marginal revenue product (MRP) of the 7th worker ($20) is greater than the marginal factor cost (MFC) of the 7th worker (wage = $18), and that the hiring of the 8th worker would decrease profits because the MRP of the 8th worker ($10) is less than the MFC of the 8th worker (wage = $18).",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "State that Gato Food will experience diseconomies of scale and explain that as output increases from 40 to 50 units, long-run average total cost increases from $15 to $18 per unit.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) Calculate the average fixed cost of $3 and show the work.\nTotal Fixed Cost\nAverage Fixed Cost =\n1 point\nAverage Fixed Cost =\nQuantity of Output\n$90\n= $3\n30\n(b) Calculate the marginal cost as $6 and show the work.\nChange in Total Variable Cost\nMarginal Cost =\n1 point\nChange in Output\n($108− $90)\n$18\n=\nMarginal Cost=\nOR\nMarginal Cost =\n= $6\n(30− 27)\n3\nChange in Total Cost\nChange in Output\n($198− $180)\n$18\nMarginal Cost=\n=\n= $6\n(30− 27)\n3\n(c) State that diminishing marginal returns to labor begin with the hiring of the 3rd worker\nand explain that the marginal product of the 1st worker is 5 bags, the marginal product of\nthe 2nd worker increases to 7 bags, and the marginal product of the 3rd worker decreases\nto 6 bags.\n1 point\n(d) State that the profit-maximizing number of workers is 7 and explain that the marginal\nrevenue product (MRP) of the 7th worker ($20) is greater than the marginal factor cost\n(MFC) of the 7th worker (wage = $18), and that the hiring of the 8th worker would\ndecrease profits because the MRP of the 8th worker ($10) is less than the MFC of the 8th\nworker (wage = $18).\n1 point\n(e) State that Gato Food will experience diseconomies of scale and explain that as output\nincreases from 40 to 50 units, long-run average total cost increases from $15 to $18 per\nunit.\n1 point\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S2-Q2):**\n\nQuestion 2: Short 5 points\n(a) Calculate the average fixed cost of $3 and show the work.\nTotal Fixed Cost\nAverage Fixed Cost =\n1 point\nAverage Fixed Cost =\nQuantity of Output\n$90\n= $3\n30\n(b) Calculate the marginal cost as $6 and show the work.\nChange in Total Variable Cost\nMarginal Cost =\n1 point\nChange in Output\n($108− $90)\n$18\n=\nMarginal Cost=\nOR\nMarginal Cost =\n= $6\n(30− 27)\n3\nChange in Total Cost\nChange in Output\n($198− $180)\n$18\nMarginal Cost=\n=\n= $6\n(30− 27)\n3\n(c) State that diminishing marginal returns to labor begin with the hiring of the 3rd worker\nand explain that the marginal product of the 1st worker is 5 bags, the marginal product of\nthe 2nd worker increases to 7 bags, and the marginal product of the 3rd worker decreases\nto 6 bags.\n1 point\n(d) State that the profit-maximizing number of workers is 7 and explain that the marginal\nrevenue product (MRP) of the 7th worker ($20) is greater than the marginal factor cost\n(MFC) of the 7th worker (wage = $18), and that the hiring of the 8th worker would\ndecrease profits because the MRP of the 8th worker ($10) is less than the MFC of the 8th\nworker (wage = $18).\n1 point\n(e) State that Gato Food will experience diseconomies of scale and explain that as output\nincreases from 40 to 50 units, long-run average total cost increases from $15 to $18 per\nunit.\n1 point\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 3, Unit 5 | **Topics:** Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 5）：Production & Cost Curves、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2024-S2-Q3",
+      "examId": "frq-2024-set2",
+      "year": 2024,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Price Controls (2024-S2-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Price Controls",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2024-S2-Q3.png",
+      "graphDescription": "Market for backpacks in Jambo: Price ($) from $0 to $150 vs. Quantity from 0 to 40. Demand: linear from (0, $150) to (40, $0). Supply: linear from (0, $30) through (16, $90) to (32, $150). Equilibrium at P=$90, Q=16. At P=$60, Qs=8, Qd=24. At Q=20, Demand P=$75, Supply P=$105 (gap=$30).",
+      "promptIntro": "Backpacks are produced in a perfectly competitive market that has no externalities. The provided graph shows\nthe market supply and demand curves for backpacks in the country of Jambo.\n[Graph/Diagram]",
+      "promptBody": "3. Backpacks are produced in a perfectly competitive market that has no externalities. The provided graph shows\nthe market supply and demand curves for backpacks in the country of Jambo.\n[Graph/Diagram]\n(a) Calculate total economic surplus at the market equilibrium. Show your work.\n(b) To decrease the price of backpacks for students, the government of Jambo has decided to set a price ceiling\nof $60 per backpack. Compared to the market equilibrium, will the quantity of backpacks purchased increase,\ndecrease, or not change as a result of the price ceiling? Explain.\n(c) Suppose instead the government of Jambo provides a per-unit subsidy of $30 to the sellers of backpacks.\n(i) Identify the price paid by consumers per backpack after the per-unit subsidy is implemented.\n(ii) Calculate the total cost of the subsidy to the government. Show your work.\n(iii) Does the per-unit subsidy cause deadweight loss to increase, decrease, or remain the same\ncompared to the market equilibrium in part (a)? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate total economic surplus at the market equilibrium. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "To decrease the price of backpacks for students, the government of Jambo has decided to set a price ceiling\nof $60 per backpack. Compared to the market equilibrium, will the quantity of backpacks purchased increase,\ndecrease, or not change as a result of the price ceiling? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose instead the government of Jambo provides a per-unit subsidy of $30 to the sellers of backpacks.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Identify the price paid by consumers per backpack after the per-unit subsidy is implemented.\n(ii) Calculate the total cost of the subsidy to the government. Show your work.\n(iii) Does the per-unit subsidy cause deadweight loss to increase, decrease, or remain the same\ncompared to the market equilibrium in part (a)? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the total economic surplus as $960 and show the work. 1 1 Total Economic Surplus = × ($150− $30) × (16− 0) =",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State that the quantity of backpacks purchased will decrease and explain that the price ceiling causes a decrease in the quantity supplied of backpacks and the quantity purchased in the market will be limited by the quantity supplied (8), which is less than the equilibrium quantity (16).",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "(i) State the price consumers pay per backpack after the per-unit subsidy is $75. 1 point (ii) Calculate the total cost of the subsidy to the government as $600 and show the work. Total Cost of Subsidy to the Government = Per-unit Subsidy × Quantity of Backpacks Total Cost of Subsidy to the Government = $30 × 20 = $600",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "(iii) State the deadweight loss will increase and explain with ONE of the following. • The per-unit subsidy causes the new equilibrium quantity (20 backpacks) to be greater than the allocatively efficient quantity (16 backpacks). • The per-unit subsidy causes the marginal cost ($105) to be greater than the marginal benefit ($75) at the new equilibrium quantity (20 backpacks).",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) Calculate the total economic surplus as $960 and show the work.\n1\n1\nTotal Economic Surplus =\n× ($150− $30) × (16− 0) =\n1 point\n× $120 × 16 = $960\n2\n2\n(b) State that the quantity of backpacks purchased will decrease and explain that the price\nceiling causes a decrease in the quantity supplied of backpacks and the quantity\npurchased in the market will be limited by the quantity supplied (8), which is less than the\nequilibrium quantity (16).\n1 point\n(c) (i) State the price consumers pay per backpack after the per-unit subsidy is $75. 1 point\n(ii) Calculate the total cost of the subsidy to the government as $600 and show the work.\nTotal Cost of Subsidy to the Government = Per-unit Subsidy × Quantity of Backpacks\nTotal Cost of Subsidy to the Government = $30 × 20 = $600\n1 point\n(iii) State the deadweight loss will increase and explain with ONE of the following.\n• The per-unit subsidy causes the new equilibrium quantity (20 backpacks) to be\ngreater than the allocatively efficient quantity (16 backpacks).\n• The per-unit subsidy causes the marginal cost ($105) to be greater than the\nmarginal benefit ($75) at the new equilibrium quantity (20 backpacks).\n1 point\nTotal for part (c) 3 points\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2024-S2-Q3):**\n\nQuestion 3: Short 5 points\n(a) Calculate the total economic surplus as $960 and show the work.\n1\n1\nTotal Economic Surplus =\n× ($150− $30) × (16− 0) =\n1 point\n× $120 × 16 = $960\n2\n2\n(b) State that the quantity of backpacks purchased will decrease and explain that the price\nceiling causes a decrease in the quantity supplied of backpacks and the quantity\npurchased in the market will be limited by the quantity supplied (8), which is less than the\nequilibrium quantity (16).\n1 point\n(c) (i) State the price consumers pay per backpack after the per-unit subsidy is $75. 1 point\n(ii) Calculate the total cost of the subsidy to the government as $600 and show the work.\nTotal Cost of Subsidy to the Government = Per-unit Subsidy × Quantity of Backpacks\nTotal Cost of Subsidy to the Government = $30 × 20 = $600\n1 point\n(iii) State the deadweight loss will increase and explain with ONE of the following.\n• The per-unit subsidy causes the new equilibrium quantity (20 backpacks) to be\ngreater than the allocatively efficient quantity (16 backpacks).\n• The per-unit subsidy causes the marginal cost ($105) to be greater than the\nmarginal benefit ($75) at the new equilibrium quantity (20 backpacks).\n1 point\nTotal for part (c) 3 points\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 1, Unit 2, Unit 3, Unit 6 | **Topics:** Marginal Analysis & Consumer Choice, Price Controls, Perfect Competition\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 2, Unit 3, Unit 6）：Marginal Analysis & Consumer Choice、Price Controls、Perfect Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "frq-2018",
+  "year": 2018,
+  "set": null,
+  "title": "2018 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2018-Q1",
+      "examId": "frq-2018",
+      "year": 2018,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2018-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit5-factor-markets"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "In the early twentieth century, limited transportation options and the lack of effective substitutes gave Single\nCinema monopoly power in a small town. Assume that Single Cinema is a profit-maximizing firm and currently\noperates at a negative economic profit in the short run.",
+      "promptBody": "1. In the early twentieth century, limited transportation options and the lack of effective substitutes gave Single\nCinema monopoly power in a small town. Assume that Single Cinema is a profit-maximizing firm and currently\noperates at a negative economic profit in the short run.\n(a) Draw a correctly labeled graph for Single Cinema, and show each of the following.\n(i) The profit-maximizing price and quantity of tickets, labeled as P and Qm m, respectively\n(ii) The area representing the negative economic profit, shaded completely\n(b) Explain why Single Cinema continues to operate in the short run despite earning negative economic profit in\nthe short run.\n(c) Would Single Cinema’s total revenue increase, decrease, or stay the same if it decides to sell one fewer\nticket than Qm? Explain.\n(d) Single Cinema hires workers in a perfectly competitive labor market with a downward-sloping demand\ncurve. Suppose the number of workers available in the market decreases.\n(i) What will happen to the wage rate? Explain.\n(ii) What will happen to the marginal revenue product of the last worker hired? Explain.\nVisit the College Board on the Web: www.collegeboard.org.\n2018 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Single Cinema, and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing price and quantity of tickets, labeled as P and Qm m, respectively\n(ii) The area representing the negative economic profit, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Explain why Single Cinema continues to operate in the short run despite earning negative economic profit in\nthe short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Would Single Cinema’s total revenue increase, decrease, or stay the same if it decides to sell one fewer\nticket than Qm? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Single Cinema hires workers in a perfectly competitive labor market with a downward-sloping demand\ncurve. Suppose the number of workers available in the market decreases.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What will happen to the wage rate? Explain.\n(ii) What will happen to the marginal revenue product of the last worker hired? Explain.\nVisit the College Board on the Web: www.collegeboard.org.\n2018 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for a monopoly showing a downward sloping",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing the marginal cost (MC) curve rising and passing through the minimum",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity, Qm , where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the price, P",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for completely shading the area representing negative economic profit and showing",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the price must be greater than average variable cost, OR total revenue",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that total revenue will decrease and explaining with one of the following",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for stating or graphically showing that the wage rate will increase because the",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating the marginal revenue product (MRP) of the last worker hired will increase",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n9 points (5 + 1 + 1 + 2)\n(a) 5 points:\n• One point is earned for drawing a correctly labeled graph for a monopoly showing a downward sloping\ndemand (D) curve with the marginal revenue (MR) curve below the demand curve.\n• One point is earned for showing the marginal cost (MC) curve rising and passing through the minimum\nof the average total cost (ATC) curve.\n• One point is earned for showing the profit-maximizing quantity, Qm , where MR = MC.\n• One point is earned for showing the price, P\nm , from the demand curve at Qm .\n\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n• One point is earned for completely shading the area representing negative economic profit and showing\nthe ATC curve above the demand curve for all quantities.\n(b) 1 point:\n• One point is earned for stating that the price must be greater than average variable cost, OR total revenue\nmust be greater than total variable cost, OR the firm’s current economic loss is less than its fixed cost,\nwhich is equal to the firm’s loss if it shuts down.\n(c) 1 point:\n• One point is earned for stating that total revenue will decrease and explaining with one of the following\nreasons.\n• The monopolist is operating on the elastic portion of the demand curve.\n• The quantity effect is greater than the price effect.\n• The percentage change in quantity demanded is greater than the percentage change in price.\n• MR is positive.\n(d) 2 points:\n• One point is earned for stating or graphically showing that the wage rate will increase because the\nmarket supply of labor decreases (shifts left).\n• One point is earned for stating the marginal revenue product (MRP) of the last worker hired will increase\nand explaining with one of the following reasons.\n• The firm is hiring fewer workers now and therefore the marginal product of the last worker hired\nincreases (diminishing marginal product).\n• The market wage (marginal factor cost or MFC) increased and the profit-maximizing firm will\nhire where MRP = MFC.\n• There is an upward movement along the firm’s MRP curve as wage or MFC increases (shifts up).\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2018-Q1):**\n\nQuestion 1\n9 points (5 + 1 + 1 + 2)\n(a) 5 points:\n• One point is earned for drawing a correctly labeled graph for a monopoly showing a downward sloping\ndemand (D) curve with the marginal revenue (MR) curve below the demand curve.\n• One point is earned for showing the marginal cost (MC) curve rising and passing through the minimum\nof the average total cost (ATC) curve.\n• One point is earned for showing the profit-maximizing quantity, Qm , where MR = MC.\n• One point is earned for showing the price, P\nm , from the demand curve at Qm .\n\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n• One point is earned for completely shading the area representing negative economic profit and showing\nthe ATC curve above the demand curve for all quantities.\n(b) 1 point:\n• One point is earned for stating that the price must be greater than average variable cost, OR total revenue\nmust be greater than total variable cost, OR the firm’s current economic loss is less than its fixed cost,\nwhich is equal to the firm’s loss if it shuts down.\n(c) 1 point:\n• One point is earned for stating that total revenue will decrease and explaining with one of the following\nreasons.\n• The monopolist is operating on the elastic portion of the demand curve.\n• The quantity effect is greater than the price effect.\n• The percentage change in quantity demanded is greater than the percentage change in price.\n• MR is positive.\n(d) 2 points:\n• One point is earned for stating or graphically showing that the wage rate will increase because the\nmarket supply of labor decreases (shifts left).\n• One point is earned for stating the marginal revenue product (MRP) of the last worker hired will increase\nand explaining with one of the following reasons.\n• The firm is hiring fewer workers now and therefore the marginal product of the last worker hired\nincreases (diminishing marginal product).\n• The market wage (marginal factor cost or MFC) increased and the profit-maximizing firm will\nhire where MRP = MFC.\n• There is an upward movement along the firm’s MRP curve as wage or MFC increases (shifts up).\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.\nQuestion 1 (continued)\n\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES\nVisit the College Board on the Web: www.collegeboard.org.",
+      "analysis": "**Units:** Unit 3, Unit 4, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 4, Unit 5）：Perfect Competition、Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2018-Q2",
+      "examId": "frq-2018",
+      "year": 2018,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls, Externalities (2018-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 6"
+      ],
+      "topics": [
+        "Price Controls",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2018-Q2.png",
+      "graphDescription": "Positive consumption externality in word processing software: Price ($4..$12) vs. Quantity (8..32). MPC = MSC upward-sloping through C(8, $4), E(16, $6), F(24, $8), H(32, $10). MPB downward-sloping through B(8, $8), E(16, $6), G(24, $4). MSB parallel above MPB through A(8, $12), D(16, $10), F(24, $8), I(32, $6).",
+      "promptIntro": "Modern-day word processing software gives consumers the ability to create and save documents in different file\nformats that can then be accessed by multiple computer operating systems. The graph below depicts a perfectly\ncompetitive market for word processing software. In the graph, MSB is the marginal social benefit, MPB is the\nmarginal private benefit, MPC is the marginal private cost, and MSC is the marginal social cost.\n[Graph/Diagram]",
+      "promptBody": "2. Modern-day word processing software gives consumers the ability to create and save documents in different file\nformats that can then be accessed by multiple computer operating systems. The graph below depicts a perfectly\ncompetitive market for word processing software. In the graph, MSB is the marginal social benefit, MPB is the\nmarginal private benefit, MPC is the marginal private cost, and MSC is the marginal social cost.\n[Graph/Diagram]\n(a) Identify the type of market failure illustrated by the graph. Explain.\n(b) Using the numbers on the graph, identify the market equilibrium price and quantity.\n(c) Using the labeling on the graph, identify the area representing the deadweight loss at the quantity identified\nin part (b).\n(d) Suppose the government is considering granting a subsidy to correct the market failure. What is the dollar\nvalue of the per-unit subsidy that would achieve the socially optimal quantity?\n(e) Suppose the government does not grant the subsidy and instead imposes a price floor at $8.\n(i) How many units will consumers and producers exchange at the price floor?\n(ii) Does the price floor correct the market failure? Explain.\nVisit the College Board on the Web: www.collegeboard.org.\n2018 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the type of market failure illustrated by the graph. Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using the numbers on the graph, identify the market equilibrium price and quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Using the labeling on the graph, identify the area representing the deadweight loss at the quantity identified\nin part (b).",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose the government is considering granting a subsidy to correct the market failure. What is the dollar\nvalue of the per-unit subsidy that would achieve the socially optimal quantity?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose the government does not grant the subsidy and instead imposes a price floor at $8.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "How many units will consumers and producers exchange at the price floor?\n(ii) Does the price floor correct the market failure? Explain.\nVisit the College Board on the Web: www.collegeboard.org.\n2018 AP® MICROECONOMICS FREE-RESPONSE QUESTIONS",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating positive externality, and for explaining that either marginal social benefit",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for identifying the market equilibrium price as $6 and the market equilibrium",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the area of the deadweight loss as DEF.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for identifying $4 as the dollar value of the per-unit subsidy.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for identifying 8 units.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for stating no and explaining with one of the following reasons:",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n6 points (1 + 1 + 1 + 1 + 2)\n(a) 1 point:\n• One point is earned for stating positive externality, and for explaining that either marginal social benefit\nis greater than marginal private benefit (MSB>MPB) or the equilibrium quantity is less than the socially\noptimal quantity.\n(b) 1 point:\n• One point is earned for identifying the market equilibrium price as $6 and the market equilibrium\nquantity as 16 units.\n(c) 1 point:\n• One point is earned for identifying the area of the deadweight loss as DEF.\n(d) 1 point:\n• One point is earned for identifying $4 as the dollar value of the per-unit subsidy.\n(e) 2 points:\n• One point is earned for identifying 8 units.\n• One point is earned for stating no and explaining with one of the following reasons:\n• The quantity exchanged in the market will be less than the socially optimal quantity.\n• MSB>MSC at a quantity of 8 units.\n• Deadweight loss increased after the price floor.\nVisit the College Board on the Web: www.collegeboard.org.\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2018-Q2):**\n\nQuestion 2\n6 points (1 + 1 + 1 + 1 + 2)\n(a) 1 point:\n• One point is earned for stating positive externality, and for explaining that either marginal social benefit\nis greater than marginal private benefit (MSB>MPB) or the equilibrium quantity is less than the socially\noptimal quantity.\n(b) 1 point:\n• One point is earned for identifying the market equilibrium price as $6 and the market equilibrium\nquantity as 16 units.\n(c) 1 point:\n• One point is earned for identifying the area of the deadweight loss as DEF.\n(d) 1 point:\n• One point is earned for identifying $4 as the dollar value of the per-unit subsidy.\n(e) 2 points:\n• One point is earned for identifying 8 units.\n• One point is earned for stating no and explaining with one of the following reasons:\n• The quantity exchanged in the market will be less than the socially optimal quantity.\n• MSB>MSC at a quantity of 8 units.\n• Deadweight loss increased after the price floor.\nVisit the College Board on the Web: www.collegeboard.org.\nAP® MICROECONOMICS\n2018 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 6 | **Topics:** Price Controls, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 6）：Price Controls、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2018-Q3",
+      "examId": "frq-2018",
+      "year": 2018,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Microeconomic Analysis (2018-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3"
+      ],
+      "topics": [
+        "Microeconomic Analysis"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Nirali is a student at the University of Ainsley. She has 5 hours to study for two exams today. The tables below\nshow Nirali’s expected scores given the amount of time she studies for each exam.\nNumber of Hours\nSpent Studying\nMicroeconomics\nExpected Score on\nMicroeconomics Exam\n(100-point scale)\n5 100\n4 96\n3 90\n2 82\n1 60\n0 0\nNumber of Hours\nSpent Studying\nHistory\nExpected Score on\nHistory Exam\n(100-point scale)\n0 0\n1 40\n2 60\n3 72\n4 77\n5 80",
+      "promptBody": "3. Nirali is a student at the University of Ainsley. She has 5 hours to study for two exams today. The tables below\nshow Nirali’s expected scores given the amount of time she studies for each exam.\nNumber of Hours\nSpent Studying\nMicroeconomics\nExpected Score on\nMicroeconomics Exam\n(100-point scale)\n5 100\n4 96\n3 90\n2 82\n1 60\n0 0\nNumber of Hours\nSpent Studying\nHistory\nExpected Score on\nHistory Exam\n(100-point scale)\n0 0\n1 40\n2 60\n3 72\n4 77\n5 80\n(a) Nirali spends 3 hours studying microeconomics and 2 hours studying history. Calculate her gain from the\nsecond hour spent studying history.\n(b) Calculate Nirali’s opportunity cost of the second hour spent studying history.\n(c) Assume Nirali increases the time she allocates to studying history. What happens to the opportunity cost\nof studying history? Explain.\n(d) Assume that Nirali has a goal of maximizing the sum of her test scores (the score on microeconomics plus\nthe score on history). How many hours should she study for each exam?\n(e) Nirali learns that her tennis practice has been canceled, freeing up an additional hour for studying. Given\nyour answer to part (d), will Nirali allocate the additional hour to studying microeconomics or to studying\nhistory to maximize the sum of her test scores? Explain using marginal analysis.\nVisit the College Board on the Web: www.collegeboard.org.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Nirali spends 3 hours studying microeconomics and 2 hours studying history. Calculate her gain from the\nsecond hour spent studying history.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate Nirali’s opportunity cost of the second hour spent studying history.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume Nirali increases the time she allocates to studying history. What happens to the opportunity cost\nof studying history? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume that Nirali has a goal of maximizing the sum of her test scores (the score on microeconomics plus\nthe score on history). How many hours should she study for each exam?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Nirali learns that her tennis practice has been canceled, freeing up an additional hour for studying. Given\nyour answer to part (d), will Nirali allocate the additional hour to studying microeconomics or to studying\nhistory to maximize the sum of her test scores? Explain using marginal analysis.\nVisit the College Board on the Web: www.collegeboard.org.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for correctly calculating the gain, 20 points.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the opportunity cost, 6 points for that hour (or 6/20).",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the opportunity cost increases and for using one the following",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for stating that Nirali should spend 2 hours on studying microeconomics and 3 hours",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for stating that Nirali will spend the additional hour studying microeconomics",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n5 Points (1 + 1 + 1 + 1 + 1)\n(a) 1 point:\n• One point is earned for correctly calculating the gain, 20 points.\n(b) 1 point:\n• One point is earned for correctly calculating the opportunity cost, 6 points for that hour (or 6/20).\n(c) 1 point:\n• One point is earned for stating that the opportunity cost increases and for using one the following\nexplanations:\n• The expected score on microeconomics decreases at an increasing rate with each additional hour\nspent studying history.\n• The marginal cost is rising (expected score on microeconomics decreases) for each additional hour\nspent studying history.\n(d) 1 point:\n• One point is earned for stating that Nirali should spend 2 hours on studying microeconomics and 3 hours\non studying history to maximize the sum of expected scores.\n(e) 1 point:\n• One point is earned for stating that Nirali will spend the additional hour studying microeconomics\nbecause studying microeconomics will increase her expected total score by 8 points compared to 5 points\nif spent studying history.",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2018-Q3):**\n\nQuestion 3\n5 Points (1 + 1 + 1 + 1 + 1)\n(a) 1 point:\n• One point is earned for correctly calculating the gain, 20 points.\n(b) 1 point:\n• One point is earned for correctly calculating the opportunity cost, 6 points for that hour (or 6/20).\n(c) 1 point:\n• One point is earned for stating that the opportunity cost increases and for using one the following\nexplanations:\n• The expected score on microeconomics decreases at an increasing rate with each additional hour\nspent studying history.\n• The marginal cost is rising (expected score on microeconomics decreases) for each additional hour\nspent studying history.\n(d) 1 point:\n• One point is earned for stating that Nirali should spend 2 hours on studying microeconomics and 3 hours\non studying history to maximize the sum of expected scores.\n(e) 1 point:\n• One point is earned for stating that Nirali will spend the additional hour studying microeconomics\nbecause studying microeconomics will increase her expected total score by 8 points compared to 5 points\nif spent studying history.",
+      "analysis": "**Units:** Unit 1, Unit 3 | **Topics:** Microeconomic Analysis\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 3）：Microeconomic Analysis。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

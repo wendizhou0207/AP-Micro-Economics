@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Microeconomics — Bluebook Practice &amp; Study Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ==================== LOBBY SCREEN ==================== -->
+  <div id="lobbyScreen" class="screen active">
+    <header class="lobby-header">
+      <div class="brand-wrap">
+        <div class="brand-badge">AP</div>
+        <div>
+          <h1>AP Microeconomics</h1>
+          <p class="brand-sub">Bluebook-Style Exam Simulator · Knowledge Base · Interactive Graphs</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="openKbBtn" class="btn btn-outline-light" type="button">
+          <span class="icon">📚</span> Knowledge Base &amp; Graphs
+        </button>
+        <button id="openCustomBtn" class="btn btn-accent" type="button">
+          <span class="icon">⚡</span> Custom Practice Builder
+        </button>
+      </div>
+    </header>
+
+    <main class="lobby-layout">
+      <!-- Left Sidebar: Exam Library -->
+      <aside class="lobby-sidebar">
+        <div class="sidebar-header">
+          <h2>Exam Library</h2>
+          <div class="filter-pills" id="libraryFilterPills">
+            <button class="pill active" data-filter="all" type="button">All</button>
+            <button class="pill" data-filter="generated" type="button">Generated</button>
+            <button class="pill" data-filter="past" type="button">Past Official</button>
+          </div>
+        </div>
+        <div id="examList" class="exam-list"></div>
+
+        <div class="sidebar-footer">
+          <h3>Saved Progress</h3>
+          <div id="savedProgressList" class="saved-list">
+            <p class="muted-sm">No saved attempts yet.</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Panel: Exam Details & Launch Modes -->
+      <section class="lobby-main">
+        <div id="examDetailCard" class="detail-card">
+          <div class="detail-top">
+            <div>
+              <span id="detailBadge" class="badge badge-blue">Generated Mock</span>
+              <h2 id="detailTitle">Select an Exam</h2>
+              <p id="detailSubtitle" class="muted"></p>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <div class="overview-box">
+              <div class="ov-label">Section I · Multiple Choice</div>
+              <div class="ov-val" id="ovMcq">60 MCQs · 70 min</div>
+              <div class="ov-sub">66.67% of total score · 4-function calculator allowed</div>
+            </div>
+            <div class="overview-box">
+              <div class="ov-label">Section II · Free Response</div>
+              <div class="ov-val" id="ovFrq">3 FRQs · 60 min</div>
+              <div class="ov-sub">33.33% of total score · 10-min reading + 50-min writing</div>
+            </div>
+            <div class="overview-box">
+              <div class="ov-label">FRQ Pacing Guide</div>
+              <div class="ov-val">Q1: 25m · Q2: 12.5m · Q3: 12.5m</div>
+              <div class="ov-sub">1 Long FRQ (10 pts) + 2 Short FRQs (5 pts each)</div>
+            </div>
+          </div>
+
+          <div class="mode-section">
+            <h3>Choose Practice Mode</h3>
+            <div class="mode-grid">
+              <button class="mode-btn" data-mode="full" type="button">
+                <span class="mode-title">Full Exam Simulation</span>
+                <span class="mode-desc">Timed Section I → 10-min Break → Timed Section II</span>
+              </button>
+              <button class="mode-btn" data-mode="mcq" type="button">
+                <span class="mode-title">Section I Only (MCQ)</span>
+                <span class="mode-desc">Timed Multiple-Choice practice with A–E eliminator</span>
+              </button>
+              <button class="mode-btn" data-mode="frq" type="button">
+                <span class="mode-title">Section II Only (FRQ)</span>
+                <span class="mode-desc">Timed Free-Response with part-by-part prompts &amp; rubric</span>
+              </button>
+              <button class="mode-btn" data-mode="study" type="button">
+                <span class="mode-title">Untimed Study Mode</span>
+                <span class="mode-desc">No timer · Instant Check Answer, zhNote &amp; KB Graph hints</span>
+              </button>
+            </div>
+            <div id="singleFrqRow" class="single-frq-row hidden">
+              <span class="muted-sm">Or practice a single FRQ:</span>
+              <div id="singleFrqButtons" class="single-frq-btns"></div>
+            </div>
+          </div>
+
+          <div class="unit-coverage-bar">
+            <h4>CED Unit Weightings</h4>
+            <div id="unitPillsRow" class="unit-pills-row"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ==================== EXAM SCREEN ==================== -->
+  <div id="examScreen" class="screen">
+    <header class="exam-topbar">
+      <div class="topbar-left">
+        <span class="topbar-section" id="examSectionLabel">Section I: Multiple Choice</span>
+        <span class="topbar-divider">|</span>
+        <span class="topbar-title" id="examTitleLabel">AP Micro</span>
+      </div>
+
+      <div class="topbar-center">
+        <div class="timer-box" id="timerBox">
+          <span id="timerDisplay" class="timer-val">70:00</span>
+          <button id="toggleTimerBtn" class="btn-ghost-sm" type="button">Hide</button>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button id="directionsBtn" class="tool-btn" type="button" title="Exam Directions">Directions</button>
+        <button id="annotateBtn" class="tool-btn" type="button" title="Toggle Highlighter">✎ Annotate</button>
+        <button id="lineFocusBtn" class="tool-btn" type="button" title="Toggle Line Focus">☰ Line Focus</button>
+        <button id="fontDownBtn" class="tool-btn" type="button" title="Decrease Font">A-</button>
+        <button id="fontUpBtn" class="tool-btn" type="button" title="Increase Font">A+</button>
+        <button id="examKbBtn" class="tool-btn" type="button" title="Knowledge Base & Graphs">📚 KB</button>
+        <button id="helpBtn" class="tool-btn" type="button" title="Keyboard Shortcuts">?</button>
+        <button id="saveExitBtn" class="btn btn-outline-light btn-sm" type="button">Save &amp; Exit</button>
+      </div>
+    </header>
+
+    <!-- Annotation Toolbar (shown when Annotate active) -->
+    <div id="annotateBar" class="annotate-bar hidden">
+      <span>Highlight Color:</span>
+      <button class="swatch active" data-color="#fef08a" style="background:#fef08a" type="button" title="Yellow"></button>
+      <button class="swatch" data-color="#bfdbfe" style="background:#bfdbfe" type="button" title="Blue"></button>
+      <button class="swatch" data-color="#fbcfe8" style="background:#fbcfe8" type="button" title="Pink"></button>
+      <span class="muted-sm">Select text in the left pane to highlight.</span>
+      <button id="clearHighlightsBtn" class="btn-ghost-sm" type="button">Clear Page Highlights</button>
+    </div>
+
+    <!-- Split Pane Workspace -->
+    <div class="split-workspace" id="splitWorkspace">
+      <div class="pane pane-left" id="leftPane">
+        <div id="lineFocusRuler" class="line-focus-ruler hidden"></div>
+        <div id="leftPaneContent" class="pane-inner"></div>
+      </div>
+
+      <div class="pane-resizer" id="paneResizer" title="Drag to resize"></div>
+
+      <div class="pane pane-right" id="rightPane">
+        <div id="rightPaneContent" class="pane-inner"></div>
+      </div>
+    </div>
+
+    <!-- Exam Bottom Bar -->
+    <footer class="exam-bottombar">
+      <div class="bottom-left">
+        <button id="markReviewBtn" class="btn btn-outline" type="button">⚑ Mark for Review</button>
+      </div>
+      <div class="bottom-center">
+        <button id="openNavBtn" class="btn btn-navy" type="button">
+          Question <span id="navCurrentNum">1</span> of <span id="navTotalNum">30</span> ▾
+        </button>
+      </div>
+      <div class="bottom-right">
+        <button id="prevBtn" class="btn btn-outline" type="button">← Previous</button>
+        <button id="nextBtn" class="btn btn-primary" type="button">Next →</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== CHECK WORK SCREEN ==================== -->
+  <div id="checkWorkScreen" class="screen">
+    <div class="center-card">
+      <h2 id="checkWorkTitle">Check Your Work</h2>
+      <p class="muted">Click any question number to review it before submitting this section.</p>
+      <div class="legend-row">
+        <span><i class="dot dot-answered"></i> Answered</span>
+        <span><i class="dot dot-unanswered"></i> Unanswered</span>
+        <span><i class="dot dot-flagged"></i> Marked for Review</span>
+      </div>
+      <div id="checkWorkGrid" class="check-grid"></div>
+      <div class="check-actions">
+        <button id="backToExamBtn" class="btn btn-outline" type="button">← Return to Questions</button>
+        <button id="submitSectionBtn" class="btn btn-primary" type="button">Submit Section →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== BREAK SCREEN ==================== -->
+  <div id="breakScreen" class="screen">
+    <div class="center-card break-card">
+      <span class="badge badge-gold">Intermission</span>
+      <h2>Section I Complete · 10-Minute Break</h2>
+      <p class="muted">Section II (Free Response) includes a 10-minute reading period followed by 50 minutes of writing.</p>
+      <div id="breakTimerDisplay" class="break-timer">10:00</div>
+      <button id="skipBreakBtn" class="btn btn-primary" type="button">Begin Section II Now →</button>
+    </div>
+  </div>
+
+  <!-- ==================== RESULTS SCREEN ==================== -->
+  <div id="resultsScreen" class="screen">
+    <header class="results-header">
+      <div>
+        <span class="badge badge-blue">Exam Results &amp; Analysis</span>
+        <h2 id="resultsTitle">AP Microeconomics Results</h2>
+      </div>
+      <div class="results-header-actions">
+        <button id="resultsKbBtn" class="btn btn-outline-light" type="button">📚 Knowledge Base</button>
+        <button id="returnLobbyBtn" class="btn btn-accent" type="button">← Back to Lobby</button>
+      </div>
+    </header>
+
+    <nav class="results-tabs" id="resultsTabs">
+      <button class="tab-btn active" data-tab="summary" type="button">1. Score Summary &amp; AP Estimator</button>
+      <button class="tab-btn" data-tab="mcq" type="button">2. MCQ Detailed Review</button>
+      <button class="tab-btn" data-tab="frq" type="button">3. FRQ Review &amp; Models</button>
+      <button class="tab-btn" data-tab="export" type="button">4. Export &amp; Tutor Prompt</button>
+    </nav>
+
+    <main class="results-body">
+      <section id="tabSummary" class="tab-panel active"></section>
+      <section id="tabMcq" class="tab-panel"></section>
+      <section id="tabFrq" class="tab-panel"></section>
+      <section id="tabExport" class="tab-panel"></section>
+    </main>
+  </div>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+  <!-- Question Navigator Modal -->
+  <div id="navModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Question Navigator</h3>
+        <button class="modal-close" data-close="navModal" type="button">✕</button>
+      </div>
+      <div class="legend-row">
+        <span><i class="dot dot-answered"></i> Answered</span>
+        <span><i class="dot dot-unanswered"></i> Unanswered</span>
+        <span><i class="dot dot-flagged"></i> Flagged</span>
+      </div>
+      <div id="navGrid" class="check-grid"></div>
+    </div>
+  </div>
+
+  <!-- Custom Practice Builder Modal -->
+  <div id="customModal" class="modal-backdrop hidden">
+    <div class="modal-box modal-lg">
+      <div class="modal-head">
+        <h3>⚡ Custom Practice Builder</h3>
+        <button class="modal-close" data-close="customModal" type="button">✕</button>
+      </div>
+      <div class="custom-form">
+        <div class="form-group">
+          <label>Question Format</label>
+          <div class="chip-group" id="customFormatChips">
+            <button class="chip active" data-val="mcq" type="button">Multiple Choice (MCQ)</button>
+            <button class="chip" data-val="frq" type="button">Free Response (FRQ)</button>
+            <button class="chip" data-val="mixed" type="button">Mixed (MCQ + FRQ)</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Source</label>
+          <div class="chip-group" id="customSourceChips">
+            <button class="chip active" data-val="all" type="button">All Sources</button>
+            <button class="chip" data-val="generated" type="button">Generated (KB-Linked)</button>
+            <button class="chip" data-val="past" type="button">Past Official (2016–2025)</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Units (select one or more, or leave all active)</label>
+          <div class="chip-group" id="customUnitChips">
+            <button class="chip active" data-unit="1" type="button">Unit 1: Basics</button>
+            <button class="chip active" data-unit="2" type="button">Unit 2: S&amp;D</button>
+            <button class="chip active" data-unit="3" type="button">Unit 3: Costs/PC</button>
+            <button class="chip active" data-unit="4" type="button">Unit 4: Imperfect</button>
+            <button class="chip active" data-unit="5" type="button">Unit 5: Factors</button>
+            <button class="chip active" data-unit="6" type="button">Unit 6: Failure</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Question Type</label>
+          <select id="customTypeSelect" class="select-input">
+            <option value="all">All Question Types</option>
+            <option value="graph_analysis">Graph Analysis</option>
+            <option value="numerical_calculation">Numerical Calculation</option>
+            <option value="elasticity">Elasticity</option>
+            <option value="cost_curves">Cost Curves</option>
+            <option value="game_theory">Game Theory / Payoff Matrix</option>
+            <option value="factor_markets">Factor Markets</option>
+            <option value="externalities">Externalities &amp; Market Failure</option>
+            <option value="conceptual">Conceptual</option>
+          </select>
+        </div>
+        <div class="form-group row-inline">
+          <div>
+            <label>Mode</label>
+            <select id="customModeSelect" class="select-input">
+              <option value="study">Untimed Study Mode (Instant Feedback)</option>
+              <option value="timed">Timed Practice</option>
+            </select>
+          </div>
+          <div class="match-count-box">
+            <span class="muted-sm">Matching Questions:</span>
+            <strong id="customMatchCount">0</strong>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-outline" data-close="customModal" type="button">Cancel</button>
+          <button id="launchCustomBtn" class="btn btn-primary" type="button">Start Custom Practice →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Directions / Help Modal -->
+  <div id="infoModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="infoModalTitle">Directions</h3>
+        <button class="modal-close" data-close="infoModal" type="button">✕</button>
+      </div>
+      <div id="infoModalBody" class="info-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Knowledge Base & Interactive Graph Lab Overlay -->
+  <div id="kbOverlay" class="kb-overlay hidden">
+    <div class="kb-shell">
+      <header class="kb-header">
+        <div class="kb-brand">
+          <span class="badge badge-gold">Study Guide</span>
+          <h2>AP Microeconomics Knowledge Base &amp; Graph Lab</h2>
+        </div>
+        <button id="closeKbBtn" class="btn btn-outline-light btn-sm" type="button">✕ Close</button>
+      </header>
+      <div class="kb-body">
+        <aside class="kb-sidebar" id="kbSidebar"></aside>
+        <section class="kb-content" id="kbContent"></section>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/exam_bundle.js"></script>
+  <script src="graphs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

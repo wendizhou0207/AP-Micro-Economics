@@ -1,0 +1,331 @@
+{
+  "id": "frq-2023-set2",
+  "year": 2023,
+  "set": "Set 2",
+  "title": "2023 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2023-S2-Q1",
+      "examId": "frq-2023-set2",
+      "year": 2023,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2023-S2-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Anderson Company is a typical firm that manufactures Good G in a constant-cost, perfectly competitive\nmarket. Anderson Company is currently earning positive economic profit.",
+      "promptBody": "1. Anderson Company is a typical firm that manufactures Good G in a constant-cost, perfectly competitive\nmarket. Anderson Company is currently earning positive economic profit.\n(a) What must be true about the relationship between accounting profit and economic profit if Anderson\nCompany currently incurs both explicit and implicit costs in production?\n(b) Draw correctly labeled side-by-side graphs for the market and Anderson Company and show each of the\nfollowing.\n(i) The market equilibrium price and quantity, labeled and , respectively\n(ii) The profit-maximizing price and quantity for Anderson Company, labeled and (iii) The area representing Anderson Company’s positive economic profit, shaded completely\n, respectively\n(c) On your graphs in part (b), show what will happen to each of the following if the market for Good G adjusts\nto long-run equilibrium.\n(i) The market equilibrium price and quantity, labeled and , respectively\n(ii) Anderson Company’s profit-maximizing price and quantity, labeled and , respectively\n(d) Assume the production of Good G creates benefits for third parties.\n(i) Given this situation, will the market equilibrium quantity be greater than, less than, or equal to the\nallocatively efficient quantity? Explain.\n(ii) The government takes an action that corrects the externality in the market for Good G. As a result of\nthe government’s action, does total economic surplus increase, decrease, or stay the same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What must be true about the relationship between accounting profit and economic profit if Anderson\nCompany currently incurs both explicit and implicit costs in production?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Draw correctly labeled side-by-side graphs for the market and Anderson Company and show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium price and quantity, labeled and , respectively\n(ii) The profit-maximizing price and quantity for Anderson Company, labeled and (iii) The area representing Anderson Company’s positive economic profit, shaded completely\n, respectively",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "On your graphs in part (b), show what will happen to each of the following if the market for Good G adjusts\nto long-run equilibrium.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium price and quantity, labeled and , respectively\n(ii) Anderson Company’s profit-maximizing price and quantity, labeled and , respectively",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume the production of Good G creates benefits for third parties.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Given this situation, will the market equilibrium quantity be greater than, less than, or equal to the\nallocatively efficient quantity? Explain.\n(ii) The government takes an action that corrects the externality in the market for Good G. As a result of\nthe government’s action, does total economic surplus increase, decrease, or stay the same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "B",
+          "criterion": "Draw a correctly labeled graph of the market for Good G with a downward-sloping demand (D) curve and upward-sloping supply (S) curve and label the market equilibrium price as PM and the market equilibrium quantity as QM.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "For the second point, draw a correctly labeled graph for the firm and show the firm’s horizontal demand and marginal revenue (d=MR) curve extended from the market equilibrium price (PM), and label the firm’s price as PF.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "For the third point, the firm’s graph must show a rising marginal cost (MC) curve and the profit-maximizing quantity, labeled QF where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "For the fourth point, the firm’s graph must show the average total cost (ATC) curve below the firm’s demand curve at QF and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "For the fifth point, the firm’s graph must show the area representing positive economic profit, shaded completely.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "On the market graph from part (a), show a rightward shift in the market supply curve, resulting in a lower market equilibrium price, labeled P2, and a greater market equilibrium quantity, labeled Q2.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "(ii) On the firm’s graph from part (a), show a lower price, labeled P*, extended from the new market equilibrium price, P2, and show a lower quantity produced, Q*, at the new intersection point of P*= MR2 = MC = minimum ATC.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "State that the market equilibrium quantity will be less than the allocatively efficient",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "cost to be less than the marginal private cost (MSC < MPC) at the market equilibrium. (ii) State that total economic surplus will increase and explain with ONE of the following: • The quantity produced will increase to the allocatively efficient quantity. • Deadweight loss will decrease to $0. • The marginal private cost will equal the marginal social cost, causing the externality to be internalized.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) State that Anderson Company’s accounting profit must be greater than its economic profit. 1 point\n(b) Draw a correctly labeled graph of the market for Good G with a downward-sloping demand\n(D) curve and upward-sloping supply (S) curve and label the market equilibrium price as PM\nand the market equilibrium quantity as QM.\n\n1 point\nFor the second point, draw a correctly labeled graph for the firm and show the firm’s\nhorizontal demand and marginal revenue (d=MR) curve extended from the market\nequilibrium price (PM), and label the firm’s price as PF.\n\n1 point\nFor the third point, the firm’s graph must show a rising marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve below\nthe firm’s demand curve at QF and show the MC curve passing through the minimum point\nof the ATC curve.\n\n1 point\nFor the fifth point, the firm’s graph must show the area representing positive economic\nprofit, shaded completely.\n\n1 point\nTotal for part (b) 5 points\n(c)(i) On the market graph from part (a), show a rightward shift in the market supply curve,\nresulting in a lower market equilibrium price, labeled P2, and a greater market equilibrium\nquantity, labeled Q2.\n\n1 point\n(ii) On the firm’s graph from part (a), show a lower price, labeled P*, extended from the new\nmarket equilibrium price, P2, and show a lower quantity produced, Q*, at the new\nintersection point of P*= MR2 = MC = minimum ATC.\n\n1 point\nTotal for part (c) 2 points\n(d)(i) State that the market equilibrium quantity will be less than the allocatively efficient\n1 point\nquantity and explain that the positive externality in production causes the marginal social\ncost to be less than the marginal private cost (MSC < MPC) at the market equilibrium.\n(ii) State that total economic surplus will increase and explain with ONE of the following:\n• The quantity produced will increase to the allocatively efficient quantity.\n• Deadweight loss will decrease to $0.\n• The marginal private cost will equal the marginal social cost, causing the\nexternality to be internalized.\n1 point\nTotal for part (d) 2 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S2-Q1):**\n\nQuestion 1: Long 10 points\n(a) State that Anderson Company’s accounting profit must be greater than its economic profit. 1 point\n(b) Draw a correctly labeled graph of the market for Good G with a downward-sloping demand\n(D) curve and upward-sloping supply (S) curve and label the market equilibrium price as PM\nand the market equilibrium quantity as QM.\n\n1 point\nFor the second point, draw a correctly labeled graph for the firm and show the firm’s\nhorizontal demand and marginal revenue (d=MR) curve extended from the market\nequilibrium price (PM), and label the firm’s price as PF.\n\n1 point\nFor the third point, the firm’s graph must show a rising marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve below\nthe firm’s demand curve at QF and show the MC curve passing through the minimum point\nof the ATC curve.\n\n1 point\nFor the fifth point, the firm’s graph must show the area representing positive economic\nprofit, shaded completely.\n\n1 point\nTotal for part (b) 5 points\n(c)(i) On the market graph from part (a), show a rightward shift in the market supply curve,\nresulting in a lower market equilibrium price, labeled P2, and a greater market equilibrium\nquantity, labeled Q2.\n\n1 point\n(ii) On the firm’s graph from part (a), show a lower price, labeled P*, extended from the new\nmarket equilibrium price, P2, and show a lower quantity produced, Q*, at the new\nintersection point of P*= MR2 = MC = minimum ATC.\n\n1 point\nTotal for part (c) 2 points\n(d)(i) State that the market equilibrium quantity will be less than the allocatively efficient\n1 point\nquantity and explain that the positive externality in production causes the marginal social\ncost to be less than the marginal private cost (MSC < MPC) at the market equilibrium.\n(ii) State that total economic surplus will increase and explain with ONE of the following:\n• The quantity produced will increase to the allocatively efficient quantity.\n• Deadweight loss will decrease to $0.\n• The marginal private cost will equal the marginal social cost, causing the\nexternality to be internalized.\n1 point\nTotal for part (d) 2 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Perfect Competition, Production & Cost Curves, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, I, C, I, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Perfect Competition、Production & Cost Curves、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2023-S2-Q2",
+      "examId": "frq-2023-set2",
+      "year": 2023,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2023-S2-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2023-S2-Q2.png",
+      "graphDescription": "Production schedule table for Keepdry (rain jackets, P=$5, wage=$15, FC=$40): Workers 0->0, 1->9, 2->20, 3->27, 4->32, 5->34, 6->35 units of output.",
+      "promptIntro": "Keepdry produces and sells rain jackets in a perfectly competitive product market at the price of per jacket\nand hires all the workers it needs in a perfectly competitive labor market at the wage rate of . Labor is the\nonly variable input, and the firm’s production schedule is provided in the table.\nNumber of Workers Quantity of Output",
+      "promptBody": "2. Keepdry produces and sells rain jackets in a perfectly competitive product market at the price of per jacket\nand hires all the workers it needs in a perfectly competitive labor market at the wage rate of . Labor is the\nonly variable input, and the firm’s production schedule is provided in the table.\nNumber of Workers Quantity of Output\n(a) Calculate the marginal revenue product of the second worker. Show your work.\n(b) Diminishing marginal returns will begin with the hiring of which worker?\n(c) Determine the profit-maximizing number of workers the firm should hire. Explain using marginal analysis.\n(d) Assuming Keepdry’s fixed cost is , calculate Keepdry’s economic profit when hiring the\nprofit-maximizing number of workers. Show your work.\n(e) Suppose Keepdry’s fixed cost increases to . Will the profit-maximizing number of workers hired in the\nshort run increase, decrease, or stay the same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n[Graph/Diagram]",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the marginal revenue product of the second worker. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Diminishing marginal returns will begin with the hiring of which worker?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Determine the profit-maximizing number of workers the firm should hire. Explain using marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assuming Keepdry’s fixed cost is , calculate Keepdry’s economic profit when hiring the\nprofit-maximizing number of workers. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose Keepdry’s fixed cost increases to . Will the profit-maximizing number of workers hired in the\nshort run increase, decrease, or stay the same? Explain.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the marginal revenue product (MRP) of the 2nd worker as $55 and show your work. MRP(2nd worker)= (Marginal Product × Marginal Revenue) = (20− 9) × $5 = 11 × $5 = $55",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "State that the profit-maximizing number of workers is 4 and explain that the MRP of the 4th worker ($25) is greater than the marginal factor cost (MFC) of the 4th worker (wage = $15), and that the hiring of the 5th worker would decrease profits because the MRP ($10) is less than the MFC of the 5th worker ($15).",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "D",
+          "criterion": "Calculate the economic profit as $60 and show your work. Economic Profit = Total Revenue− Total Cost Economic Profit = Total Revenue− Total Fixed Cost− Total Variable Cost Economic Profit = ($5 × 32)− $40− ($15 × 4) = $160− $40− $60 = $160− $100 = $60",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "E",
+          "criterion": "State that the number of workers hired will stay the same and explain that the increase in fixed cost does not affect the marginal factor cost of producing rain jackets.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) Calculate the marginal revenue product (MRP) of the 2nd worker as $55 and show\nyour work.\nMRP(2nd worker)= (Marginal Product × Marginal Revenue)\n= (20− 9) × $5 = 11 × $5 = $55\n1 point\n(b) State that diminishing marginal returns will begin with the hiring of the 3rd worker. 1 point\n(c) State that the profit-maximizing number of workers is 4 and explain that the MRP of the\n4th worker ($25) is greater than the marginal factor cost (MFC) of the 4th worker (wage =\n$15), and that the hiring of the 5th worker would decrease profits because the MRP ($10)\nis less than the MFC of the 5th worker ($15).\n1 point\n(d) Calculate the economic profit as $60 and show your work.\nEconomic Profit = Total Revenue− Total Cost\nEconomic Profit = Total Revenue− Total Fixed Cost− Total Variable Cost\nEconomic Profit = ($5 × 32)− $40− ($15 × 4)\n= $160− $40− $60 = $160− $100 = $60\n1 point\n(e) State that the number of workers hired will stay the same and explain that the increase in\nfixed cost does not affect the marginal factor cost of producing rain jackets.\n1 point\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S2-Q2):**\n\nQuestion 2: Short 5 points\n(a) Calculate the marginal revenue product (MRP) of the 2nd worker as $55 and show\nyour work.\nMRP(2nd worker)= (Marginal Product × Marginal Revenue)\n= (20− 9) × $5 = 11 × $5 = $55\n1 point\n(b) State that diminishing marginal returns will begin with the hiring of the 3rd worker. 1 point\n(c) State that the profit-maximizing number of workers is 4 and explain that the MRP of the\n4th worker ($25) is greater than the marginal factor cost (MFC) of the 4th worker (wage =\n$15), and that the hiring of the 5th worker would decrease profits because the MRP ($10)\nis less than the MFC of the 5th worker ($15).\n1 point\n(d) Calculate the economic profit as $60 and show your work.\nEconomic Profit = Total Revenue− Total Cost\nEconomic Profit = Total Revenue− Total Fixed Cost− Total Variable Cost\nEconomic Profit = ($5 × 32)− $40− ($15 × 4)\n= $160− $40− $60 = $160− $100 = $60\n1 point\n(e) State that the number of workers hired will stay the same and explain that the increase in\nfixed cost does not affect the marginal factor cost of producing rain jackets.\n1 point\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2023-S2-Q3",
+      "examId": "frq-2023-set2",
+      "year": 2023,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Production & Cost Curves, Monopoly (2023-S2-Q3)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4",
+        "Unit 6"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The graph shows the cost and revenue curves for an unregulated, profit-maximizing monopoly.",
+      "promptBody": "3. The graph shows the cost and revenue curves for an unregulated, profit-maximizing monopoly.\n(a) Is the firm shown in this graph a natural monopoly? Explain.\n(b) Using the labeling from the graph, identify the area representing the deadweight loss for this\nprofit-maximizing monopoly.\n(c) In order to improve resource allocation, the government sets a price that results in the firm earning zero\neconomic profit.\n(i) Using the labeling from the graph, identify the price and resulting quantity the firm would produce.\n(ii) Will this government policy eliminate the deadweight loss? Explain using labeling from the graph.\n(d) Instead, the government decides to set a price that results in the socially optimal quantity of output. Will the\nfirm earn positive, negative, or zero economic profit? Explain using labeling from the graph.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Is the firm shown in this graph a natural monopoly? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using the labeling from the graph, identify the area representing the deadweight loss for this\nprofit-maximizing monopoly.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "In order to improve resource allocation, the government sets a price that results in the firm earning zero\neconomic profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Using the labeling from the graph, identify the price and resulting quantity the firm would produce.\n(ii) Will this government policy eliminate the deadweight loss? Explain using labeling from the graph.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Instead, the government decides to set a price that results in the socially optimal quantity of output. Will the\nfirm earn positive, negative, or zero economic profit? Explain using labeling from the graph.\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State yes and explain that this firm is a natural monopoly because it experiences decreasing average total costs over the entire effective demand for its product.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State the area of deadweight loss is equal to ONE of the following areas: • bfg 1 •",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "State the regulated price is P3 and the regulated quantity is Q3. 1 point (ii) State no and explain with ONE of the following. • Area cjg is the remaining deadweight loss. • The deadweight loss is reduced by area bfjc but is not eliminated completely. • P3 is greater than (or not equal to) marginal cost at Q3. • Q3 is less than (or not equal to) the socially optimal quantity Q4.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• At the socially optimal quantity, Q4, average total cost (P2) is greater than price (P1). • At the socially optimal quantity, Q4, the area of negative economic profit is P1P2dg. • At the socially optimal quantity, Q4, the area of negative economic profit is (P2− P1) × Q4.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) State yes and explain that this firm is a natural monopoly because it experiences\ndecreasing average total costs over the entire effective demand for its product.\n1 point\n(b) State the area of deadweight loss is equal to ONE of the following areas:\n• bfg\n1\n•\n1 point\n× (P5− P1) × (Q4− Q2)\n2\n(c)(i) State the regulated price is P3 and the regulated quantity is Q3. 1 point\n(ii) State no and explain with ONE of the following.\n• Area cjg is the remaining deadweight loss.\n• The deadweight loss is reduced by area bfjc but is not eliminated completely.\n• P3 is greater than (or not equal to) marginal cost at Q3.\n• Q3 is less than (or not equal to) the socially optimal quantity Q4.\n1 point\nTotal for part (c) 2 points\n(d) State the firm will earn negative economic profit and explain with ONE of the following:\n• At the socially optimal quantity, Q4, average total cost (P2) is greater than price\n(P1).\n• At the socially optimal quantity, Q4, the area of negative economic profit is\nP1P2dg.\n• At the socially optimal quantity, Q4, the area of negative economic profit is\n(P2− P1) × Q4.\n1 point\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2023-S2-Q3):**\n\nQuestion 3: Short 5 points\n(a) State yes and explain that this firm is a natural monopoly because it experiences\ndecreasing average total costs over the entire effective demand for its product.\n1 point\n(b) State the area of deadweight loss is equal to ONE of the following areas:\n• bfg\n1\n•\n1 point\n× (P5− P1) × (Q4− Q2)\n2\n(c)(i) State the regulated price is P3 and the regulated quantity is Q3. 1 point\n(ii) State no and explain with ONE of the following.\n• Area cjg is the remaining deadweight loss.\n• The deadweight loss is reduced by area bfjc but is not eliminated completely.\n• P3 is greater than (or not equal to) marginal cost at Q3.\n• Q3 is less than (or not equal to) the socially optimal quantity Q4.\n1 point\nTotal for part (c) 2 points\n(d) State the firm will earn negative economic profit and explain with ONE of the following:\n• At the socially optimal quantity, Q4, average total cost (P2) is greater than price\n(P1).\n• At the socially optimal quantity, Q4, the area of negative economic profit is\nP1P2dg.\n• At the socially optimal quantity, Q4, the area of negative economic profit is\n(P2− P1) × Q4.\n1 point\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 3, Unit 4, Unit 6 | **Topics:** Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 4, Unit 6）：Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

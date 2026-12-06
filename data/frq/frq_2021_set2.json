@@ -1,0 +1,321 @@
+{
+  "id": "frq-2021-set2",
+  "year": 2021,
+  "set": "Set 2",
+  "title": "2021 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2021-S2-Q1",
+      "examId": "frq-2021-set2",
+      "year": 2021,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Oligopoly & Game Theory, Monopoly (2021-S2-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-game-theory",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2021-S2-Q1.png",
+      "graphDescription": "Monopoly NCHart + Payoff Matrix with TXDrug: Columns TXDrug (Stay Out, Enter), Rows NCHart (Qm, Qz). Cells: (Qm, Stay Out)=($10, $0); (Qm, Enter)=($4, $1); (Qz, Stay Out)=($0, $0); (Qz, Enter)=(-$2, -$1).",
+      "promptIntro": "NCHart is a corporation that has developed and patented a new drug to treat heart disease. There are no\nsubstitutes for this drug, giving NCHart a monopoly.",
+      "promptBody": "1. NCHart is a corporation that has developed and patented a new drug to treat heart disease. There are no\nsubstitutes for this drug, giving NCHart a monopoly.\n(a) Draw a correctly labeled graph of NCHart making a positive economic profit, and show each of the\nfollowing.\n(i) The profit-maximizing quantity, labeled Qm\n(ii) The profit-maximizing price, labeled Pm\n(b) At Q m from part (a)(i), is demand elastic, unit elastic, or inelastic? Explain using information from the\ngraph.\n(c) Instead of maximizing profit, suppose NCHart considers providing the new drug to as many patients as\npossible as long as it can generate enough revenue to cover its total costs.\n(i) On your graph from part (a), show the quantity that is consistent with this goal, labeled Q z.\n(ii) At Q z from part (c)(i), is there a deadweight loss? Explain.\n(d) NCHart’s patent expires next year, and a new firm, TXDrug, is considering whether to Enter this market or\nStay Out. NCHart can either produce Q or Q m z. The firms independently and simultaneously choose their\nactions. The first entry in the payoff matrix represents NCHart’s payoff and the second entry represents\nTXDrug’s payoff. Both firms have complete information. Use the payoff matrix below to answer the following\nquestions.\n[Graph/Diagram]\n(i) Does TXDrug have a dominant strategy? Explain using strategies and payoffs from the payoff\nmatrix.\n(ii) What is the best response for NCHart if TXDrug chooses to Stay Out?\n(iii) Identify the Nash equilibrium.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3\n__________________________________________________________",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph of NCHart making a positive economic profit, and show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity, labeled Qm\n(ii) The profit-maximizing price, labeled Pm",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "At Q m from part (a)(i), is demand elastic, unit elastic, or inelastic? Explain using information from the\ngraph.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Instead of maximizing profit, suppose NCHart considers providing the new drug to as many patients as\npossible as long as it can generate enough revenue to cover its total costs.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "On your graph from part (a), show the quantity that is consistent with this goal, labeled Q z.\n(ii) At Q z from part (c)(i), is there a deadweight loss? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "NCHart’s patent expires next year, and a new firm, TXDrug, is considering whether to Enter this market or\nStay Out. NCHart can either produce Q or Q m z. The firms independently and simultaneously choose their\nactions. The first entry in the payoff matrix represents NCHart’s payoff and the second entry represents\nTXDrug’s payoff. Both firms have complete information. Use the payoff matrix below to answer the following\nquestions.\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Does TXDrug have a dominant strategy? Explain using strategies and payoffs from the payoff\nmatrix.\n(ii) What is the best response for NCHart if TXDrug chooses to Stay Out?\n(iii) Identify the Nash equilibrium.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3\n__________________________________________________________",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph for NCHart showing downward-sloping demand (D) and marginal revenue (MR) curves with the marginal revenue curve below the demand curve.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show the marginal cost (MC) curve and the profit- maximizing quantity, labeled Qm, where MR=MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the graph must show the profit-maximizing price, labeled Pm, above Qm from the demand curve.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the graph must show the ATC below the demand curve at Qm with the MC curve rising and intersecting the ATC curve at its minimum.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "State that demand is elastic and explain that MR is positive at Qm or that Qm is less than the quantity at which marginal revenue equals zero.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "(i) On your graph from part (a), show the quantity that is consistent with the goal of NCHart generating enough revenue to cover its total costs labeled as QZ.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "(ii) State there is a deadweight loss at Qz and explain that P (or D)<MC, as shown. Note: Deadweight loss will exist at Qz if the demand is drawn such that the quantity at which D=ATC is less than the quantity at which D=MC, because P (or D)>MC. Note: Deadweight loss will NOT exist at Qz if the demand is drawn such that the quantity at which D=ATC is equal to the quantity at which D=MC, because P (or D)=MC.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "(i) State that no, TXDrug does not have a dominant strategy, and explain that if NCHart chooses Qm, then TXDrug’s best response is to Enter because $1 > $0, but if NCHart",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph for NCHart showing downward-sloping demand (D) and\nmarginal revenue (MR) curves with the marginal revenue curve below the demand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the profit-\nmaximizing quantity, labeled Qm, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled Pm, above\nQm from the demand curve.\n\n1 point\nFor the fourth point, the graph must show the ATC below the demand curve at Qm with\nthe MC curve rising and intersecting the ATC curve at its minimum.\n\n1 point\nTotal for part (a) 4 points\n(b) State that demand is elastic and explain that MR is positive at Qm or that Qm is less than\nthe quantity at which marginal revenue equals zero.\n1 point\n(c) (i) On your graph from part (a), show the quantity that is consistent with the goal of NCHart\ngenerating enough revenue to cover its total costs labeled as QZ.\n\n1 point\n(ii) State there is a deadweight loss at Qz and explain that P (or D)<MC, as shown.\nNote: Deadweight loss will exist at Qz if the demand is drawn such that the quantity at\nwhich D=ATC is less than the quantity at which D=MC, because P (or D)>MC.\nNote: Deadweight loss will NOT exist at Qz if the demand is drawn such that the quantity\nat which D=ATC is equal to the quantity at which D=MC, because P (or D)=MC.\n1 point\nTotal for part (c) 2 points\n(d) (i) State that no, TXDrug does not have a dominant strategy, and explain that if NCHart\nchooses Qm, then TXDrug’s best response is to Enter because $1 > $0, but if NCHart\n1 point\nchooses QZ, then TXDrug’s best response is to Stay Out because $0 > −$1.\n(ii) (iii) State that the best response for NCHart is to produce Qm. 1 point\nIdentify the Nash equilibrium as NCHart produces Qm and TXDrug chooses to Enter. 1 point\nTotal for part (d) 3 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S2-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph for NCHart showing downward-sloping demand (D) and\nmarginal revenue (MR) curves with the marginal revenue curve below the demand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the profit-\nmaximizing quantity, labeled Qm, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled Pm, above\nQm from the demand curve.\n\n1 point\nFor the fourth point, the graph must show the ATC below the demand curve at Qm with\nthe MC curve rising and intersecting the ATC curve at its minimum.\n\n1 point\nTotal for part (a) 4 points\n(b) State that demand is elastic and explain that MR is positive at Qm or that Qm is less than\nthe quantity at which marginal revenue equals zero.\n1 point\n(c) (i) On your graph from part (a), show the quantity that is consistent with the goal of NCHart\ngenerating enough revenue to cover its total costs labeled as QZ.\n\n1 point\n(ii) State there is a deadweight loss at Qz and explain that P (or D)<MC, as shown.\nNote: Deadweight loss will exist at Qz if the demand is drawn such that the quantity at\nwhich D=ATC is less than the quantity at which D=MC, because P (or D)>MC.\nNote: Deadweight loss will NOT exist at Qz if the demand is drawn such that the quantity\nat which D=ATC is equal to the quantity at which D=MC, because P (or D)=MC.\n1 point\nTotal for part (c) 2 points\n(d) (i) State that no, TXDrug does not have a dominant strategy, and explain that if NCHart\nchooses Qm, then TXDrug’s best response is to Enter because $1 > $0, but if NCHart\n1 point\nchooses QZ, then TXDrug’s best response is to Stay Out because $0 > −$1.\n(ii) (iii) State that the best response for NCHart is to produce Qm. 1 point\nIdentify the Nash equilibrium as NCHart produces Qm and TXDrug chooses to Enter. 1 point\nTotal for part (d) 3 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Oligopoly & Game Theory, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, I, D, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Oligopoly & Game Theory、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2021-S2-Q2",
+      "examId": "frq-2021-set2",
+      "year": 2021,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Externalities (2021-S2-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Copper is produced in a perfectly competitive market with an upward-sloping supply curve and a\ndownward-sloping demand curve. Assume the production of copper results in liquid waste, which seeps into\nlocal rivers. The contaminated river water causes human illnesses and crop failures downstream. The marginal\nexternal cost from producing copper is constant across all quantities of copper produced.",
+      "promptBody": "2. Copper is produced in a perfectly competitive market with an upward-sloping supply curve and a\ndownward-sloping demand curve. Assume the production of copper results in liquid waste, which seeps into\nlocal rivers. The contaminated river water causes human illnesses and crop failures downstream. The marginal\nexternal cost from producing copper is constant across all quantities of copper produced.\n(a) Draw a correctly labeled graph of the copper market with the marginal social benefit (MSB), marginal\nprivate benefit (MPB), marginal social cost (MSC), and marginal private cost (MPC) curves, and show each of\nthe following.\n(i) The market equilibrium quantity, labeled QM\n(ii) The socially efficient quantity, labeled QS\n(b) Suppose the demand for copper decreases. On your graph in part (a), show the deadweight loss at the new\nmarket equilibrium, shaded completely.\n(c) Suppose the government is considering levying a tax on copper.\n(i) What per-unit tax level would achieve the socially optimal quantity?\n(ii) Explain why a lump-sum tax on producers will not achieve the socially optimal quantity in the short\nrun.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n__________________________________________________________",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph of the copper market with the marginal social benefit (MSB), marginal\nprivate benefit (MPB), marginal social cost (MSC), and marginal private cost (MPC) curves, and show each of\nthe following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium quantity, labeled QM\n(ii) The socially efficient quantity, labeled QS",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the demand for copper decreases. On your graph in part (a), show the deadweight loss at the new\nmarket equilibrium, shaded completely.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose the government is considering levying a tax on copper.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What per-unit tax level would achieve the socially optimal quantity?\n(ii) Explain why a lump-sum tax on producers will not achieve the socially optimal quantity in the short\nrun.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4\n__________________________________________________________",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph with an upward-sloping supply curve labeled MPC, a downward-sloping demand curve labeled MPB, and the market equilibrium quantity labeled QM.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must include the MSC curve above the MPC curve at all output levels and must show the socially efficient quantity labeled QS.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "On your graph from part (a), show a leftward shift of the demand curve and shade completely the area of deadweight loss at the new market equilibrium.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "(i) State that the per-unit tax would be equal to the marginal external cost (MSC−MPC).",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "(ii) Explain that the lump-sum tax will not change the quantity produced because it does not affect the marginal cost.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) Draw a correctly labeled graph with an upward-sloping supply curve labeled MPC, a\ndownward-sloping demand curve labeled MPB, and the market equilibrium quantity\nlabeled QM.\n\n1 point\nFor the second point, the graph must include the MSC curve above the MPC curve at all\noutput levels and must show the socially efficient quantity labeled QS.\n\n1 point\nTotal for part (a) 2 points\n(b) On your graph from part (a), show a leftward shift of the demand curve and shade\ncompletely the area of deadweight loss at the new market equilibrium.\n\n1 point\n(c) (i) State that the per-unit tax would be equal to the marginal external cost (MSC−MPC).\n1 point\n(ii) Explain that the lump-sum tax will not change the quantity produced because it does not\naffect the marginal cost.\n1 point\nTotal for part (c) 2 points\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S2-Q2):**\n\nQuestion 2: Short 5 points\n(a) Draw a correctly labeled graph with an upward-sloping supply curve labeled MPC, a\ndownward-sloping demand curve labeled MPB, and the market equilibrium quantity\nlabeled QM.\n\n1 point\nFor the second point, the graph must include the MSC curve above the MPC curve at all\noutput levels and must show the socially efficient quantity labeled QS.\n\n1 point\nTotal for part (a) 2 points\n(b) On your graph from part (a), show a leftward shift of the demand curve and shade\ncompletely the area of deadweight loss at the new market equilibrium.\n\n1 point\n(c) (i) State that the per-unit tax would be equal to the marginal external cost (MSC−MPC).\n1 point\n(ii) Explain that the lump-sum tax will not change the quantity produced because it does not\naffect the marginal cost.\n1 point\nTotal for part (c) 2 points\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Perfect Competition, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Perfect Competition、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2021-S2-Q3",
+      "examId": "frq-2021-set2",
+      "year": 2021,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Monopoly (2021-S2-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 4"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Monopoly",
+        "Monopolistic Competition"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The table below shows the total cost and total benefit of advertisements placed by AZY Foods, a firm in the\nretail food market.\nNumber of Advertisements Total Cost ($) Total Benefit ($)\n1 300 1,200\n2 500 2,200\n3 800 3,000\n4 1,300 3,600\n5 2,100 4,000\n6 3,000 4,200\n7 4,100 4,200",
+      "promptBody": "3. The table below shows the total cost and total benefit of advertisements placed by AZY Foods, a firm in the\nretail food market.\nNumber of Advertisements Total Cost ($) Total Benefit ($)\n1 300 1,200\n2 500 2,200\n3 800 3,000\n4 1,300 3,600\n5 2,100 4,000\n6 3,000 4,200\n7 4,100 4,200\n(a) Calculate the total net benefit of placing three advertisements. Show your work.\n(b) Calculate the marginal net benefit of the third advertisement. Show your work.\n(c) What is the optimal number of advertisements placed by AZY Foods? Explain using marginal analysis.\n(d) Suppose over the next year the marginal benefit that AZY Foods receives from each advertisement\nincreases by $300. Identify the optimal number of advertisements.\n(e) There are many firms in the retail food market. Each firm places its own firm-specific advertisements\nwithout considering the actions of its competitors. In what market structure is AZY Foods operating?\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the total net benefit of placing three advertisements. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the marginal net benefit of the third advertisement. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "What is the optimal number of advertisements placed by AZY Foods? Explain using marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose over the next year the marginal benefit that AZY Foods receives from each advertisement\nincreases by $300. Identify the optimal number of advertisements.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "There are many firms in the retail food market. Each firm places its own firm-specific advertisements\nwithout considering the actions of its competitors. In what market structure is AZY Foods operating?\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the total net benefit of placing three advertisements as $2,200 and show your work: Total net benefit = $3,000 – $800 = $2,200",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "Calculate the marginal net benefit of the third advertisement as $500 and show your",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "Identify the optimal number of advertisements as 4 and explain that the marginal net benefit of the 4th advertisement is positive ($600 – $500 = $100), but the marginal net benefit of the 5th advertisement is negative ($400 – $800 = –$400).",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) Calculate the total net benefit of placing three advertisements as $2,200 and show\nyour work:\nTotal net benefit = $3,000 – $800 = $2,200\n1 point\n(b) Calculate the marginal net benefit of the third advertisement as $500 and show your\n1 point\nwork:\nMarginal net benefit = ($3,000 – $2,200) – ($800 – $500) = $800 – $300 = $500\n(c) Identify the optimal number of advertisements as 4 and explain that the marginal net\nbenefit of the 4th advertisement is positive ($600 – $500 = $100), but the marginal net\nbenefit of the 5th advertisement is negative ($400 – $800 = –$400).\n1 point\n(d) Identify the optimal number of advertisements as 4. 1 point\n(e) State that AZY Foods is operating in a monopolistically competitive market structure. 1 point\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2021-S2-Q3):**\n\nQuestion 3: Short 5 points\n(a) Calculate the total net benefit of placing three advertisements as $2,200 and show\nyour work:\nTotal net benefit = $3,000 – $800 = $2,200\n1 point\n(b) Calculate the marginal net benefit of the third advertisement as $500 and show your\n1 point\nwork:\nMarginal net benefit = ($3,000 – $2,200) – ($800 – $500) = $800 – $300 = $500\n(c) Identify the optimal number of advertisements as 4 and explain that the marginal net\nbenefit of the 4th advertisement is positive ($600 – $500 = $100), but the marginal net\nbenefit of the 5th advertisement is negative ($400 – $800 = –$400).\n1 point\n(d) Identify the optimal number of advertisements as 4. 1 point\n(e) State that AZY Foods is operating in a monopolistically competitive market structure. 1 point\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 1, Unit 4 | **Topics:** Marginal Analysis & Consumer Choice, Monopoly, Monopolistic Competition\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 4）：Marginal Analysis & Consumer Choice、Monopoly、Monopolistic Competition。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

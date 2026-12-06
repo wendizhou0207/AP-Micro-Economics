@@ -1,0 +1,444 @@
+{
+  "id": "ced_sample_2026",
+  "title": "College Board AP Microeconomics CED Sample Exam Questions",
+  "subtitle": "Official Course and Exam Description (CED) Sample Section I MCQs",
+  "source": "College Board AP Microeconomics Course and Exam Description (V.1, 2026)",
+  "questionCount": 15,
+  "mcqs": [
+    {
+      "number": 1,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "topic": "1.1 Scarcity",
+      "learningObjective": "MKT-1.A",
+      "skillTag": "1.A",
+      "skillLabel": "Principles and Models",
+      "stem": "Individuals and societies must make choices regarding which goods and services will be produced and consumed because",
+      "choices": {
+        "A": "unlimited wants can only be satisfied by allocating resources efficiently",
+        "B": "resources are insufficient to satisfy the unlimited wants of people",
+        "C": "allocating scarce resources efficiently reduces the equitable distribution of goods",
+        "D": "income is not equally distributed to ensure that everyone can participate in the market",
+        "E": "a country cannot have a comparative advantage in the production of all goods"
+      },
+      "answer": "B",
+      "graphDescription": null,
+      "explanations": {
+        "A": "Even with completely efficient resource allocation, unlimited wants cannot all be satisfied because resources are finite.",
+        "B": "Correct. Scarcity—the fundamental economic problem—arises because human wants are unlimited while productive resources are limited (insufficient).",
+        "C": "Efficiency and equity are distinct trade-offs, not the root cause of why choices must be made.",
+        "D": "Even if income were equally distributed, scarcity of resources would still force societies to choose what to produce.",
+        "E": "Comparative advantage explains specialization and trade, not the underlying reason individuals and societies face scarcity."
+      },
+      "zhNote": "稀缺性（Scarcity）是经济学的核心前提：人类的欲望是无限的，而资源是有限的，因此必须做出选择。",
+      "kbRefs": ["unit1/1.1-scarcity"]
+    },
+    {
+      "number": 2,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "topic": "1.6 Marginal Analysis and Consumer Choice",
+      "learningObjective": "CBA-2.B",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "The graph above shows the marginal benefit that a student receives and the marginal cost the student incurs from additional hours of study. Which of the following is true?",
+      "choices": {
+        "A": "Beyond S2 hours of study, there is no further benefit from devoting additional hours to study.",
+        "B": "At S1 hours of study, the extra marginal cost of study time exceeds the extra marginal benefit of study time.",
+        "C": "The optimal number of hours that the student should study is S2 hours.",
+        "D": "The rational individual should study S3 hours.",
+        "E": "The marginal cost of studying decreases as more time is spent studying."
+      },
+      "answer": "C",
+      "graphDescription": "A marginal analysis graph with 'Hours of Study' on the horizontal axis (marked S1 < S2 < S3) and 'Value' on the vertical axis. The Marginal Benefit (MB) curve slopes downward and the Marginal Cost (MC) curve slopes upward. They intersect at S2 hours of study. At S1, MB > MC; at S3, MC > MB (though MB is still positive).",
+      "explanations": {
+        "A": "At S2 and beyond, the Marginal Benefit curve is still above the horizontal axis, meaning additional study still yields positive (though smaller) marginal benefit.",
+        "B": "At S1 hours of study, the Marginal Benefit curve lies above the Marginal Cost curve (MB > MC).",
+        "C": "Correct. Marginal analysis states that the net benefit is maximized where Marginal Benefit equals Marginal Cost (MB = MC), which occurs at S2 hours.",
+        "D": "At S3 hours, MC > MB, so the extra cost of studying exceeds the extra benefit, reducing net benefit.",
+        "E": "The Marginal Cost curve is upward-sloping, meaning marginal cost increases as more hours are spent studying."
+      },
+      "zhNote": "边际分析最优原则：当边际收益等于边际成本（MB = MC）时，即学习时间为 S2 小时时，净收益最大化。",
+      "kbRefs": ["unit1/1.6-marginal-analysis"]
+    },
+    {
+      "number": 3,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "topic": "2.6 Market Equilibrium and Consumer and Producer Surplus",
+      "learningObjective": "MKT-4.B",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "Which of the following occurs if the price of oranges is below the equilibrium price?",
+      "choices": {
+        "A": "There is a surplus of oranges.",
+        "B": "The quantity supplied of oranges is greater than the quantity demanded.",
+        "C": "The quantity supplied of oranges is greater than the quantity sold.",
+        "D": "The quantity purchased of oranges is greater than the quantity sold.",
+        "E": "The quantity demanded of oranges is greater than the quantity supplied."
+      },
+      "answer": "E",
+      "graphDescription": null,
+      "explanations": {
+        "A": "A surplus occurs when the price is above the equilibrium price, not below.",
+        "B": "When price is below equilibrium, quantity supplied is less than quantity demanded.",
+        "C": "In a shortage, all units supplied are sold (quantity sold = quantity supplied).",
+        "D": "Quantity purchased always equals quantity sold in any transaction.",
+        "E": "Correct. At any price below equilibrium, consumers want to buy more than producers are willing to sell (Qd > Qs), creating a shortage."
+      },
+      "zhNote": "价格低于均衡价格时，需求量大于供给量（Qd > Qs），市场出现短缺（Shortage）。",
+      "kbRefs": ["unit2/2.6-market-equilibrium"]
+    },
+    {
+      "number": 4,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "topic": "2.6 Market Equilibrium and Consumer and Producer Surplus",
+      "learningObjective": "MKT-4.A",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "Total economic surplus will be maximized at which of the following price and quantity combinations?",
+      "choices": {
+        "A": "P3 and Q3",
+        "B": "P3 and Q1",
+        "C": "P2 and Q2",
+        "D": "P1 and Q1",
+        "E": "P1 and Q3"
+      },
+      "answer": "C",
+      "graphDescription": "A standard Supply and Demand graph with Price on the vertical axis (P1 < P2 < P3) and Quantity on the horizontal axis (Q1 < Q2 < Q3). Demand slopes downward and Supply slopes upward, intersecting at equilibrium (P2, Q2). At P3, Qs = Q3 and Qd = Q1. At P1, Qs = Q1 and Qd = Q3. Labeled welfare regions: A (above P3, left of Q1, below Demand), B (between P2 and P3, left of Q1), C (between P1 and P2, left of Q1), D (below P1, left of Q1, above Supply), E (triangle between P2 and P3, from Q1 to Q2, below Demand), F (triangle between P1 and P2, from Q1 to Q2, above Supply).",
+      "explanations": {
+        "A": "At P3 and Q3, price is above equilibrium and Q3 exceeds the equilibrium quantity.",
+        "B": "At P3 and Q1, a price floor above equilibrium restricts quantity exchanged to Q1, causing deadweight loss (E + F).",
+        "C": "Correct. Total economic surplus (Consumer Surplus + Producer Surplus) is maximized at the competitive market equilibrium (P2, Q2), where MB = MC.",
+        "D": "At P1 and Q1, a binding price ceiling restricts quantity to Q1, creating deadweight loss.",
+        "E": "At P1 and Q3, quantity demanded is Q3 while quantity supplied is only Q1."
+      },
+      "zhNote": "竞争市场均衡点（P2, Q2）使社会总剩余（消费者剩余+生产者剩余）最大化，无谓损失为零。",
+      "kbRefs": ["unit2/2.6-market-equilibrium"]
+    },
+    {
+      "number": 5,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "topic": "2.8 The Effects of Government Intervention in Markets",
+      "learningObjective": "POL-1.A",
+      "skillTag": "3.A",
+      "skillLabel": "Manipulation",
+      "stem": "Suppose the government sets a price floor at P3 in the market. The resulting consumer surplus, producer surplus, and deadweight loss will be which of the following?",
+      "choices": {
+        "A": "Consumer Surplus: B + E | Producer Surplus: C + F | Deadweight Loss: A + B",
+        "B": "Consumer Surplus: A + B | Producer Surplus: C + D | Deadweight Loss: E + F",
+        "C": "Consumer Surplus: A | Producer Surplus: C + D + F | Deadweight Loss: E",
+        "D": "Consumer Surplus: A + B + E | Producer Surplus: C + D + F | Deadweight Loss: 0",
+        "E": "Consumer Surplus: A | Producer Surplus: B + C + D | Deadweight Loss: E + F"
+      },
+      "answer": "E",
+      "graphDescription": "Same Supply and Demand graph as Question 4. Equilibrium is at (P2, Q2). With a binding price floor at P3 > P2, quantity demanded and sold falls to Q1. Consumer surplus is area A (below Demand, above P3, up to Q1). Producer surplus is area B + C + D (below P3, above Supply, up to Q1). Deadweight loss is triangle E + F (between Q1 and Q2, between Demand and Supply).",
+      "explanations": {
+        "A": "Consumer surplus cannot be B + E because buyers pay P3 and only purchase Q1 units.",
+        "B": "Area B is transferred from consumers to producers at price P3, not kept by consumers.",
+        "C": "Deadweight loss includes both lost consumer surplus (E) and lost producer surplus (F).",
+        "D": "A + B + E and C + D + F with 0 DWL describes the unconstrained equilibrium at P2, Q2.",
+        "E": "Correct. At price floor P3, quantity exchanged is Q1: CS shrinks to A, PS becomes B + C + D, and DWL is E + F."
+      },
+      "zhNote": "有效价格下限（P3 > P2）使交易量降至 Q1：消费者剩余缩小为 A，生产者剩余变为 B+C+D，无谓损失为 E+F。",
+      "kbRefs": ["unit2/2.8-government-intervention"]
+    },
+    {
+      "number": 6,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "topic": "2.5 Other Elasticities",
+      "learningObjective": "MKT-3.E",
+      "skillTag": "2.C",
+      "skillLabel": "Interpretation",
+      "stem": "Assume that a 2 percent increase in the price of bologna causes a 5 percent decrease in the quantity demanded of cheese. What is the cross-price elasticity of demand between these goods, and how are these goods related?",
+      "choices": {
+        "A": "Cross-price elasticity of demand equals −0.4, and these goods are complements.",
+        "B": "Cross-price elasticity of demand equals +0.4, and these goods are substitutes.",
+        "C": "Cross-price elasticity of demand equals −2.5, and these goods are complements.",
+        "D": "Cross-price elasticity of demand equals +2.5, and these goods are substitutes.",
+        "E": "Cross-price elasticity of demand equals −0.4, and these goods are substitutes."
+      },
+      "answer": "C",
+      "graphDescription": null,
+      "explanations": {
+        "A": "−0.4 inverts the ratio (%ΔP / %ΔQ instead of %ΔQ / %ΔP).",
+        "B": "Both the sign (negative) and the ratio (−5% / +2% = −2.5) are incorrect.",
+        "C": "Correct. Cross-price elasticity = %ΔQd(cheese) / %ΔP(bologna) = −5% / +2% = −2.5. Because it is negative, the two goods are complements.",
+        "D": "A negative cross-price elasticity indicates complements, not substitutes.",
+        "E": "The calculation is inverted (−0.4) and negative cross-price elasticity means complements."
+      },
+      "zhNote": "交叉价格弹性 = 奶酪需求量变化% / 香肠价格变化% = -5% / +2% = -2.5 < 0，负号说明两者是互补品（Complements）。",
+      "kbRefs": ["unit2/2.5-other-elasticities"]
+    },
+    {
+      "number": 7,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "topic": "3.1 The Production Function",
+      "learningObjective": "PRD-1.A",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "For a firm where labor is the only variable input, which of the following happens when diminishing returns set in?",
+      "choices": {
+        "A": "Average variable cost begins to increase.",
+        "B": "Average product of labor begins to decline.",
+        "C": "Total product begins to decline.",
+        "D": "Marginal cost begins to increase.",
+        "E": "Average total cost begins to increase."
+      },
+      "answer": "D",
+      "graphDescription": null,
+      "explanations": {
+        "A": "AVC begins to increase later, when MC rises above AVC (when APL begins to decline).",
+        "B": "APL begins to decline only when MPL falls below APL, which happens after diminishing marginal returns begin.",
+        "C": "Total product continues to rise as long as MPL > 0, even though MPL is falling.",
+        "D": "Correct. Since MC = w / MPL, when diminishing marginal returns set in (MPL begins to decrease), marginal cost (MC) begins to increase.",
+        "E": "ATC begins to increase only after MC rises above ATC."
+      },
+      "zhNote": "边际报酬递减（MPL 下降）开始时，由于 MC = w / MPL，边际成本（MC）立刻开始上升。",
+      "kbRefs": ["unit3/3.1-production-function", "unit3/3.2-short-run-costs"]
+    },
+    {
+      "number": 8,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "topic": "3.3 Long-Run Production Costs",
+      "learningObjective": "PRD-1.A",
+      "skillTag": "1.A",
+      "skillLabel": "Principles and Models",
+      "stem": "Which of the following indicates the presence of economies of scale as the quantity of output increases?",
+      "choices": {
+        "A": "Short-run average variable cost decreases.",
+        "B": "Long-run average total cost decreases.",
+        "C": "Marginal cost decreases.",
+        "D": "Average fixed cost decreases.",
+        "E": "Marginal cost exceeds average total cost."
+      },
+      "answer": "B",
+      "graphDescription": null,
+      "explanations": {
+        "A": "Economies of scale is strictly a long-run concept, not a short-run AVC property.",
+        "B": "Correct. Economies of scale occur when expanding all inputs in the long run causes long-run average total cost (LRATC) to decrease as output increases.",
+        "C": "Short-run marginal cost decreasing reflects increasing marginal returns, not economies of scale.",
+        "D": "Average fixed cost always decreases as output rises in the short run ('spreading overhead').",
+        "E": "When MC > ATC, ATC is increasing, not decreasing."
+      },
+      "zhNote": "规模经济（Economies of Scale）是长期概念，表现为随着产量增加，长期平均总成本（LRATC）下降。",
+      "kbRefs": ["unit3/3.3-long-run-costs"]
+    },
+    {
+      "number": 9,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "topic": "3.5 Profit Maximization",
+      "learningObjective": "PRD-2.A, CBA-2.C",
+      "skillTag": "3.C",
+      "skillLabel": "Manipulation",
+      "stem": "For a perfectly competitive firm, assume the price equals a rising marginal cost at 200 units of output. At this output, average total cost is $8 and average variable cost is $5. If the price is $4, by how much can this firm reduce its losses by shutting down?",
+      "choices": {
+        "A": "$800",
+        "B": "$600",
+        "C": "$400",
+        "D": "$200",
+        "E": "$100"
+      },
+      "answer": "D",
+      "graphDescription": null,
+      "explanations": {
+        "A": "$800 is the loss if the firm produces 200 units: (P - ATC) × Q = ($4 - $8) × 200 = -$800.",
+        "B": "$600 is the total fixed cost (TFC = (ATC - AVC) × Q = ($8 - $5) × 200 = $600), which is the loss if it shuts down.",
+        "C": "$400 does not represent either the operating loss or the shutdown savings.",
+        "D": "Correct. Producing 200 units yields a loss of ($4 - $8) × 200 = $800. Shutting down yields a loss equal to TFC = ($8 - $5) × 200 = $600. Thus shutting down reduces losses by $800 - $600 = $200 (since P = $4 < AVC = $5, losing $1 per unit × 200 units).",
+        "E": "$100 is half the actual loss reduction."
+      },
+      "zhNote": "继续生产亏损 = (4 - 8)×200 = -$800；停产亏损 = 固定成本 = (8 - 5)×200 = -$600。停产可减少亏损 $800 - $600 = $200。",
+      "kbRefs": ["unit3/3.5-profit-maximization", "unit3/3.6-firms-short-run-long-run"]
+    },
+    {
+      "number": 10,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "topic": "3.7 Perfect Competition",
+      "learningObjective": "PRD-3.A",
+      "skillTag": "1.A",
+      "skillLabel": "Principles and Models",
+      "stem": "Which of the following is true for a perfectly competitive firm?",
+      "choices": {
+        "A": "The firm is a price taker.",
+        "B": "The firm chooses its profit-maximizing quantity by equating price to average total cost.",
+        "C": "The firm faces a downward-sloping demand curve for its product.",
+        "D": "The firm’s short-run supply curve is the same as its average variable cost curve above the minimum of the marginal cost curve.",
+        "E": "The firm can expect to earn positive economic profit in long-run equilibrium."
+      },
+      "answer": "A",
+      "graphDescription": null,
+      "explanations": {
+        "A": "Correct. Because there are many firms selling identical products with no market power, each perfectly competitive firm is a price taker facing a horizontal (perfectly elastic) demand curve.",
+        "B": "Profit maximization occurs where P = MR = MC, not P = ATC.",
+        "C": "The market demand curve slopes downward, but an individual competitive firm faces a horizontal demand curve.",
+        "D": "The short-run supply curve is the MC curve above minimum AVC, not the AVC curve.",
+        "E": "Free entry and exit drive economic profit to zero in long-run equilibrium."
+      },
+      "zhNote": "完全竞争厂商是价格接受者（Price Taker），面对一条水平的（完全弹性）需求曲线。",
+      "kbRefs": ["unit3/3.7-perfect-competition"]
+    },
+    {
+      "number": 11,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "topic": "4.1 Introduction to Imperfectly Competitive Markets",
+      "learningObjective": "PRD-3.B",
+      "skillTag": "1.A",
+      "skillLabel": "Principles and Models",
+      "stem": "Which of the following is more likely to occur when there are high barriers to entry in an industry?",
+      "choices": {
+        "A": "The firm(s) in the industry earn economic profits in the long run.",
+        "B": "The industry will be characterized by diseconomies of scale.",
+        "C": "The firm(s) in the industry are price takers.",
+        "D": "The firm(s) in the industry will charge a price equal to average total cost.",
+        "E": "The firm(s) will charge a price on the inelastic portion of the demand curve."
+      },
+      "answer": "A",
+      "graphDescription": null,
+      "explanations": {
+        "A": "Correct. High barriers to entry prevent new firms from entering and competing away profits, allowing incumbent firms to earn positive economic profits even in the long run.",
+        "B": "High barriers are often associated with economies of scale (natural monopoly), not diseconomies of scale.",
+        "C": "High barriers give firms market power (price makers), not price-taking behavior.",
+        "D": "Charging P = ATC (zero economic profit) characterizes low-barrier industries in the long run.",
+        "E": "A profit-maximizing monopolist operates where MR > 0, which is on the elastic portion of the demand curve."
+      },
+      "zhNote": "高进入壁垒阻止新企业进入，使现有企业能够在长期内维持正的经济利润。",
+      "kbRefs": ["unit4/4.1-imperfect-competition"]
+    },
+    {
+      "number": 12,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "topic": "4.2 Monopoly",
+      "learningObjective": "PRD-3.B",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "What are the profit- and revenue-maximizing quantities for the monopolist whose revenue and cost conditions are described by the graph above?",
+      "choices": {
+        "A": "Profit-Maximizing: Q5 | Revenue-Maximizing: Q2",
+        "B": "Profit-Maximizing: Q4 | Revenue-Maximizing: Q3",
+        "C": "Profit-Maximizing: Q3 | Revenue-Maximizing: Q3",
+        "D": "Profit-Maximizing: Q1 | Revenue-Maximizing: Q4",
+        "E": "Profit-Maximizing: Q1 | Revenue-Maximizing: Q3"
+      },
+      "answer": "E",
+      "graphDescription": "A monopoly graph with Quantity on the horizontal axis (Q1 < Q2 < Q3 < Q4 < Q5) and Price, Cost on the vertical axis (P1 through P6). Downward-sloping Demand and MR curves. MC intersects MR at Q1 (at P1) and intersects ATC at its minimum at Q2 (at P2). MR crosses the horizontal axis (MR = 0) at Q3 (corresponding to P4 on Demand). MC intersects Demand at Q4 (at P3). ATC intersects Demand at Q5 (at P2).",
+      "explanations": {
+        "A": "Q5 is the zero-profit output (P = ATC); Q2 is minimum ATC.",
+        "B": "Q4 is the allocatively efficient output (P = MC), not profit-maximizing.",
+        "C": "At Q3, MR = 0, which maximizes revenue, not profit (since MC > MR at Q3).",
+        "D": "Revenue is maximized where MR = 0 (at Q3), not at Q4.",
+        "E": "Correct. Profit is maximized where MR = MC, which occurs at Q1. Total revenue is maximized where MR = 0, which occurs at Q3."
+      },
+      "zhNote": "垄断企业利润最大化产量满足 MR = MC（对应 Q1）；总收益最大化产量满足 MR = 0（对应 Q3）。",
+      "kbRefs": ["unit4/4.2-monopoly"]
+    },
+    {
+      "number": 13,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "topic": "4.4 Monopolistic Competition",
+      "learningObjective": "PRD-3.B",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "In long-run equilibrium, at which of the following output levels will a monopolistically competitive firm operate?",
+      "choices": {
+        "A": "Where long-run average total cost is at a minimum",
+        "B": "Where price equals marginal revenue",
+        "C": "Where price equals average total cost",
+        "D": "Where marginal revenue equals average total cost",
+        "E": "Where marginal revenue equals average revenue"
+      },
+      "answer": "C",
+      "graphDescription": null,
+      "explanations": {
+        "A": "Monopolistically competitive firms operate with excess capacity (on the downward-sloping portion of ATC, to the left of minimum ATC).",
+        "B": "Because Demand slopes downward, P > MR at all positive output levels.",
+        "C": "Correct. Free entry and exit drive long-run economic profit to zero, so the demand curve is tangent to ATC at the profit-maximizing output where P = ATC.",
+        "D": "MR < P = ATC in long-run equilibrium.",
+        "E": "Average revenue equals price (AR = P), and P > MR for a downward-sloping demand curve."
+      },
+      "zhNote": "垄断竞争长期均衡中，自由进出使经济利润为零，即 P = ATC（需求曲线与 ATC 相切），但不在 ATC 最低点（存在过剩产能）。",
+      "kbRefs": ["unit4/4.4-monopolistic-competition"]
+    },
+    {
+      "number": 14,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "topic": "5.3 Profit-Maximizing Behavior in Perfectly Competitive Factor Markets",
+      "learningObjective": "PRD-3.A, PRD-4.C",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "The equilibrium quantity of labor used in the production of a good will be the largest under which of the following conditions?",
+      "choices": {
+        "A": "When the labor market is monopsonistic and the output market is perfectly competitive",
+        "B": "When the labor market is monopsonistic and the output market is a pure monopoly",
+        "C": "When the labor market is perfectly competitive and the output market is a pure monopoly",
+        "D": "When both the labor and output markets are perfectly competitive",
+        "E": "When laborers are allowed to collude in setting a price"
+      },
+      "answer": "D",
+      "graphDescription": null,
+      "explanations": {
+        "A": "A monopsonist restricts labor hiring below the competitive level because MFC > wage.",
+        "B": "Both monopsony and monopoly restrict output and labor employment.",
+        "C": "A monopoly restricts output (MR < P), reducing its MRP of labor compared to a competitive firm.",
+        "D": "Correct. Neither a competitive output market nor a competitive labor market restricts output or employment; P = MC and W = VMP (MRP), yielding the largest equilibrium quantity of labor.",
+        "E": "Labor collusion (a union) raises wages above the competitive equilibrium, reducing quantity of labor hired."
+      },
+      "zhNote": "当产品市场和劳动力市场均为完全竞争时，不存在垄断限产或买方垄断压低雇佣量的行为，均衡劳动雇佣量最大。",
+      "kbRefs": ["unit5/5.3-factor-markets", "unit5/5.4-monopsony"]
+    },
+    {
+      "number": 15,
+      "setId": "ced_sample_2026",
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "topic": "6.2 Externalities",
+      "learningObjective": "POL-3.A",
+      "skillTag": "2.A",
+      "skillLabel": "Interpretation",
+      "stem": "Which of the following is true if the production of a good imposes external costs?",
+      "choices": {
+        "A": "The market supply curve lies above the marginal social cost curve.",
+        "B": "An appropriate government policy would be to subsidize production of the good.",
+        "C": "A competitive market would not provide the good at all.",
+        "D": "A competitive market would produce more than the socially optimal amount.",
+        "E": "A persistent market surplus would occur."
+      },
+      "answer": "D",
+      "graphDescription": null,
+      "explanations": {
+        "A": "With external costs (negative production externality), MSC = MPC + MEC, so MSC lies above the market supply (MPC) curve.",
+        "B": "A subsidy would worsen overproduction; a Pigouvian tax is appropriate.",
+        "C": "Non-provision applies to public goods, whereas negative externalities cause overproduction.",
+        "D": "Correct. Because producers ignore external costs (MPC < MSC), the competitive equilibrium quantity (where MPC = MPB) exceeds the socially optimal quantity (where MSC = MSB).",
+        "E": "The market still clears at the private equilibrium; the inefficiency is overproduction relative to the social optimum."
+      },
+      "zhNote": "负外部性（生产外部成本）导致私人边际成本低于社会边际成本（MPC < MSC），竞争市场产量大于社会最优产量。",
+      "kbRefs": ["unit6/6.2-externalities"]
+    }
+  ]
+}

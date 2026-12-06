@@ -1,0 +1,304 @@
+{
+  "id": "frq-2022-set2",
+  "year": 2022,
+  "set": "Set 2",
+  "title": "2022 AP Microeconomics FRQ (Set 2)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2022-S2-Q1",
+      "examId": "frq-2022-set2",
+      "year": 2022,
+      "set": "Set 2",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2022-S2-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "__________________________________________________________\nSugar is produced in a perfectly competitive market using inputs from perfectly competitive factor markets.\nFrank Sugar Co. is a representative firm in the sugar market.",
+      "promptBody": "1.\n__________________________________________________________\nSugar is produced in a perfectly competitive market using inputs from perfectly competitive factor markets.\nFrank Sugar Co. is a representative firm in the sugar market.\n(a) Assume Frank Sugar Co. is earning zero economic profit. Draw correctly labeled side-by-side graphs for the\nsugar market and Frank Sugar Co. and show each of the following.\n(i) The market equilibrium price and quantity, labeled and , respectively\n(ii) The profit-maximizing price and quantity for Frank Sugar Co., labeled and , respectively\n(b) Assume the demand for sugar increases and sugar is produced in a constant-cost industry.\n(i) On your graph in part (a), show the short-run effect of the increased demand for sugar on the market\nprice, labeled P2, and the quantity sold by Frank Sugar Co., labeled QN.\n(ii) Compared to the equilibrium identified in part (a)(ii), what will happen to the short-run profit\nearned by Frank Sugar Co. as a result of the increased demand for sugar?\n(iii) When the market adjusts to long-run equilibrium, how will the market price of sugar in the long\nrun compare to ? Explain.\n(c) Instead, assume sugar consumption has a negative impact on public health over time and the negative\nimpact of sugar on health is underestimated by consumers. Draw a correctly labeled graph of the market, with\nthe marginal social benefit ( ), marginal private benefit ( ), marginal social cost ( ), and marginal\nprivate cost ( ) curves, and show each of the following.\n(i) The market equilibrium quantity, labeled QM\n(ii) The socially optimal quantity, labeled QS\n(d) Assume the government decides to intervene in the market to affect consumers’ incentives and to address\nthe negative impact of sugar consumption on public health. Which of the following policies would best achieve\nthat objective in the short run: a lump-sum tax, a per-unit tax, a lump-sum subsidy, or a per-unit subsidy?\nExplain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3 GO ON TO THE NEXT PAGE.\n__________________________________________________________\n[Graph/Diagram]",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Assume Frank Sugar Co. is earning zero economic profit. Draw correctly labeled side-by-side graphs for the\nsugar market and Frank Sugar Co. and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium price and quantity, labeled and , respectively\n(ii) The profit-maximizing price and quantity for Frank Sugar Co., labeled and , respectively",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the demand for sugar increases and sugar is produced in a constant-cost industry.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "On your graph in part (a), show the short-run effect of the increased demand for sugar on the market\nprice, labeled P2, and the quantity sold by Frank Sugar Co., labeled QN.\n(ii) Compared to the equilibrium identified in part (a)(ii), what will happen to the short-run profit\nearned by Frank Sugar Co. as a result of the increased demand for sugar?\n(iii) When the market adjusts to long-run equilibrium, how will the market price of sugar in the long\nrun compare to ? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Instead, assume sugar consumption has a negative impact on public health over time and the negative\nimpact of sugar on health is underestimated by consumers. Draw a correctly labeled graph of the market, with\nthe marginal social benefit ( ), marginal private benefit ( ), marginal social cost ( ), and marginal\nprivate cost ( ) curves, and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium quantity, labeled QM\n(ii) The socially optimal quantity, labeled",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume the government decides to intervene in the market to affect consumers’ incentives and to address\nthe negative impact of sugar consumption on public health. Which of the following policies would best achieve\nthat objective in the short run: a lump-sum tax, a per-unit tax, a lump-sum subsidy, or a per-unit subsidy?\nExplain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n3 GO ON TO THE NEXT PAGE.\n__________________________________________________________\n￼",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of the market for sugar and show the equilibrium price and quantity, labeled PM and QM, respectively.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show a horizontal demand curve (d = MR) for Frank Sugar Co. and label the firm’s profit-maximizing price PF at PM.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the firm’s graph must show the marginal cost (MC) curve and show the profit-maximizing quantity, labeled QF where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the firm’s graph must show the average total cost (ATC) curve tangent to the firm’s demand curve at QF and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "On your market graph from part (a), show a rightward shift in the market demand curve with a higher market price, labeled P2, and show an upward shift in the firm’s demand curve with a greater quantity sold by Frank Sugar Co., labeled QN.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "State that the profit earned by Frank Sugar Co. will increase in the short run. 1 point State that the market price in long-run equilibrium will be lower than P2 and explain that new firms will enter the market, which increases the market supply, lowering the market price back to PM where firms earn zero economic profit in the long run.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "Draw a correctly labeled graph with an upward-sloping supply curve, labeled MPC, a downward-sloping demand curve, labeled MPB, and show the market equilibrium quantity, labeled QM at the intersection of the MPB and MPC curves.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "For the second point, the graph must show a downward-sloping marginal social benefit (MSB) curve below the MPB curve, label the upward sloping curve MPC = MSC, and show the socially optimal quantity, labeled QS, at the intersection of the MSB and MSC curves.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "State that the government would impose a per-unit tax and explain that the tax would raise the price paid per unit AND decrease market equilibrium quantity to move it closer to the socially optimal quantity.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph of the market for sugar and show the equilibrium price and\nquantity, labeled PM and QM, respectively.\n\n1 point\nFor the second point, the graph must show a horizontal demand curve (d = MR) for Frank\nSugar Co. and label the firm’s profit-maximizing price PF at PM.\n\n1 point\nFor the third point, the firm’s graph must show the marginal cost (MC) curve and show the\nprofit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve tangent\nto the firm’s demand curve at QF and show the MC curve passing through the minimum point\nof the ATC curve.\n\n1 point\nTotal for part (a) 4 points\n(b) On your market graph from part (a), show a rightward shift in the market demand curve with\na higher market price, labeled P2, and show an upward shift in the firm’s demand curve with a\ngreater quantity sold by Frank Sugar Co., labeled QN.\n\n1 point\nState that the profit earned by Frank Sugar Co. will increase in the short run. 1 point\nState that the market price in long-run equilibrium will be lower than P2 and explain that new\nfirms will enter the market, which increases the market supply, lowering the market price\nback to PM where firms earn zero economic profit in the long run.\n1 point\nTotal for part (b) 3 points\n(c) Draw a correctly labeled graph with an upward-sloping supply curve, labeled MPC, a\ndownward-sloping demand curve, labeled MPB, and show the market equilibrium quantity,\nlabeled QM at the intersection of the MPB and MPC curves.\n\n1 point\nFor the second point, the graph must show a downward-sloping marginal social benefit (MSB)\ncurve below the MPB curve, label the upward sloping curve MPC = MSC, and show the\nsocially optimal quantity, labeled QS, at the intersection of the MSB and MSC curves.\n\n1 point\nTotal for part (c) 2 points\n(d) State that the government would impose a per-unit tax and explain that the tax would raise\nthe price paid per unit AND decrease market equilibrium quantity to move it closer to the\nsocially optimal quantity.\n1 point\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S2-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph of the market for sugar and show the equilibrium price and\nquantity, labeled PM and QM, respectively.\n\n1 point\nFor the second point, the graph must show a horizontal demand curve (d = MR) for Frank\nSugar Co. and label the firm’s profit-maximizing price PF at PM.\n\n1 point\nFor the third point, the firm’s graph must show the marginal cost (MC) curve and show the\nprofit-maximizing quantity, labeled QF where MR = MC.\n\n1 point\nFor the fourth point, the firm’s graph must show the average total cost (ATC) curve tangent\nto the firm’s demand curve at QF and show the MC curve passing through the minimum point\nof the ATC curve.\n\n1 point\nTotal for part (a) 4 points\n(b) On your market graph from part (a), show a rightward shift in the market demand curve with\na higher market price, labeled P2, and show an upward shift in the firm’s demand curve with a\ngreater quantity sold by Frank Sugar Co., labeled QN.\n\n1 point\nState that the profit earned by Frank Sugar Co. will increase in the short run. 1 point\nState that the market price in long-run equilibrium will be lower than P2 and explain that new\nfirms will enter the market, which increases the market supply, lowering the market price\nback to PM where firms earn zero economic profit in the long run.\n1 point\nTotal for part (b) 3 points\n(c) Draw a correctly labeled graph with an upward-sloping supply curve, labeled MPC, a\ndownward-sloping demand curve, labeled MPB, and show the market equilibrium quantity,\nlabeled QM at the intersection of the MPB and MPC curves.\n\n1 point\nFor the second point, the graph must show a downward-sloping marginal social benefit (MSB)\ncurve below the MPB curve, label the upward sloping curve MPC = MSC, and show the\nsocially optimal quantity, labeled QS, at the intersection of the MSB and MSC curves.\n\n1 point\nTotal for part (c) 2 points\n(d) State that the government would impose a per-unit tax and explain that the tax would raise\nthe price paid per unit AND decrease market equilibrium quantity to move it closer to the\nsocially optimal quantity.\n1 point\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Perfect Competition, Production & Cost Curves, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Perfect Competition、Production & Cost Curves、Externalities。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2022-S2-Q2",
+      "examId": "frq-2022-set2",
+      "year": 2022,
+      "set": "Set 2",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "International Trade & Tariffs (2022-S2-Q2)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "International Trade & Tariffs"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-trade-tariffs"
+      ],
+      "graphImage": "data/frq/assets/2022-S2-Q2.png",
+      "graphDescription": "New Zealand domestic wool market: Price ($) from $0 to $70 vs. Quantity from 0 to 500+. Domestic Demand: linear from (0, $70) through (300, $40) to (500, $20). Domestic Supply: linear from (0, $10) through (300, $40) to (500, $60). Autarky equilibrium at P=$40, Q=300. At world price $60: Qd=100, Qs=500.",
+      "promptIntro": "The graph provided depicts New Zealand’s domestic supply and demand for wool.",
+      "promptBody": "2. The graph provided depicts New Zealand’s domestic supply and demand for wool.\n(a) Calculate the consumer surplus if New Zealand does not trade with the rest of the world. Show your work.\n(b) Instead, assume New Zealand decides to trade wool in the world market. The current world price of wool is\nper unit, and New Zealand is a price taker in the world market.\n(i) How many units of wool will New Zealand export?\n(ii) What will happen to the consumer surplus of wool consumers in New Zealand when New Zealand\nbegins to trade with the rest of the world? Explain.\n(iii) Will total economic surplus in New Zealand increase, decrease, or remain unchanged when New\nZealand begins to trade wool in the world market? Explain using numbers.\n(c) Now assume domestic demand in New Zealand increases. Will New Zealand’s exports increase, decrease, or\nstay the same?\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4 GO ON TO THE NEXT PAGE.\n__________________________________________________________",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the consumer surplus if New Zealand does not trade with the rest of the world. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Instead, assume New Zealand decides to trade wool in the world market. The current world price of wool is\nper unit, and New Zealand is a price taker in the world market.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "How many units of wool will New Zealand export?\n(ii) What will happen to the consumer surplus of wool consumers in New Zealand when New Zealand\nbegins to trade with the rest of the world? Explain.\n(iii) Will total economic surplus in New Zealand increase, decrease, or remain unchanged when New\nZealand begins to trade wool in the world market? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now assume domestic demand in New Zealand increases. Will New Zealand’s exports increase, decrease, or\nstay the same?\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n4 GO ON TO THE NEXT PAGE.\n__________________________________________________________",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Calculate the consumer surplus in New Zealand before trade as $4,500 and show your work. 1 1 $9,000 Consumer Surplus = ×300×($70 − $40)= ×300×$30 = = $4,500 2 2 2",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "(i) State that New Zealand will export 400 units of wool. 1 point (ii) State that consumer surplus in New Zealand will decrease and explain with ONE of the following: • The domestic price will increase to the world price, which decreases the domestic quantity demanded of wool. • The consumer surplus decreased from $4,500 before trade to $500 after trade.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "(iii) State that total economic surplus in New Zealand will increase by $4,000 and explain that producer surplus will increase by $8,000 while consumer surplus will decrease by $4,000, resulting in an increase in total economic surplus.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) Calculate the consumer surplus in New Zealand before trade as $4,500 and show your\nwork.\n1 1 $9,000\nConsumer Surplus = ×300×($70 − $40)= ×300×$30 = = $4,500\n2 2 2\n1 point\n(b) (i) State that New Zealand will export 400 units of wool. 1 point\n(ii) State that consumer surplus in New Zealand will decrease and explain with ONE of the\nfollowing:\n• The domestic price will increase to the world price, which decreases the\ndomestic quantity demanded of wool.\n• The consumer surplus decreased from $4,500 before trade to $500 after trade.\n1 point\n(iii) State that total economic surplus in New Zealand will increase by $4,000 and explain that\nproducer surplus will increase by $8,000 while consumer surplus will decrease by $4,000,\nresulting in an increase in total economic surplus.\n1 point\nTotal for part (b) 3 points\n(c) State that New Zealand’s exports will decrease. 1 point\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S2-Q2):**\n\nQuestion 2: Short 5 points\n(a) Calculate the consumer surplus in New Zealand before trade as $4,500 and show your\nwork.\n1 1 $9,000\nConsumer Surplus = ×300×($70 − $40)= ×300×$30 = = $4,500\n2 2 2\n1 point\n(b) (i) State that New Zealand will export 400 units of wool. 1 point\n(ii) State that consumer surplus in New Zealand will decrease and explain with ONE of the\nfollowing:\n• The domestic price will increase to the world price, which decreases the\ndomestic quantity demanded of wool.\n• The consumer surplus decreased from $4,500 before trade to $500 after trade.\n1 point\n(iii) State that total economic surplus in New Zealand will increase by $4,000 and explain that\nproducer surplus will increase by $8,000 while consumer surplus will decrease by $4,000,\nresulting in an increase in total economic surplus.\n1 point\nTotal for part (b) 3 points\n(c) State that New Zealand’s exports will decrease. 1 point\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 2 | **Topics:** International Trade & Tariffs\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, I, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2）：International Trade & Tariffs。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2022-S2-Q3",
+      "examId": "frq-2022-set2",
+      "year": 2022,
+      "set": "Set 2",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls, Production & Cost Curves (2022-S2-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 6"
+      ],
+      "topics": [
+        "Price Controls",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2022-S2-Q3.png",
+      "graphDescription": "Natural monopoly graph: Price/Cost ($) vs. Quantity. Demand (D) from (0, $40) through (34, $23), (50, $15), (60, $10). MR from (0, $40) through (34, $6). LRATC downward-sloping through (50, $15) and (60, $13). MC crosses MR at (34, $6) and crosses D at (60, $10).",
+      "promptIntro": "The graph provided shows the demand () , long-run a verage total cost ( ), marginal cost ( ), and\nmarginal revenue ( ) curves for a natural monopoly.\n[Graph/Diagram]",
+      "promptBody": "3. The graph provided shows the demand () , long-run a verage total cost ( ), marginal cost ( ), and\nmarginal revenue ( ) curves for a natural monopoly.\n[Graph/Diagram]\n(a) Over the output range of 0 to 60 units, is this firm experiencing economies of scale, diseconomies of scale,\nor constant returns to scale? Explain.\n(b) Using numbers from the graph, identify the price and quantity produced at which the monopolist earns zero\neconomic profit.\n(c) Assume that regulators impose a price ceiling that results in the firm producing the socially optimal quantity\nin the short run.\n(i) Calculate the total revenue at the price ceiling. Show your work.\n(ii) Explain why the firm requires a subsidy to continue producing in the long run.\n(iii) Calculate the lump-sum subsidy that would be required for the monopolist to produce the socially\noptimal quantity in the long run. Show your work.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5 GO ON TO THE NEXT PAGE.\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Over the output range of 0 to 60 units, is this firm experiencing economies of scale, diseconomies of scale,\nor constant returns to scale? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using numbers from the graph, identify the price and quantity produced at which the monopolist earns zero\neconomic profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume that regulators impose a price ceiling that results in the firm producing the socially optimal quantity\nin the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the total revenue at the price ceiling. Show your work.\n(ii) Explain why the firm requires a subsidy to continue producing in the long run.\n(iii) Calculate the lump-sum subsidy that would be required for the monopolist to produce the socially\noptimal quantity in the long run. Show your work.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5 GO ON TO THE NEXT PAGE.\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State that the firm is experiencing economies of scale and explain that the long-run average total cost (LRATC) curve is downward sloping over the range of 0 to 60 units.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "(i) Calculate the total revenue at the socially optimal quantity as $600 and show your work. 1 point Total Revenue = Price × Quantity = $10 × 60 = $600 (ii) Explain that at the socially optimal quantity, the firm is earning negative economic profit in the short run because price is less than average total cost.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "(iii) Calculate the lump-sum subsidy as $180 and show your work. Lump-sum Subsidy = (LRATC − Price )× Quantity = ($13 − $10 )× 60 = $180",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) State that the firm is experiencing economies of scale and explain that the long-run\naverage total cost (LRATC) curve is downward sloping over the range of 0 to 60 units.\n1 point\n(b) State that the price is $15 and the quantity is 50 units. 1 point\n(c) (i) Calculate the total revenue at the socially optimal quantity as $600 and show your work. 1 point\nTotal Revenue = Price × Quantity = $10 × 60 = $600\n(ii) Explain that at the socially optimal quantity, the firm is earning negative economic profit\nin the short run because price is less than average total cost.\n1 point\n(iii) Calculate the lump-sum subsidy as $180 and show your work.\nLump-sum Subsidy = (LRATC − Price )× Quantity = ($13 − $10 )× 60 = $180\n1 point\nTotal for part (c) 3 points\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S2-Q3):**\n\nQuestion 3: Short 5 points\n(a) State that the firm is experiencing economies of scale and explain that the long-run\naverage total cost (LRATC) curve is downward sloping over the range of 0 to 60 units.\n1 point\n(b) State that the price is $15 and the quantity is 50 units. 1 point\n(c) (i) Calculate the total revenue at the socially optimal quantity as $600 and show your work. 1 point\nTotal Revenue = Price × Quantity = $10 × 60 = $600\n(ii) Explain that at the socially optimal quantity, the firm is earning negative economic profit\nin the short run because price is less than average total cost.\n1 point\n(iii) Calculate the lump-sum subsidy as $180 and show your work.\nLump-sum Subsidy = (LRATC − Price )× Quantity = ($13 − $10 )× 60 = $180\n1 point\nTotal for part (c) 3 points\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4, Unit 6 | **Topics:** Price Controls, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4, Unit 6）：Price Controls、Production & Cost Curves、Monopoly。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

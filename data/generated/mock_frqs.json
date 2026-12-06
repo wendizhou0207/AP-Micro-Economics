@@ -1,0 +1,375 @@
+[
+  {
+    "id": "gen-frq-01",
+    "number": 1,
+    "type": "Long FRQ",
+    "title": "Perfect Competition: Short-Run Loss, Shut-Down Decision, and Long-Run Adjustment",
+    "suggestedMinutes": 25,
+    "points": 10,
+    "unitTag": "Unit 3",
+    "skillTag": "PERF-COMP",
+    "topics": ["3.4 Types of Profit", "3.5 Profit Maximization", "3.6 Firms' Short-Run Decisions", "3.7 Perfect Competition"],
+    "question_types": ["graph_analysis", "cost_curves", "numerical_calculation"],
+    "promptTitle": "Perfectly Competitive Blueberry Market & Representative Firm",
+    "promptIntro": "Assume the market for blueberries is perfectly competitive and is a constant-cost industry. Currently, the market is in short-run equilibrium at a price of $6 per pound, and a typical firm (BerryGood Farms) is maximizing profit by producing 400 pounds per day.",
+    "promptBody": "At 400 pounds per day, BerryGood Farms has an average total cost (ATC) of $8 per pound and an average variable cost (AVC) of $5 per pound. The minimum possible average variable cost for BerryGood Farms is $4 per pound.",
+    "promptTask": "Answer parts (a) through (e) below. Show your work for all calculations and clearly label all graphs.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw correctly labeled side-by-side graphs for the blueberry market and for BerryGood Farms, showing each of the following in the current short-run equilibrium: (i) Market equilibrium price $6 and quantity Q_M; (ii) BerryGood's profit-maximizing quantity 400 pounds, labeled Q_F, and price $6; (iii) BerryGood's ATC and AVC curves; (iv) Shaded area representing BerryGood's economic profit or loss.",
+        "points": 4,
+        "scoringGuidelines": "1 pt: Market graph with downward D, upward S, P=$6, Q_M. 1 pt: Firm graph with horizontal D=MR=AR=$6 and upward MC intersecting MR at Q_F=400. 1 pt: U-shaped ATC and AVC with MC passing through minimums, ATC=$8 and AVC=$5 at Q_F=400 (ATC > P > AVC). 1 pt: Shaded rectangle between P=$6 and ATC=$8 from 0 to Q_F=400 labeled as economic loss.",
+        "graphRequirements": "Side-by-side graphs: Left = Market (D, S, P=$6, Q_M); Right = Firm (D=MR=$6, MC, ATC, AVC, Q_F=400, shaded loss rectangle from $6 to $8)."
+      },
+      {
+        "part": "b",
+        "prompt": "Calculate BerryGood Farms' daily economic profit or loss at 400 pounds. Show your work.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Economic loss of $800 (or -$800). Work: ($6 - $8) × 400 = -$800."
+      },
+      {
+        "part": "c",
+        "prompt": "Calculate BerryGood Farms' total fixed cost (TFC) per day. Show your work.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: TFC = $1,200. Work: AFC = ATC - AVC = $8 - $5 = $3; TFC = $3 × 400 = $1,200."
+      },
+      {
+        "part": "d",
+        "prompt": "Should BerryGood Farms continue to operate or shut down in the short run? Explain using numbers from the prompt.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Continue to operate. 1 pt: Explanation that P ($6) > AVC ($5) [or operating loss $800 < fixed cost loss $1,200], so revenue covers all variable costs and contributes toward fixed costs."
+      },
+      {
+        "part": "e",
+        "prompt": "Now assume no changes in demand or cost curves, and the industry moves to long-run equilibrium. (i) Explain what happens to the number of firms in the blueberry market. (ii) Show on your graphs from part (a) how the market supply curve and BerryGood's demand curve shift, and label the new long-run equilibrium price P_LR and firm quantity Q_LR.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Firms exit the industry due to short-run economic losses. 1 pt: Market S shifts left, raising price to P_LR = ATC_min; Firm's D=MR shifts up to P_LR tangent to ATC_min at Q_LR (> 400)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 10,
+      "breakdown": [
+        "Part (a): 4 points (Market graph, Firm MR=MC, ATC/AVC placement, Shaded loss)",
+        "Part (b): 1 point (Loss = $800)",
+        "Part (c): 1 point (TFC = $1,200)",
+        "Part (d): 2 points (Operate + P > AVC explanation)",
+        "Part (e): 2 points (Exit + Graph shifts to P_LR = ATC_min)"
+      ]
+    },
+    "modelAnswer": "(a) [Side-by-side graphs] Left: Market D and S intersect at P = $6, Q_M. Right: Horizontal D = MR = $6 intersects rising MC at Q_F = 400. ATC is at $8 above $6, AVC is at $5 below $6; MC passes through minimums of AVC and ATC. Shaded rectangle from P=$6 to ATC=$8 and 0 to 400 represents economic loss.\n(b) Profit = (P - ATC) × Q = ($6 - $8) × 400 = -$800 (an economic loss of $800/day).\n(c) AFC = ATC - AVC = $8 - $5 = $3/lb. TFC = AFC × Q = $3 × 400 = $1,200/day.\n(d) BerryGood Farms should continue to operate in the short run because price ($6) is greater than average variable cost ($5). Operating loses $800/day, which is less than the $1,200/day fixed cost loss it would incur by shutting down.\n(e) (i) Because firms earn economic losses, firms will exit the industry in the long run. (ii) Market supply shifts left (S to S1), raising market price to P_LR = ATC_min. BerryGood's horizontal D=MR curve shifts up to P_LR, where remaining firms produce Q_LR > 400 and earn zero economic profit.",
+    "analysis": "This Long FRQ tests the complete short-run-to-long-run mechanism in **Perfect Competition (Unit 3)**. Key checkpoints: (1) Always verify $P > AVC$ before deciding to shut down; (2) Remember $TFC = (ATC - AVC) \\times Q$; (3) In long-run exit, market supply shifts left, pushing price UP to $ATC_{\\min}$ and increasing remaining firms' output.",
+    "zhNote": "完全竞争常考长题模板：先画并排图（左市场右厂商），亏损但 P > AVC 时短期继续营业（亏 $800 < 固定成本 $1,200）；长期亏损导致厂商退出，市场供给左移、价格回升至 ATC 最低点，经济利润归零。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit3_production_cost_perfect_competition.md", "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule", "concept": "P >= AVC Shut-Down Rule & TFC" },
+      { "file": "knowledge_base/unit3_production_cost_perfect_competition.md", "section": "3.5 The Perfect Competition Model", "concept": "Side-by-Side Graphs & Long-Run Adjustment" }
+    ],
+    "common_pitfalls": [
+      "Drawing ATC minimum not on the MC curve.",
+      "Saying the firm should shut down because it has an economic loss (ignoring P > AVC).",
+      "Shifting the firm's cost curves instead of the market supply curve in the long run."
+    ]
+  },
+  {
+    "id": "gen-frq-02",
+    "number": 2,
+    "type": "Long FRQ",
+    "title": "Monopoly & Natural Monopoly Regulation",
+    "suggestedMinutes": 25,
+    "points": 10,
+    "unitTag": "Unit 4",
+    "skillTag": "MONOPOLY",
+    "topics": ["4.2 Monopoly", "4.2 Natural Monopoly Regulation", "4.3 Price Discrimination"],
+    "question_types": ["graph_analysis", "numerical_calculation"],
+    "promptTitle": "MetroPower Natural Monopoly Analysis",
+    "promptIntro": "MetroPower is the sole provider of municipal electricity in a city and operates as an unregulated natural monopoly. Its linear demand curve is P = 80 - 0.5Q (so MR = 80 - Q), and its marginal cost is constant at MC = $20. MetroPower has a fixed cost of $1,200.",
+    "promptBody": "Use the demand, marginal revenue, and cost information above to analyze MetroPower's unregulated and regulated outcomes.",
+    "promptTask": "Answer parts (a) through (e) below. Show your work for all calculations.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Calculate the profit-maximizing quantity (Q_M) and price (P_M) for the unregulated monopolist.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Q_M = 60 (80 - Q = 20 → Q = 60). 1 pt: P_M = $50 (80 - 0.5(60) = $50)."
+      },
+      {
+        "part": "b",
+        "prompt": "Calculate MetroPower's economic profit at the unregulated monopoly output.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: TR = $50 × 60 = $3,000 and TC = $1,200 + ($20 × 60) = $2,400. 1 pt: Economic profit = $600."
+      },
+      {
+        "part": "c",
+        "prompt": "Calculate the deadweight loss (DWL) created by the unregulated monopoly.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Competitive quantity Q_C = 120 (80 - 0.5Q = 20 → Q = 120). 1 pt: DWL = 1/2 × (120 - 60) × ($50 - $20) = $900."
+      },
+      {
+        "part": "d",
+        "prompt": "Suppose city regulators enforce socially optimal (allocatively efficient) pricing by setting P = MC. (i) What quantity will MetroPower produce? (ii) Will MetroPower earn an economic profit or loss, and by how much? Explain why.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Q = 120. 1 pt: Economic loss of $1,200 (the fixed cost), because P = MC = $20 covers variable cost ($20/unit) but leaves ATC ($30) > P, requiring a $1,200 lump-sum subsidy."
+      },
+      {
+        "part": "e",
+        "prompt": "Instead of P = MC regulation, suppose MetroPower is able to practice perfect (first-degree) price discrimination. How would this affect consumer surplus and deadweight loss compared to the unregulated single-price monopoly?",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Consumer surplus decreases to $0. 1 pt: Deadweight loss decreases to $0 (eliminated) because MR = D and output expands to Q_C = 120."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 10,
+      "breakdown": [
+        "Part (a): 2 points (Q_M = 60, P_M = $50)",
+        "Part (b): 2 points (Profit = $600)",
+        "Part (c): 2 points (DWL = $900)",
+        "Part (d): 2 points (Q = 120, Loss = $1,200)",
+        "Part (e): 2 points (CS = $0, DWL = $0)"
+      ]
+    },
+    "modelAnswer": "(a) Set MR = MC: 80 - Q = 20 → Q_M = 60. Plug into Demand: P_M = 80 - 0.5(60) = $50.\n(b) TR = $50 × 60 = $3,000. TC = FC + VC = $1,200 + ($20 × 60) = $2,400. Economic Profit = $3,000 - $2,400 = $600.\n(c) Competitive output where P = MC: 80 - 0.5Q = 20 → 0.5Q = 60 → Q_C = 120. DWL = 1/2 × (120 - 60) × ($50 - $20) = 1/2 × 60 × 30 = $900.\n(d) (i) At P = MC = $20, Q = 120. (ii) MetroPower incurs an economic loss of $1,200 (its fixed cost), because P ($20) is less than ATC ($2,400/120 + ... wait: TC at 120 = 1,200 + 2,400 = 3,600 → ATC = $30 > $20). A lump-sum subsidy of $1,200 is needed to keep it operating.\n(e) Under perfect price discrimination, consumer surplus falls to $0 (all surplus is captured by the firm) and deadweight loss falls to $0 (since MR = D, output rises to Q_C = 120).",
+    "analysis": "This Long FRQ connects **Monopoly profit maximization**, **Natural Monopoly regulation**, and **Perfect Price Discrimination** (Unit 4). Note that when MC is constant and FC > 0, ATC = FC/Q + MC is always strictly decreasing, so P = MC always yields a loss equal to FC!",
+    "zhNote": "垄断与自然垄断管制经典计算：1) MR=MC定产量，代回Demand定价格；2) DWL = 1/2 × (Qc - Qm) × (Pm - MC)；3) 自然垄断 P=MC 社会最优定价必然亏损（亏损额等于固定成本），需要一次性补贴；4) 完全价格歧视使 CS=0 且 DWL=0。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.2 Monopoly", "concept": "Monopoly Profit Max & Natural Monopoly Regulation" },
+      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.3 Price Discrimination", "concept": "Perfect Price Discrimination" }
+    ],
+    "common_pitfalls": [
+      "Reading P_M from MR = MC ($20) instead of plugging Q_M into the Demand curve ($50).",
+      "Forgetting the 1/2 factor when calculating the DWL triangle."
+    ]
+  },
+  {
+    "id": "gen-frq-03",
+    "number": 3,
+    "type": "Short FRQ",
+    "title": "Oligopoly & Game Theory Payoff Matrix",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 4",
+    "skillTag": "GAME-THEORY",
+    "topics": ["4.5 Oligopoly and Game Theory"],
+    "question_types": ["game_theory"],
+    "promptTitle": "TechStream vs. StreamMax Pricing Game",
+    "promptIntro": "Two competing streaming platforms, TechStream and StreamMax, are deciding whether to Charge $15/month or Charge $10/month. The payoff matrix below shows monthly profits in millions of dollars, with TechStream's profit listed first (left) and StreamMax's profit listed second (right).",
+    "promptBody": "Payoff Matrix (TechStream, StreamMax):\n- TechStream $15, StreamMax $15 → ($120M, $120M)\n- TechStream $15, StreamMax $10 → ($40M, $150M)\n- TechStream $10, StreamMax $15 → ($150M, $40M)\n- TechStream $10, StreamMax $10 → ($75M, $75M)",
+    "promptTask": "Answer parts (a) through (d) below.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Does TechStream have a dominant strategy? Explain using numbers from the payoff matrix.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Yes, Charge $10/month. 1 pt: If StreamMax charges $15, $150M ($10) > $120M ($15); if StreamMax charges $10, $75M ($10) > $40M ($15)."
+      },
+      {
+        "part": "b",
+        "prompt": "Identify the Nash equilibrium of this game.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: (TechStream $10, StreamMax $10) with payoffs ($75M, $75M)."
+      },
+      {
+        "part": "c",
+        "prompt": "Suppose both firms successfully collude to charge $15/month, but StreamMax considers cheating. What is StreamMax's incentive to cheat in terms of dollar profit?",
+        "points": 1,
+        "scoringGuidelines": "1 pt: StreamMax's profit would increase by $30M (from $120M to $150M) by undercutting to $10 while TechStream charges $15."
+      },
+      {
+        "part": "d",
+        "prompt": "Now suppose the government imposes a $40M fine on any firm that charges $10/month (subtracting $40M from any payoff where a firm chooses $10). Identify the new Nash equilibrium.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: (TechStream $15, StreamMax $15) with payoffs ($120M, $120M), because $10 payoffs drop to ($110M vs $120M) and ($35M vs $40M)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 2 points (Dominant strategy + numerical comparison)",
+        "Part (b): 1 point (Nash equilibrium)",
+        "Part (c): 1 point (Incentive to cheat = $30M gain)",
+        "Part (d): 1 point (New Nash equilibrium after fine)"
+      ]
+    },
+    "modelAnswer": "(a) Yes, TechStream has a dominant strategy to charge $10/month. If StreamMax charges $15, TechStream earns $150M by charging $10 vs. $120M by charging $15. If StreamMax charges $10, TechStream earns $75M by charging $10 vs. $40M by charging $15.\n(b) The Nash equilibrium is (TechStream charges $10, StreamMax charges $10), yielding ($75M, $75M).\n(c) StreamMax has an incentive to cheat because undercutting to $10 while TechStream charges $15 raises StreamMax's profit by $30M (from $120M to $150M).\n(d) With a $40M fine on charging $10, TechStream's payoffs for $10 become $110M (< $120M) and $35M (< $40M), and similarly for StreamMax. Both now have a dominant strategy to charge $15, so the new Nash equilibrium is ($15, $15) with payoffs ($120M, $120M).",
+    "analysis": "AP Micro FRQ #3 frequently tests **2×2 Payoff Matrices** plus a **payoff modification** in the final part (like a tax, fine, or subsidy). Always re-check best responses after modifying the matrix!",
+    "zhNote": "博弈论支付矩阵（囚徒困境）解题步骤：1) 固定对手选项逐一比较找占优策略（写明具体数字对比）；2) 双方占优策略交汇即为纳什均衡；3) 最后一问常考政府罚款/补贴改变矩阵后重新找均衡。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.5 Oligopoly & Game Theory", "concept": "Dominant Strategy, Nash Equilibrium & Matrix Modification" }
+    ],
+    "common_pitfalls": [
+      "Saying a strategy is dominant without comparing payoffs across BOTH of the rival's possible actions.",
+      "Applying the $40M fine to the wrong player or only one cell."
+    ]
+  },
+  {
+    "id": "gen-frq-04",
+    "number": 4,
+    "type": "Short FRQ",
+    "title": "Factor Markets: Monopsony vs. Competitive Labor Market",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 5",
+    "skillTag": "FACTOR-MKT",
+    "topics": ["5.1 Introduction to Factor Markets", "5.4 Monopsonistic Markets"],
+    "question_types": ["factor_markets", "graph_analysis"],
+    "promptTitle": "TimberTown Monopsony Employer",
+    "promptIntro": "TimberCorp is the only employer of loggers in a remote town and hires workers in a monopsonistic labor market.",
+    "promptBody": "TimberCorp sells lumber in a perfectly competitive output market. Assume no wage discrimination.",
+    "promptTask": "Answer parts (a) through (c) below.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw a correctly labeled graph for TimberCorp's labor market showing the marginal revenue product (MRP) curve, labor supply (S) curve, and marginal resource cost (MRC) curve. Label the profit-maximizing quantity of labor L_M and the wage paid W_M.",
+        "points": 3,
+        "scoringGuidelines": "1 pt: Downward MRP and upward S curve. 1 pt: Upward MRC curve lying strictly above S. 1 pt: L_M at MRP = MRC intersection, and W_M read DOWN from the S curve at L_M.",
+        "graphRequirements": "Vertical axis = Wage (W), Horizontal axis = Quantity of Labor (L). Downward MRP, upward S, upward MRC above S. L_M at MRP=MRC; W_M on S at L_M."
+      },
+      {
+        "part": "b",
+        "prompt": "Explain why TimberCorp's marginal resource cost (MRC) curve lies above its labor supply curve.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Because the firm faces an upward-sloping supply curve, to hire an additional worker it must pay a higher wage not only to the new worker but also to all previously hired workers."
+      },
+      {
+        "part": "c",
+        "prompt": "On your graph from part (a), label the quantity of labor L_C and wage W_C that would prevail if the labor market were perfectly competitive instead of a monopsony.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: L_C and W_C labeled at the intersection of MRP and S (with L_C > L_M and W_C > W_M)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 3 points (MRP/S, MRC > S, L_M at MRP=MRC & W_M on S)",
+        "Part (b): 1 point (Explanation of MRC > S)",
+        "Part (c): 1 point (Competitive L_C, W_C at MRP = S)"
+      ]
+    },
+    "modelAnswer": "(a) [Graph] Downward-sloping MRP, upward-sloping S, and upward-sloping MRC lying above S. Profit-maximizing employment L_M is at MRP = MRC; wage W_M is found by going vertically down from L_M to the S curve.\n(b) Because TimberCorp is the sole buyer facing an upward-sloping labor supply curve, hiring one more worker requires raising the wage for that worker AND all previously hired workers, making MRC > W.\n(c) In a competitive labor market, equilibrium (L_C, W_C) occurs where MRP intersects S, resulting in higher employment (L_C > L_M) and a higher wage (W_C > W_M).",
+    "analysis": "Monopsony graphs are a favorite Short FRQ topic. The #1 rule: **L_M comes from MRP = MRC, W_M comes from Supply S**!",
+    "zhNote": "买方垄断（Monopsony）作图核心：MRC 位于劳动力供给曲线 S 上方（因为增雇一人必须给所有现有工人加薪）；雇佣量 Lm 由 MRP=MRC 决定，工资 Wm 必须向下落到 S 曲线上读取。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit5_factor_markets.md", "section": "5.4 Monopsony (Single Buyer of Labor)", "concept": "Monopsony Graph & MRC > S" }
+    ],
+    "common_pitfalls": [
+      "Reading W_M off the MRP = MRC intersection instead of going down to the Supply curve.",
+      "Drawing MRC below S instead of above S."
+    ]
+  },
+  {
+    "id": "gen-frq-05",
+    "number": 5,
+    "type": "Short FRQ",
+    "title": "Market Failure: Negative Production Externality & Pigouvian Tax",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 6",
+    "skillTag": "EXTERNALITIES",
+    "topics": ["6.1 Socially Efficient and Inefficient Market Outcomes", "6.2 Externalities"],
+    "question_types": ["externalities", "graph_analysis"],
+    "promptTitle": "Steel Production Pollution Externality",
+    "promptIntro": "Steel production in a competitive market generates air pollution that imposes a constant marginal external cost (MEC) on nearby residents. Assume there are no consumption externalities (MSB = MPB).",
+    "promptBody": "Analyze the unregulated market outcome and government policy intervention.",
+    "promptTask": "Answer parts (a) through (d) below.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw a correctly labeled graph of the steel market showing: (i) Marginal Private Benefit (MPB = MSB); (ii) Marginal Private Cost (MPC) and Marginal Social Cost (MSC); (iii) Market equilibrium quantity Q_M and socially optimal quantity Q_S; (iv) Shaded deadweight loss (DWL) at Q_M.",
+        "points": 3,
+        "scoringGuidelines": "1 pt: Downward MPB=MSB and upward MPC. 1 pt: Upward MSC parallel and above MPC, with Q_M at MPB=MPC and Q_S at MSB=MSC (Q_M > Q_S). 1 pt: DWL triangle shaded between MSC and MSB from Q_S to Q_M (tip pointing left to Q_S).",
+        "graphRequirements": "Vertical axis = Price/Cost ($), Horizontal axis = Quantity (Q). MSC parallel above MPC. Q_S < Q_M. DWL triangle pointing left to Q_S."
+      },
+      {
+        "part": "b",
+        "prompt": "What specific type of government tax would move the market from Q_M to Q_S, and how large must the tax be?",
+        "points": 1,
+        "scoringGuidelines": "1 pt: A per-unit (excise) tax equal to the marginal external cost (MEC = MSC - MPC) at Q_S."
+      },
+      {
+        "part": "c",
+        "prompt": "Explain why a lump-sum tax on steel producers would NOT move the market output to Q_S in the short run.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: A lump-sum tax increases fixed cost (and ATC) but does not change marginal private cost (MPC), so profit-maximizing output remains at Q_M."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 3 points (Curves, Q_M & Q_S, DWL triangle)",
+        "Part (b): 1 point (Per-unit tax = MEC)",
+        "Part (c): 1 point (Lump-sum tax doesn't shift MC/MPC)"
+      ]
+    },
+    "modelAnswer": "(a) [Graph] Downward-sloping MPB = MSB. Upward-sloping MPC and upward-sloping MSC lying parallel above MPC (vertical distance = MEC). Q_M is at MPB = MPC; Q_S is at MSB = MSC (Q_S < Q_M). Shaded DWL triangle lies between MSC and MSB from Q_S to Q_M, with its tip pointing left at Q_S.\n(b) A per-unit excise tax equal to the marginal external cost (MEC) at Q_S.\n(c) A lump-sum tax is a fixed cost that does not affect marginal private cost (MPC), so producers have no incentive to reduce output from Q_M to Q_S in the short run.",
+    "analysis": "Externalities are the centerpiece of **Unit 6**. Always distinguish **per-unit** (shifts MC/MPC, fixes externality) from **lump-sum** (shifts FC/ATC only, leaves Q unchanged).",
+    "zhNote": "负生产外部性作图要点：MSC 平行位于 MPC 上方（垂直距离为 MEC）；市场均衡 Qm > 社会最优 Qs；无谓损失（DWL）三角形尖端永远指向社会最优产量 Qs；必须用从量税（per-unit tax = MEC）而非一次性税（lump-sum tax）来纠正。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit6_market_failure_government.md", "section": "6.2 Externalities", "concept": "Negative Production Externality & Per-Unit vs Lump-Sum Tax" }
+    ],
+    "common_pitfalls": [
+      "Pointing the DWL triangle right toward Q_M instead of left toward Q_S.",
+      "Forgetting to specify 'per-unit' tax."
+    ]
+  },
+  {
+    "id": "gen-frq-06",
+    "number": 6,
+    "type": "Short FRQ",
+    "title": "Comparative Advantage, Terms of Trade & PPC",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 1",
+    "skillTag": "COMP-ADV",
+    "topics": ["1.3 Production Possibilities Curve", "1.4 Comparative Advantage and Trade"],
+    "question_types": ["numerical_calculation", "graph_analysis"],
+    "promptTitle": "Northland and Southland Production Possibilities",
+    "promptIntro": "Northland and Southland both produce Apples and Bikes using the same amount of labor hours. With 100 labor hours, Northland can produce either 200 Apples or 50 Bikes. With 100 labor hours, Southland can produce either 120 Apples or 60 Bikes. Assume constant opportunity costs.",
+    "promptBody": "Use the output data above to determine comparative advantage and gains from trade.",
+    "promptTask": "Answer parts (a) through (d) below.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Which country has an absolute advantage in producing Bikes? Explain.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Southland, because with the same 100 labor hours it can produce more Bikes (60 > 50)."
+      },
+      {
+        "part": "b",
+        "prompt": "Which country has a comparative advantage in producing Apples? Show the opportunity costs for both countries.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Northland's OC of 1 Apple = 50/200 = 0.25 Bikes; Southland's OC of 1 Apple = 60/120 = 0.50 Bikes. 1 pt: Northland has comparative advantage in Apples (0.25 < 0.50)."
+      },
+      {
+        "part": "c",
+        "prompt": "If Northland and Southland specialize and trade, would a terms of trade of 1 Bike for 3 Apples be mutually beneficial? Explain.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Yes, because Northland's OC of 1 Bike is 4 Apples and Southland's OC of 1 Bike is 2 Apples; 3 Apples lies strictly between 2 and 4."
+      },
+      {
+        "part": "d",
+        "prompt": "Draw a correctly labeled PPC for Northland (with Bikes on the vertical axis and Apples on the horizontal axis) and plot a point T that is unattainable without trade but attainable with specialization and trade.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Straight-line PPC from 50 Bikes (y-intercept) to 200 Apples (x-intercept), with point T plotted strictly outside the PPC."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 1 point (Southland absolute advantage in Bikes)",
+        "Part (b): 2 points (OC calculations + Northland comparative advantage in Apples)",
+        "Part (c): 1 point (Terms of trade 2 < 3 < 4)",
+        "Part (d): 1 point (Linear PPC + point T outside PPC)"
+      ]
+    },
+    "modelAnswer": "(a) Southland has the absolute advantage in Bikes because it can produce 60 Bikes with 100 labor hours compared to Northland's 50 Bikes.\n(b) Northland's OC of 1 Apple = 50/200 = 0.25 Bikes. Southland's OC of 1 Apple = 60/120 = 0.50 Bikes. Northland has the comparative advantage in Apples because its opportunity cost (0.25 Bikes) is lower than Southland's (0.50 Bikes).\n(c) Yes, 1 Bike for 3 Apples is mutually beneficial. Southland's OC of 1 Bike is 2 Apples (120/60), and Northland's OC of 1 Bike is 4 Apples (200/50). Since 2 < 3 < 4, both countries gain from trade.\n(d) [Graph] Linear PPC for Northland connecting (0, 50 Bikes) to (200 Apples, 0), with point T plotted outside (above/right of) the line.",
+    "analysis": "Unit 1 comparative advantage questions are almost guaranteed points if you check **Output vs. Input** first. Here, both countries use 100 hours, so it's an **Output** problem (OOO: Output Other Over). Also note that constant opportunity cost means a **straight-line** PPC!",
+    "zhNote": "比较优势（产出型问题 OOO）：机会成本 = 放弃的另一种商品数量 / 得到的本商品数量。贸易条件（Terms of Trade）必须严格介于两国机会成本之间（2 < 3 < 4）；专业化分工与贸易不移动 PPC，但使消费点 T 可以达到 PPC 外部。",
+    "kbRefs": [
+      { "file": "knowledge_base/unit1_basic_economic_concepts.md", "section": "1.3 Production Possibilities Curve (PPC)", "concept": "Linear PPC & Consumption Outside PPC" },
+      { "file": "knowledge_base/unit1_basic_economic_concepts.md", "section": "1.4 Comparative Advantage & Gains from Trade", "concept": "Output Opportunity Cost & Terms of Trade" }
+    ],
+    "common_pitfalls": [
+      "Drawing a bowed-out PPC when the prompt specifies constant opportunity costs.",
+      "Using Input formula (IOU) on an Output table."
+    ]
+  }
+]

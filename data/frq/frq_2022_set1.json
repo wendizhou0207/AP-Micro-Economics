@@ -1,0 +1,315 @@
+{
+  "id": "frq-2022-set1",
+  "year": 2022,
+  "set": "Set 1",
+  "title": "2022 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2022-S1-Q1",
+      "examId": "frq-2022-set1",
+      "year": 2022,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Price Controls, Taxes & Tax Incidence (2022-S1-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4",
+        "Unit 6"
+      ],
+      "topics": [
+        "Price Controls",
+        "Taxes & Tax Incidence",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "A firm has a patent on a new carbon-capture technology, making it the only producer of that device. The firm is\ncurrently earning a positive economic profit and is producing the profit-maximizing level of output.",
+      "promptBody": "1. A firm has a patent on a new carbon-capture technology, making it the only producer of that device. The firm is\ncurrently earning a positive economic profit and is producing the profit-maximizing level of output.\n(a) Draw a correctly labeled graph for the firm and show each of the following.\n(i) The quantity of carbon-capture devices produced by the firm, labeled QM\n(ii) The price charged by the firm, labeled P M\n(iii) The area representing consumer surplus, shaded completely\n(b) The government is considering different options to regulate the firm.\n(i) Suppose the government is considering taxing the firm. Could using a per-unit tax change the firm's\noutput to the socially optimal quantity? Explain.\n(ii) Instead, suppose the government imposes a price ceiling so that the firm produces the socially\noptimal quantity. On your graph in part (a), label the quantity and price after the price ceiling is\nimposed as Qc and Pc.\n(iii) At the price and the quantity identified in part (b )(ii), is the firm earning positive economic profit?\nExplain.\n(c) Assume the government decides not to regulate the firm and instead the firm produces the quantity of output\nthat maximizes total revenue.\n(i) If the firm now increases its output by one unit, would marginal revenue be positive, negative, or\nzero? Explain.\n(ii) Starting at the total-revenue-maximizing quantity, if the firm reduces the price by 10%, would the\nquantity demanded increase by less than 10%, by more than 10%, or by exactly 10% ?\n3\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for the firm and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The quantity of carbon-capture devices produced by the firm, labeled QM\n(ii) The price charged by the firm, labeled P M\n(iii) The area representing consumer surplus, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "The government is considering different options to regulate the firm.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Suppose the government is considering taxing the firm. Could using a per-unit tax change the firm's\noutput to the socially optimal quantity? Explain.\n(ii) Instead, suppose the government imposes a price ceiling so that the firm produces the socially\noptimal quantity. On your graph in part (a), label the quantity and price after the price ceiling is\nimposed as Qc and Pc.\n(iii) At the price and the quantity identified in part (b )(ii), is the firm earning positive economic profit?\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume the government decides not to regulate the firm and instead the firm produces the quantity of output\nthat maximizes total revenue.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "If the firm now increases its output by one unit, would marginal revenue be positive, negative, or\nzero? Explain.\n(ii) Starting at the total-revenue-maximizing quantity, if the firm reduces the price by 10%, would the\nquantity demanded increase by less than 10%, by more than 10%, or by exactly 10% ?\n3\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph for a monopoly showing downward-sloping demand (D) and marginal revenue (MR) curves with the MR curve below the demand curve.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show the marginal cost (MC) curve and the profit-maximizing quantity, labeled QM, where MR=MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "For the third point, the graph must show the profit-maximizing price, labeled PM, from the demand curve at QM.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "For the fourth point, the graph must show the average total cost (ATC) curve below the demand curve at QM and show the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "For the fifth point, the graph must show a completely shaded area of the consumer surplus.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "State no and explain that a per-unit tax would shift the MC curve upward and intersect the MR curve at a lower quantity, which decreases the firm’s profit- maximizing quantity, not increases it to the socially optimal quantity where MC=D.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "B",
+          "criterion": "(ii) On your graph from part (a), show the socially optimal quantity labeled as QC and the price ceiling labeled as PC at MC=D.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "B",
+          "criterion": "(iii) State that the firm is earning positive economic profit and explain that ATC is less than PC at QC, as shown. Scoring Note: The answer should be consistent with the position of the ATC curve with respect to the demand curve at QC on the graph drawn in part (b)(ii). The firm will not earn positive economic profit if the ATC curve is drawn such that ATC>PC or ATC=PC at QC.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "(i) State that marginal revenue will be negative and explain that after total revenue is maximized, TR decreases since the firm moves onto the inelastic portion of the demand curve.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\n(a) Draw a correctly labeled graph for a monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the\ndemand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled QM, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled PM,\nfrom the demand curve at QM.\n\n1 point\nFor the fourth point, the graph must show the average total cost (ATC) curve\nbelow the demand curve at QM and show the MC curve passing through the\nminimum point of the ATC curve.\n\n1 point\nFor the fifth point, the graph must show a completely shaded area of the\nconsumer surplus.\n\n1 point\nTotal for part (a) 5 points\n(b)(i) State no and explain that a per-unit tax would shift the MC curve upward and\nintersect the MR curve at a lower quantity, which decreases the firm’s profit-\nmaximizing quantity, not increases it to the socially optimal quantity where\nMC=D.\n1 point\n(ii) On your graph from part (a), show the socially optimal quantity labeled as QC\nand the price ceiling labeled as PC at MC=D.\n\n1 point\n(iii) State that the firm is earning positive economic profit and explain that ATC is less\nthan PC at QC, as shown.\nScoring Note: The answer should be consistent with the position of the ATC\ncurve with respect to the demand curve at QC on the graph drawn in part (b)(ii).\nThe firm will not earn positive economic profit if the ATC curve is drawn such\nthat ATC>PC or ATC=PC at QC.\n1 point\nTotal for part (b) 3 points\n(c) (i) State that marginal revenue will be negative and explain that after total revenue\nis maximized, TR decreases since the firm moves onto the inelastic portion of the\ndemand curve.\n1 point\n(ii) State that the percentage increase in quantity demanded will be less than 10%. 1 point\nTotal for part (c) 2 points\nTotal for question 1 10 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S1-Q1):**\n\nQuestion 1: Long 10 points\n(a) Draw a correctly labeled graph for a monopoly showing downward-sloping\ndemand (D) and marginal revenue (MR) curves with the MR curve below the\ndemand curve.\n\n1 point\nFor the second point, the graph must show the marginal cost (MC) curve and the\nprofit-maximizing quantity, labeled QM, where MR=MC.\n\n1 point\nFor the third point, the graph must show the profit-maximizing price, labeled PM,\nfrom the demand curve at QM.\n\n1 point\nFor the fourth point, the graph must show the average total cost (ATC) curve\nbelow the demand curve at QM and show the MC curve passing through the\nminimum point of the ATC curve.\n\n1 point\nFor the fifth point, the graph must show a completely shaded area of the\nconsumer surplus.\n\n1 point\nTotal for part (a) 5 points\n(b)(i) State no and explain that a per-unit tax would shift the MC curve upward and\nintersect the MR curve at a lower quantity, which decreases the firm’s profit-\nmaximizing quantity, not increases it to the socially optimal quantity where\nMC=D.\n1 point\n(ii) On your graph from part (a), show the socially optimal quantity labeled as QC\nand the price ceiling labeled as PC at MC=D.\n\n1 point\n(iii) State that the firm is earning positive economic profit and explain that ATC is less\nthan PC at QC, as shown.\nScoring Note: The answer should be consistent with the position of the ATC\ncurve with respect to the demand curve at QC on the graph drawn in part (b)(ii).\nThe firm will not earn positive economic profit if the ATC curve is drawn such\nthat ATC>PC or ATC=PC at QC.\n1 point\nTotal for part (b) 3 points\n(c) (i) State that marginal revenue will be negative and explain that after total revenue\nis maximized, TR decreases since the firm moves onto the inelastic portion of the\ndemand curve.\n1 point\n(ii) State that the percentage increase in quantity demanded will be less than 10%. 1 point\nTotal for part (c) 2 points\nTotal for question 1 10 points",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4, Unit 6 | **Topics:** Price Controls, Taxes & Tax Incidence, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Address each labeled part (A, I, B, I, C, I) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4, Unit 6）：Price Controls、Taxes & Tax Incidence、Production & Cost Curves。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2022-S1-Q2",
+      "examId": "frq-2022-set1",
+      "year": 2022,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2022-S1-Q2)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 5",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopsony Labor Market",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2022-S1-Q2.png",
+      "graphDescription": "Positive consumption externality in the guava market (Bueno): Price per Unit ($) vs. Quantity. MPC = MSC upward-sloping through (Q0, $5) and (Q1, $7). MPB downward-sloping through (Q0, $5) and (Q1, $4). MSB parallel above MPB through (Q0, $8), (Q1, $7), and (Q2, $5).",
+      "promptIntro": "Bueno is a firm that produces and sells guava, a type of fruit. The market for guava is perfectly competitive.\nThe marginal private benefit (MPB), marginal private cost (MPC), marginal social benefit (MSB), and marginal\nsocial cost (MSC) curves are illustrated in the graph provided.\n[Graph/Diagram]",
+      "promptBody": "2. Bueno is a firm that produces and sells guava, a type of fruit. The market for guava is perfectly competitive.\nThe marginal private benefit (MPB), marginal private cost (MPC), marginal social benefit (MSB), and marginal\nsocial cost (MSC) curves are illustrated in the graph provided.\n[Graph/Diagram]\n(a) Identify the kind of market failure represented by this graph.\n(b) Using numbers from the graph, identify the marginal external benefit.\n(c) Assume the guava market is in short-run equilibrium and Bueno hires workers in a perfectly competitive\nlabor market at a wage of $20 per hour. The marginal product of the last worker hired was 6 units of guava per\nhour.\n(i) Calculate the change in Bueno's profit per hour from the last worker hired. Show your work.\n(ii) Suppose that the government decides to provide a per-unit subsidy to consumers who buy guava.\nHow would the per-unit subsidy affect Bueno's marginal revenue product curve? Explain.\n(d) Instead of hiring workers in a perfectly competitive labor market, assume Bueno hires workers in a\nmonopsony labor market. Will the number of workers hired increase, decrease, or stay the same? Explain.\n4\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n__________________________________________________________",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the kind of market failure represented by this graph.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using numbers from the graph, identify the marginal external benefit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume the guava market is in short-run equilibrium and Bueno hires workers in a perfectly competitive\nlabor market at a wage of $20 per hour. The marginal product of the last worker hired was 6 units of guava per\nhour.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the change in Bueno's profit per hour from the last worker hired. Show your work.\n(ii) Suppose that the government decides to provide a per-unit subsidy to consumers who buy guava.\nHow would the per-unit subsidy affect Bueno's marginal revenue product curve? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Instead of hiring workers in a perfectly competitive labor market, assume Bueno hires workers in a\nmonopsony labor market. Will the number of workers hired increase, decrease, or stay the same? Explain.\n4\n__________________________________________________________\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n__________________________________________________________",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "C",
+          "criterion": "(i) State that the change in profit per hour for Bueno is $10 and show your work. Change in Profit per Hour = Marginal Revenue Product (MRP) − Marginal Factor Cost (MFC) = ($5 × 6) − $20 = $30 − $20 = $10",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "(ii) State that Bueno’s MRP curve would shift up (or to the right) and explain that the subsidy would increase the demand for guava and increase the price paid by buyers, which would increase MRP for each worker and shift the curve to the right.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "D",
+          "criterion": "following: • The MFC for a monopsony is greater than the MFC for a perfectly competitive labor market. • The MFC increases as the monopsony pays higher wages for every worker as it hires more workers whereas the MFC (or wage) is constant for a firm in a perfectly competitive labor market.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\n(a) State that there is a positive consumption externality. 1 point\n(b) State that the marginal external benefit is $3. 1 point\n(c) (i) State that the change in profit per hour for Bueno is $10 and show your work.\nChange in Profit per Hour\n= Marginal Revenue Product (MRP) − Marginal Factor Cost (MFC)\n= ($5 × 6) − $20 = $30 − $20 = $10\n1 point\n(ii) State that Bueno’s MRP curve would shift up (or to the right) and explain that the\nsubsidy would increase the demand for guava and increase the price paid by buyers,\nwhich would increase MRP for each worker and shift the curve to the right.\n1 point\nTotal for part (c) 2 points\n(d) State that the number of workers hired will decrease as the quantity of labor hired will\noccur at a lower quantity of labor where MFC=MRP and explain with ONE of the\nfollowing:\n• The MFC for a monopsony is greater than the MFC for a perfectly competitive\nlabor market.\n• The MFC increases as the monopsony pays higher wages for every worker as it\nhires more workers whereas the MFC (or wage) is constant for a firm in a\nperfectly competitive labor market.\n1 point\nTotal for question 2 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S1-Q2):**\n\nQuestion 2: Short 5 points\n(a) State that there is a positive consumption externality. 1 point\n(b) State that the marginal external benefit is $3. 1 point\n(c) (i) State that the change in profit per hour for Bueno is $10 and show your work.\nChange in Profit per Hour\n= Marginal Revenue Product (MRP) − Marginal Factor Cost (MFC)\n= ($5 × 6) − $20 = $30 − $20 = $10\n1 point\n(ii) State that Bueno’s MRP curve would shift up (or to the right) and explain that the\nsubsidy would increase the demand for guava and increase the price paid by buyers,\nwhich would increase MRP for each worker and shift the curve to the right.\n1 point\nTotal for part (c) 2 points\n(d) State that the number of workers hired will decrease as the quantity of labor hired will\noccur at a lower quantity of labor where MFC=MRP and explain with ONE of the\nfollowing:\n• The MFC for a monopsony is greater than the MFC for a perfectly competitive\nlabor market.\n• The MFC increases as the monopsony pays higher wages for every worker as it\nhires more workers whereas the MFC (or wage) is constant for a firm in a\nperfectly competitive labor market.\n1 point\nTotal for question 2 5 points",
+      "analysis": "**Units:** Unit 3, Unit 5, Unit 6 | **Topics:** Perfect Competition, Production & Cost Curves, Monopsony Labor Market, Externalities\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, I, D) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 3, Unit 5, Unit 6）：Perfect Competition、Production & Cost Curves、Monopsony Labor Market。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2022-S1-Q3",
+      "examId": "frq-2022-set1",
+      "year": 2022,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Elasticity (2022-S1-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Elasticity"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit2-elasticity"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "In the local market for Good X, there are four individual buyers: Emily, Wu, Omar, and Fernanda. The\nquantities that each individual buyer would be willing and able to purchase at different prices are included in\nthe table provided.\nQuantity of Good X\nPrice Emily Wu Omar Fernanda\n$1 5 4 4 3\n$2 4 3 4 3\n$3 4 3 3 2\n$4 3 2 3 2\n$5 3 2 2 1\n$6 2 1 2 1\n$7 2 1 1 0\n$8 1 0 1 0",
+      "promptBody": "3. In the local market for Good X, there are four individual buyers: Emily, Wu, Omar, and Fernanda. The\nquantities that each individual buyer would be willing and able to purchase at different prices are included in\nthe table provided.\nQuantity of Good X\nPrice Emily Wu Omar Fernanda\n$1 5 4 4 3\n$2 4 3 4 3\n$3 4 3 3 2\n$4 3 2 3 2\n$5 3 2 2 1\n$6 2 1 2 1\n$7 2 1 1 0\n$8 1 0 1 0\n(a) The local market for Good X has a perfectly elastic supply. Draw a correctly labeled graph for the local\nmarket for Good X with a market equilibrium price of $5. Label the equilibrium price as $5, and label the\nequilibrium quantity for the market with a specific value based on the data provided in the table.\n(b) Assume the cost of production increases, which causes the price of Good X to increase from $5 to $7.\n(i) Calculate the price elasticity of demand for Good X as the price increases from $5 to $7. Show your\nwork.\n(ii) Identify whether the demand for Good X is elastic, inelastic, or unit elastic in that range of prices.\n(c) Could Emily’s marginal benefit for the second unit of Good X equal $4.50 ? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "The local market for Good X has a perfectly elastic supply. Draw a correctly labeled graph for the local\nmarket for Good X with a market equilibrium price of $5. Label the equilibrium price as $5, and label the\nequilibrium quantity for the market with a specific value based on the data provided in the table.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the cost of production increases, which causes the price of Good X to increase from $5 to $7.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the price elasticity of demand for Good X as the price increases from $5 to $7. Show your\nwork.\n(ii) Identify whether the demand for Good X is elastic, inelastic, or unit elastic in that range of prices.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Could Emily’s marginal benefit for the second unit of Good X equal $4.50 ? Explain.\nBegin your response to this question at the top of a new page in the separate Free Response booklet\nand fill in the appropriate circle at the top of each page to indicate the question number.\n5\n6",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph of the market with a downward-sloping demand (D) curve and a perfectly elastic supply (S) curve at a price of $5.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "For the second point, the graph must show the equilibrium quantity as 8 units.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "( ) × 100 −50% 8 = = = −1.25 7 − 5 40% ( ) × 100 5",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "State no and explain that Emily’s marginal benefit should be greater than or equal to the price she is willing to pay ($7) for the second unit.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\n(a) Draw a correctly labeled graph of the market with a downward-sloping demand (D)\ncurve and a perfectly elastic supply (S) curve at a price of $5.\n\n1 point\nFor the second point, the graph must show the equilibrium quantity as 8 units.\n\n1 point\nTotal for part (a) 2 points\n(b) (i) Calculate the magnitude of the price elasticity of demand as 1.25 and show your work.\nPercentage Change in Quantity Demanded\nPrice Elasticity of Demand =\nPercentage Change in Price\n4 − 8\n|( ) × 100| 50%\n8\n= = = 1.25\n7 − 5 40%\n|( ) × 100|\n5\nOR\n4 − 8\n( ) × 100 −50%\n8\n= = = −1.25\n7 − 5 40%\n( ) × 100\n5\n1 point\n(ii) State that demand is elastic. 1 point\nTotal for part (b) 2 points\n(c) State no and explain that Emily’s marginal benefit should be greater than or equal to the\nprice she is willing to pay ($7) for the second unit.\n1 point\nTotal for question 3 5 points",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2022-S1-Q3):**\n\nQuestion 3: Short 5 points\n(a) Draw a correctly labeled graph of the market with a downward-sloping demand (D)\ncurve and a perfectly elastic supply (S) curve at a price of $5.\n\n1 point\nFor the second point, the graph must show the equilibrium quantity as 8 units.\n\n1 point\nTotal for part (a) 2 points\n(b) (i) Calculate the magnitude of the price elasticity of demand as 1.25 and show your work.\nPercentage Change in Quantity Demanded\nPrice Elasticity of Demand =\nPercentage Change in Price\n4 − 8\n|( ) × 100| 50%\n8\n= = = 1.25\n7 − 5 40%\n|( ) × 100|\n5\nOR\n4 − 8\n( ) × 100 −50%\n8\n= = = −1.25\n7 − 5 40%\n( ) × 100\n5\n1 point\n(ii) State that demand is elastic. 1 point\nTotal for part (b) 2 points\n(c) State no and explain that Emily’s marginal benefit should be greater than or equal to the\nprice she is willing to pay ($7) for the second unit.\n1 point\nTotal for question 3 5 points",
+      "analysis": "**Units:** Unit 1, Unit 2 | **Topics:** Marginal Analysis & Consumer Choice, Elasticity\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, I, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 1, Unit 2）：Marginal Analysis & Consumer Choice、Elasticity。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}

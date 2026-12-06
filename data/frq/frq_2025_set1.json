@@ -1,0 +1,269 @@
+{
+  "id": "frq-2025-set1",
+  "year": 2025,
+  "set": "Set 1",
+  "title": "2025 AP Microeconomics FRQ (Set 1)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2025-S1-Q1",
+      "examId": "frq-2025-set1",
+      "year": 2025,
+      "set": "Set 1",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2025-S1-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 5",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Voda Reservoir is a profit-maximizing firm and the only producer of bottled water in a country.\nCurrently, Voda Reservoir is earning negative economic profit.",
+      "promptBody": "1. Voda Reservoir is a profit-maximizing firm and the only producer of bottled water in a country.\nCurrently, Voda Reservoir is earning negative economic profit.\nA. Draw a correctly labeled graph for Voda Reservoir and show each of the following.\ni. The profit-maximizing quantity, labeled QM\nii. The profit-maximizing price, labeled PM\niii. The average total cost curve consistent with Voda Reservoir earning negative economic\nprofit, labeled ATC\niv. The area of deadweight loss, shaded completely\nB. Suppose the government requires Voda Reservoir to produce the socially optimal quantity of\nbottled water. On your graph in part A, show the socially optimal quantity of bottled water, labeled QS.\nC. Suppose instead the government grants a per-unit subsidy to Voda Reservoir. What will\nhappen to Voda Reservoir’s profit-maximizing quantity of bottled water? Explain.\nD. Suppose new producers have entered the bottled-water market and Voda Reservoir\ncontinues to operate in the bottled-water market. Will the demand for Voda Reservoir’s\nbottled water become more elastic, become less elastic, or stay the same as new producers\nenter the market?\nE. Voda Reservoir hires workers in a perfectly competitive labor market.\ni. If the demand for bottled water increases, what will happen to Voda Reservoir’s demand\nfor labor? Explain.\nii. The government implements a new regulation that increases the minimum age required\nfor a worker to be employed in a bottled-water factory. What will happen to the market\nwage in the short run? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Voda Reservoir and show each of the following.\ni. The profit-maximizing quantity, labeled QM\nii. The profit-maximizing price, labeled PM\niii. The average total cost curve consistent with Voda Reservoir earning negative economic\nprofit, labeled ATC\niv. The area of deadweight loss, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the government requires Voda Reservoir to produce the socially optimal quantity of\nbottled water. On your graph in part A, show the socially optimal quantity of bottled water, labeled QS.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose instead the government grants a per-unit subsidy to Voda Reservoir. What will\nhappen to Voda Reservoir’s profit-maximizing quantity of bottled water? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose new producers have entered the bottled-water market and Voda Reservoir\ncontinues to operate in the bottled-water market. Will the demand for Voda Reservoir’s\nbottled water become more elastic, become less elastic, or stay the same as new producers\nenter the market?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Voda Reservoir hires workers in a perfectly competitive labor market.\ni. If the demand for bottled water increases, what will happen to Voda Reservoir’s demand\nfor labor? Explain.\nii. The government implements a new regulation that increases the minimum age required\nfor a worker to be employed in a bottled-water factory. What will happen to the market\nwage in the short run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Draw a correctly labeled graph for Voda Reservoir with a downward-sloping demand (D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve below the D curve.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "quantity, labeled QM, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "the MC curve passing through the minimum point of the ATC curve.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "The graph from part A must show the socially optimal quantity of bottled water, labeled QS, from the intersection of the D and MC curves.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "State that Voda Reservoir’s profit-maximizing quantity of bottled water will increase and explain with ONE of the following:",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "I",
+          "criterion": "State that Voda Reservoir’s demand for labor will increase and explain that the increase in demand for bottled water will increase the price and marginal revenue of bottled water, increasing the marginal revenue product of labor.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "I",
+          "criterion": "(ii) State that the market wage will increase in the short run and explain that the new regulation will decrease the supply of workers.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long 10 points\nA\nPoint 1\nDraw a correctly labeled graph for Voda Reservoir with a downward-sloping demand\n(D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve\nbelow the D curve.\n1 point\n\nPoint 2 The graph must show a rising marginal cost (MC) curve and the profit-maximizing\nquantity, labeled QM, where MR = MC.\n1 point\n\nPoint 3 The graph must show the profit-maximizing price, labeled PM, from the D curve at QM. 1 point\n\nPoint 4 The graph must show the average total cost (ATC) curve above the D curve and show\nthe MC curve passing through the minimum point of the ATC curve.\n1 point\n\nPoint 5 The graph must show the area of deadweight loss, shaded completely. 1 point\n\nB\nPoint 6\nThe graph from part A must show the socially optimal quantity of bottled water,\nlabeled QS, from the intersection of the D and MC curves.\n1 point\n\nC\nPoint 7\nState that Voda Reservoir’s profit-maximizing quantity of bottled water will increase\nand explain with ONE of the following:\n1 point\n• The per-unit subsidy decreases the firm’s marginal cost, which shifts the\nMC curve to the right (down), intersecting the MR curve at a greater quantity.\n• The per-unit subsidy increases the firm’s marginal revenue, which shifts the\nMR curve to the right, intersecting the MC curve at a greater quantity.\nD\nPoint 8\nState that the demand for Voda Reservoir’s bottled water will become more elastic. 1 point\nE\nPoint 9\n(i) State that Voda Reservoir’s demand for labor will increase and explain that the\nincrease in demand for bottled water will increase the price and marginal revenue of\nbottled water, increasing the marginal revenue product of labor.\n1 point\n(ii)\nPoint 10\nState that the market wage will increase in the short run and explain that the new\nregulation will decrease the supply of workers.\n1 point",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S1-Q1):**\n\nQuestion 1: Long 10 points\nA\nPoint 1\nDraw a correctly labeled graph for Voda Reservoir with a downward-sloping demand\n(D) curve and a downward-sloping marginal revenue (MR) curve with the MR curve\nbelow the D curve.\n1 point\n\nPoint 2 The graph must show a rising marginal cost (MC) curve and the profit-maximizing\nquantity, labeled QM, where MR = MC.\n1 point\n\nPoint 3 The graph must show the profit-maximizing price, labeled PM, from the D curve at QM. 1 point\n\nPoint 4 The graph must show the average total cost (ATC) curve above the D curve and show\nthe MC curve passing through the minimum point of the ATC curve.\n1 point\n\nPoint 5 The graph must show the area of deadweight loss, shaded completely. 1 point\n\nB\nPoint 6\nThe graph from part A must show the socially optimal quantity of bottled water,\nlabeled QS, from the intersection of the D and MC curves.\n1 point\n\nC\nPoint 7\nState that Voda Reservoir’s profit-maximizing quantity of bottled water will increase\nand explain with ONE of the following:\n1 point\n• The per-unit subsidy decreases the firm’s marginal cost, which shifts the\nMC curve to the right (down), intersecting the MR curve at a greater quantity.\n• The per-unit subsidy increases the firm’s marginal revenue, which shifts the\nMR curve to the right, intersecting the MC curve at a greater quantity.\nD\nPoint 8\nState that the demand for Voda Reservoir’s bottled water will become more elastic. 1 point\nE\nPoint 9\n(i) State that Voda Reservoir’s demand for labor will increase and explain that the\nincrease in demand for bottled water will increase the price and marginal revenue of\nbottled water, increasing the marginal revenue product of labor.\n1 point\n(ii)\nPoint 10\nState that the market wage will increase in the short run and explain that the new\nregulation will decrease the supply of workers.\n1 point",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 5, Unit 6 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 5, Unit 6）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2025-S1-Q2",
+      "examId": "frq-2025-set1",
+      "year": 2025,
+      "set": "Set 1",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "International Trade & Tariffs, Price Controls (2025-S1-Q2)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "International Trade & Tariffs",
+        "Price Controls"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-trade-tariffs"
+      ],
+      "graphImage": "data/frq/assets/2025-S1-Q2.png",
+      "graphDescription": "Market for rice in Rushland: Price per Bushel ($) from $0 to $12 vs. Quantity from 0 to 120. Demand curve: linear from (Q=0, P=$10) to (Q=100, P=$0). Supply curve: linear from (Q=0, P=$1) to (Q=120, P=$7). Equilibrium at P=$4, Q=60. At P=$5, Qd=50, Qs=80.",
+      "promptIntro": "The graph provided shows the market for rice in the country of Rushland.\n[Graph/Diagram]",
+      "promptBody": "2. The graph provided shows the market for rice in the country of Rushland.\n[Graph/Diagram]\nA. Calculate the total economic surplus at market equilibrium. Show your work.\nB. If the government sets a price floor at $3 per bushel, will there be a surplus, a shortage, or\nneither? Explain.\nC. Suppose that instead of the price floor, Rushland engages in international trade and the\nworld price of rice is $5 per bushel.\ni. Will Rushland export or import rice? Explain using numbers from the graph.\nii. Calculate the domestic consumer surplus when Rushland engages in international trade.\nShow your work.\niii. Calculate the total revenue that Rushland’s farmers will earn at the world price. Show\nyour work.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the total economic surplus at market equilibrium. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "If the government sets a price floor at $3 per bushel, will there be a surplus, a shortage, or\nneither? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose that instead of the price floor, Rushland engages in international trade and the\nworld price of rice is $5 per bushel.\ni. Will Rushland export or import rice? Explain using numbers from the graph.\nii. Calculate the domestic consumer surplus when Rushland engages in international trade.\nShow your work.\niii. Calculate the total revenue that Rushland’s farmers will earn at the world price. Show\nyour work.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "1 2 × ($10− $1) × (60− 0) = 1 2 × $9 × 60 = $270",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State that there will be neither a surplus nor a shortage and explain that a price floor set below the equilibrium price is not binding and, therefore, will have no effect on the market price and quantity.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "I",
+          "criterion": "1 2 × ($10− $5) × (50− 0) = 1 2 × $5 × 50 = $125",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short 5 points\nA\nPoint 1\nCalculate the total economic surplus as $270 and show your work.\nTotal Economic Surplus =\n1\n2\n× ($10− $1) × (60− 0) =\n1\n2\n× $9 × 60 = $270\n1 point\n\nOR\nTotal Economic Surplus = Consumer Surplus + Producer Surplus\n=\n1\n2\n× ($10− $4) × (60− 0) +\n1\n2\n× ($4− $1) × (60− 0)\n= $180 + $90 = $270\n\n\nB\nPoint 2\nState that there will be neither a surplus nor a shortage and explain that a price floor\nset below the equilibrium price is not binding and, therefore, will have no effect on the\nmarket price and quantity.\n1 point\nC\nPoint 3\n(i) State that Rushland will export rice and explain with ONE of the following: 1 point\n• At the world price of $5, the domestic quantity supplied is 80 bushels of rice,\nwhich is greater than the domestic quantity demanded, which is 50 bushels\nof rice.\n• At the world price of $5, Rushland has a domestic surplus of 30 bushels of rice\nthat can be exported.\n(ii)\nPoint 4\nCalculate the domestic consumer surplus in Rushland as $125 and show your work.\nDomestic Consumer Surplus =\n1\n2\n× ($10− $5) × (50− 0) =\n1\n2\n× $5 × 50 = $125\n1 point\n\n(iii)\nPoint 5\nCalculate the total revenue Rushland’s farmers will earn as $400 and show your work. 1 point\nTotal Revenue= World Price × Quantity Sold= $5 × 80 = $400",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S1-Q2):**\n\nQuestion 2: Short 5 points\nA\nPoint 1\nCalculate the total economic surplus as $270 and show your work.\nTotal Economic Surplus =\n1\n2\n× ($10− $1) × (60− 0) =\n1\n2\n× $9 × 60 = $270\n1 point\n\nOR\nTotal Economic Surplus = Consumer Surplus + Producer Surplus\n=\n1\n2\n× ($10− $4) × (60− 0) +\n1\n2\n× ($4− $1) × (60− 0)\n= $180 + $90 = $270\n\n\nB\nPoint 2\nState that there will be neither a surplus nor a shortage and explain that a price floor\nset below the equilibrium price is not binding and, therefore, will have no effect on the\nmarket price and quantity.\n1 point\nC\nPoint 3\n(i) State that Rushland will export rice and explain with ONE of the following: 1 point\n• At the world price of $5, the domestic quantity supplied is 80 bushels of rice,\nwhich is greater than the domestic quantity demanded, which is 50 bushels\nof rice.\n• At the world price of $5, Rushland has a domestic surplus of 30 bushels of rice\nthat can be exported.\n(ii)\nPoint 4\nCalculate the domestic consumer surplus in Rushland as $125 and show your work.\nDomestic Consumer Surplus =\n1\n2\n× ($10− $5) × (50− 0) =\n1\n2\n× $5 × 50 = $125\n1 point\n\n(iii)\nPoint 5\nCalculate the total revenue Rushland’s farmers will earn as $400 and show your work. 1 point\nTotal Revenue= World Price × Quantity Sold= $5 × 80 = $400",
+      "analysis": "**Units:** Unit 2 | **Topics:** International Trade & Tariffs, Price Controls\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 2）：International Trade & Tariffs、Price Controls。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    },
+    {
+      "id": "2025-S1-Q3",
+      "examId": "frq-2025-set1",
+      "year": 2025,
+      "set": "Set 1",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2025-S1-Q3)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Tony’s Trinkets and Bitaly’s Bracelets are the only two firms in a town that produce and sell\njewelry. Tony’s Trinkets is deciding whether to produce Unique jewelry or Typical jewelry.\nBitaly’s Bracelets is deciding whether to produce Gold jewelry or Silver jewelry. The payoff\nmatrix shows the payoffs for each combination of strategies. The first entry in each cell\nshows Tony’s Trinkets’ profit, and the second entry shows Bitaly’s Bracelets’ profit. Each firm\nindependently and simultaneously chooses its strategy. Assume that the two firms know all the\ninformation in the matrix and do not cooperate.\nBitaly’s Bracelets\nGold Silver\nTony’s\nTrinkets\nUnique $15, $21 $20, $19\nTypical $10, $7 $21, $16",
+      "promptBody": "3. Tony’s Trinkets and Bitaly’s Bracelets are the only two firms in a town that produce and sell\njewelry. Tony’s Trinkets is deciding whether to produce Unique jewelry or Typical jewelry.\nBitaly’s Bracelets is deciding whether to produce Gold jewelry or Silver jewelry. The payoff\nmatrix shows the payoffs for each combination of strategies. The first entry in each cell\nshows Tony’s Trinkets’ profit, and the second entry shows Bitaly’s Bracelets’ profit. Each firm\nindependently and simultaneously chooses its strategy. Assume that the two firms know all the\ninformation in the matrix and do not cooperate.\nBitaly’s Bracelets\nGold Silver\nTony’s\nTrinkets\nUnique $15, $21 $20, $19\nTypical $10, $7 $21, $16\nA. Suppose Bitaly’s Bracelets chooses to produce Silver jewelry. Is choosing to produce Unique\njewelry the best choice for Tony’s Trinkets? Explain using numbers from the payoff matrix.\nB. Is Bitaly’s Bracelets’ dominant strategy to produce Gold jewelry, to produce Silver jewelry, or\ndoes it not have a dominant strategy? Explain using numbers from the payoff matrix.\nC. Identify all Nash equilibria for this game.\nD. Suppose Tony’s Trinkets’ profit from producing Typical jewelry increases regardless of what\nBitaly’s Bracelets does. What is the minimum amount by which Tony’s Trinkets’ profit must\nincrease in order for Typical jewelry to become a dominant strategy: $2, $4, $6, $11, or $15?\nE. Suppose instead that these two firms now cooperate and merge into one firm to maximize\ntheir combined profits. The new firm will have two locations and continue to face the same\nactions and payoffs. Calculate the new firm’s maximum combined profit. Show your work.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Suppose Bitaly’s Bracelets chooses to produce Silver jewelry. Is choosing to produce Unique\njewelry the best choice for Tony’s Trinkets? Explain using numbers from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Is Bitaly’s Bracelets’ dominant strategy to produce Gold jewelry, to produce Silver jewelry, or\ndoes it not have a dominant strategy? Explain using numbers from the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Identify all Nash equilibria for this game.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose Tony’s Trinkets’ profit from producing Typical jewelry increases regardless of what\nBitaly’s Bracelets does. What is the minimum amount by which Tony’s Trinkets’ profit must\nincrease in order for Typical jewelry to become a dominant strategy: $2, $4, $6, $11, or $15?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose instead that these two firms now cooperate and merge into one firm to maximize\ntheir combined profits. The new firm will have two locations and continue to face the same\nactions and payoffs. Calculate the new firm’s maximum combined profit. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "State “No,” producing Unique jewelry is not the best choice for Tony’s Trinkets if Bitaly’s Bracelets chooses to produce Silver jewelry and explain that Tony’s Trinkets’ profit from producing Typical jewelry is $21, which is greater than its profit when producing Unique jewelry, which is $20.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "State that Bitaly’s Bracelets does not have a dominant strategy and explain that when Tony’s Trinkets chooses Unique, Bitaly’s Bracelets’ profit is higher when it chooses Gold, $21 > $19, and when Tony’s Trinkets chooses Typical, Bitaly’s Bracelets’ profit is higher when it chooses Silver, $16 > $7.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short 5 points\nA\nPoint 1\nState “No,” producing Unique jewelry is not the best choice for Tony’s Trinkets if\nBitaly’s Bracelets chooses to produce Silver jewelry and explain that Tony’s Trinkets’\nprofit from producing Typical jewelry is $21, which is greater than its profit when\nproducing Unique jewelry, which is $20.\n1 point\nB\nPoint 2\nState that Bitaly’s Bracelets does not have a dominant strategy and explain that when\nTony’s Trinkets chooses Unique, Bitaly’s Bracelets’ profit is higher when it chooses\nGold, $21 > $19, and when Tony’s Trinkets chooses Typical, Bitaly’s Bracelets’ profit is\nhigher when it chooses Silver, $16 > $7.\n1 point\nC\nPoint 3\nIdentify the TWO Nash equilibria for the game as the following: 1 point\n• Tony’s Trinkets chooses Unique, and Bitaly’s Bracelets chooses Gold.\n• Tony’s Trinkets chooses Typical, and Bitaly’s Bracelets chooses Silver.\nD\nPoint 4\nState that the minimum amount is $6. 1 point\nE\nPoint 5\nCalculate the new firm’s maximum combined profit as $39 and show your work. 1 point\nMaximum Combined Profit = $20 + $19 = $39",
+      "modelAnswer": "**Official College Board Scoring Guidelines & Model Solution (2025-S1-Q3):**\n\nQuestion 3: Short 5 points\nA\nPoint 1\nState “No,” producing Unique jewelry is not the best choice for Tony’s Trinkets if\nBitaly’s Bracelets chooses to produce Silver jewelry and explain that Tony’s Trinkets’\nprofit from producing Typical jewelry is $21, which is greater than its profit when\nproducing Unique jewelry, which is $20.\n1 point\nB\nPoint 2\nState that Bitaly’s Bracelets does not have a dominant strategy and explain that when\nTony’s Trinkets chooses Unique, Bitaly’s Bracelets’ profit is higher when it chooses\nGold, $21 > $19, and when Tony’s Trinkets chooses Typical, Bitaly’s Bracelets’ profit is\nhigher when it chooses Silver, $16 > $7.\n1 point\nC\nPoint 3\nIdentify the TWO Nash equilibria for the game as the following: 1 point\n• Tony’s Trinkets chooses Unique, and Bitaly’s Bracelets chooses Gold.\n• Tony’s Trinkets chooses Typical, and Bitaly’s Bracelets chooses Silver.\nD\nPoint 4\nState that the minimum amount is $6. 1 point\nE\nPoint 5\nCalculate the new firm’s maximum combined profit as $39 and show your work. 1 point\nMaximum Combined Profit = $20 + $19 = $39",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Address each labeled part (A, B, C, D, E) explicitly in order.\n- For graph parts, label all axes (Price/Cost, Quantity), curves (D, MR, MC, ATC, etc.), and specific equilibrium/policy coordinates.\n- For 'Calculate' prompts, always show your arithmetic work; for 'Explain' prompts, state the economic mechanism (e.g., MR = MC, P vs. ATC, MSB vs. MSC).",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请严格对照官方评分标准（Scoring Guidelines）中的图像标注、计算步骤与因果解释得分点。"
+    }
+  ]
+}
