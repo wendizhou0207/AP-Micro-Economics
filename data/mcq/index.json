@@ -1,12 +1,12 @@
 {
-  "totalQuestions": 590,
+  "totalQuestions": 830,
   "unitDistribution": {
-    "Unit 1": 116,
-    "Unit 2": 126,
-    "Unit 3": 119,
-    "Unit 4": 111,
-    "Unit 5": 70,
-    "Unit 6": 48
+    "Unit 1": 139,
+    "Unit 2": 170,
+    "Unit 3": 185,
+    "Unit 4": 166,
+    "Unit 5": 89,
+    "Unit 6": 81
   },
   "sets": [
     {
@@ -22,27 +22,36 @@
       "title": "2012 AP Microeconomics Practice Exam (Official College Board)",
       "file": "data/mcq/exam_2012_mcqs.json",
       "source": "College Board 2012 AP Microeconomics Practice Exam",
-      "year": 2012,
       "questionCount": 60,
-      "hasFullExplanations": false
+      "hasFullExplanations": false,
+      "year": 2012
     },
     {
       "id": "cb_2017",
       "title": "2017 AP Microeconomics Practice Exam (Official College Board)",
       "file": "data/mcq/exam_2017_mcqs.json",
       "source": "College Board 2017 AP Microeconomics Practice Exam",
-      "year": 2017,
       "questionCount": 59,
-      "hasFullExplanations": false
+      "hasFullExplanations": false,
+      "year": 2017
     },
     {
       "id": "crackap_ap_micro",
       "title": "CrackAP AP Microeconomics Practice Tests (Tests 1–48)",
       "file": "data/mcq/crackap_mcqs.json",
       "source": "https://www.crackap.com/ap/microeconomics/",
-      "testCount": 48,
       "questionCount": 456,
-      "hasFullExplanations": true
+      "hasFullExplanations": true,
+      "testCount": 48
+    },
+    {
+      "id": "varsity_tutors_ap_micro",
+      "title": "Varsity Tutors AP Microeconomics Practice Tests (Tests 1–12)",
+      "file": "data/mcq/varsity_tutors_mcqs.json",
+      "source": "https://www.varsitytutors.com/ap_microeconomics-practice-tests",
+      "questionCount": 240,
+      "hasFullExplanations": true,
+      "testCount": 12
     }
   ]
 }

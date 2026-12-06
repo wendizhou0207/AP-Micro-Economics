@@ -35,10 +35,14 @@
       <aside class="lobby-sidebar">
         <div class="sidebar-header">
           <h2>Exam Library</h2>
+          <input id="librarySearchInput" class="sidebar-search" type="search" placeholder="Search exams, years, or units..." />
           <div class="filter-pills" id="libraryFilterPills">
             <button class="pill active" data-filter="all" type="button">All</button>
+            <button class="pill" data-filter="full" type="button">Full-Length</button>
+            <button class="pill" data-filter="past-frq" type="button">Past FRQ</button>
+            <button class="pill" data-filter="mcq-set" type="button">MCQ Sets</button>
+            <button class="pill" data-filter="unit-drill" type="button">Unit Drills</button>
             <button class="pill" data-filter="generated" type="button">Generated</button>
-            <button class="pill" data-filter="past" type="button">Past Official</button>
           </div>
         </div>
         <div id="examList" class="exam-list"></div>

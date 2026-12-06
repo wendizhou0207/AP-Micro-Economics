@@ -12,6 +12,7 @@
 
   const state = {
     libraryFilter: 'all',
+    librarySearch: '',
     selectedExamId: Object.keys(EXAMS)[0] || null,
     activeExam: null,
     mode: 'full', // full | mcq | frq | single-frq | study
@@ -156,13 +157,19 @@
 
   function renderExamList() {
     const container = $('examList');
+    const q = (state.librarySearch || '').trim().toLowerCase();
     const list = Object.values(EXAMS).filter((ex) => {
-      if (state.libraryFilter === 'all') return true;
-      return ex.category === state.libraryFilter;
+      const tags = ex.tags || [ex.category];
+      if (state.libraryFilter !== 'all' && !tags.includes(state.libraryFilter)) return false;
+      if (q) {
+        const hay = `${ex.title} ${ex.subtitle} ${ex.year || ''} ${tags.join(' ')}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
     });
 
     if (!list.length) {
-      container.innerHTML = '<p class="muted-sm" style="padding:12px;">No exams in this category yet.</p>';
+      container.innerHTML = '<p class="muted-sm" style="padding:12px;">No exams match this filter.</p>';
       return;
     }
 
@@ -193,8 +200,8 @@
     const ex = EXAMS[state.selectedExamId];
     if (!ex) return;
 
-    $('detailBadge').textContent = ex.category === 'past' ? 'Past Official Exam' : 'Generated Mock · KB-Linked';
-    $('detailBadge').className = `badge ${ex.category === 'past' ? 'badge-gold' : 'badge-blue'}`;
+    $('detailBadge').textContent = ex.badgeLabel || (ex.category === 'past' ? 'Past Official Exam' : 'Generated Mock · KB-Linked');
+    $('detailBadge').className = `badge ${ex.badgeClass || (ex.category === 'past' ? 'badge-gold' : 'badge-blue')}`;
     $('detailTitle').textContent = ex.title;
     $('detailSubtitle').textContent = ex.subtitle;
 
@@ -405,6 +412,7 @@
         <span class="badge badge-gold">${esc(m.questionType || 'MCQ')}</span>
       </div>
       <div class="stimulus-text">${renderMarkdown(stimText)}</div>
+      ${(m.images || []).map((src) => `<img src="${esc(src)}" alt="Question Graph Stimulus" style="max-width:100%;border:1px solid var(--border);border-radius:8px;margin:10px 0;" />`).join('')}
       ${m.graphNote ? `<div class="zh-note-box"><strong>Graph / Visual Note:</strong> ${esc(m.graphNote)}</div>` : ''}
     `;
 
@@ -1026,6 +1034,12 @@
 
   // ==================== EVENT BINDINGS ====================
   function bindEvents() {
+    $('librarySearchInput').addEventListener('input', (e) => {
+      state.librarySearch = e.target.value;
+      renderExamList();
+      renderExamDetail();
+    });
+
     $('libraryFilterPills').querySelectorAll('.pill').forEach((p) => {
       p.addEventListener('click', () => {
         $('libraryFilterPills').querySelectorAll('.pill').forEach((x) => x.classList.remove('active'));

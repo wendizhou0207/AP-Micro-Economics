@@ -8,8 +8,17 @@
     "points": 10,
     "unitTag": "Unit 3",
     "skillTag": "PERF-COMP",
-    "topics": ["3.4 Types of Profit", "3.5 Profit Maximization", "3.6 Firms' Short-Run Decisions", "3.7 Perfect Competition"],
-    "question_types": ["graph_analysis", "cost_curves", "numerical_calculation"],
+    "topics": [
+      "3.4 Types of Profit",
+      "3.5 Profit Maximization",
+      "3.6 Firms' Short-Run Decisions",
+      "3.7 Perfect Competition"
+    ],
+    "question_types": [
+      "graph_analysis",
+      "cost_curves",
+      "numerical_calculation"
+    ],
     "promptTitle": "Perfectly Competitive Blueberry Market & Representative Firm",
     "promptIntro": "Assume the market for blueberries is perfectly competitive and is a constant-cost industry. Currently, the market is in short-run equilibrium at a price of $6 per pound, and a typical firm (BerryGood Farms) is maximizing profit by producing 400 pounds per day.",
     "promptBody": "At 400 pounds per day, BerryGood Farms has an average total cost (ATC) of $8 per pound and an average variable cost (AVC) of $5 per pound. The minimum possible average variable cost for BerryGood Farms is $4 per pound.",
@@ -61,8 +70,16 @@
     "analysis": "This Long FRQ tests the complete short-run-to-long-run mechanism in **Perfect Competition (Unit 3)**. Key checkpoints: (1) Always verify $P > AVC$ before deciding to shut down; (2) Remember $TFC = (ATC - AVC) \\times Q$; (3) In long-run exit, market supply shifts left, pushing price UP to $ATC_{\\min}$ and increasing remaining firms' output.",
     "zhNote": "完全竞争常考长题模板：先画并排图（左市场右厂商），亏损但 P > AVC 时短期继续营业（亏 $800 < 固定成本 $1,200）；长期亏损导致厂商退出，市场供给左移、价格回升至 ATC 最低点，经济利润归零。",
     "kbRefs": [
-      { "file": "knowledge_base/unit3_production_cost_perfect_competition.md", "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule", "concept": "P >= AVC Shut-Down Rule & TFC" },
-      { "file": "knowledge_base/unit3_production_cost_perfect_competition.md", "section": "3.5 The Perfect Competition Model", "concept": "Side-by-Side Graphs & Long-Run Adjustment" }
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
+        "concept": "P >= AVC Shut-Down Rule & TFC"
+      },
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Side-by-Side Graphs & Long-Run Adjustment"
+      }
     ],
     "common_pitfalls": [
       "Drawing ATC minimum not on the MC curve.",
@@ -79,8 +96,15 @@
     "points": 10,
     "unitTag": "Unit 4",
     "skillTag": "MONOPOLY",
-    "topics": ["4.2 Monopoly", "4.2 Natural Monopoly Regulation", "4.3 Price Discrimination"],
-    "question_types": ["graph_analysis", "numerical_calculation"],
+    "topics": [
+      "4.2 Monopoly",
+      "4.2 Natural Monopoly Regulation",
+      "4.3 Price Discrimination"
+    ],
+    "question_types": [
+      "graph_analysis",
+      "numerical_calculation"
+    ],
     "promptTitle": "MetroPower Natural Monopoly Analysis",
     "promptIntro": "MetroPower is the sole provider of municipal electricity in a city and operates as an unregulated natural monopoly. Its linear demand curve is P = 80 - 0.5Q (so MR = 80 - Q), and its marginal cost is constant at MC = $20. MetroPower has a fixed cost of $1,200.",
     "promptBody": "Use the demand, marginal revenue, and cost information above to analyze MetroPower's unregulated and regulated outcomes.",
@@ -131,8 +155,16 @@
     "analysis": "This Long FRQ connects **Monopoly profit maximization**, **Natural Monopoly regulation**, and **Perfect Price Discrimination** (Unit 4). Note that when MC is constant and FC > 0, ATC = FC/Q + MC is always strictly decreasing, so P = MC always yields a loss equal to FC!",
     "zhNote": "垄断与自然垄断管制经典计算：1) MR=MC定产量，代回Demand定价格；2) DWL = 1/2 × (Qc - Qm) × (Pm - MC)；3) 自然垄断 P=MC 社会最优定价必然亏损（亏损额等于固定成本），需要一次性补贴；4) 完全价格歧视使 CS=0 且 DWL=0。",
     "kbRefs": [
-      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.2 Monopoly", "concept": "Monopoly Profit Max & Natural Monopoly Regulation" },
-      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.3 Price Discrimination", "concept": "Perfect Price Discrimination" }
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Monopoly Profit Max & Natural Monopoly Regulation"
+      },
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.3 Price Discrimination",
+        "concept": "Perfect Price Discrimination"
+      }
     ],
     "common_pitfalls": [
       "Reading P_M from MR = MC ($20) instead of plugging Q_M into the Demand curve ($50).",
@@ -148,8 +180,12 @@
     "points": 5,
     "unitTag": "Unit 4",
     "skillTag": "GAME-THEORY",
-    "topics": ["4.5 Oligopoly and Game Theory"],
-    "question_types": ["game_theory"],
+    "topics": [
+      "4.5 Oligopoly and Game Theory"
+    ],
+    "question_types": [
+      "game_theory"
+    ],
     "promptTitle": "TechStream vs. StreamMax Pricing Game",
     "promptIntro": "Two competing streaming platforms, TechStream and StreamMax, are deciding whether to Charge $15/month or Charge $10/month. The payoff matrix below shows monthly profits in millions of dollars, with TechStream's profit listed first (left) and StreamMax's profit listed second (right).",
     "promptBody": "Payoff Matrix (TechStream, StreamMax):\n- TechStream $15, StreamMax $15 → ($120M, $120M)\n- TechStream $15, StreamMax $10 → ($40M, $150M)\n- TechStream $10, StreamMax $15 → ($150M, $40M)\n- TechStream $10, StreamMax $10 → ($75M, $75M)",
@@ -193,7 +229,11 @@
     "analysis": "AP Micro FRQ #3 frequently tests **2×2 Payoff Matrices** plus a **payoff modification** in the final part (like a tax, fine, or subsidy). Always re-check best responses after modifying the matrix!",
     "zhNote": "博弈论支付矩阵（囚徒困境）解题步骤：1) 固定对手选项逐一比较找占优策略（写明具体数字对比）；2) 双方占优策略交汇即为纳什均衡；3) 最后一问常考政府罚款/补贴改变矩阵后重新找均衡。",
     "kbRefs": [
-      { "file": "knowledge_base/unit4_imperfect_competition.md", "section": "4.5 Oligopoly & Game Theory", "concept": "Dominant Strategy, Nash Equilibrium & Matrix Modification" }
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.5 Oligopoly & Game Theory",
+        "concept": "Dominant Strategy, Nash Equilibrium & Matrix Modification"
+      }
     ],
     "common_pitfalls": [
       "Saying a strategy is dominant without comparing payoffs across BOTH of the rival's possible actions.",
@@ -209,8 +249,14 @@
     "points": 5,
     "unitTag": "Unit 5",
     "skillTag": "FACTOR-MKT",
-    "topics": ["5.1 Introduction to Factor Markets", "5.4 Monopsonistic Markets"],
-    "question_types": ["factor_markets", "graph_analysis"],
+    "topics": [
+      "5.1 Introduction to Factor Markets",
+      "5.4 Monopsonistic Markets"
+    ],
+    "question_types": [
+      "factor_markets",
+      "graph_analysis"
+    ],
     "promptTitle": "TimberTown Monopsony Employer",
     "promptIntro": "TimberCorp is the only employer of loggers in a remote town and hires workers in a monopsonistic labor market.",
     "promptBody": "TimberCorp sells lumber in a perfectly competitive output market. Assume no wage discrimination.",
@@ -248,7 +294,11 @@
     "analysis": "Monopsony graphs are a favorite Short FRQ topic. The #1 rule: **L_M comes from MRP = MRC, W_M comes from Supply S**!",
     "zhNote": "买方垄断（Monopsony）作图核心：MRC 位于劳动力供给曲线 S 上方（因为增雇一人必须给所有现有工人加薪）；雇佣量 Lm 由 MRP=MRC 决定，工资 Wm 必须向下落到 S 曲线上读取。",
     "kbRefs": [
-      { "file": "knowledge_base/unit5_factor_markets.md", "section": "5.4 Monopsony (Single Buyer of Labor)", "concept": "Monopsony Graph & MRC > S" }
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony Graph & MRC > S"
+      }
     ],
     "common_pitfalls": [
       "Reading W_M off the MRP = MRC intersection instead of going down to the Supply curve.",
@@ -264,8 +314,14 @@
     "points": 5,
     "unitTag": "Unit 6",
     "skillTag": "EXTERNALITIES",
-    "topics": ["6.1 Socially Efficient and Inefficient Market Outcomes", "6.2 Externalities"],
-    "question_types": ["externalities", "graph_analysis"],
+    "topics": [
+      "6.1 Socially Efficient and Inefficient Market Outcomes",
+      "6.2 Externalities"
+    ],
+    "question_types": [
+      "externalities",
+      "graph_analysis"
+    ],
     "promptTitle": "Steel Production Pollution Externality",
     "promptIntro": "Steel production in a competitive market generates air pollution that imposes a constant marginal external cost (MEC) on nearby residents. Assume there are no consumption externalities (MSB = MPB).",
     "promptBody": "Analyze the unregulated market outcome and government policy intervention.",
@@ -303,7 +359,11 @@
     "analysis": "Externalities are the centerpiece of **Unit 6**. Always distinguish **per-unit** (shifts MC/MPC, fixes externality) from **lump-sum** (shifts FC/ATC only, leaves Q unchanged).",
     "zhNote": "负生产外部性作图要点：MSC 平行位于 MPC 上方（垂直距离为 MEC）；市场均衡 Qm > 社会最优 Qs；无谓损失（DWL）三角形尖端永远指向社会最优产量 Qs；必须用从量税（per-unit tax = MEC）而非一次性税（lump-sum tax）来纠正。",
     "kbRefs": [
-      { "file": "knowledge_base/unit6_market_failure_government.md", "section": "6.2 Externalities", "concept": "Negative Production Externality & Per-Unit vs Lump-Sum Tax" }
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "Negative Production Externality & Per-Unit vs Lump-Sum Tax"
+      }
     ],
     "common_pitfalls": [
       "Pointing the DWL triangle right toward Q_M instead of left toward Q_S.",
@@ -319,8 +379,14 @@
     "points": 5,
     "unitTag": "Unit 1",
     "skillTag": "COMP-ADV",
-    "topics": ["1.3 Production Possibilities Curve", "1.4 Comparative Advantage and Trade"],
-    "question_types": ["numerical_calculation", "graph_analysis"],
+    "topics": [
+      "1.3 Production Possibilities Curve",
+      "1.4 Comparative Advantage and Trade"
+    ],
+    "question_types": [
+      "numerical_calculation",
+      "graph_analysis"
+    ],
     "promptTitle": "Northland and Southland Production Possibilities",
     "promptIntro": "Northland and Southland both produce Apples and Bikes using the same amount of labor hours. With 100 labor hours, Northland can produce either 200 Apples or 50 Bikes. With 100 labor hours, Southland can produce either 120 Apples or 60 Bikes. Assume constant opportunity costs.",
     "promptBody": "Use the output data above to determine comparative advantage and gains from trade.",
@@ -364,12 +430,246 @@
     "analysis": "Unit 1 comparative advantage questions are almost guaranteed points if you check **Output vs. Input** first. Here, both countries use 100 hours, so it's an **Output** problem (OOO: Output Other Over). Also note that constant opportunity cost means a **straight-line** PPC!",
     "zhNote": "比较优势（产出型问题 OOO）：机会成本 = 放弃的另一种商品数量 / 得到的本商品数量。贸易条件（Terms of Trade）必须严格介于两国机会成本之间（2 < 3 < 4）；专业化分工与贸易不移动 PPC，但使消费点 T 可以达到 PPC 外部。",
     "kbRefs": [
-      { "file": "knowledge_base/unit1_basic_economic_concepts.md", "section": "1.3 Production Possibilities Curve (PPC)", "concept": "Linear PPC & Consumption Outside PPC" },
-      { "file": "knowledge_base/unit1_basic_economic_concepts.md", "section": "1.4 Comparative Advantage & Gains from Trade", "concept": "Output Opportunity Cost & Terms of Trade" }
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.3 Production Possibilities Curve (PPC)",
+        "concept": "Linear PPC & Consumption Outside PPC"
+      },
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.4 Comparative Advantage & Gains from Trade",
+        "concept": "Output Opportunity Cost & Terms of Trade"
+      }
     ],
     "common_pitfalls": [
       "Drawing a bowed-out PPC when the prompt specifies constant opportunity costs.",
       "Using Input formula (IOU) on an Output table."
+    ]
+  },
+  {
+    "id": "gen-frq-07",
+    "number": 7,
+    "type": "Long FRQ",
+    "title": "Monopolistic Competition: Short-Run Profit, Long-Run Equilibrium & Excess Capacity",
+    "suggestedMinutes": 25,
+    "points": 10,
+    "unitTag": "Unit 4",
+    "skillTag": "MON-COMP",
+    "topics": [
+      "4.4 Monopolistic Competition"
+    ],
+    "question_types": [
+      "graph_analysis",
+      "cost_curves",
+      "numerical_calculation"
+    ],
+    "promptTitle": "BeanCraft Coffee Roasters in Monopolistic Competition",
+    "promptIntro": "BeanCraft is one of many coffee roasters operating in a monopolistically competitive market. BeanCraft is currently maximizing profit in the short run by roasting and selling 200 bags of coffee per day at a price of $18 per bag.",
+    "promptBody": "At 200 bags per day, BeanCraft's average total cost (ATC) is $14 per bag, its average variable cost (AVC) is $10 per bag, and its marginal cost (MC) is $12 per bag. The minimum point of BeanCraft's ATC curve occurs at 260 bags per day.",
+    "promptTask": "Answer parts (a) through (e) below. Show your work for all calculations and clearly label all graphs.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw a correctly labeled graph for BeanCraft in the current short-run equilibrium showing: (i) Demand (D) and Marginal Revenue (MR) curves; (ii) Marginal Cost (MC) and Average Total Cost (ATC) curves; (iii) Profit-maximizing quantity Q* = 200 and price P* = $18; (iv) Shaded area representing BeanCraft's economic profit.",
+        "points": 4,
+        "scoringGuidelines": "1 pt: Downward D with MR below D. 1 pt: Upward MC intersecting MR at Q* = 200, and P* = $18 read off D above Q*. 1 pt: U-shaped ATC with MC passing through ATC_min (to the right of 200, at 260) and ATC = $14 < $18 at Q* = 200. 1 pt: Shaded rectangle from $14 to $18 and 0 to 200 labeled economic profit.",
+        "graphRequirements": "Vertical axis = Price/Cost ($), Horizontal axis = Quantity (Bags). D > MR, MC = MR at Q*=200, P*=$18 on D, ATC=$14 at 200, ATC_min at Q=260, shaded profit rectangle ($14 to $18 × 200)."
+      },
+      {
+        "part": "b",
+        "prompt": "Calculate BeanCraft's daily economic profit and daily total fixed cost (TFC). Show your work.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Economic profit = ($18 - $14) × 200 = $800/day. 1 pt: TFC = (ATC - AVC) × Q = ($14 - $10) × 200 = $800/day."
+      },
+      {
+        "part": "c",
+        "prompt": "Using numbers from the prompt, explain why BeanCraft is neither allocatively efficient nor productively efficient in the short run.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Not allocatively efficient because P ($18) > MC ($12). 1 pt: Not productively efficient because Q* (200) < Q_ATC_min (260) [or P ($18) > ATC_min]."
+      },
+      {
+        "part": "d",
+        "prompt": "Assume no changes in cost curves and the market moves to long-run equilibrium. (i) What happens to the number of firms in the market and to BeanCraft's demand curve? (ii) What will BeanCraft's economic profit be in the long run?",
+        "points": 2,
+        "scoringGuidelines": "1 pt: New firms enter due to short-run economic profits, shifting BeanCraft's demand (and MR) curve to the left. 1 pt: Economic profit falls to $0 (normal profit, where D is tangent to ATC)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 10,
+      "breakdown": [
+        "Part (a): 4 points (D/MR, MC=MR & P on D, ATC placement & ATC_min, Shaded profit)",
+        "Part (b): 2 points (Profit = $800, TFC = $800)",
+        "Part (c): 2 points (P > MC allocative, Q < Q_ATC_min productive)",
+        "Part (d): 2 points (Entry shifts D left, LR profit = $0)"
+      ]
+    },
+    "modelAnswer": "(a) [Graph] Downward-sloping D and MR (below D). MC intersects MR at Q* = 200; going up to D gives P* = $18. ATC is U-shaped with MC passing through ATC_min at Q = 260; at Q = 200, ATC = $14. Shaded rectangle between $14 and $18 from 0 to 200 shows economic profit.\n(b) Economic profit = ($18 - $14) × 200 = $800/day. AFC = $14 - $10 = $4/bag, so TFC = $4 × 200 = $800/day.\n(c) BeanCraft is not allocatively efficient because P ($18) > MC ($12). It is not productively efficient because it produces 200 bags, which is less than the cost-minimizing output of 260 bags (excess capacity).\n(d) (i) Short-run profits attract new firms to enter, shifting BeanCraft's demand curve to the left (and making it more elastic). (ii) In the long run, economic profit equals $0 (D is tangent to ATC).",
+    "analysis": "Monopolistic Competition Long FRQs test whether you can distinguish **short-run profit** from **long-run tangency (zero profit)** while proving both types of inefficiency ($P > MC$ and excess capacity $Q < Q_{ATC\\min}$).",
+    "zhNote": "垄断竞争长题模板：短期可盈利（P > ATC），吸引新厂商进入导致单个厂商需求曲线 D 左移，直至与 ATC 相切（长期经济利润=0）；无论短期还是长期，均有 P > MC（非配置效率）和过剩产能 Q < Q_ATCmin（非生产效率）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.4 Monopolistic Competition",
+        "concept": "Short-Run Profit, Long-Run Tangency & Excess Capacity"
+      }
+    ],
+    "common_pitfalls": [
+      "Drawing ATC_min at Q* instead of to the right of Q*.",
+      "Forgetting to cite specific numbers ($18 > $12 and 200 < 260) when explaining inefficiency."
+    ]
+  },
+  {
+    "id": "gen-frq-08",
+    "number": 8,
+    "type": "Short FRQ",
+    "title": "Supply, Demand, Excise Tax Incidence & Deadweight Loss",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 2",
+    "skillTag": "EXCISE-TAX",
+    "topics": [
+      "2.3 Price Elasticity",
+      "2.6 Consumer & Producer Surplus",
+      "2.8 Government Intervention"
+    ],
+    "question_types": [
+      "numerical_calculation",
+      "elasticity",
+      "graph_analysis"
+    ],
+    "promptTitle": "Excise Tax in the Soda Market",
+    "promptIntro": "In a competitive market for bottled soda, the equilibrium price is $2.00 per bottle and the equilibrium quantity is 1,000 bottles per day. The government imposes a $0.50 per-bottle excise tax on soda producers.",
+    "promptBody": "After the tax is imposed, the price buyers pay rises to $2.40 per bottle, and the equilibrium quantity falls to 800 bottles per day.",
+    "promptTask": "Answer parts (a) through (d) below. Show your work.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "What is the net price per bottle received by soda producers after paying the tax?",
+        "points": 1,
+        "scoringGuidelines": "1 pt: $1.90 per bottle ($2.40 - $0.50 = $1.90)."
+      },
+      {
+        "part": "b",
+        "prompt": "Calculate the daily tax revenue collected by the government and the daily deadweight loss (DWL) caused by the tax.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Tax revenue = $0.50 × 800 = $400/day. 1 pt: DWL = 1/2 × (1,000 - 800) × $0.50 = $50/day."
+      },
+      {
+        "part": "c",
+        "prompt": "Who bears a larger share of the tax burden—consumers or producers? What does this imply about the relative price elasticity of demand vs. supply?",
+        "points": 1,
+        "scoringGuidelines": "1 pt: Consumers bear the larger share ($0.40/bottle vs. $0.10/bottle for producers), which implies demand is more price inelastic than supply."
+      },
+      {
+        "part": "d",
+        "prompt": "Using the midpoint formula, calculate the price elasticity of demand between $2.00 and $2.40 (round to two decimal places).",
+        "points": 1,
+        "scoringGuidelines": "1 pt: %ΔQ = -200 / 900 = -0.2222; %ΔP = 0.40 / 2.20 = 0.1818; |PED| = 0.2222 / 0.1818 = 1.22 (accept 1.22)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 1 point (Net seller price = $1.90)",
+        "Part (b): 2 points (Tax revenue = $400, DWL = $50)",
+        "Part (c): 1 point (Consumers bear more; demand more inelastic than supply)",
+        "Part (d): 1 point (Midpoint PED = 1.22)"
+      ]
+    },
+    "modelAnswer": "(a) Net price received by producers = $2.40 - $0.50 = $1.90 per bottle.\n(b) Tax revenue = $0.50 × 800 = $400/day. DWL = 1/2 × (1,000 - 800) × $0.50 = $50/day.\n(c) Consumers bear the larger share ($0.40 of the $0.50 tax vs. $0.10 for producers), which implies that demand is relatively more price inelastic than supply.\n(d) %ΔQ = (800 - 1,000) / 900 = -2/9 ≈ -22.22%. %ΔP = ($2.40 - $2.00) / $2.20 = 0.40 / 2.20 = 2/11 ≈ 18.18%. |PED| = (2/9) / (2/11) = 11/9 ≈ 1.22.",
+    "analysis": "Unit 2 Short FRQs love combining **excise tax wedges** ($P_b - P_s = t$), **DWL triangles** ($\\frac{1}{2} \\Delta Q \\cdot t$), **tax incidence**, and **midpoint elasticity**.",
+    "zhNote": "消费税短题核心：买方价 $2.40，卖方净价 $2.40 - $0.50 = $1.90；消费者承担 $0.40 > 生产者 $0.10，说明需求比供给更缺乏弹性；中点法弹性 (2/9)/(2/11) = 11/9 ≈ 1.22。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
+        "concept": "Midpoint Formula"
+      },
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.6 Government Intervention",
+        "concept": "Excise Tax Incidence, Revenue & DWL"
+      }
+    ],
+    "common_pitfalls": [
+      "Using pre-tax quantity (1,000) instead of post-tax quantity (800) for tax revenue.",
+      "Subtracting the $0.50 tax from $2.00 instead of $2.40 to find seller price."
+    ]
+  },
+  {
+    "id": "gen-frq-09",
+    "number": 9,
+    "type": "Short FRQ",
+    "title": "Competitive Factor Markets: MRP Table & Least-Cost Input Rule",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 5",
+    "skillTag": "FACTOR-MKT",
+    "topics": [
+      "5.2 Changes in Factor Demand",
+      "5.3 Profit-Maximizing Behavior in Competitive Factor Markets"
+    ],
+    "question_types": [
+      "factor_markets",
+      "numerical_calculation"
+    ],
+    "promptTitle": "BrightWidget Co. Labor & Capital Hiring",
+    "promptIntro": "BrightWidget Co. sells widgets in a perfectly competitive output market at a price of $4 per widget and hires workers in a perfectly competitive labor market at a wage of $36 per day.",
+    "promptBody": "BrightWidget's short-run daily total product (TP) of labor is:\n- 1 worker: 15 widgets\n- 2 workers: 28 widgets\n- 3 workers: 38 widgets\n- 4 workers: 45 widgets\n- 5 workers: 50 widgets",
+    "promptTask": "Answer parts (a) through (d) below. Show your work.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Calculate the Marginal Revenue Product (MRP) of the 3rd worker.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: MP_3 = 38 - 28 = 10 widgets; MRP_3 = 10 × $4 = $40."
+      },
+      {
+        "part": "b",
+        "prompt": "How many workers should BrightWidget hire to maximize profit? Explain using marginal analysis.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: 3 workers. 1 pt: MRP_3 ($40) >= MRC ($36), whereas MRP_4 = (45 - 38) × $4 = $28 < $36."
+      },
+      {
+        "part": "c",
+        "prompt": "Suppose the market price of widgets rises to $6. How many workers should BrightWidget hire now?",
+        "points": 1,
+        "scoringGuidelines": "1 pt: 4 workers (MRP_4 = 7 × $6 = $42 >= $36, while MRP_5 = 5 × $6 = $30 < $36)."
+      },
+      {
+        "part": "d",
+        "prompt": "At the original $36 wage and $4 widget price, suppose BrightWidget also uses capital rented at $72 per day. At its current input mix, the marginal product of the last unit of capital is 16 widgets. Is BrightWidget using the least-cost combination of 3 workers and capital? Explain.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: No, because MP_L / P_L = 10 / $36 ≈ 0.28 > MP_K / P_K = 16 / $72 ≈ 0.22 (firm should use more labor and less capital)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 1 point (MRP_3 = $40)",
+        "Part (b): 2 points (3 workers + MRP >= W explanation)",
+        "Part (c): 1 point (4 workers at P = $6)",
+        "Part (d): 1 point (Not least-cost; compare MP_L/P_L vs MP_K/P_K)"
+      ]
+    },
+    "modelAnswer": "(a) MP_3 = 38 - 28 = 10 widgets. MRP_3 = 10 × $4 = $40.\n(b) BrightWidget should hire 3 workers because the 3rd worker's MRP ($40) exceeds the wage/MRC ($36), while the 4th worker's MRP (7 × $4 = $28) is less than $36.\n(c) At P = $6, MRP_4 = 7 × $6 = $42 >= $36 and MRP_5 = 5 × $6 = $30 < $36, so BrightWidget should hire 4 workers.\n(d) No. MP_L / P_L = 10 / $36 ≈ 0.28 widgets/$, whereas MP_K / P_K = 16 / $72 ≈ 0.22 widgets/$. Since MP_L/P_L > MP_K/P_K, it should hire more labor and less capital.",
+    "analysis": "This Short FRQ tests the core **Unit 5** toolkit: computing $MRP = MP \\times P$, applying $MRP \\ge MRC$, shifting labor demand via output price $P$, and checking the **least-cost rule** ($MP_L/P_L = MP_K/P_K$).",
+    "zhNote": "竞争性要素市场短题：先算 MP 再乘产品价格得 MRP，雇佣至 MRP >= W 的最后一人；产品涨价使 MRP 上移、雇佣量增加；最小成本组合看 MP_L/P_L 是否等于 MP_K/P_K。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.2 Perfectly Competitive Factor (Labor) Market",
+        "concept": "MRP Table & Hiring Rule"
+      },
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.3 Least-Cost Combination of Inputs",
+        "concept": "MP_L / P_L = MP_K / P_K"
+      }
+    ],
+    "common_pitfalls": [
+      "Comparing MP (10) directly to wage ($36) instead of MRP ($40).",
+      "Using AP instead of MP in the least-cost ratio."
     ]
   }
 ]

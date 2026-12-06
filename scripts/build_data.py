@@ -150,6 +150,7 @@ def normalize_mcq(item: dict[str, Any], idx: int, source: str, year: int | None 
         "kbRefs": kb_refs,
         "graphType": item.get("graphType") or infer_graph_type(unit_num, q_type, stem),
         "graphNote": item.get("graphDescription") or item.get("graph_description") or item.get("graphNote") or "",
+        "images": item.get("images") or [],
         "source": source,
         "year": year or item.get("year"),
     }
@@ -251,6 +252,41 @@ def build_knowledge_base() -> dict[str, Any]:
     return kb
 
 
+def make_exam_obj(
+    exam_id: str,
+    title: str,
+    subtitle: str,
+    mcqs: list[dict[str, Any]],
+    frqs: list[dict[str, Any]],
+    tags: list[str],
+    badge_label: str,
+    badge_class: str = "badge-blue",
+    year: int | None = None,
+) -> dict[str, Any]:
+    return {
+        "id": exam_id,
+        "category": tags[0] if tags else "generated",
+        "tags": tags,
+        "badgeLabel": badge_label,
+        "badgeClass": badge_class,
+        "year": year,
+        "title": title,
+        "subtitle": subtitle,
+        "hasMcq": bool(mcqs),
+        "hasFrq": bool(frqs),
+        "examOverview": {
+            **AP_MICRO_OVERVIEW,
+            "mcqQuestions": len(mcqs),
+            "frqQuestions": len(frqs),
+            "frqMinutes": round(sum(f.get("suggestedMinutes", 15) for f in frqs)) if frqs else 0,
+        },
+        "cutoffs": AP_MICRO_CUTOFFS,
+        "skillCategories": UNIT_CATEGORIES,
+        "mcqs": [{**m, "number": i} for i, m in enumerate(mcqs, 1)],
+        "frqs": [{**f, "number": i} for i, f in enumerate(frqs, 1)],
+    }
+
+
 def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dict[str, Any]]]:
     exams: dict[str, Any] = {}
     all_mcqs: list[dict[str, Any]] = []
@@ -277,47 +313,30 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
     all_mcqs.extend(gen_mcqs)
     all_frqs.extend(gen_frqs)
 
-    if gen_mcqs or gen_frqs:
-        # Build Generated Mock Exam 1 (all 30 MCQs + first 3 FRQs) and Mock Exam 2 (Units 1-6 + remaining 3 FRQs)
-        exams["gen-mock-1"] = {
-            "id": "gen-mock-1",
-            "category": "generated",
-            "title": "Generated Mock Exam 1 (Full Units 1–6)",
-            "subtitle": f"{len(gen_mcqs)} Original MCQs + {min(3, len(gen_frqs))} FRQs · KB-Linked",
-            "hasMcq": bool(gen_mcqs),
-            "hasFrq": bool(gen_frqs),
-            "examOverview": {
-                **AP_MICRO_OVERVIEW,
-                "mcqQuestions": len(gen_mcqs),
-                "frqQuestions": min(3, len(gen_frqs)),
-            },
-            "cutoffs": AP_MICRO_CUTOFFS,
-            "skillCategories": UNIT_CATEGORIES,
-            "mcqs": [{**m, "number": i} for i, m in enumerate(gen_mcqs, 1)],
-            "frqs": [{**f, "number": i} for i, f in enumerate(gen_frqs[:3], 1)],
-        }
-        if len(gen_frqs) > 3:
-            exams["gen-mock-2"] = {
-                "id": "gen-mock-2",
-                "category": "generated",
-                "title": "Generated FRQ Set 2 (Short FRQ Focus)",
-                "subtitle": f"{len(gen_frqs[3:])} Original Short FRQs (Monopsony, Externality, PPC)",
-                "hasMcq": False,
-                "hasFrq": True,
-                "examOverview": {
-                    **AP_MICRO_OVERVIEW,
-                    "mcqQuestions": 0,
-                    "frqQuestions": len(gen_frqs[3:]),
-                    "frqMinutes": round(sum(f["suggestedMinutes"] for f in gen_frqs[3:])),
-                },
-                "cutoffs": AP_MICRO_CUTOFFS,
-                "skillCategories": UNIT_CATEGORIES,
-                "mcqs": [],
-                "frqs": [{**f, "number": i} for i, f in enumerate(gen_frqs[3:], 1)],
-            }
+    # Build Generated Full Mock 1, 2, 3 (each 60 MCQs + 3 FRQs when available)
+    num_mocks = max(1, (len(gen_mcqs) + 59) // 60, (len(gen_frqs) + 2) // 3) if (gen_mcqs or gen_frqs) else 0
+    for mi in range(num_mocks):
+        m_slice = gen_mcqs[mi * 60 : (mi + 1) * 60]
+        f_slice = gen_frqs[mi * 3 : (mi + 1) * 3]
+        if not m_slice and not f_slice:
+            continue
+        is_full = bool(m_slice and f_slice)
+        tags = ["full", "generated"] if is_full else ["generated"]
+        exams[f"gen-mock-{mi + 1}"] = make_exam_obj(
+            exam_id=f"gen-mock-{mi + 1}",
+            title=f"Generated Full Mock {mi + 1}" if is_full else f"Generated Practice Set {mi + 1}",
+            subtitle=f"{len(m_slice)} Original MCQs + {len(f_slice)} FRQs · KB-Linked",
+            mcqs=m_slice,
+            frqs=f_slice,
+            tags=tags,
+            badge_label="Generated Full Mock" if is_full else "Generated Practice",
+            badge_class="badge-blue",
+        )
 
-    # 2. Past Official MCQs (data/mcq/)
+    # 2. Past & Practice MCQs (data/mcq/)
     mcq_dir = DATA_DIR / "mcq"
+    mcq_by_year: dict[int, list[dict[str, Any]]] = {}
+    mcq_exam_entries: list[dict[str, Any]] = []
     if mcq_dir.exists():
         for jf in sorted(mcq_dir.glob("*.json")):
             if jf.name == "index.json":
@@ -326,64 +345,66 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
             items = raw if isinstance(raw, list) else raw.get("mcqs") or raw.get("questions") or []
             if not items:
                 continue
-            year_m = re.search(r"(20\d{2})", jf.stem)
+            year_m = re.search(r"(20\d{2}|199\d)", jf.stem)
             year = int(year_m.group(1)) if year_m else None
             base_title = raw.get("title") if isinstance(raw, dict) else None
             base_title = base_title or jf.stem.replace("_", " ").title()
+            is_crackap = "crackap" in jf.stem.lower()
+            is_vt = "varsity" in jf.stem.lower()
+            is_practice = is_crackap or is_vt
+
             normed = []
             for i, item in enumerate(items, 1):
-                m = normalize_mcq(item, i, source="past", year=year)
+                m = normalize_mcq(item, i, source="past" if not is_practice else "practice", year=year)
                 m["id"] = item.get("id") or f"{jf.stem}-q{i}"
                 normed.append(m)
             all_mcqs.extend(normed)
+            if year and not is_practice:
+                mcq_by_year[year] = normed
 
             if len(normed) > 75:
                 chunk_size = 60
                 for ci in range(0, len(normed), chunk_size):
-                    chunk = [{**m, "number": idx} for idx, m in enumerate(normed[ci : ci + chunk_size], 1)]
+                    chunk = normed[ci : ci + chunk_size]
                     part_num = ci // chunk_size + 1
-                    exam_id = f"past-mcq-{jf.stem}-p{part_num}"
-                    exams[exam_id] = {
-                        "id": exam_id,
-                        "category": "past",
-                        "year": year,
-                        "title": f"{base_title} — Set {part_num}",
-                        "subtitle": f"{len(chunk)} Practice MCQs (Questions {ci + 1}–{ci + len(chunk)})",
-                        "hasMcq": True,
-                        "hasFrq": False,
-                        "examOverview": {
-                            **AP_MICRO_OVERVIEW,
-                            "mcqQuestions": len(chunk),
-                            "frqQuestions": 0,
-                        },
-                        "cutoffs": AP_MICRO_CUTOFFS,
-                        "skillCategories": UNIT_CATEGORIES,
-                        "mcqs": chunk,
-                        "frqs": [],
-                    }
+                    lbl = "CrackAP Practice" if is_crackap else ("Varsity Tutors Practice" if is_vt else "Practice MCQ Set")
+                    short_title = (
+                        f"CrackAP Practice Set {part_num}"
+                        if is_crackap
+                        else (f"Varsity Tutors Practice Set {part_num}" if is_vt else f"{base_title} — Set {part_num}")
+                    )
+                    mcq_exam_entries.append(
+                        make_exam_obj(
+                            exam_id=f"mcq-{jf.stem}-p{part_num}",
+                            title=short_title,
+                            subtitle=f"{len(chunk)} MCQs (Questions {ci + 1}–{ci + len(chunk)})",
+                            mcqs=chunk,
+                            frqs=[],
+                            tags=["mcq-set"],
+                            badge_label=lbl,
+                            badge_class="badge-blue",
+                            year=year,
+                        )
+                    )
             else:
-                exam_id = f"past-mcq-{jf.stem}"
-                exams[exam_id] = {
-                    "id": exam_id,
-                    "category": "past",
-                    "year": year,
-                    "title": base_title,
-                    "subtitle": f"{len(normed)} Official / Released MCQs",
-                    "hasMcq": True,
-                    "hasFrq": False,
-                    "examOverview": {
-                        **AP_MICRO_OVERVIEW,
-                        "mcqQuestions": len(normed),
-                        "frqQuestions": 0,
-                    },
-                    "cutoffs": AP_MICRO_CUTOFFS,
-                    "skillCategories": UNIT_CATEGORIES,
-                    "mcqs": normed,
-                    "frqs": [],
-                }
+                mcq_exam_entries.append(
+                    make_exam_obj(
+                        exam_id=f"mcq-{jf.stem}",
+                        title=base_title,
+                        subtitle=f"{len(normed)} Multiple-Choice Questions",
+                        mcqs=normed,
+                        frqs=[],
+                        tags=["mcq-set"],
+                        badge_label="Official MCQ Set" if year and not is_crackap else "Practice MCQ Set",
+                        badge_class="badge-gold" if year and not is_crackap else "badge-blue",
+                        year=year,
+                    )
+                )
 
     # 3. Past Official FRQs (data/frq/)
     frq_dir = DATA_DIR / "frq"
+    frq_by_year: dict[int, list[dict[str, Any]]] = {}
+    frq_exam_entries: list[dict[str, Any]] = []
     if frq_dir.exists():
         for jf in sorted(frq_dir.glob("frq_*.json"), reverse=True):
             raw = load_json(jf)
@@ -398,24 +419,62 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
             title = (raw.get("title") if isinstance(raw, dict) else None) or jf.stem.replace("_", " ").upper()
             normed = [normalize_frq(it, i, source="past", year=yr_int) for i, it in enumerate(items, 1)]
             all_frqs.extend(normed)
-            exams[exam_id] = {
-                "id": exam_id,
-                "category": "past",
-                "year": yr_int,
-                "title": title,
-                "subtitle": f"{len(normed)} Official Free-Response Questions (20 pts · 60 min)",
-                "hasMcq": False,
-                "hasFrq": True,
-                "examOverview": {
-                    **AP_MICRO_OVERVIEW,
-                    "mcqQuestions": 0,
-                    "frqQuestions": len(normed),
-                },
-                "cutoffs": AP_MICRO_CUTOFFS,
-                "skillCategories": UNIT_CATEGORIES,
-                "mcqs": [],
-                "frqs": normed,
-            }
+            if yr_int and yr_int not in frq_by_year:
+                frq_by_year[yr_int] = normed
+            frq_exam_entries.append(
+                make_exam_obj(
+                    exam_id=exam_id,
+                    title=title,
+                    subtitle=f"{len(normed)} Official Free-Response Questions (20 pts · 60 min)",
+                    mcqs=[],
+                    frqs=normed,
+                    tags=["past-frq"],
+                    badge_label="Past Official FRQ",
+                    badge_class="badge-gold",
+                    year=yr_int,
+                )
+            )
+
+    # 4. Pair matching Official MCQ + Official FRQ into Official Full Exams (e.g. 2017)
+    for yr in sorted(set(mcq_by_year.keys()) & set(frq_by_year.keys()), reverse=True):
+        m_list = mcq_by_year[yr]
+        f_list = frq_by_year[yr]
+        full_id = f"official-full-{yr}"
+        exams[full_id] = make_exam_obj(
+            exam_id=full_id,
+            title=f"{yr} Official Full Exam (MCQ + FRQ)",
+            subtitle=f"{len(m_list)} Official MCQs + {len(f_list)} Official FRQs",
+            mcqs=m_list,
+            frqs=f_list,
+            tags=["full"],
+            badge_label="Official Full Exam",
+            badge_class="badge-gold",
+            year=yr,
+        )
+
+    for e in frq_exam_entries:
+        exams[e["id"]] = e
+    for e in mcq_exam_entries:
+        exams[e["id"]] = e
+
+    # 5. Unit 1–6 Topic Drills
+    for u in UNIT_CATEGORIES:
+        u_tag = u["tag"]
+        u_num = int(u_tag.split()[-1])
+        u_mcqs = [m for m in all_mcqs if m["unit"] == u_num]
+        u_frqs = [f for f in all_frqs if f["unit"] == u_num]
+        if u_mcqs or u_frqs:
+            drill_id = f"drill-unit-{u_num}"
+            exams[drill_id] = make_exam_obj(
+                exam_id=drill_id,
+                title=f"{u_tag} Topic Drill: {u['name']}",
+                subtitle=f"{len(u_mcqs)} MCQs + {len(u_frqs)} FRQs ({u['target']} exam weight)",
+                mcqs=u_mcqs,
+                frqs=u_frqs,
+                tags=["unit-drill"],
+                badge_label="Unit Topic Drill",
+                badge_class="badge-green",
+            )
 
     return exams, all_mcqs, all_frqs
 
