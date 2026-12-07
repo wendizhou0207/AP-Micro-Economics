@@ -1,0 +1,1767 @@
+{
+  "id": "cb_2019",
+  "title": "2019 AP Microeconomics Practice Exam (Official College Board)",
+  "subtitle": "Full 60-Question Section I Multiple-Choice Exam (Official Answer Key)",
+  "source": "College Board 2019 AP Microeconomics Exam (APAC/International)",
+  "year": 2019,
+  "questionCount": 60,
+  "mcqs": [
+    {
+      "number": 1,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Which of the following is a defining characteristic of a market economy?",
+      "choices": {
+        "A": "Private ownership of resources",
+        "B": "Equitable distribution of income",
+        "C": "Taxation of personal income",
+        "D": "Reliance on public goods",
+        "E": "Government-guided resource allocation any part of this page is illegal CONOMICS tion I and 10 minutes estions nts below is followed by five suggested answers or en fill in the corresponding circle on the answer sheet. Good Y (units) Good X (units) 100 20 95 85 40 60 65 35 80 100"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p1.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p1.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 2,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table above shows the maximum possible output combinations of good X and good Y that Microland can produce by using all of its available resources and technology. As the production of good X increases, what happens to the opportunity cost of producing good X?",
+      "choices": {
+        "A": "It decreases, because the production of good Y decreases by greater amounts.",
+        "B": "It decreases, because the production of good Y increases by smaller amounts.",
+        "C": "It remains constant, because the production of good X increases by the same amount.",
+        "D": "It increases, because the production of good Y decreases by greater amounts.",
+        "E": "It increases, because the production of good Y increases by smaller amounts. 3-"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p1.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p1.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 3,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "An increase in the supply of good X resulted in an increase in the price and quantity of good Y. It can be concluded that good Y is",
+      "choices": {
+        "A": "an inferior good",
+        "B": "a luxury good",
+        "C": "a normal good",
+        "D": "a substitute for good X",
+        "E": "a complement for good X"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 4,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following will shift the supply curve for apples to the right?",
+      "choices": {
+        "A": "An increase in consumers' income",
+        "B": "An increase in the price of apples",
+        "C": "An increase in the wages of apple pickers",
+        "D": "A decrease in the rental price for apple harvesting equipment",
+        "E": "A decrease in the demand for oranges, a substitute in consumption"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 5,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following relationships among the price elasticity of demand, change in price, and change in total revenue is consistent? Price Elasticity Change in Change Total Revenue in Price of Demand Increase Increase",
+      "choices": {
+        "A": "Elastic Decrease",
+        "B": "Elastic Decrease Decrease Decrease",
+        "C": "Unit Elastic Decrease Increase",
+        "D": "Inelastic Decrease",
+        "E": "Inelastic Decrease"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 6,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Which of the following best describes how a consumer maximizes total utility from the consumption of a bundle of goods and services?",
+      "choices": {
+        "A": "By choosing the quantity of each good such that the quantity demanded of each good is equal to the quantity supplied",
+        "B": "By choosing the quantity of each good such that the marginal utility from each good is equal to zero",
+        "C": "By choosing the quantity of each good such that the price is equal to the marginal revenue",
+        "D": "By choosing the level of output where marginal revenue is equal to marginal cost",
+        "E": "By choosing the combination of goods such that the marginal utility per dollar spent on the last unit of each good is equal"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 7,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The marginal benefit of consuming a good is",
+      "choices": {
+        "A": "the change in average utility that results from consuming one more unit of the good",
+        "B": "the same as the total benefit",
+        "C": "equal to the marginal cost of the good",
+        "D": "the change in total expenditures as a result of buying one more unit of the good",
+        "E": "the maximum amount a consumer is willing to pay for one more unit of the good"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 8,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "The economic concept of total consumer surplus refers to which of the following?",
+      "choices": {
+        "A": "The difference between the quantity of a good or service that people purchase and the amount that they actually consume",
+        "B": "The overproduction of goods and services relative to the socially optimal level of output",
+        "C": "The sum of the differences between the prices that consumers are willing to pay for a good or service and the price they actually pay",
+        "D": "The sum of the differences between the prices that consumers are willing to pay for a good or service and the minimum prices that sellers must receive to offer that quantity",
+        "E": "The difference between the quantity demanded and the quantity supplied of a product at a given price"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 9,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The table below is partially filled in with the different types of costs for a firm. Based on the information in the table, what is the marginal cost of producing the second unit? Average Total Fixed Total Variable Quantity Cost Cost Cost Cost $60 $0 $130 $90 2 $50",
+      "choices": {
+        "A": "",
+        "B": "$60",
+        "C": "$70",
+        "D": "$90",
+        "E": "$180 4- Marginal Average Cost Total Cost Demand P2 Quantity <3"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p4.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 10,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "How many units of output should a firm with the cost and demand curves shown above produce to maximize profit?",
+      "choices": {
+        "A": "O",
+        "B": "QI",
+        "C": "Q2",
+        "D": "Q3",
+        "E": "Q4"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 11,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Currently, XYZ Corporation can produce 50 units of output using 20 workers and 8 units of capital. Which of the following changes in the number of workers, units of capital, and quantity of output are consistent with constant returns to scale? Workers Output Capital 8",
+      "choices": {
+        "A": "40 100 16",
+        "B": "90 40 4",
+        "C": "20 25 4",
+        "D": "10 25 10 25",
+        "E": ""
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 12,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "If the four largest firms in a market produce 88 percent of total industry output, the market is",
+      "choices": {
+        "A": "perfectly competitive",
+        "B": "a pure monopoly",
+        "C": "a natural monopoly",
+        "D": "an oligopoly",
+        "E": "a monopsony"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 13,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "In monopolistic competition, an individual firm's market power stems from which of the following?",
+      "choices": {
+        "A": "Economies of scale in production",
+        "B": "The production of a differentiated product",
+        "C": "The absence of perfectly competitive firms that produce similar products",
+        "D": "Barriers to entry allowing firms to earn economic profit",
+        "E": "The maintenance of excess capacity to meet unexpected increase in demand"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 14,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "A profit-maximizing firm hires labor in a perfectly competitive market. Labor is the only variable input, and the marginal product of the last worker hired is 10 units per hour. If the hourly wage is $20, the firm's marginal revenue",
+      "choices": {
+        "A": "is $2",
+        "B": "is $20",
+        "C": "increases as more output is produced",
+        "D": "increases first and then decreases as more output is produced",
+        "E": "decreases first and then increases as more output is produced"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 15,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Assume the demand curve for a good is perfectly inelastic and the production of each unit of this good generates external costs. A profit-maximizing firm producing the good in an unregulated free market will",
+      "choices": {
+        "A": "generate deadweight loss because marginal social cost is greater than marginal private cost.",
+        "B": "generate deadweight loss only if marginal costs are constant",
+        "C": "not generate deadweight loss because the equilibrium quantity is socially optimal",
+        "D": "not generate deadweight loss unless marginal costs are constant",
+        "E": "not generate deadweight loss unless fixed costs are zero"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 16,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "A linear production possibilities curve indicates which of the following?",
+      "choices": {
+        "A": "Constant opportunity costs",
+        "B": "Decreasing opportunity costs",
+        "C": "Increasing opportunity costs D) Diminishing marginal returns",
+        "E": "Labor-intensive production 5- 12- Price ($) Supply Demand 400 300 100 200 Quantity (units)"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p5.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 17,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Assume that the government imposes a $4 per-unit tax on sellers of a good in the market described by the graph above. What are the price paid by buyers, the after-tax price received by sellers, and the deadweight loss? Deadweight Price Paid Price Received by Buyers by Sellers Loss $6 $8",
+      "choices": {
+        "A": "$100 $8 $4 $200",
+        "B": "$6 $0",
+        "C": "$6 $100 $8 $4",
+        "D": "$200 $4 $8",
+        "E": ""
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p6.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 18,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Which of the following must be true if at the tenth unit of output, marginal cost (MC) is $130 and average total cost (ATC) is $150 ?",
+      "choices": {
+        "A": "ATC of producing the ninth unit is higher than $150.",
+        "B": "ATC of producing the ninth unit is less than $150.",
+        "C": "MC of producing the ninth unit is higher than $130.",
+        "D": "Average variable cost of producing the tenth unit is higher than $150.",
+        "E": "Average variable cost of producing the tenth unit is equal to $20."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p6.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 19,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following occurs as a result of the substitution effect of an increase in the price of a",
+      "choices": {
+        "A": "The demand for the good decreases.",
+        "B": "The demand for the complementary good increases.",
+        "C": "The demand for the good becomes more elastic.",
+        "D": "The quantity demanded of the substitute good decreases.",
+        "E": "The quantity demanded of the good decreases. Number of Quantity of Workers Output 10 N 35 40 4 5 42"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p6.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 20,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Given the production schedule above, what is the maximum number of workers the firm can hire before the effects of diminishing marginal returns set in?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5 Marginal Cost P4 Demand - Marginal Revenue Quantity"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p6.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 21,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Which of the following combinations of output, price, and economic profit is consistent for the profit-maximizing monopolist depicted in the Price Economic Profit Output OP, LQ.",
+      "choices": {
+        "A": "QI PI",
+        "B": "QI P¿P AIM",
+        "C": "Q, P2P3 NM",
+        "D": "Q2 P,P, ML",
+        "E": "Q3 Town Herald Do Not Increase Change Subscription Subscription Price Price Do Not Change $500, $400 $200, $700 Subscription Daily Price Voice Increase Subscription $300, $100 $600, $300 Price"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p7.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 22,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "The two major newspapers in a city, Daily Voice and Town Herald, are considering whether to raise the subscription price. The first entries in the matrix above show the profits to Daily Voice, and the second entries show the profits to Town Herald. Which of the following is consistent with the above payoff matrix?",
+      "choices": {
+        "A": "Do Not Change Subscription Price is a dominant strategy for Daily Voice.",
+        "B": "Do Not Change Subscription Price is a dominant strategy for Town Herald.",
+        "C": "Increase Subscription Price is a dominant strategy for Daily Voice.",
+        "D": "Increase Subscription Price is a dominant strategy for Town Herald.",
+        "E": "There are no dominant strategies in the above payoff matrix. 7-"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p7.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 23,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "If a firm engages in perfect price discrimination, it charges",
+      "choices": {
+        "A": "each customer the highest price the customer is willing to pay",
+        "B": "each customer the average cost of the product",
+        "C": "each customer the lowest price the customer is willing to pay",
+        "D": "different prices to customers based on how old they are",
+        "E": "different prices to customers based on how many units of output they buy"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 24,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Assume a perfectly competitive firm is currently producing 100 units of output. Its marginal cost is $6 and rising at that output quantity. Its average variable cost is $7 and its average fixed cost is $3. If the product's price is $6, which of the following will the firm do in the short run to maximize its profit?",
+      "choices": {
+        "A": "Shut down",
+        "B": "Produce, but less than 100 units of output",
+        "C": "Produce more than 100 units of output",
+        "D": "Continue to produce at exactly 100 units of output",
+        "E": "Increase its price above $6 any part of this page is illegal Questions 25-26 refer to the data in the table below. A perfectly competitive firm operates with a fixed amount of capital that costs $1,000 per day. Labor is the only variable input. The firm hires labor in a perfectly competitive labor market at $100 per day per worker. The table below shows the firm's production function. Number of Quantity of Workers Hired Output (units) 1 10 2 30 54 3 4 75 5 85 6 90"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 25,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "What is the marginal product of the third worker?",
+      "choices": {
+        "A": "5",
+        "B": "10",
+        "C": "20",
+        "D": "24",
+        "E": "It cannot be determined from the information given."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 26,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "The firm will maximize profit in the short run if it",
+      "choices": {
+        "A": "shuts down and the price is $10",
+        "B": "produces 30 units and the price is $4",
+        "C": "produces 30 units and the price is $10",
+        "D": "produces 54 units and the price is $4",
+        "E": "produces 85 units and the price is $10 Hours of Marginal Labor Product 10 2 12 9 4 7 5 4"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 27,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "The table above shows how a firm's hourly level of output changes as more of the labor input is employed. The firm sells its output and hires labor in perfectly competitive markets. The wage paid to labor is $10 per hour, and the price of the firm's output is $2 per unit. Based on the data in the table, the marginal revenue product of the fourth hour of labor is equal to",
+      "choices": {
+        "A": "$4",
+        "B": "$7",
+        "C": "$14",
+        "D": "$26",
+        "E": "$70 Levels of Total Benefit Total Cost of Cleanup ($) of Cleanup ($) Cleanup 7 45 2 37 80 3 105 92 125 4 172 5 272 140"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p9.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 28,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table above shows the total cost and the total benefit of cleaning up pollution in a community. Which of the following cleanup levels is socially optimal?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p9.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 29,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "The Lorenz curve represents the relationship between",
+      "choices": {
+        "A": "the cumulative percentage of households and the cumulative percentage of income",
+        "B": "income tax rates and income tax revenues",
+        "C": "child labor rates and the poverty levels",
+        "D": "income inequality and education level",
+        "E": "market structure and the number of firms in the market"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p9.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 30,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Antitrust laws are designed to maintain a competitive market environment by",
+      "choices": {
+        "A": "eliminating monopolies wherever they exist",
+        "B": "preventing monopolies from generating negative externalities",
+        "C": "limiting practices that increase a firm's market power",
+        "D": "imposing price ceilings on products produced by monopolies",
+        "E": "making charging a price above marginal cost illegal Opportunity Cost Opportunity Cost of 1 Ton of of 1 Ton of Country Oranges Apples 1 ton of apples 1 ton of oranges Y 0.5 ton of apples 2 tons of oranges"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p9.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 31,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table above shows the opportunity costs of producing apples and oranges in Countries X and Y. Which of the following can be concluded based on the data given in the table?",
+      "choices": {
+        "A": "Country Y has an absolute advantage in producing both goods.",
+        "B": "Country Y has a comparative advantage in producing both goods.",
+        "C": "Country X has an absolute advantage in producing both goods.",
+        "D": "Country X has a comparative advantage in producing oranges.",
+        "E": "Country X has a comparative advantage in producing apples. ny part of this page is illegal"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p10.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 32,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "If the price elasticity of supply for pickles is 2 and the price of pickles increases by 10 percent, then the quantity supplied of pickles will increase by",
+      "choices": {
+        "A": "0.2%",
+        "B": "5%",
+        "C": "8%",
+        "D": "12%",
+        "E": "20%"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p10.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 33,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "If a 10 percent increase in the price of good X results in a 20 percent decrease in the quantity of good Y demanded, which of the following is true?",
+      "choices": {
+        "A": "Good X and good Y are complementary goods, and the cross-price elasticity is -0.5.",
+        "B": "Good X and good Y are substitute goods, and the income elasticity is +2.",
+        "C": "Good X and good Y are complementary goods, and the cross-price elasticity is -2.",
+        "D": "Good X and good Y are normal goods, and the income elasticity is +2",
+        "E": "Good X and good Y are substitute goods, and the cross-price elasticity is -2."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p10.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 34,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following provides a possible explanation for a simultaneous increase in the equilibrium price and the quantity of blueberries in a market?",
+      "choices": {
+        "A": "An increase in the price of strawberries, a substitute",
+        "B": "An increase in the supply of strawberries, a substitute",
+        "C": "An increase in the price of farmland used to grow blueberries",
+        "D": "A decrease in the price of blueberry harvesting equipment",
+        "E": "Imposition of a price floor in the market for blueberries 10-"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p10.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 35,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "The table below shows the per-unit prices and marginal utility for the last unit of video games and comic books that Kyle purchased. Comic Video Games Books $10 $25 Price per unit 50 50 Marginal utility Kyle spent all of his allocated budget on video games and comic books. To maximize his utility, Kyle should have purchased",
+      "choices": {
+        "A": "more video games and fewer comic books",
+        "B": "fewer video games and more comic books",
+        "C": "fewer of both goods",
+        "D": "equal amounts of both goods",
+        "E": "more of both goods"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p11.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 36,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "A perfectly competitive firm currently produces 1,000 units of output and hires its resources in a perfectly competitive factor market. It uses both labor and capital as inputs. The price of labor is $40; the price of capital is $100. The marginal product of labor is 8 units, and the marginal product of capital is 10 units. Which of the following must be true?",
+      "choices": {
+        "A": "The firm is currently maximizing its profit.",
+        "B": "The firm can produce more than 1,000 units without increasing the total cost if it uses more labor and less capital.",
+        "C": "The firm can produce more than 1,000 units without increasing the total cost if it uses more capital and less labor.",
+        "D": "The firm can reduce the cost of producing 1,000 units by using less capital and employing the same amount of labor.",
+        "E": "The firm can reduce the cost of producing 1,000 units by employing less labor and using the same amount of capital."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p11.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 37,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "When two firms interact in an oligopolistic market, which of the following statements is true?",
+      "choices": {
+        "A": "If one firm has a dominant strategy, then the other firm does not have a dominant strategy.",
+        "B": "If one firm has a dominant strategy, then the other firm also has a dominant strategy.",
+        "C": "Both firms must have dominant strategies.",
+        "D": "If one firm has a dominant strategy, then there is no Nash equilibrium.",
+        "E": "If both firms have dominant strategies, then there is a Nash equilibrium."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p11.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 38,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true when a profit-maximizing monopolist produces in the elastic portion of its demand curve?",
+      "choices": {
+        "A": "It can increase total revenue by raising price.",
+        "B": "It can decrease average total cost by reducing output.",
+        "C": "Price is equal to marginal revenue.",
+        "D": "Marginal revenue is less than marginal cost.",
+        "E": "Marginal revenue is positive. 11- Questions 39-40 refer to the cost and revenue conditions of a monopolistically competitive firm shown in the graph below. MC = marginal cost, ATC = average total cost, AVC = average variable cost, and MR = marginal revenue. MC P4 ATC 'AVC PI Demand Quantity Q3 MR"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p11.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 39,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "The firm's profit-maximizing output in the short run is",
+      "choices": {
+        "A": "zero, because P < AVC",
+        "B": "Q,, because MR = MC",
+        "C": "Qz because P = MC",
+        "D": "Q3, becaase MC = ATC",
+        "E": "impossible to determine"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 40,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Which of the following will the firm do in the long run if market conditions do not change?",
+      "choices": {
+        "A": "It will increase output to Q2 and lower price to P2 to minimize losses.",
+        "B": "It will increase output to Q, and raise price to P4 to earn zero economic profit.",
+        "C": "It will produce Q, and set price equal to marginal revenue.",
+        "D": "It will exit the industry.",
+        "E": "It will build a larger plant to achieve decreasing returns to scale."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 41,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "At the current quantity that a firm is selling, the firm has marginal revenue of $750 and marginal cost of $800. Which of the following is true?",
+      "choices": {
+        "A": "The firm is maximizing profit.",
+        "B": "The firm's profits would increase if the firm increased the quantity sold.",
+        "C": "The firm's profits would increase if the firm decreased the quantity sold.",
+        "D": "The firm earns negative economic profit.",
+        "E": "The firm earns zero accounting profit."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 42,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Which of the following is true of a monopsony in a labor market?",
+      "choices": {
+        "A": "It faces a labor supply curve that is horizontal at the competitive market equilibrium wage.",
+        "B": "Its marginal factor (resource) cost is the same as the market supply curve.",
+        "C": "At its optimal level of employment, it pays a wage rate higher than the competitive market wage rate.",
+        "D": "The imposition of a minimum wage results in a larger reduction in employment than is true in a competitive market.",
+        "E": "Its marginal factor (resource) cost curve lies above the labor supply curve because hiring an extra worker means paying more to existing workers."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 43,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Which of the following indicates that a perfectly competitive firm has hired the profit-maximizing amount of labor?",
+      "choices": {
+        "A": "The total product of labor exceeds the total real wage payments to workers.",
+        "B": "The average product of labor exceeds the real wage paid to workers.",
+        "C": "The marginal revenue product of labor is below the wage paid to workers.",
+        "D": "The marginal revenue product of labor is above the wage paid to workers.",
+        "E": "The marginal revenue product of labor equals the wage paid to workers. 12-"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 44,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "In a competitive market in which the production of a good causes pollution, the socially optimal output is different from the competitive market equilibrium output of that good because the",
+      "choices": {
+        "A": "marginal social benefit is higher than the marginal social cost",
+        "B": "marginal social benefit is lower than the marginal private cost",
+        "C": "marginal social cost is higher than the marginal private cost",
+        "D": "marginal social benefit is higher than the marginal private benefit",
+        "E": "total social cost is less than the total social benefit"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 45,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "Which of the following explains why free-riding can result in a market failure?",
+      "choices": {
+        "A": "More than the socially optimal quantity is produced and consumed",
+        "B": "The socially optimal quantity is produced but less than the socially optimal quantity is consumed.",
+        "C": "Private producers of nonexcludable goods are unable to charge everyone who consumes the good.",
+        "D": "There is a market surplus of the good.",
+        "E": "There is no consumer surplus derived from the good."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 46,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Individual private property rights provide people incentives to",
+      "choices": {
+        "A": "meet societal goals rather than pursue their own self-interest",
+        "B": "produce goods and services regardless of market demand",
+        "C": "achieve equitable distribution of goods and services through competitive markets",
+        "D": "focus only on benefits without regard to costs",
+        "E": "produce goods and services that are valued in markets"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 47,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Assume the market for disposable coffee cups is in equilibrium and disposable coffee cups are inputs for serving brewed coffee. Which of the following will result in a higher short-run equilibrium price of disposable cotfee cups?",
+      "choices": {
+        "A": "A decrease in the supply of coffee",
+        "B": "A decrease in the number of locations serving brewed coffee",
+        "C": "An increase in the supply of disposable cottee cups",
+        "D": "An increase in the demand for brewed coffee",
+        "E": "An increase in the price of tea, a complement for coffee"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 48,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The equilibrium price for a good with a vertical supply curve and a downward-sloping demand curve is $20. If a binding price floor is set, which of the following will occur?",
+      "choices": {
+        "A": "There will be a shortage of the good",
+        "B": "The sum of consumer and producer surpluses will decrease.",
+        "C": "The equilibrium price of the good will decrease.",
+        "D": "The quantity sold of the good will remain unchanged.",
+        "E": "Demand for substitutes for the good will decrease. 13- Adey Price 7 5 2 Qua"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 49,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The graphs above show the individual demand curves market for popcorn. As the price of popcorn decrease along the market demand curve?",
+      "choices": {
+        "A": "It increases from 2 to 4 units.",
+        "B": "It increases from 2 to 5 units.",
+        "C": "It increases from 2 to 8 units.",
+        "D": "It increases from 0 to 14 units.",
+        "E": "It increases from 8 to 14 units. Sarah : 16 7 3 4 5 itity Quantity for the only two consumers, Adey and Sarah, in the s from $12 to $6, how does the quantity demanded change 14-"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 50,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true for a firm that uses labor as a variable input and capital as a fixed input in the short run?",
+      "choices": {
+        "A": "If the marginal product of labor is negative, the average product of labor must also be negative.",
+        "B": "If the marginal product of labor is rising, the average product of labor must be greater than the marginal product of labor.",
+        "C": "If the average product of labor is rising, the marginal product of labor must be rising.",
+        "D": "If the average product of labor is falling, the marginal product of labor must be less than the average product of labor.",
+        "E": "The average product of labor can never be equal to the marginal product of labor. MC S ATC ' AVC Units of 0405 212 R3 Output"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p15.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 51,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The graph above shows the cost curves facing May's Fruit Farm, where MC is marginal cost, ATC is average total cost, and AVC is average variable cost. May's short-run supply curve includes which of the following points?",
+      "choices": {
+        "A": "TW",
+        "B": "RST",
+        "C": "STV",
+        "D": "STW",
+        "E": "RSTV (any par of the page le i egate or"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p15.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 52,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "The characteristic that causes firms in a perfectly competitive industry to earn zero economic profits in the long run is",
+      "choices": {
+        "A": "firms are price takers",
+        "B": "firms produce identical products",
+        "C": "individual firms account for a small fraction of the total market",
+        "D": "the industry supply curve is horizontal",
+        "E": "there are no barriers to entry or exit"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p15.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 53,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "If individual firms in a perfectly competitive market are earning positive economic profits, the number of firms and the price of the product in the market will most likely change in which of the following ways in the long run? Number of Firms Price",
+      "choices": {
+        "A": "Increase Increase",
+        "B": "Decrease Increase Decrease",
+        "C": "Increase Decrease",
+        "D": "Decrease Decrease",
+        "E": "No change"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p15.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 54,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Jamal quits a job that was paying him $30,000 per year and decides to start his own business. He runs his business out of his house in a room he had been renting to his colleague for $12,000 a year. Jamal withdraws the $20,000 in his savings account that had been earning him a 10 percent annual interest to purchase computers and related accessories and equipment for the business. During the first year of operation, Jamal's business incurred $30,000 in explicit costs and generated $60,000 in total sales. Jamal's economic profit is",
+      "choices": {
+        "A": "$30,000 $17,000",
+        "B": "$O",
+        "C": "",
+        "D": "- $2,000",
+        "E": "- $14,000 15-"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2019_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2019_p15.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 55,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Firms in monopolistic competition do not attain allocative efficiency because at the long-run equilibrium output, which of the following is true?",
+      "choices": {
+        "A": "Price is greater than marginal cost.",
+        "B": "Marginal cost is greater than minimum average total cost.",
+        "C": "Marginal revenue is greater than marginal cost.",
+        "D": "There is an overallocation of resources to the market.",
+        "E": "Products are homogeneous."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 56,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "A perfectly competitive firm is producing 10 units of output and sells the product for $5 per unit. At this level of output the average total cost is $4, the average variable cost is $3 and the marginal cost is $7. What should this firm do to maximize short-run profits?",
+      "choices": {
+        "A": "Increase output until price equals average total cost.",
+        "B": "Increase output until price equals marginal cost.",
+        "C": "Leave output unchanged because price is greater than average total cost.",
+        "D": "Decrease output until price is equal to marginal cost.",
+        "E": "Decrease output until price is equal to average total cost."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 57,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Assume accountants and teachers have identical marginal revenue product schedules. Which of the following provides an explanation for why accountants receive higher starting salaries than school teachers?",
+      "choices": {
+        "A": "Accountants have less human capital than school teachers.",
+        "B": "Accountants have lower opportunity cost than school teachers.",
+        "C": "Accounting firms provide a more pleasant work environment than schools provide.",
+        "D": "The supply of accountants is low relative to the supply of teachers.",
+        "E": "Fewer teaching majors graduate from college each year than accounting majors."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 58,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Assume that firms providing health-care services to older people operate in a perfectly competitive market. What must happen in the market for health-care workers if there is an increase in the number of older people in a country?",
+      "choices": {
+        "A": "The demand for health-care workers will increase.",
+        "B": "The marginal factor cost in the health-care industry will decrease.",
+        "C": "The number of health-care workers will decrease.",
+        "D": "The quality of health-care services will increase.",
+        "E": "The wages of health-care workers will decrease."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 59,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "As an unregulated monopolist, City Cable is earning positive economic profits. If the government regulated the firm by requiring it to produce the level of output that allowed the firm to earn zero economic profit, City Cable would set a price that is equal to its",
+      "choices": {
+        "A": "marginal cost",
+        "B": "marginal revenue",
+        "C": "average total cost",
+        "D": "average variable cost",
+        "E": "total cost"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 60,
+      "setId": "cb_2019",
+      "year": 2019,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "A progressive income tax is characterized by",
+      "choices": {
+        "A": "a higher average tax rate at low income levels than at high income levels",
+        "B": "tax rates that increase total tax revenues",
+        "C": "marginal tax rates that do not change as income changes",
+        "D": "marginal tax rates that increase as income increases",
+        "E": "marginal tax rates that decrease as income increases 16- END OF IF YOU FINISH BEFORE CHECK YOUR WOR DO NOT GO ON TO"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    }
+  ]
+}

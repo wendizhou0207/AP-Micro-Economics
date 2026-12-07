@@ -65,3 +65,8 @@
 * **Pitfall 1:** Saying a firm with negative economic profit should shut down immediately. In the **short run**, it stays open if $P \ge AVC$! It exits only in the **long run**.
 * **Pitfall 2:** Shifting $MC$ when a lump-sum tax or fixed cost changes. Lump-sum = fixed cost $\implies MC$ does **not** move, $Q^*$ does **not** change!
 * **Pitfall 3:** Confusing diminishing marginal returns (short run, fixed input) with diseconomies of scale (long run, all inputs variable).
+* **Pitfall 4 (2022 Set 2 Q1 — 49–61% pass rate):** On side-by-side Perfect Competition graphs, always draw $d = MR = AR$ **horizontal** at $P_M$ and ensure $MC$ intersects $ATC$ at **$ATC_{\min}$**.
+
+## Past Exam Citations (2016–2025)
+* **2025 Set 1 Q1 / 2024 Set 2 Q1 / 2023 Set 2 Q1 / 2022 Set 2 Q1:** Side-by-side Perfect Competition graphs, short-run profit/loss, and long-run entry/exit adjustment.
+* **2026 Q2 / 2023 Set 2 Q2 / 2022 Set 1 Q2 / 2017 Q2:** Production & cost tables, $MC/ATC/AVC$ relationships, and short-run shut-down decisions.

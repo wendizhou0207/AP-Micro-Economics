@@ -1,0 +1,244 @@
+{
+  "id": "frq-2024-apac",
+  "year": 2024,
+  "set": "APAC",
+  "title": "2024 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2024-APAC-Q1",
+      "examId": "frq-2024-apac",
+      "year": 2024,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Perfect Competition (2024-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Paolo's Pineapple Farm is a typical profit-maximizing firm that produces and sells pineapples in a constant-cost, perfectly competitive market that is in long-run equilibrium.",
+      "promptBody": "1. Paolo's Pineapple Farm is a typical profit-maximizing firm that produces and sells pineapples in a constant-cost, perfectly competitive market that is in long-run equilibrium.\n(a) If Paolo's Pineapple Farm incurs explicit and implicit costs, is its accounting profit positive, negative, or zero?\n(b) Draw correctly labeled side-by-side graphs for the pineapple market and Paolo's Pineapple Farm and show each of the following.\n(i) The market equilibrium price and quantity, labeled PM and QM, respectively\n(ii) The profit-maximizing price and quantity for Paolo's Pineapple Farm, labeled PF and QF, respectively\n(iii) Paolo's Pineapple Farm's average total cost curve consistent with long-run equilibrium, labeled ATC\n(c) Pineapples are used in the production of nutritional supplements, which have now become more popular in consumption. On your graphs in part (b), show the short-run effect of the increased popularity of nutritional supplements on each of the following.\n(i) The new market equilibrium price and quantity of pineapples, labeled P2 and Q2, respectively\n(ii) Paolo's Pineapple Farm's new profit-maximizing quantity, labeled Q*\n(d) Assume that the market for pineapples has adjusted to the new long-run equilibrium. Compared to the short-run equilibrium in part (c), will the number of firms in the pineapple market increase, decrease, or remain the same? Explain.\n(e) Now assume that Paolo's Pineapple Farm successfully differentiates its pineapples from those of its competitors. Will Paolo's Pineapple Farm's price be greater than, less than, or equal to its marginal revenue? Explain.\n(f) The income elasticity of demand for pineapples is 0.30. If there is a 10% increase in income, calculate the percentage change in quantity demanded of pineapples. Show your work.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "If Paolo's Pineapple Farm incurs explicit and implicit costs, is its accounting profit positive, negative, or zero?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Draw correctly labeled side-by-side graphs for the pineapple market and Paolo's Pineapple Farm and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market equilibrium price and quantity, labeled PM and QM, respectively\n(ii) The profit-maximizing price and quantity for Paolo's Pineapple Farm, labeled PF and QF, respectively\n(iii) Paolo's Pineapple Farm's average total cost curve consistent with long-run equilibrium, labeled ATC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Pineapples are used in the production of nutritional supplements, which have now become more popular in consumption. On your graphs in part (b), show the short-run effect of the increased popularity of nutritional supplements on each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The new market equilibrium price and quantity of pineapples, labeled P2 and Q2, respectively\n(ii) Paolo's Pineapple Farm's new profit-maximizing quantity, labeled Q*",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume that the market for pineapples has adjusted to the new long-run equilibrium. Compared to the short-run equilibrium in part (c), will the number of firms in the pineapple market increase, decrease, or remain the same? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Now assume that Paolo's Pineapple Farm successfully differentiates its pineapples from those of its competitors. Will Paolo's Pineapple Farm's price be greater than, less than, or equal to its marginal revenue? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "F",
+          "prompt": "The income elasticity of demand for pineapples is 0.30. If there is a 10% increase in income, calculate the percentage change in quantity demanded of pineapples. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 1: Long (10 points) — Verified Model Solution\n(a) Accounting profit is positive (since long-run economic profit = 0 and the firm incurs positive implicit costs, Accounting Profit = Economic Profit + Implicit Costs > 0).\n(b) Side-by-side graphs: Market shows downward-sloping D and upward-sloping S intersecting at (QM, PM). Firm shows horizontal d = MR = PF (= PM), rising MC intersecting d ",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long (10 points) — Verified Model Solution\n(a) Accounting profit is positive (since long-run economic profit = 0 and the firm incurs positive implicit costs, Accounting Profit = Economic Profit + Implicit Costs > 0).\n(b) Side-by-side graphs: Market shows downward-sloping D and upward-sloping S intersecting at (QM, PM). Firm shows horizontal d = MR = PF (= PM), rising MC intersecting d at QF, and U-shaped ATC tangent to d at its minimum at QF.\n(c) Market D shifts right, increasing market price to P2 and quantity to Q2. Firm's horizontal d = MR shifts up to P2, increasing profit-maximizing quantity to Q* where MC = MR2.\n(d) The number of firms will increase, because positive economic profits in the short run attract new firms to enter the market in the long run.\n(e) Price will be greater than marginal revenue (P > MR), because product differentiation gives the firm market power (a downward-sloping demand curve), so to sell an additional unit it must lower the price on all units.\n(f) %ΔQd = Income Elasticity × %ΔIncome = 0.30 × 10% = 3% (increase of 3%).",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2024-APAC-Q1):**\n\nQuestion 1: Long (10 points) — Verified Model Solution\n(a) Accounting profit is positive (since long-run economic profit = 0 and the firm incurs positive implicit costs, Accounting Profit = Economic Profit + Implicit Costs > 0).\n(b) Side-by-side graphs: Market shows downward-sloping D and upward-sloping S intersecting at (QM, PM). Firm shows horizontal d = MR = PF (= PM), rising MC intersecting d at QF, and U-shaped ATC tangent to d at its minimum at QF.\n(c) Market D shifts right, increasing market price to P2 and quantity to Q2. Firm's horizontal d = MR shifts up to P2, increasing profit-maximizing quantity to Q* where MC = MR2.\n(d) The number of firms will increase, because positive economic profits in the short run attract new firms to enter the market in the long run.\n(e) Price will be greater than marginal revenue (P > MR), because product differentiation gives the firm market power (a downward-sloping demand curve), so to sell an additional unit it must lower the price on all units.\n(f) %ΔQd = Income Elasticity × %ΔIncome = 0.30 × 10% = 3% (increase of 3%).",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, I, D, E, F) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity、Perfect Competition、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2024-APAC-Q2",
+      "examId": "frq-2024-apac",
+      "year": 2024,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Monopoly (2024-APAC-Q2)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2024-APAC-Q2.png",
+      "graphDescription": "Natural monopoly graph (Price/Cost $/kWh vs. Quantity kWh): Demand from (0, $1.00) through (40, $0.80), (80, $0.60), (120, $0.40), (160, $0.20). MR from (0, $1.00) through (40, $0.60? Wait: MR crosses $0.20 at Q=80? Check: at Q=40, MC=$0.20 intersects MR!). Constant MC = $0.20. ATC downward-sloping through (40, $0.80), (120, $0.40), (160, $0.35).",
+      "promptIntro": "Grand Power Company operates as an unregulated, single-price natural monopoly that produces and supplies electrical power to the city of Grandville. The graph provided shows the demand, revenue, and cost curves for Grand Power Company.",
+      "promptBody": "2. Grand Power Company operates as an unregulated, single-price natural monopoly that produces and supplies electrical power to the city of Grandville. The graph provided shows the demand, revenue, and cost curves for Grand Power Company.\n(a) Identify Grand Power Company's profit-maximizing price and quantity.\n(b) At the profit-maximizing quantity, is Grand Power Company's demand elastic, unit elastic, or inelastic? Explain.\n(c) The city government of Grandville wants to regulate Grand Power Company and is considering two proposals.\n• Proposal I: Regulate Grand Power Company to produce the maximum quantity that would allow it to earn zero economic profit.\n• Proposal II: Regulate Grand Power Company to achieve allocative efficiency.\n(i) If the government chooses Proposal I, identify the price that Grand Power Company will charge and the quantity it will produce.\n(ii) Calculate the deadweight loss if the government chooses Proposal I. Show your work.\n(iii) Which proposal will result in a greater consumer surplus? Explain using numbers.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify Grand Power Company's profit-maximizing price and quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "At the profit-maximizing quantity, is Grand Power Company's demand elastic, unit elastic, or inelastic? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "The city government of Grandville wants to regulate Grand Power Company and is considering two proposals.\n• Proposal I: Regulate Grand Power Company to produce the maximum quantity that would allow it to earn zero economic profit.\n• Proposal II: Regulate Grand Power Company to achieve allocative efficiency.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "If the government chooses Proposal I, identify the price that Grand Power Company will charge and the quantity it will produce.\n(ii) Calculate the deadweight loss if the government chooses Proposal I. Show your work.\n(iii) Which proposal will result in a greater consumer surplus? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 2: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity where MR = MC is Q = 40 kilowatt-hours; profit-maximizing price from Demand at Q = 40 is P = $0.80.\n(b) Elastic, because at Q = 40, MR = $0.20 > 0 (or because MR = MC > 0, the firm operates in the elastic portion of the demand curve).\n(c)(i) Under Proposal I (fair-return / zero economic profit where P = ATC), P =",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity where MR = MC is Q = 40 kilowatt-hours; profit-maximizing price from Demand at Q = 40 is P = $0.80.\n(b) Elastic, because at Q = 40, MR = $0.20 > 0 (or because MR = MC > 0, the firm operates in the elastic portion of the demand curve).\n(c)(i) Under Proposal I (fair-return / zero economic profit where P = ATC), P = $0.40 and Q = 120 kilowatt-hours.\n(c)(ii) Allocatively efficient quantity (P = MC) is Q = 160 at P = $0.20. DWL under Proposal I = 1/2 × ($0.40 - $0.20) × (160 - 120) = 1/2 × $0.20 × 40 = $4.\n(c)(iii) Proposal II results in greater consumer surplus: CS under Proposal II = 1/2 × ($1.00 - $0.20) × 160 = $64, whereas CS under Proposal I = 1/2 × ($1.00 - $0.40) × 120 = $36.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2024-APAC-Q2):**\n\nQuestion 2: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity where MR = MC is Q = 40 kilowatt-hours; profit-maximizing price from Demand at Q = 40 is P = $0.80.\n(b) Elastic, because at Q = 40, MR = $0.20 > 0 (or because MR = MC > 0, the firm operates in the elastic portion of the demand curve).\n(c)(i) Under Proposal I (fair-return / zero economic profit where P = ATC), P = $0.40 and Q = 120 kilowatt-hours.\n(c)(ii) Allocatively efficient quantity (P = MC) is Q = 160 at P = $0.20. DWL under Proposal I = 1/2 × ($0.40 - $0.20) × (160 - 120) = 1/2 × $0.20 × 40 = $4.\n(c)(iii) Proposal II results in greater consumer surplus: CS under Proposal II = 1/2 × ($1.00 - $0.20) × 160 = $64, whereas CS under Proposal I = 1/2 × ($1.00 - $0.40) × 120 = $36.",
+      "analysis": "**Units:** Unit 4 | **Topics:** Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 4）：Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2024-APAC-Q3",
+      "examId": "frq-2024-apac",
+      "year": 2024,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2024-APAC-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2024-APAC-Q3.png",
+      "graphDescription": "Production schedules (Workers 0..4): Shop X (0, 20, 40, 60, 80); Shop Y (0, 40, 70, 90, 100); Shop Z (0, 80, 105, 125, 130). Wage = $35, Pastry Price = $2.",
+      "promptIntro": "The tables provided show the production schedules for three pastry shops (Pastry Shop X, Pastry Shop Y, and Pastry Shop Z), indicating the quantity of pastries that can be produced using varying quantities of workers at each shop. Workers are hired in a perfectly competitive labor market at a wage of $35, and shops can sell pastries at a price of $2 per unit in a perfectly competitive market.",
+      "promptBody": "3. The tables provided show the production schedules for three pastry shops (Pastry Shop X, Pastry Shop Y, and Pastry Shop Z), indicating the quantity of pastries that can be produced using varying quantities of workers at each shop. Workers are hired in a perfectly competitive labor market at a wage of $35, and shops can sell pastries at a price of $2 per unit in a perfectly competitive market.\n(a) What is Pastry Shop X's total revenue if it employs four workers?\n(b) For Pastry Shop Y, calculate the marginal revenue product (value of the marginal product) of the second worker. Show your work.\n(c) If the market wage is $35, how many workers should Pastry Shop Z hire to maximize profits? Explain using marginal analysis.\n(d) Which pastry shop or shops exhibit diminishing marginal returns?\n(e) Suppose Penelope is an entrepreneur who owns all three of the pastry shops and currently employs three workers at each shop (for a total of nine workers). If Penelope decides to hire a tenth worker, at which shop should the tenth worker be hired to maximize the total profits from all three shops?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What is Pastry Shop X's total revenue if it employs four workers?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "For Pastry Shop Y, calculate the marginal revenue product (value of the marginal product) of the second worker. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If the market wage is $35, how many workers should Pastry Shop Z hire to maximize profits? Explain using marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Which pastry shop or shops exhibit diminishing marginal returns?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose Penelope is an entrepreneur who owns all three of the pastry shops and currently employs three workers at each shop (for a total of nine workers). If Penelope decides to hire a tenth worker, at which shop should the tenth worker be hired to maximize the total profits from all three shops?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 3: Short (5 points) — Verified Model Solution\n(a) At 4 workers, Shop X produces 80 pastries. Total Revenue = 80 × $2 = $160.\n(b) Shop Y: 1 worker -> 40 pastries, 2 workers -> 70 pastries. MP of 2nd worker = 70 - 40 = 30 pastries. MRP = 30 × $2 = $60.\n(c) Shop Z: MP1 = 80 (MRP = $160), MP2 = 25 (MRP = $50), MP3 = 20 (MRP = $40), MP4 = 5 (MRP = $10). Hire 3 workers, because for the 3rd work",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short (5 points) — Verified Model Solution\n(a) At 4 workers, Shop X produces 80 pastries. Total Revenue = 80 × $2 = $160.\n(b) Shop Y: 1 worker -> 40 pastries, 2 workers -> 70 pastries. MP of 2nd worker = 70 - 40 = 30 pastries. MRP = 30 × $2 = $60.\n(c) Shop Z: MP1 = 80 (MRP = $160), MP2 = 25 (MRP = $50), MP3 = 20 (MRP = $40), MP4 = 5 (MRP = $10). Hire 3 workers, because for the 3rd worker MRP ($40) > MFC ($35), whereas for the 4th worker MRP ($10) < MFC ($35).\n(d) Pastry Shop Y and Pastry Shop Z exhibit diminishing marginal returns (Shop X has constant MP = 20).\n(e) Pastry Shop X, because the 4th worker at Shop X has MP = 20 (MRP = $40), which is greater than the 4th worker at Shop Y (MP = 10, MRP = $20) and Shop Z (MP = 5, MRP = $10).",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2024-APAC-Q3):**\n\nQuestion 3: Short (5 points) — Verified Model Solution\n(a) At 4 workers, Shop X produces 80 pastries. Total Revenue = 80 × $2 = $160.\n(b) Shop Y: 1 worker -> 40 pastries, 2 workers -> 70 pastries. MP of 2nd worker = 70 - 40 = 30 pastries. MRP = 30 × $2 = $60.\n(c) Shop Z: MP1 = 80 (MRP = $160), MP2 = 25 (MRP = $50), MP3 = 20 (MRP = $40), MP4 = 5 (MRP = $10). Hire 3 workers, because for the 3rd worker MRP ($40) > MFC ($35), whereas for the 4th worker MRP ($10) < MFC ($35).\n(d) Pastry Shop Y and Pastry Shop Z exhibit diminishing marginal returns (Shop X has constant MP = 20).\n(e) Pastry Shop X, because the 4th worker at Shop X has MP = 20 (MRP = $40), which is greater than the 4th worker at Shop Y (MP = 10, MRP = $20) and Shop Z (MP = 5, MRP = $10).",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

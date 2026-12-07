@@ -1,0 +1,237 @@
+{
+  "id": "frq-2022-apac",
+  "year": 2022,
+  "set": "APAC",
+  "title": "2022 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2022-APAC-Q1",
+      "examId": "frq-2022-apac",
+      "year": 2022,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Price Controls (2022-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Elasticity",
+        "Price Controls",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "AirCab is the only airline that flies to and from a small island nation. It is currently operating while earning short-run\nnegative economic profit.",
+      "promptBody": "1. AirCab is the only airline that flies to and from a small island nation. It is currently operating while earning short-run\nnegative economic profit.\n(a) Draw a correctly labeled graph for AirCab and show each of the following.\ni. The profit-maximizing quantity of flights, labeled QF\nii. The profit-maximizing price charged by AirCab, labeled PF\n(b) Will the deadweight loss change if AirCab were to earn positive economic profit because of a decrease in fixed costs?\nExplain.\n(c) Assume the government wants AirCab to provide the allocatively efficient quantity of flights.\ni. Which of the following would best achieve that objective: a lump-sum tax, a per-unit tax, a per-unit subsidy, or\na price floor?\nii. On your graph in part (a), show the quantity, labeled QG, and the price, labeled PG, consistent with allocative\nefficiency in the market for AirCab flights.\n(d) Assume the cross-price elasticity of demand between AirCab’s flights and Good L is +1.4. If the price of Good L\ndecreases by 2%, by how much will the quantity of AirCab flights change?\n(e) Suppose the airports out of which AirCab flies decrease the landing fee they charge for each of AirCab’s flights.\ni. How will this impact AirCab’s profit-maximizing quantity of flights as compared to QF? Explain.\nii. How will this impact AirCab’s total revenue? Explain.\n18",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for AirCab and show each of the following.\ni. The profit-maximizing quantity of flights, labeled QF\nii. The profit-maximizing price charged by AirCab, labeled PF",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Will the deadweight loss change if AirCab were to earn positive economic profit because of a decrease in fixed costs?\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume the government wants AirCab to provide the allocatively efficient quantity of flights.\ni. Which of the following would best achieve that objective: a lump-sum tax, a per-unit tax, a per-unit subsidy, or\na price floor?\nii. On your graph in part (a), show the quantity, labeled QG, and the price, labeled PG, consistent with allocative\nefficiency in the market for AirCab flights.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume the cross-price elasticity of demand between AirCab’s flights and Good L is +1.4. If the price of Good L\ndecreases by 2%, by how much will the quantity of AirCab flights change?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose the airports out of which AirCab flies decrease the landing fee they charge for each of AirCab’s flights.\ni. How will this impact AirCab’s profit-maximizing quantity of flights as compared to QF? Explain.\nii. How will this impact AirCab’s total revenue? Explain.\n18",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "61. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nAirCab is the only airline that flies to and from a small island nation. It is currently operating while",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "61. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nAirCab is the only airline that flies to and from a small island nation. It is currently operating while earning short-\nrun negative economic profit.\n(a) Draw a correctly labeled graph for AirCab and show each of the following.\n(i) The profit-maximizing quantity of flights, labeled\n(ii) The profit-maximizing price charged by AirCab, labeled\n(b) Will the deadweight loss change if AirCab were to earn positive economic profit because of a decrease in fixed\ncosts? Explain.\n(c) Assume the government wants AirCab to provide the allocatively efficient quantity of flights.\n(i) Which of the following would best achieve that objective: a lump-sum tax, a per-unit tax, a per-unit\nsubsidy, or a price floor?\n(ii) On your graph in part (a), show the quantity, labeled , and the price, labeled , consistent with\nallocative efficiency in the market for AirCab flights.\n(d) Assume the cross-price elasticity of demand between AirCab’s flights and Good L is Good L decreases by , by how much will the quantity of AirCab flights change?\n. If the price of\n(e) Suppose the airports out of which AirCab flies decrease the landing fee they charge for each of AirCab’s\nflights.\n(i) How will this impact AirCab’s profit-maximizing quantity of flights as compared to (ii) How will this impact AirCab’s total revenue? Explain.\n? Explain.\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2 3 4\nThe response accurately includes four of the criteria below.\nA correctly labeled graph for a monopoly showing downward-sloping demand (D) and marginal revenue\n( ) curves with the curve below the demand curve.\nScoring Guide\n2022 Form I\nShows an upward-sloping marginal cost ( where .\n) curve and the profit-maximizing quantity, labeled ,\nShows the profit-maximizing price, labeled , from the demand curve at .\nShows the average total cost ( passing through the minimum point of the ) curve above the demand curve at curve.\nand shows the curve\nScoring Guide\n2022 Form I\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that the deadweight loss will not change and explains that changes in fixed costs have no effect on\nthe monopolist’s profit-maximizing quantity because the marginal cost curve will not change.\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nStates that a per-unit subsidy would best achieve the objective.\nOn the graph in part (a), shows the quantity and price consistent with allocative efficiency, labeled\nand respectively, where the curve intersects the demand curve.\nScoring Guide\n2022 Form I\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that the quantity of AirCab flights will decrease by 2.8%.\nPart E\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nStates that the profit-maximizing quantity of flights will increase and explains that the marginal cost\ncurve will shift downward.\nStates that AirCab’s total revenue will increase and explains withONE of the following.\n· As a monopoly, AirCab operates on the elastic portion of the demand curve.\n· AirCab’s is positive at the new profit-maximizing quantity.\nScoring Guide\n2022 Form I",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2022-APAC-Q1):**\n\n61. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nAirCab is the only airline that flies to and from a small island nation. It is currently operating while earning short-\nrun negative economic profit.\n(a) Draw a correctly labeled graph for AirCab and show each of the following.\n(i) The profit-maximizing quantity of flights, labeled\n(ii) The profit-maximizing price charged by AirCab, labeled\n(b) Will the deadweight loss change if AirCab were to earn positive economic profit because of a decrease in fixed\ncosts? Explain.\n(c) Assume the government wants AirCab to provide the allocatively efficient quantity of flights.\n(i) Which of the following would best achieve that objective: a lump-sum tax, a per-unit tax, a per-unit\nsubsidy, or a price floor?\n(ii) On your graph in part (a), show the quantity, labeled , and the price, labeled , consistent with\nallocative efficiency in the market for AirCab flights.\n(d) Assume the cross-price elasticity of demand between AirCab’s flights and Good L is Good L decreases by , by how much will the quantity of AirCab flights change?\n. If the price of\n(e) Suppose the airports out of which AirCab flies decrease the landing fee they charge for each of AirCab’s\nflights.\n(i) How will this impact AirCab’s profit-maximizing quantity of flights as compared to (ii) How will this impact AirCab’s total revenue? Explain.\n? Explain.\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2 3 4\nThe response accurately includes four of the criteria below.\nA correctly labeled graph for a monopoly showing downward-sloping demand (D) and marginal revenue\n( ) curves with the curve below the demand curve.\nScoring Guide\n2022 Form I\nShows an upward-sloping marginal cost ( where .\n) curve and the profit-maximizing quantity, labeled ,\nShows the profit-maximizing price, labeled , from the demand curve at .\nShows the average total cost ( passing through the minimum point of the ) curve above the demand curve at curve.\nand shows the curve\nScoring Guide\n2022 Form I\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that the deadweight loss will not change and explains that changes in fixed costs have no effect on\nthe monopolist’s profit-maximizing quantity because the marginal cost curve will not change.\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nStates that a per-unit subsidy would best achieve the objective.\nOn the graph in part (a), shows the quantity and price consistent with allocative efficiency, labeled\nand respectively, where the curve intersects the demand curve.\nScoring Guide\n2022 Form I\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that the quantity of AirCab flights will decrease by 2.8%.\nPart E\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nStates that the profit-maximizing quantity of flights will increase and explains that the marginal cost\ncurve will shift downward.\nStates that AirCab’s total revenue will increase and explains withONE of the following.\n· As a monopoly, AirCab operates on the elastic portion of the demand curve.\n· AirCab’s is positive at the new profit-maximizing quantity.\nScoring Guide\n2022 Form I",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Elasticity, Price Controls, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Elasticity、Price Controls、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2022-APAC-Q2",
+      "examId": "frq-2022-apac",
+      "year": 2022,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Perfect Competition (2022-APAC-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Perfect Competition",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Homeowners purchase and plant trees for their personal benefit to improve the appearance of their yards. The market for\nthese trees is perfectly competitive.",
+      "promptBody": "2. Homeowners purchase and plant trees for their personal benefit to improve the appearance of their yards. The market for\nthese trees is perfectly competitive.\n(a) Assume that the trees planted in homeowners’ yards also provide constant external marginal benefits to the home-\nowners’ neighbors. Draw a correctly labeled graph of the market with the marginal social benefit (MSB), marginal\nprivate benefit (MPB), marginal social cost (MSC), and marginal private cost (MPC), and show each of the following.\ni. The market equilibrium quantity, labeled QM\nii. The socially optimal quantity, labeled QS\n(b) Assume the government wants homeowners to internalize the externality to achieve the socially optimal quantity\nof trees using a per-unit subsidy. On your graph for part (a), shade the area representing the government’s total\nexpenditure on the subsidy.\n(c) Assume trees are normal goods. If consumers’ incomes were to increase, what would happen to the socially optimal\nquantity of trees? Explain.\n(d) Instead, assume that the trees do not benefit the neighbors; rather, the leaves from trees planted by homeowners\nfall into their neighbors’ yards, costing the neighbors time and money to clean up. In the absence of government\nintervention, is the socially optimal quantity of these trees greater than, less than, or equal to the market equilibrium\nquantity? Explain.\n19",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Assume that the trees planted in homeowners’ yards also provide constant external marginal benefits to the home-\nowners’ neighbors. Draw a correctly labeled graph of the market with the marginal social benefit (MSB), marginal\nprivate benefit (MPB), marginal social cost (MSC), and marginal private cost (MPC), and show each of the following.\ni. The market equilibrium quantity, labeled QM\nii. The socially optimal quantity, labeled QS",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the government wants homeowners to internalize the externality to achieve the socially optimal quantity\nof trees using a per-unit subsidy. On your graph for part (a), shade the area representing the government’s total\nexpenditure on the subsidy.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume trees are normal goods. If consumers’ incomes were to increase, what would happen to the socially optimal\nquantity of trees? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Instead, assume that the trees do not benefit the neighbors; rather, the leaves from trees planted by homeowners\nfall into their neighbors’ yards, costing the neighbors time and money to clean up. In the absence of government\nintervention, is the socially optimal quantity of these trees greater than, less than, or equal to the market equilibrium\nquantity? Explain.\n19",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "62. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nHomeowners purchase and plant trees for their personal benefit to improve the appearance of their yards.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "62. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nHomeowners purchase and plant trees for their personal benefit to improve the appearance of their yards. The\nmarket for these trees is perfectly competitive.\n(a) Assume that the trees planted in homeowners’ yards also provide constant external marginal benefits to the\nhomeowners’ neighbors. Draw a correctly labeled graph of the market with the marginal social benefit ,\nmarginal private benefit , marginal social cost , and marginal private cost , and show\neach of the following.\n(i) The market equilibrium quantity, labeled\n(ii) The socially optimal quantity, labeled\n(b) Assume the government wants homeowners to internalize the externality to achieve the socially optimal\nquantity of trees using a per-unit subsidy. On your graph for part (a), shade the area representing the government’s\ntotal expenditure on the subsidy.\n(c) Assume trees are normal goods. If consumers’ incomes were to increase, what would happen to the socially\noptimal quantity of trees? Explain.\n(d) Instead, assume that the trees do not benefit the neighbors; rather, the leaves from trees planted by\nhomeowners fall into their neighbors’ yards, costing the neighbors time and money to clean up. In the absence of\ngovernment intervention, is the socially optimal quantity of these trees greater than, less than, or equal to the\nmarket equilibrium quantity? Explain.\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nDraws a correctly labeled graph of the market with a downward-sloping marginal private benefit ( )\ncurve and an upward-sloping marginal private cost ( ) curve, and shows the market equilibrium\nquantity, labeled , at the intersection of and curves.\nScoring Guide\n2022 Form I\nShows a downward-sloping marginal social benefit ( curve as (or intersection of and curves.\n) curve above the curve, labels the\n), and shows the socially optimal quantity, labeled , at the\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nOn the graph from part (a), shades the area representing the government’s total expenditure on the\nsubsidy, as shown.\nScoring Guide\n2022 Form I\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the socially optimal quantity would increase and explains withONE of the following.\n· Thedemand for trees ( ) would increase, thus increasing the for each unit.\n· The demand curve for trees would shift to the right, causing the and curves to shift to the\nright as well.\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the socially optimal quantity of trees is less than the market equilibrium quantity and explains\nthat at the market equilibrium due to the negative consumption externality.\nScoring Guide\n2022 Form I",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2022-APAC-Q2):**\n\n62. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nHomeowners purchase and plant trees for their personal benefit to improve the appearance of their yards. The\nmarket for these trees is perfectly competitive.\n(a) Assume that the trees planted in homeowners’ yards also provide constant external marginal benefits to the\nhomeowners’ neighbors. Draw a correctly labeled graph of the market with the marginal social benefit ,\nmarginal private benefit , marginal social cost , and marginal private cost , and show\neach of the following.\n(i) The market equilibrium quantity, labeled\n(ii) The socially optimal quantity, labeled\n(b) Assume the government wants homeowners to internalize the externality to achieve the socially optimal\nquantity of trees using a per-unit subsidy. On your graph for part (a), shade the area representing the government’s\ntotal expenditure on the subsidy.\n(c) Assume trees are normal goods. If consumers’ incomes were to increase, what would happen to the socially\noptimal quantity of trees? Explain.\n(d) Instead, assume that the trees do not benefit the neighbors; rather, the leaves from trees planted by\nhomeowners fall into their neighbors’ yards, costing the neighbors time and money to clean up. In the absence of\ngovernment intervention, is the socially optimal quantity of these trees greater than, less than, or equal to the\nmarket equilibrium quantity? Explain.\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1 2\nThe response accurately includes two of the criteria below.\nDraws a correctly labeled graph of the market with a downward-sloping marginal private benefit ( )\ncurve and an upward-sloping marginal private cost ( ) curve, and shows the market equilibrium\nquantity, labeled , at the intersection of and curves.\nScoring Guide\n2022 Form I\nShows a downward-sloping marginal social benefit ( curve as (or intersection of and curves.\n) curve above the curve, labels the\n), and shows the socially optimal quantity, labeled , at the\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nOn the graph from part (a), shades the area representing the government’s total expenditure on the\nsubsidy, as shown.\nScoring Guide\n2022 Form I\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the socially optimal quantity would increase and explains withONE of the following.\n· Thedemand for trees ( ) would increase, thus increasing the for each unit.\n· The demand curve for trees would shift to the right, causing the and curves to shift to the\nright as well.\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the socially optimal quantity of trees is less than the market equilibrium quantity and explains\nthat at the market equilibrium due to the negative consumption externality.\nScoring Guide\n2022 Form I",
+      "analysis": "**Units:** Unit 1, Unit 2, Unit 3, Unit 6 | **Topics:** Marginal Analysis & Consumer Choice, Perfect Competition, Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 2, Unit 3, Unit 6）：Marginal Analysis & Consumer Choice、Perfect Competition、Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2022-APAC-Q3",
+      "examId": "frq-2022-apac",
+      "year": 2022,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2022-APAC-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2022-APAC-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "The table provided represents the total quantity of textbooks that can be produced by a firm using different quantities of\nworkers in a single day.\nNumber of Workers 1 10\n2 25\nTotal Quantity of Textbooks Produced per Day\n3 33\n4 36\n5 37\n6 35\nThe workers are hired in a perfectly competitive labor market and are paid $200 per day, and these wages are the firm’s\nonly variable cost. The firm also has a daily fixed cost of $500. Every textbook is sold at a unit price of $100.",
+      "promptBody": "3. The table provided represents the total quantity of textbooks that can be produced by a firm using different quantities of\nworkers in a single day.\nNumber of Workers 1 10\n2 25\nTotal Quantity of Textbooks Produced per Day\n3 33\n4 36\n5 37\n6 35\nThe workers are hired in a perfectly competitive labor market and are paid $200 per day, and these wages are the firm’s\nonly variable cost. The firm also has a daily fixed cost of $500. Every textbook is sold at a unit price of $100.\n(a) Calculate the average variable cost of producing 25 textbooks. Show your work.\n(b) With the hiring of which worker do diminishing marginal returns begin for this firm? Explain using numbers.\n(c) How many workers should this firm hire to maximize profits? Explain using marginal analysis.\n(d) Calculate the firm’s economic profit if it hires the number of workers identified in part (c). Show your work.\n(e) Assume the daily fixed cost increases to $1,000. What will happen to the profit-maximizing quantity of labor hired?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the average variable cost of producing 25 textbooks. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "With the hiring of which worker do diminishing marginal returns begin for this firm? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "How many workers should this firm hire to maximize profits? Explain using marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Calculate the firm’s economic profit if it hires the number of workers identified in part (c). Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume the daily fixed cost increases to $1,000. What will happen to the profit-maximizing quantity of labor hired?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "63. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nThe table provided represents the total quantity of textbooks that can be produced by a firm using diffe",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "63. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nThe table provided represents the total quantity of textbooks that can be produced by a firm using different\nquantities of workers in a single day.\nNumber of Workers Total Quantity of Textbooks Produced per Day\nThe workers are hired in a perfectly competitive labor market and are paid firm’s only variable cost. The firm also has a daily fixed cost of per day, and these wages are the\n. Every textbook is sold at a unit price of\n.\n(a) Calculate the average variable cost of producing textbooks.Show your work.\n(b) With the hiring of which worker do diminishing marginal returns begin for this firm? Explain using numbers.\n(c) How many workers should this firm hire to maximize profits? Explain using marginal analysis.\n(d) Calculate the firm’s economic profit if it hires the number of workers identified in part (c).Show your work.\n(e) Assume the daily fixed cost increases to . What will happen to the profit-maximizing quantity of labor\nhired?\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\nThe response must show appropriate work in order to receive the point.\n0 1\nThe response accurately includes the criterion below.\nScoring Guide\n2022 Form I\nCalculates the average variable cost ( work.\n) of producing twenty-five textbooks as $16 and shows the\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that diminishing marginal returns begin with the hiring of the third worker and explains that the\nmarginal product ( worker ( ) of the third worker is 8 textbooks, which is less than the ), and the of the second worker is greater than the of the second\nof the first worker (\n).\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the firm should hire 4 workers and explains that the marginal revenue product ( value of the marginal product ( ), of the fourth worker is greater than the marginal factor cost (\n), while the MRP of the fifth worker is less than the marginal factor cost ( ), or the\n).\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\nThe response must show appropriate work in order to receive the point.\n0 1\nScoring Guide\n2022 Form I\nThe response accurately includes the criterion below.\nCalculates the firm’s economic profit as $2,300 and shows the work.\nPart E\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the profit-maximizing quantity of labor hired will not change.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2022-APAC-Q3):**\n\n63. Include correctly labeled diagrams, if useful or required, in explaining your answers. A correctly labeled diagram\nmust have all axes and curves clearly labeled and must show directional changes. If the question prompts you to\n“Calculate,” you must show how you arrived at your final answer.\nThe table provided represents the total quantity of textbooks that can be produced by a firm using different\nquantities of workers in a single day.\nNumber of Workers Total Quantity of Textbooks Produced per Day\nThe workers are hired in a perfectly competitive labor market and are paid firm’s only variable cost. The firm also has a daily fixed cost of per day, and these wages are the\n. Every textbook is sold at a unit price of\n.\n(a) Calculate the average variable cost of producing textbooks.Show your work.\n(b) With the hiring of which worker do diminishing marginal returns begin for this firm? Explain using numbers.\n(c) How many workers should this firm hire to maximize profits? Explain using marginal analysis.\n(d) Calculate the firm’s economic profit if it hires the number of workers identified in part (c).Show your work.\n(e) Assume the daily fixed cost increases to . What will happen to the profit-maximizing quantity of labor\nhired?\nPart A\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\nThe response must show appropriate work in order to receive the point.\n0 1\nThe response accurately includes the criterion below.\nScoring Guide\n2022 Form I\nCalculates the average variable cost ( work.\n) of producing twenty-five textbooks as $16 and shows the\nPart B\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below.\nStates that diminishing marginal returns begin with the hiring of the third worker and explains that the\nmarginal product ( worker ( ) of the third worker is 8 textbooks, which is less than the ), and the of the second worker is greater than the of the second\nof the first worker (\n).\nPart C\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the firm should hire 4 workers and explains that the marginal revenue product ( value of the marginal product ( ), of the fourth worker is greater than the marginal factor cost (\n), while the MRP of the fifth worker is less than the marginal factor cost ( ), or the\n).\nPart D\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\nThe response must show appropriate work in order to receive the point.\n0 1\nScoring Guide\n2022 Form I\nThe response accurately includes the criterion below.\nCalculates the firm’s economic profit as $2,300 and shows the work.\nPart E\nSelect a point value to view scoring criteria, solutions, and/or examples and to score the response.\n0 1\nThe response accurately includes the criterion below\nStates that the profit-maximizing quantity of labor hired will not change.",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

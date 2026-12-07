@@ -1,0 +1,1618 @@
+{
+  "id": "cb_2022",
+  "title": "2022 AP Microeconomics Practice Exam (Official College Board)",
+  "subtitle": "Full 60-Question Section I Multiple-Choice Exam (Official Answer Key)",
+  "source": "College Board 2022 AP Microeconomics Exam (APAC/International)",
+  "year": 2022,
+  "questionCount": 60,
+  "mcqs": [
+    {
+      "number": 1,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "If accounting profit is greater than zero for a firm in a competitive industry, then which of the following must be true?",
+      "choices": {
+        "A": "The firm has no fixed cost.",
+        "B": "The firm has positive economic profit.",
+        "C": "The firm’s total revenue exceeds its explicit cost.",
+        "D": "The firm’s economic profit exceeds its opportunity cost.",
+        "E": "New firms will enter the industry in the long run."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 2,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following best describes firms in an indus- try if all the firms are in a cartel?",
+      "choices": {
+        "A": "They produce the allocatively efficient quantity.",
+        "B": "They face a perfectly elastic demand curve.",
+        "C": "They have identical cost curves.",
+        "D": "They coordinate their production decisions.",
+        "E": "They agree to remove barriers to entry."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 3,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Which of the following is true for a price-discriminating firm?",
+      "choices": {
+        "A": "The firm charges different prices to different con- sumers for the same product.",
+        "B": "The firm charges different prices for different prod- ucts.",
+        "C": "The firm pays more per unit of labor than it pays per unit of capital.",
+        "D": "The firm pays more per unit of capital than it pays per unit of labor.",
+        "E": "The firm sells different quantities to its consumers but charges each of them the same price."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 4,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "A difference between command and market economic systems is that command economic systems",
+      "choices": {
+        "A": "have a legal system that provides incentives to pro- duce, whereas market economic systems do not",
+        "B": "ensure efficiency, whereas market economic sys- tems ensure equity",
+        "C": "limit individual property rights, whereas mar- ket economic systems protect individual property rights",
+        "D": "maximize producer and consumer surplus, whereas market economic systems do not",
+        "E": "regulate production but not distribution, whereas market economic systems regulate both production and distribution"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 5,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Dr. Art and Dr. Zed jointly own an outpatient surgery practice. Dr. Art takes 2 hours to perform knee surgery and 1 hour to perform elbow surgery. Dr. Zed takes 4 hours to perform knee surgery and 1 hour to perform el- bow surgery. Which of the following conclusions is sup- ported by the information provided?",
+      "choices": {
+        "A": "Dr. Art has a comparative advantage in elbow surgery.",
+        "B": "Dr. Zed has a comparative advantage in elbow surgery.",
+        "C": "Dr. Zed does not have a comparative advantage in performing either procedure.",
+        "D": "Dr. Art does not have a comparative advantage in performing either procedure.",
+        "E": "Dr. Zed has an absolute advantage in performing both procedures. 3"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 6,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Assume that all firms in a perfectly competitive market currently earn positive economic profits. What will hap- pen in the long run if all firms face constant returns to scale in production?",
+      "choices": {
+        "A": "The price of the product will increase.",
+        "B": "Firms will exit the industry.",
+        "C": "The quantity produced by each existing firm will decrease.",
+        "D": "Average total cost of production will increase.",
+        "E": "Nothing will change. Questions 7-8 are based on the table provided. The table provided shows a firm’s average fixed cost (AFC), total variable cost (TVC), and total economic profit at different levels of output in units. Output AFC TVC Profit 50 $20 200 $1600 $1000"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 7,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "When the firm produces 200 units, the AFC is",
+      "choices": {
+        "A": "$0",
+        "B": "$5",
+        "C": "$8",
+        "D": "$20",
+        "E": "$80"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 8,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "If the marginal revenue of the 201st unit of output is $15 and the marginal cost of the 201st unit is $20, the total economic profit of producing 201 units will be",
+      "choices": {
+        "A": "$995",
+        "B": "$1,000",
+        "C": "$1,005",
+        "D": "$1,015",
+        "E": "$1,035 4 Capital Labor Marginal Product 25 units 5 units Hourly Price $200 $50"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 9,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Assume that capital and labor are the only two inputs used by a clinic. The table shows the hourly marginal product and the hourly price of capital and labor at the current output level. To minimize costs at the current output level, the clinic should change the hiring of capi- tal and labor in which of the following ways?",
+      "choices": {
+        "A": "The amount of capital hired should decrease, and the amount of labor hired should increase.",
+        "B": "The amount of capital hired should decrease, and the amount of labor hired should decrease.",
+        "C": "The amount of capital hired should increase, and the amount of labor hired should decrease.",
+        "D": "The amount of capital hired should increase, and the amount of labor hired should increase.",
+        "E": "There should be no change to the quantity of capital or labor hired."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 10,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "The project funding decisions made by two interdepen- dent research companies, Creative and Genezyz, resulted in a profit of $4 million for Creative and a profit of $5 million for Genezyz. Which of the following is required for this combination of project choices to be a Nash equi- librium?",
+      "choices": {
+        "A": "Genezyz charges a lower price to its customers than Creative does.",
+        "B": "Neither firm has a dominant strategy.",
+        "C": "Neither firm could earn higher profits by unilater- ally changing its project choice.",
+        "D": "Creative could earn a higher profit if it chose a different project when Genezyz chose its initial project.",
+        "E": "The combined profits of the two firms are maxi- mized at the current combination of project choices."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 11,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "The cross-price elasticity of demand for Goods X and Y is−2.8. Based on this information, what is true about Good X and Good Y?",
+      "choices": {
+        "A": "Good X is a normal good and Good Y is an inferior good.",
+        "B": "The goods are inferior.",
+        "C": "The goods are substitutes.",
+        "D": "The goods are complements.",
+        "E": "The goods have upward-sloping demand curves."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 12,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "What is Tom’s income elasticity of demand, and what type of good is a golf ball for Tom?",
+      "choices": {
+        "A": "Income elasticity of demand is 1, and golf balls are a normal good for Tom.",
+        "B": "Income elasticity of demand is−1, and golf balls are an inferior good for Tom.",
+        "C": "Income elasticity of demand is 10, and golf balls are a normal good for Tom.",
+        "D": "Income elasticity of demand is−10, and golf balls are an inferior good for Tom.",
+        "E": "Income elasticity of demand is 20, and golf balls are a normal good for Tom."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 13,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Over the entire range of output for which a firm’s short- run average variable cost is decreasing, which of the fol- lowing must be true?",
+      "choices": {
+        "A": "Short-run marginal cost is falling.",
+        "B": "There are increasing returns to scale.",
+        "C": "There are decreasing returns to scale.",
+        "D": "Short-run marginal cost is less than short-run aver- age variable cost.",
+        "E": "Short-run marginal cost is increasing due to dimin- ishing returns. 5"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 14,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Ice cream is a normal good. Ice cream and hot fudge are complementary goods, while ice cream and gelato are substitute goods. Which of the following could lead to an increase in the equilibrium price and an indeterminate change in the equilibrium quantity of ice cream?",
+      "choices": {
+        "A": "Consumer incomes rise, and the price of hot fudge increases.",
+        "B": "Bacteria in ice cream facilities leads to a number of consumers being hospitalized, and increased dairy production leads to lower input costs for ice cream.",
+        "C": "The price of gelato increases, and new technology increases efficiency of ice cream production.",
+        "D": "A new study indicates that ice cream is associated with improved bone health, and a leading ice cream producer declares bankruptcy.",
+        "E": "A newly popular diet includes avoiding dairy prod- ucts, and the government begins to subsidize ice cream production."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p6.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 15,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "As a firm expands its output, it initially experiences economies of scale and then diseconomies of scale. The firm’s long-run average cost curve is",
+      "choices": {
+        "A": "horizontal and then upward sloping",
+        "B": "horizontal and then downward sloping",
+        "C": "downward sloping and then upward sloping",
+        "D": "continuously upward sloping",
+        "E": "continuously downward sloping"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p6.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 16,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "When a firm is experiencing economies of scale, an in- crease in the firm’s output will result in which of the fol- lowing?",
+      "choices": {
+        "A": "A decrease in total cost",
+        "B": "A decrease in long-run average total cost",
+        "C": "A downward shift in the long-run marginal cost curve",
+        "D": "An increase in long-run average variable cost",
+        "E": "An increase in average fixed cost"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p6.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 17,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows the imposition of a per-unit tax on producers. Which areas represent government tax revenue, producer surplus, and deadweight loss after the imposition of the tax?",
+      "choices": {
+        "A": "The government tax revenue is P5P3MJ; The pro- ducer surplus is P3P1L; The deadweight loss is JNL.",
+        "B": "The government tax revenue is P5P2NJ; The pro- ducer surplus is P6P5J; The deadweight loss is P4P5J.",
+        "C": "The government tax revenue is JNL; The producer surplus is P3P1NM; The deadweight loss is MLN.",
+        "D": "The government tax revenue is P5P2NJ; The pro- ducer surplus is P2P1N; The deadweight loss is JNL.",
+        "E": "The government tax revenue is P5P3MJ; The pro- ducer surplus is P3P1L; The deadweight loss is JML. 6"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p6.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 18,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "When Tom's income increases from $100 to $120, the quantity of golf balls he purchases increases from 10 to 12. What is Tom's income elasticity of demand, and what type of good is a golf ball for Tom?",
+      "choices": {
+        "A": "Income elasticity of demand is 1, and golf balls are a normal good for Tom.",
+        "B": "Income elasticity of demand is -1, and golf balls are an inferior good for Tom.",
+        "C": "Income elasticity of demand is 10, and golf balls are a normal good for Tom.",
+        "D": "Income elasticity of demand is -10, and golf balls are an inferior good for Tom.",
+        "E": "Income elasticity of demand is 20, and golf balls are a normal good for Tom."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 19,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "One reason many governments provide free access to mandatory primary education is because primary educa- tion",
+      "choices": {
+        "A": "generates negative externalities",
+        "B": "helps to reduce future income inequality",
+        "C": "is only provided by a natural monopoly",
+        "D": "is nonrival and therefore subject to overcrowding",
+        "E": "is nonexcludable and therefore subject to the free rider problem"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 20,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Heggood, Inc., a perfectly competitive firm, produces hats using capital and labor purchased in competitive fac- tor markets. If the demand for hats increases, Heggood, Inc. will",
+      "choices": {
+        "A": "decrease the price of hats",
+        "B": "decrease its demand for labor",
+        "C": "decrease the quantity of labor demanded",
+        "D": "increase its demand for capital",
+        "E": "increase the rental price of capital"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 21,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Imperfectly competitive markets do not achieve alloca- tive efficiency because profit maximization for each firm occurs when which of the following is true?",
+      "choices": {
+        "A": "Price equals average total cost.",
+        "B": "Price is greater than marginal cost.",
+        "C": "Price equals marginal revenue.",
+        "D": "Price is less than marginal benefit.",
+        "E": "Price is less than marginal revenue."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 22,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Which of the following will likely result in an indetermi- nate change in the equilibrium quantity of a competitive market?",
+      "choices": {
+        "A": "An increase in supply along a perfectly inelastic de- mand curve",
+        "B": "A decrease in supply along a relatively elastic de- mand curve",
+        "C": "A decrease in demand along a perfectly elastic sup- ply curve",
+        "D": "An increase in demand and a decrease in supply",
+        "E": "An increase in demand and an increase in supply"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 23,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Which of the following statements most accurately de- scribes the relationship between corn, an output, and ma- chines, an input, that are used to gather corn?",
+      "choices": {
+        "A": "The price of machines used to gather corn increases when the demand for corn increases.",
+        "B": "The price of machines used to gather corn decreases when the demand for corn increases.",
+        "C": "The price of machines used to gather corn increases when the demand for corn decreases.",
+        "D": "The price of machines used to gather corn increases when the price of wheat, a producer substitute for corn, increases.",
+        "E": "The price of machines used to gather corn is unre- lated to the demand for corn. 7"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 24,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "RKB and JCM are two competing firms that are consid- ering which project to develop. RKB will develop either Project Alpha or Project Beta. JCM will develop either Project X or Project Y. The payoff matrix provided shows the payoffs for each combination of strategies, and both players (RKB and JCM) have complete information. The first value in each cell represents the payoff for RKB, and the second value represents the payoff for JCM. Each firm independently and simultaneously chooses its strat- egy. Which of the following conclusions is supported by the information in the payoff matrix?",
+      "choices": {
+        "A": "There is no combination of project choices that re- sults in a Nash equilibrium.",
+        "B": "There are multiple combinations of project choices that result in Nash equilibria.",
+        "C": "RKB has a dominant strategy, but JCM does not.",
+        "D": "JCM has a dominant strategy, but RKB does not.",
+        "E": "Neither firm has a dominant strategy."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p8.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 25,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Consider two groups of workers in competitive labor markets. Workers in group X have a skill set unique to producing computers, and workers in group Y have a skill set that can be used to produce either computers or smartphones. When the price of smartphones decreases, the wages paid to workers producing smartphones de- crease. Which of the following could happen to the wages of workers in group X?",
+      "choices": {
+        "A": "There would be no change in wages because work- ers in group X do not have the skills to produce smartphones.",
+        "B": "There would be no change in wages because the supply of and demand for workers producing com- puters would both shift to the left.",
+        "C": "Wages would decrease because the supply of work- ers producing computers would increase, with more workers from group Y seeking jobs with firms pro- ducing computers.",
+        "D": "Wages would decrease because the supply of work- ers producing computers would decrease, with more workers from group X seeking training to qualify for jobs with firms producing smartphones.",
+        "E": "Wages would increase because workers in group X have specialized skills."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p8.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 26,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "If the marginal product of an input is positive and increas- ing, total product is",
+      "choices": {
+        "A": "decreasing at an increasing rate",
+        "B": "increasing at an increasing rate",
+        "C": "increasing at a decreasing rate",
+        "D": "decreasing at a decreasing rate",
+        "E": "increasing at a constant rate"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p8.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 27,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "For a firm operating in perfectly competitive product and factor markets, the marginal revenue product of labor is equal to the",
+      "choices": {
+        "A": "marginal product of labor",
+        "B": "price of labor multiplied by the marginal product of labor",
+        "C": "price of labor multiplied by the price of the output",
+        "D": "price of the output divided by the price of labor",
+        "E": "price of the output multiplied by the marginal prod- uct of labor 8 Questions 28-29 are based on the graph pro- vided, which shows the marginal private cost (MPC), marginal social cost (MSC), marginal private benefit (MPB), and marginal social bene- fit (MSB) in a market for a good that has an ex- ternal cost."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p8.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 28,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "What are the socially efficient and market equilibrium quantities?",
+      "choices": {
+        "A": "Socially efficient quantity is 6, and market equilib- rium quantity is 12.",
+        "B": "Socially efficient quantity is 9, and market equilib- rium quantity is 9.",
+        "C": "Socially efficient quantity is 9, and market equilib- rium quantity is 12.",
+        "D": "Socially efficient quantity is 12, and market equi- librium quantity is 12.",
+        "E": "Socially efficient quantity is 12, and market equi- librium quantity is 9."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p9.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 29,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "What is the dollar value of the marginal external cost?",
+      "choices": {
+        "A": "$0.25",
+        "B": "$0.50",
+        "C": "$1.00",
+        "D": "$5.00",
+        "E": "$5.50"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p9.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 30,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "When marginal utility from consuming a good is zero, the total utility from consuming the good is",
+      "choices": {
+        "A": "zero",
+        "B": "negative",
+        "C": "maximized",
+        "D": "rising at a constant rate",
+        "E": "equal to marginal utility per dollar spent on the good Milkshake Cups Total Utility (utils) 1 50 2 100 3 145 4 185 5 220"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p9.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 31,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true based on Rosco’s utility data given in the table provided?",
+      "choices": {
+        "A": "Rosco’s marginal utility from the fourth cup is 185 utils.",
+        "B": "Rosco’s marginal utility from the fifth cup is 35 utils.",
+        "C": "Rosco’s marginal utility from the third cup is greater than the marginal utility from the second cup.",
+        "D": "Rosco’s marginal utility from the fourth cup is greater than the marginal utility from the third cup.",
+        "E": "Rosco’s total utility and marginal utility both in- crease as he consumes more cups of milkshake."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p9.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 32,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true for a monopolistically competitive firm that is in short-run equilibrium and earning a positive economic profit?",
+      "choices": {
+        "A": "Accounting profits are less than economic profits.",
+        "B": "Marginal cost is greater than price.",
+        "C": "Marginal revenue is less than price.",
+        "D": "Average total cost is greater than price.",
+        "E": "Marginal revenue is less than marginal cost. 9"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p9.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 33,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true in the inelastic region of a monopolist’s demand curve as output increases?",
+      "choices": {
+        "A": "Marginal revenue and total revenue are negative.",
+        "B": "Marginal revenue is increasing and total revenue is positive.",
+        "C": "Marginal revenue is decreasing and total revenue is negative.",
+        "D": "Marginal revenue is positive and total revenue is in- creasing.",
+        "E": "Marginal revenue is negative and total revenue is decreasing."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p10.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 34,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following explains why the marginal fac- tor (resource) cost curve lies above the supply curve for labor in a monopsonistic labor market?",
+      "choices": {
+        "A": "The monopsonist must lower its price to sell more output.",
+        "B": "Each worker is paid a different wage, based on in- dividual marginal productivity.",
+        "C": "The monopsonist has market power and pays what- ever wage it desires.",
+        "D": "The supply of labor is perfectly elastic.",
+        "E": "The monopsonist must increase the wage for all workers to hire more workers."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p10.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 35,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "As an economy moves along its production possibilities curve, which of the following must be true?",
+      "choices": {
+        "A": "The marginal benefit of the output is greater than the marginal cost of the output.",
+        "B": "An increase in output results in a decrease in aver- age total cost.",
+        "C": "The marginal social cost of producing an additional output is zero.",
+        "D": "Producing more of one good results in producing less of the other good.",
+        "E": "The economy is producing the socially optimal combination of goods. 10"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p10.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 36,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "The following question is based on the table provided, showing hourly production data and total revenue for a perfectly competitive firm. Number of Total Revenue ($) Quantity Produced Workers Hired 0 0 0 1 50 10 2 95 19 3 135 27 4 170 34 5 200 40 What is the marginal revenue product of the fourth worker?",
+      "choices": {
+        "A": "$35",
+        "B": "$34",
+        "C": "$30",
+        "D": "$7",
+        "E": "$5"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p10.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 37,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Regulating a natural monopoly to set its output price equal to the marginal cost of production will result in economic losses because for the last unit of output pro- duced, marginal cost is",
+      "choices": {
+        "A": "less than the marginal willingness to pay and less than average total cost",
+        "B": "greater than the marginal willingness to pay and less than average total cost",
+        "C": "equal to the marginal willingness to pay and less than average total cost",
+        "D": "equal to the marginal willingness to pay and equal to average total cost",
+        "E": "greater than the marginal willingness to pay and equal to average total cost"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p10.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 38,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following actions would a government take when regulating a natural monopoly to produce the so- cially optimal quantity?",
+      "choices": {
+        "A": "Impose a lump-sum tax on the monopolist’s profit.",
+        "B": "Impose a per-unit tax on the monopolist’s profit.",
+        "C": "Open the market for competition to lower the monopoly price.",
+        "D": "Regulate the monopoly to charge a price equal to the average total cost.",
+        "E": "Grant a lump-sum subsidy to the monopoly."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 39,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "Which of the following is true if the production of a good creates negative externalities?",
+      "choices": {
+        "A": "The market produces the socially efficient level of output.",
+        "B": "Antitrust laws are violated.",
+        "C": "The market price equals the marginal social cost.",
+        "D": "The marginal social cost exceeds the marginal pri- vate cost.",
+        "E": "The good is produced by the public sector. 11"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 40,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The graph shows the market supply (S) and demand (D) curves for a particular product. If the government im- poses a price ceiling at P2, which of the following state- ments is true?",
+      "choices": {
+        "A": "The quantity sold in the market falls from Q2 to Q1.",
+        "B": "The quantity sold in the market remains at Q2 be- cause the price ceiling is not binding.",
+        "C": "The price ceiling results in a shortage of (Q3−Q1).",
+        "D": "The price ceiling results in a surplus of (Q3−Q1).",
+        "E": "The price ceiling will benefit sellers at the expense of buyers."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 41,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Assume paper clips are produced in a perfectly com- petitive industry that is currently in long-run equilib- rium. One firm in the industry develops a new production method that reduces its variable cost of production. If its competitors are unable to copy this new method, what will happen to this firm’s output and profit in the short run?",
+      "choices": {
+        "A": "Output will increase, and profit will increase.",
+        "B": "Output will decrease, and profit will increase.",
+        "C": "Output will not change, and profit will increase.",
+        "D": "Output will increase, and profit will not change.",
+        "E": "Output will not change, and profit will not change. Question 42-43 are based on the graph provided, which shows the combinations of donuts and cups of coffee that the country of Deetopia could produce using its currently available resources."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 42,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Which of the following must be true?",
+      "choices": {
+        "A": "Combination T is allocatively efficient because cus- tomers will consume both donuts and cups of cof- fee.",
+        "B": "Combination V is allocatively efficient because Deetopia has an absolute advantage in producing cups of coffee.",
+        "C": "The opportunity cost of producing 1 cup of coffee is 2 donuts.",
+        "D": "The opportunity cost of producing 1 cup of coffee is 6 donuts.",
+        "E": "The opportunity cost of producing 1 donut in- creases as more cups of coffee are produced."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 43,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "Suppose the country of Deetopia produces 6 cups of cof- fee and 12 donuts. Which of the following must be true?",
+      "choices": {
+        "A": "The combination leaves some resources unem- ployed.",
+        "B": "The combination has the highest opportunity cost in production.",
+        "C": "The combination is productively efficient.",
+        "D": "The combination is neither productively nor so- cially efficient.",
+        "E": "The combination cannot be produced with the given amount of resources. 12"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 44,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "If a monopolist can increase output and profit by engag- ing in perfect price discrimination, allocative efficiency will",
+      "choices": {
+        "A": "improve even though consumer surplus goes to zero",
+        "B": "possibly improve or get worse depending on whether consumer surplus increases or decreases",
+        "C": "possibly improve or get worse depending on whether consumer surplus increases by more or less than the increase in producer surplus",
+        "D": "get worse because producer surplus increases by more than the increase in consumer surplus",
+        "E": "be unchanged because although producer surplus increases, total surplus is unaffected"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 45,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The demand curve for shoes is downward sloping, and the absolute value of the price elasticity of demand is 2. If the price of shoes increases by 3 percent, what will happen to the quantity of shoes demanded?",
+      "choices": {
+        "A": "It will decrease by 6%.",
+        "B": "It will decrease by 3%.",
+        "C": "It will decrease by 2%.",
+        "D": "It will increase by 6%.",
+        "E": "It will increase by 3%."
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 46,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The postmaster general of a country decides to double the price of first-class stamps, expecting the action to cause the revenues from sales of first-class stamps to double. What absolute value of price elasticity of demand is the postmaster general assuming in making the projection?",
+      "choices": {
+        "A": "0",
+        "B": "Between 0 and 1",
+        "C": "1",
+        "D": "Greater than 1",
+        "E": "Infinite"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 47,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Katie’s demand for chocolate bars is perfectly inelastic at a quantity of one per week. Maximiliano will con- sume three chocolate bars per week when the price is $1, and he will consume four per week when the price is $0.50. Katie and Maximiliano are the only consumers of chocolate bars. Which of the following best describes the price elasticity of market demand beginning at the price of $0.50 and ending at the price of $1?",
+      "choices": {
+        "A": "Perfectly inelastic",
+        "B": "Inelastic",
+        "C": "Unit elastic",
+        "D": "Elastic",
+        "E": "Perfectly elastic"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 48,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "An effective price floor placed on a market for a good will have which of the following effects on the quantity purchased by consumers and the consumer surplus?",
+      "choices": {
+        "A": "Quantity will decrease, and consumer surplus will increase",
+        "B": "Quantity will decrease, and consumer surplus will decrease",
+        "C": "Quantity will increase, and consumer surplus will not change",
+        "D": "Quantity will increase, and consumer surplus will increase",
+        "E": "Quantity will not change, and consumer surplus will decrease"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 49,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true of production in the long run?",
+      "choices": {
+        "A": "At least one factor of production is fixed.",
+        "B": "Only one factor of production is fixed.",
+        "C": "Some factors of production are fixed while others are variable.",
+        "D": "All factors of production are variable.",
+        "E": "All factors of production, except technology, are fixed. 13 Quantity (units) Total Revenue ($) Total Cost ($) 0 0 100 1 200 150 2 250 190 3 275 210 4 290 225 5 300 255 6 305 300"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 50,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "In the table provided, at which quantity is the marginal revenue equal to marginal cost?",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 51,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "If a pure public good is provided only by a private mar- ket, then generally the good will",
+      "choices": {
+        "A": "be overproduced relative to the socially optimal quantity",
+        "B": "be underproduced relative to the socially optimal quantity",
+        "C": "be excludable",
+        "D": "be rivalrous",
+        "E": "reduce deadweight loss"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 52,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following is an example of a violation of antitrust laws?",
+      "choices": {
+        "A": "Advertising to increase a firm’s market share in an industry",
+        "B": "Making positive economic profits by charging a price above marginal cost",
+        "C": "Making free-trade agreements with other countries",
+        "D": "Engaging in collusive behavior to restrain competi- tion",
+        "E": "Charging a price below the price ceiling"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2022_p13.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2022_p13.png",
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 53,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Removing a binding price floor on milk will affect the quantity of milk demanded and the quantity of milk sup- plied in the market in which of the following ways?",
+      "choices": {
+        "A": "There will be no change to quantity demanded, and quantity supplied will decrease.",
+        "B": "Quantity demanded will decrease, and quantity supplied will decrease.",
+        "C": "Quantity demanded will decrease, and quantity supplied will increase.",
+        "D": "Quantity demanded will increase, and there will be no change to quantity supplied.",
+        "E": "Quantity demanded will increase, and quantity sup- plied will decrease."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 54,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Kailas Cars produces cars that are made of both steel and aluminum. Steel and aluminum are substitutes in produc- tion. Kailas Cars’ demand for steel will increase if which of the following occurs?",
+      "choices": {
+        "A": "The supply of aluminum increases.",
+        "B": "The demand for cars increases.",
+        "C": "The supply of gasoline, a complement to cars, de- creases.",
+        "D": "The wages of workers in the car industry increase.",
+        "E": "The amount of time that people keep their cars in- creases."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 55,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "A decrease in the supply of pencils results in which of the following?",
+      "choices": {
+        "A": "A surplus of pencils in the market",
+        "B": "An increase in the demand for erasers, a comple- ment in consumption",
+        "C": "An increase in the quantity demanded of pencils",
+        "D": "A decrease in the consumer surplus of pencil buyers",
+        "E": "A decrease in the demand for pencils 14"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 56,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The fresh fish market is in equilibrium, and the demand is perfectly elastic. The imposition of a per-unit tax on sellers by the government will result in which of the fol- lowing?",
+      "choices": {
+        "A": "The equilibrium price will increase by the full amount of the tax, and consumers will bear the en- tire burden of the tax.",
+        "B": "The equilibrium price will remain unchanged, and consumers will bear the entire burden of the tax.",
+        "C": "The equilibrium price will increase by the full amount of the tax, and suppliers will bear the en- tire burden of the tax.",
+        "D": "The equilibrium price will remain unchanged, and suppliers will bear the entire burden of the tax.",
+        "E": "The equilibrium price will increase by the full amount of the tax, and suppliers and consumers will bear the burden of the tax equally."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 57,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "1.A",
+      "stem": "The study of economics is based on the premise that",
+      "choices": {
+        "A": "goods and services are scarce but capital is unlim- ited",
+        "B": "the growth of government is limited but resources are unlimited",
+        "C": "natural resources are scarce but labor is unlimited",
+        "D": "factors of production are scarce but goods and ser- vices people desire are unlimited",
+        "E": "consumer products are scarce but resources are un- limited"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 58,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "The efficient market outcome shown in the graph pro- vided is",
+      "choices": {
+        "A": "at price P1, quantity Q1, and total economic surplus is J+K",
+        "B": "at price P2, quantity Q2, and total economic surplus is B+C+D+E+F+G+H+I",
+        "C": "at price P0, quantity Q0, and total economic surplus is B+C+E+F",
+        "D": "at price P0, quantity Q0, and total economic surplus is A+B+C+E+F",
+        "E": "at price P0, quantity Q0, and total economic surplus is A+B+C+E+F+J"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 59,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "In the short run, when a profit-maximizing, perfectly competitive firm is producing at the quantity where MR=MC and the firm’s total revenue is less than its total variable cost, the firm should",
+      "choices": {
+        "A": "continue to produce the same quantity",
+        "B": "shut down",
+        "C": "lower its price",
+        "D": "raise its price",
+        "E": "expect other firms to enter the industry 15"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 60,
+      "setId": "cb_2022",
+      "year": 2022,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Prosper Company is a profit-maximizing monopoly pro- ducing toy cubes. Prosper Company is currently earning positive economic profit. Which of the following com- binations of events will definitely cause Prosper Com- pany’s profit to increase?",
+      "choices": {
+        "A": "A decrease in demand for toy cubes and a decrease in fixed costs to produce toy cubes",
+        "B": "A decrease in demand for toy cubes and an increase in fixed costs to produce toy cubes",
+        "C": "A decrease in demand for toy cubes and a decrease in variable costs to produce toy cubes",
+        "D": "An increase in demand for toy cubes and an in- crease in government subsidies to produce toy cubes",
+        "E": "An increase in demand for toy cubes and an in- crease in fixed costs to produce toy cubes 2"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {},
+      "explanation": "",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    }
+  ]
+}

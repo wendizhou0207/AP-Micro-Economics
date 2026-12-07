@@ -53,5 +53,11 @@
 
 ## Common Pitfalls & Exam Tips
 * **Pitfall 1:** Confusing *efficiency* on the PPC (any point on the curve is productively efficient; *allocative* efficiency depends on societal preferences/MB=MC).
-* **Pitfall 2:** Mixing up Output vs. Input comparative advantage formulas. Always check whether the table gives *units produced* or *hours/workers required*.
+* **Pitfall 2:** Mixing up Output vs. Input comparative advantage formulas. Always check whether the table gives *units produced* or *hours/workers required* *(tested in 2023 Set 1 Q2)*.
 * **Pitfall 3:** Forgetting the budget constraint when solving discrete utility-maximization tables. Always verify that the chosen bundle exhausts the given income!
+* **Pitfall 4 (2022 Set 1 Q3c — 12% pass rate):** On discrete willingness-to-pay tables, a buyer purchasing $n$ units at price $P$ proves **$MB_n \ge P$** (and not buying at $P'$ proves $MB_n < P'$). Never confuse $MB$ with total expenditure.
+
+## Past Exam Citations (2016–2025)
+* **2025 Set 2 Q3 / 2024 Set 2 Q3 / 2022 Set 1 Q3c:** Marginal analysis and discrete consumer choice/willingness-to-pay bounds.
+* **2023 Set 1 Q2:** Production Possibilities Curve (PPC) and comparative advantage / terms of trade.
+* **2021 Set 2 Q3 / 2019 Set 1 Q2 / 2016 Q2:** Equimarginal utility maximization ($MU_X/P_X = MU_Y/P_Y$) with budget constraint.

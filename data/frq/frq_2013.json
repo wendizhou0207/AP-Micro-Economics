@@ -1,0 +1,363 @@
+{
+  "id": "frq-2013",
+  "year": 2013,
+  "set": null,
+  "title": "2013 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2013-Q1",
+      "examId": "frq-2013",
+      "year": 2013,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2013-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2013-Q1.png",
+      "graphDescription": null,
+      "promptIntro": "The graph below illustrates the demand, marginal revenue (MR), marginal cost (MC), and average total cost\n(ATC) curves for a profit-maximizing monopolist.",
+      "promptBody": "1. The graph below illustrates the demand, marginal revenue (MR), marginal cost (MC), and average total cost\n(ATC) curves for a profit-maximizing monopolist.\n(a) Assume that the profit-maximizing monopolist is unregulated. Using the labeling in the graph, identify each\nof the following.\n(i) The monopolist’s quantity of output\n(ii) The monopolist’s price\n(iii) The profit earned by the monopolist\n(iv) The deadweight loss\n(b) Now assume that the monopolist can perfectly price discriminate. Using the labeling of the graph, identify\neach of the following.\n(i) The quantity produced\n(ii) The total revenue received by the monopolist",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Assume that the profit-maximizing monopolist is unregulated. Using the labeling in the graph, identify each\nof the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The monopolist’s quantity of output\n(ii) The monopolist’s price\n(iii) The profit earned by the monopolist\n(iv) The deadweight loss",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Now assume that the monopolist can perfectly price discriminate. Using the labeling of the graph, identify\neach of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The quantity produced\n(ii) The total revenue received by the monopolist",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the quantity, Q1.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the price, P3.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the area that represents the profit earned, P1P3ac.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the area that represents the deadweight loss, acf.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for identifying the quantity produced, Q3.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for identifying the area that represents the total revenue received,",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the socially efficient quantity, Q3.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the area that represents the consumer surplus, P1P4f.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the monopolist is earning zero economic profit because",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "E",
+          "criterion": "• One point is earned for stating that point f is in the inelastic portion of the demand curve",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points (4 + 2 + 2 + 1 + 1)\n(a) 4 points:\n• One point is earned for identifying the quantity, Q1.\n• One point is earned for identifying the price, P3.\n• One point is earned for identifying the area that represents the profit earned, P1P3ac.\n• One point is earned for identifying the area that represents the deadweight loss, acf.\n(b) 2 points:\n• One point is earned for identifying the quantity produced, Q3.\n• One point is earned for identifying the area that represents the total revenue received,\nP4fQ30.\n(c) 2 points:\n• One point is earned for identifying the socially efficient quantity, Q3.\n• One point is earned for identifying the area that represents the consumer surplus, P1P4f.\n(d) 1 point:\n• One point is earned for stating that the monopolist is earning zero economic profit because\nthe price equals ATC.\n(e) 1 point:\n• One point is earned for stating that point f is in the inelastic portion of the demand curve\nbecause MR is negative.\n\n2013 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-Q1):**\n\nQuestion 1\n10 points (4 + 2 + 2 + 1 + 1)\n(a) 4 points:\n• One point is earned for identifying the quantity, Q1.\n• One point is earned for identifying the price, P3.\n• One point is earned for identifying the area that represents the profit earned, P1P3ac.\n• One point is earned for identifying the area that represents the deadweight loss, acf.\n(b) 2 points:\n• One point is earned for identifying the quantity produced, Q3.\n• One point is earned for identifying the area that represents the total revenue received,\nP4fQ30.\n(c) 2 points:\n• One point is earned for identifying the socially efficient quantity, Q3.\n• One point is earned for identifying the area that represents the consumer surplus, P1P4f.\n(d) 1 point:\n• One point is earned for stating that the monopolist is earning zero economic profit because\nthe price equals ATC.\n(e) 1 point:\n• One point is earned for stating that point f is in the inelastic portion of the demand curve\nbecause MR is negative.\n\n2013 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Perfect Competition、Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2013-Q2",
+      "examId": "frq-2013",
+      "year": 2013,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory, Monopoly (2013-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit4-imperfect-competition",
+        "unit4-game-theory",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2013-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "2.",
+      "promptBody": "2. \n(c) Instead, assume the monopolist charges a single price and is regulated to produce the socially efficient\nquantity. Using the labeling of the graph, identify each of the following.\n(i) The socially efficient quantity\n(ii) The consumer surplus at the socially efficient quantity\n(d) Is the monopolist facing the regulation in part (c) earning a positive economic profit, earning zero economic\nprofit, or incurring a loss? Explain.\n(e) Is point f in the elastic, inelastic, or unit elastic portion of the demand curve? Explain.\nThere are two pizza restaurants in College Town, PieCrust and LaPizza. Each company must decide whether to\nadvertise or to not advertise. In the payoff matrix below, the first entry in each cell indicates PieCrust’s daily\nprofit, and the second entry indicates LaPizza’s daily profit. Both firms have complete information.\nLaPizza\nAdvertise Not Advertise\nAdvertise $250, $200 $450, $300\nPieCrust\nNot Advertise $180, $500 $390, $400\n(a) What strategy should PieCrust choose if LaPizza chooses to advertise? Explain using the dollar values in the\npayoff matrix.\n(b) What is the dominant strategy, if any, for LaPizza? Explain using the dollar values in the payoff matrix.\n(c) In the Nash equilibrium, determine each of the following.\n(i) PieCrust’s daily profit\n(ii) LaPizza’s daily profit\n(d) Suppose that advertising costs increase by $60 per day. Redraw the payoff matrix to reflect the effect of the\nhigher advertising costs.",
+      "parts": [
+        {
+          "label": "C",
+          "prompt": "Instead, assume the monopolist charges a single price and is regulated to produce the socially efficient\nquantity. Using the labeling of the graph, identify each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The socially efficient quantity\n(ii) The consumer surplus at the socially efficient quantity",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Is the monopolist facing the regulation in part (c) earning a positive economic profit, earning zero economic\nprofit, or incurring a loss? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Is point f in the elastic, inelastic, or unit elastic portion of the demand curve? Explain.\nThere are two pizza restaurants in College Town, PieCrust and LaPizza. Each company must decide whether to\nadvertise or to not advertise. In the payoff matrix below, the first entry in each cell indicates PieCrust’s daily\nprofit, and the second entry indicates LaPizza’s daily profit. Both firms have complete information.\nLaPizza\nAdvertise Not Advertise\nAdvertise $250, $200 $450, $300\nPieCrust\nNot Advertise $180, $500 $390, $400",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "A",
+          "prompt": "What strategy should PieCrust choose if LaPizza chooses to advertise? Explain using the dollar values in the\npayoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "What is the dominant strategy, if any, for LaPizza? Explain using the dollar values in the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "In the Nash equilibrium, determine each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "PieCrust’s daily profit\n(ii) LaPizza’s daily profit",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose that advertising costs increase by $60 per day. Redraw the payoff matrix to reflect the effect of the\nhigher advertising costs.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that PieCrust should choose to advertise because it makes",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for stating that LaPizza does not have a dominant strategy.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating that its best choice depends on the strategy chosen by",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the daily profit for PieCrust, $450, and for LaPizza, $300.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "D",
+          "criterion": "• One point is earned for reproducing the payoff matrix to reflect the effect of the increase in",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (1 + 2 + 1 + 1)\n(a) 1 point:\n• One point is earned for stating that PieCrust should choose to advertise because it makes\ngreater profit by advertising: $250> $180.\n(b) 2 points:\n• One point is earned for stating that LaPizza does not have a dominant strategy.\n• One point is earned for stating that its best choice depends on the strategy chosen by\nPieCrust. When PieCrust advertises, LaPizza does better by not advertising ($300>$200);\nWhen PieCrust does not advertise, LaPizza does better by advertising ($500 >$400).\n(c) 1 point:\n• One point is earned for identifying the daily profit for PieCrust, $450, and for LaPizza, $300.\n(d) 1 point:\n• One point is earned for reproducing the payoff matrix to reflect the effect of the increase in\nadvertising costs.\nLaPizza\nAdvertise Not Advertise\nPieCrust\nAdvertise $190, $140 $390, $300\nNot Advertise $180, $440 $390, $400\n2013 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-Q2):**\n\nQuestion 2\n5 points (1 + 2 + 1 + 1)\n(a) 1 point:\n• One point is earned for stating that PieCrust should choose to advertise because it makes\ngreater profit by advertising: $250> $180.\n(b) 2 points:\n• One point is earned for stating that LaPizza does not have a dominant strategy.\n• One point is earned for stating that its best choice depends on the strategy chosen by\nPieCrust. When PieCrust advertises, LaPizza does better by not advertising ($300>$200);\nWhen PieCrust does not advertise, LaPizza does better by advertising ($500 >$400).\n(c) 1 point:\n• One point is earned for identifying the daily profit for PieCrust, $450, and for LaPizza, $300.\n(d) 1 point:\n• One point is earned for reproducing the payoff matrix to reflect the effect of the increase in\nadvertising costs.\nLaPizza\nAdvertise Not Advertise\nPieCrust\nAdvertise $190, $140 $390, $300\nNot Advertise $180, $440 $390, $400\n2013 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 4 | **Topics:** Oligopoly & Game Theory, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (C, I, D, E, A, B, C, I, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 4）：Oligopoly & Game Theory、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2013-Q3",
+      "examId": "frq-2013",
+      "year": 2013,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Externalities (2013-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2013-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "For special occasions some people purchase and set off fireworks in their backyards. Assume the market for\nfireworks is perfectly competitive.",
+      "promptBody": "3. \nFor special occasions some people purchase and set off fireworks in their backyards. Assume the market for\nfireworks is perfectly competitive.\n(a) Draw a correctly labeled graph of the market for fireworks and show the market equilibrium price and\nquantity, labeled PE and QE.\n(b) Assume that the noise from the fireworks disturbs all of the neighbors. On your graph in part (a), show each\nof the following.\n(i) The marginal social cost curve, labeled MSC\n(ii) The marginal social benefit curve, labeled MSB\n(iii) The deadweight loss, if any, shaded completely\n(c) Now instead assume that all of the neighbors enjoy watching the fireworks.\n(i) In this case, is the market equilibrium quantity of fireworks greater than, less than, or equal to the\nsocially optimal quantity? Explain.\n(ii) In this case, if the government bans fireworks, will the deadweight loss increase, decrease, or remain\nunchanged?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph of the market for fireworks and show the market equilibrium price and\nquantity, labeled PE and QE.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume that the noise from the fireworks disturbs all of the neighbors. On your graph in part (a), show each\nof the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The marginal social cost curve, labeled MSC\n(ii) The marginal social benefit curve, labeled MSB\n(iii) The deadweight loss, if any, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now instead assume that all of the neighbors enjoy watching the fireworks.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "In this case, is the market equilibrium quantity of fireworks greater than, less than, or equal to the\nsocially optimal quantity? Explain.\n(ii) In this case, if the government bans fireworks, will the deadweight loss increase, decrease, or remain\nunchanged?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled supply and demand graph with PE and QE",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for drawing the MSC curve above the supply curve.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for labeling the demand curve MSB.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for shading the correct area of the deadweight loss.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the market equilibrium quantity is less than the socially",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the deadweight loss will increase.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points (1 + 3 + 2)\n(a) 1 point:\n• One point is earned for drawing a correctly labeled supply and demand graph with PE and QE\nlabeled.\n(b) 3 points\n• One point is earned for drawing the MSC curve above the supply curve.\n• One point is earned for labeling the demand curve MSB.\n• One point is earned for shading the correct area of the deadweight loss.\n(c) 2 points:\n• One point is earned for stating that the market equilibrium quantity is less than the socially\noptimal quantity because the fireworks generate a positive externality or provide an external\nbenefit to third parties.\n• One point is earned for stating that the deadweight loss will increase.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-Q3):**\n\nQuestion 3\n6 points (1 + 3 + 2)\n(a) 1 point:\n• One point is earned for drawing a correctly labeled supply and demand graph with PE and QE\nlabeled.\n(b) 3 points\n• One point is earned for drawing the MSC curve above the supply curve.\n• One point is earned for labeling the demand curve MSB.\n• One point is earned for shading the correct area of the deadweight loss.\n(c) 2 points:\n• One point is earned for stating that the market equilibrium quantity is less than the socially\noptimal quantity because the fireworks generate a positive externality or provide an external\nbenefit to third parties.\n• One point is earned for stating that the deadweight loss will increase.",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Perfect Competition, Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Perfect Competition、Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

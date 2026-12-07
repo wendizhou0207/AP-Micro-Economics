@@ -1,0 +1,336 @@
+{
+  "id": "frq-2017-apac",
+  "year": 2017,
+  "set": "APAC",
+  "title": "2017 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2017-APAC-Q1",
+      "examId": "frq-2017-apac",
+      "year": 2017,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Production & Cost Curves, Monopoly (2017-APAC-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Joyce owns a gas station and monopolizes gas sales along a remote stretch of road. In February. Joyce stayed\nopen even though she earned negative economic profits.",
+      "promptBody": "1. Joyce owns a gas station and monopolizes gas sales along a remote stretch of road. In February. Joyce stayed\nopen even though she earned negative economic profits.\n(a) Draw a correctly labeled graph for Joyce's gas station during February and show each of the following.\n(1) The profit-maximizing output and price, labeled QJ and PJ\n(it) The average total cost curve. labeled ATC\n(ill) Deadweight loss, completely shaded\n(b) What must have been true for Joyce to continue operating during the month of February even though she\nearned negative economic profit?\n(e) Assume that fixed costs for Joyce's gas station deerease. Would Joyce's profit-maximizing quantity\nincrease, decrease, or stay the same in February? Explain.\n(d) During the month of July. demand increases so that Joyce now earns a positive economic profit. However.\nshe realizes her profits would have been higher if she had reduced the price of gasoline.\n(1) At the quantity sold in July, was marginal revenue greater than, equal to, or less than marginal cost?\n(il) Would the price decrease cause quantity demanded to increase, decrease, or stay the same?\n(ill) Would the price decrease cause the total revenue to increase. decrease, or stay the same? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Joyce's gas station during February and show each of the following.\n(1) The profit-maximizing output and price, labeled QJ and PJ\n(it) The average total cost curve. labeled ATC\n(ill) Deadweight loss, completely shaded",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "What must have been true for Joyce to continue operating during the month of February even though she\nearned negative economic profit?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume that fixed costs for Joyce's gas station deerease. Would Joyce's profit-maximizing quantity\nincrease, decrease, or stay the same in February? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "During the month of July. demand increases so that Joyce now earns a positive economic profit. However.\nshe realizes her profits would have been higher if she had reduced the price of gasoline.\n(1) At the quantity sold in July, was marginal revenue greater than, equal to, or less than marginal cost?\n(il) Would the price decrease cause quantity demanded to increase, decrease, or stay the same?\n(ill) Would the price decrease cause the total revenue to increase. decrease, or stay the same? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled monopoly graph with",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for showing the firm's average total cost (ATC) curve above",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is eamed for identifying the firm's profit-maximizing quantity, QJ, at MC = MR.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the firm's profit-maximizing price, Pj, on the demand",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for showing the area representing the deadweight loss shaded",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is cared for stating that total revenue is greater than total variable cost or",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the profit-maximizing quantity will stay the same",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is eared for stating that MR is greater than MC.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the lower price would cause quantity demanded",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the lower price would cause total revenue to increase,",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points: 5+1+1+3\nATC\nMC\nMR\nQuantity\n(a) 5 points:\n• One point is earned for drawing a correctly labeled monopoly graph with\na downward-sloping demand (D) curve and a marginal revenue (MR) curve below\nthe demand curve.\n• One point is earned for showing the firm's average total cost (ATC) curve above\nthe demand curve at QJ with the MC curve rising and passing through the minimum\nof the ATC curve.\n• One point is eamed for identifying the firm's profit-maximizing quantity, QJ, at MC = MR.\n• One point is earned for identifying the firm's profit-maximizing price, Pj, on the demand\ncurve, above QJ.\n• One point is earned for showing the area representing the deadweight loss shaded\ncompletely.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection\npoints by dashed lines.\n(b) 1 point:\n• One point is cared for stating that total revenue is greater than total variable cost or\nthat AVC < PJ.\n2017 SCORING GUIDELINES\nQuestion 1 (continued)\n(c) 1 point:\n• One point is earned for stating that the profit-maximizing quantity will stay the same\nbecause a change in fixed costs does not affect marginal cost.\n(d) 3 points:\n• One point is eared for stating that MR is greater than MC.\n• One point is earned for stating that the lower price would cause quantity demanded\nto increase.\n• One point is earned for stating that the lower price would cause total revenue to increase,\nand for explaining that the decrease in price occurs in the elastic region of the demand curve.\n2017 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2017-APAC-Q1):**\n\nQuestion 1\n10 points: 5+1+1+3\nATC\nMC\nMR\nQuantity\n(a) 5 points:\n• One point is earned for drawing a correctly labeled monopoly graph with\na downward-sloping demand (D) curve and a marginal revenue (MR) curve below\nthe demand curve.\n• One point is earned for showing the firm's average total cost (ATC) curve above\nthe demand curve at QJ with the MC curve rising and passing through the minimum\nof the ATC curve.\n• One point is eamed for identifying the firm's profit-maximizing quantity, QJ, at MC = MR.\n• One point is earned for identifying the firm's profit-maximizing price, Pj, on the demand\ncurve, above QJ.\n• One point is earned for showing the area representing the deadweight loss shaded\ncompletely.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection\npoints by dashed lines.\n(b) 1 point:\n• One point is cared for stating that total revenue is greater than total variable cost or\nthat AVC < PJ.\n2017 SCORING GUIDELINES\nQuestion 1 (continued)\n(c) 1 point:\n• One point is earned for stating that the profit-maximizing quantity will stay the same\nbecause a change in fixed costs does not affect marginal cost.\n(d) 3 points:\n• One point is eared for stating that MR is greater than MC.\n• One point is earned for stating that the lower price would cause quantity demanded\nto increase.\n• One point is earned for stating that the lower price would cause total revenue to increase,\nand for explaining that the decrease in price occurs in the elastic region of the demand curve.\n2017 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, E, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2017-APAC-Q2",
+      "examId": "frq-2017-apac",
+      "year": 2017,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2017-APAC-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2017-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "Brody's firm produces trumpets in a perfectly competitive market. The table below shows Brody's total variable\ncost. He has a fixed cost of $240, and the price per trumpet is $60.\nQuantity\n9\n10\nTotal Variable\nCost\nS120\nS145\nS165\nS220\n$290\nS390",
+      "promptBody": "2. Brody's firm produces trumpets in a perfectly competitive market. The table below shows Brody's total variable\ncost. He has a fixed cost of $240, and the price per trumpet is $60.\nQuantity\n9\n10\nTotal Variable\nCost\nS120\nS145\nS165\nS220\n$290\nS390\n(a) Calculate the average total cost of producing 6 trumpets. Show your work.\n(b) Calculate the marginal cost of producing the 11th trumpet.\n(e) What is Brody's profit-maximizing quantity? Use marginal analysis to explain your answer.\n(d) At the profit-maximizing quantity you determined in part (c), calculate Brodyiạis profit or loss.\nShow your work.\n(e) Brody also produces saxophones at a loss in a perfectly competitive market. Draw a correctly labeled graph\nfor BrodyẠ firm showing the following at a market price of $200.\n(i) Brody's profit-maximizing quantity of saxophones\n(ii) Brody's loss, completely shaded\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the average total cost of producing 6 trumpets. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the marginal cost of producing the 11th trumpet.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "What is Brody's profit-maximizing quantity? Use marginal analysis to explain your answer.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "At the profit-maximizing quantity you determined in part (c), calculate Brodyiạis profit or loss.\nShow your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Brody also produces saxophones at a loss in a perfectly competitive market. Draw a correctly labeled graph\nfor BrodyẠ firm showing the following at a market price of $200.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Brody's profit-maximizing quantity of saxophones\n(ii) Brody's loss, completely shaded\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for correctly calculating the ATC of producing 6 trumpets as $60 and",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the marginal cost of the 11th trumpet as $100.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "One point is earned for correctly stating that Brody's profit-maximizing quantity is 9",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "One point is earned for correctly calculating Brody's profit as $80 and for showing the work.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for a perfectly competitive firm with",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity, Q*, on the horizontal axis at",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "• One point is earned for showing the ATC curve above the demand (d) curve at O* and with",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n7 points: 1+1+1+1+3\n(a) 1 point:\n• One point is earned for correctly calculating the ATC of producing 6 trumpets as $60 and\nfor showing the work.\nATC = TC / Q = (FC + VC) / Q = ($240 + $120) / 6 = $360 / 6 = $60\nOR\nATC = AFC + AVC = ($240 / 6) + ($120 / 6) = $40 + $20 = $60\n(b) 1 point:\n• One point is earned for correctly calculating the marginal cost of the 11th trumpet as $100.\n(c) 1 point:\nOne point is earned for correctly stating that Brody's profit-maximizing quantity is 9\ntrumpets, and for explaining how Brody uses marginal analysis. Brody determines quantity by\nequating MR to MC OR by choosing the greatest quantity with MR > MC:\nAt the 9th trumpet: MR > MC ($60 > $55) and at the 10th trumpet: MR < MC ($60 < $70)\nOR At the 9th trumpet: MR > MC ($60 > $55) and this is the last trumpet with MR > MC\nNote: Using P instead of MR is also acceptable because P = MR for perfectly competitive firms\n(d) 1 point:\nOne point is earned for correctly calculating Brody's profit as $80 and for showing the work.\nProfit = Total Revenue - Total Cost = ($60 × 9) - ($220 + $240) = $540 - $460 = $80\nOR Profit = (P - ATC) × Q = ($60 - $51.11) × 9 = $80\n2017 SCORING GUIDELINES\nQuestion 2 (continued)\nMC ATC\n$200\nd = MR\nQuantity\n(e) 3 points:\n• One point is earned for drawing a correctly labeled graph for a perfectly competitive firm with\na horizontal demand curve at P = $200.\n• One point is earned for showing the profit-maximizing quantity, Q*, on the horizontal axis at\nMR = MC, connected with a dashed line.\n• One point is earned for showing the ATC curve above the demand (d) curve at O* and with\nthe MC curve cutting the ATC curve at its minimum and for completely shading the area\nrepresenting the loss.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection\npoints by dashed lines.\n2017 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2017-APAC-Q2):**\n\nQuestion 2\n7 points: 1+1+1+1+3\n(a) 1 point:\n• One point is earned for correctly calculating the ATC of producing 6 trumpets as $60 and\nfor showing the work.\nATC = TC / Q = (FC + VC) / Q = ($240 + $120) / 6 = $360 / 6 = $60\nOR\nATC = AFC + AVC = ($240 / 6) + ($120 / 6) = $40 + $20 = $60\n(b) 1 point:\n• One point is earned for correctly calculating the marginal cost of the 11th trumpet as $100.\n(c) 1 point:\nOne point is earned for correctly stating that Brody's profit-maximizing quantity is 9\ntrumpets, and for explaining how Brody uses marginal analysis. Brody determines quantity by\nequating MR to MC OR by choosing the greatest quantity with MR > MC:\nAt the 9th trumpet: MR > MC ($60 > $55) and at the 10th trumpet: MR < MC ($60 < $70)\nOR At the 9th trumpet: MR > MC ($60 > $55) and this is the last trumpet with MR > MC\nNote: Using P instead of MR is also acceptable because P = MR for perfectly competitive firms\n(d) 1 point:\nOne point is earned for correctly calculating Brody's profit as $80 and for showing the work.\nProfit = Total Revenue - Total Cost = ($60 × 9) - ($220 + $240) = $540 - $460 = $80\nOR Profit = (P - ATC) × Q = ($60 - $51.11) × 9 = $80\n2017 SCORING GUIDELINES\nQuestion 2 (continued)\nMC ATC\n$200\nd = MR\nQuantity\n(e) 3 points:\n• One point is earned for drawing a correctly labeled graph for a perfectly competitive firm with\na horizontal demand curve at P = $200.\n• One point is earned for showing the profit-maximizing quantity, Q*, on the horizontal axis at\nMR = MC, connected with a dashed line.\n• One point is earned for showing the ATC curve above the demand (d) curve at O* and with\nthe MC curve cutting the ATC curve at its minimum and for completely shading the area\nrepresenting the loss.\nNote: All quantities and prices should be labeled on the axes and connected to the intersection\npoints by dashed lines.\n2017 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 1, Unit 3 | **Topics:** Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, E, D, E, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 3）：Perfect Competition、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2017-APAC-Q3",
+      "examId": "frq-2017-apac",
+      "year": 2017,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Elasticity, Taxes & Tax Incidence (2017-APAC-Q3)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "Elasticity",
+        "Taxes & Tax Incidence"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The market supply and demand for a product are shown in the diagram below.\nPRICE\n$10\nSupply\nDemand\n80\n200 QUANTITY",
+      "promptBody": "3. The market supply and demand for a product are shown in the diagram below.\nPRICE\n$10\nSupply\nDemand\n80\n200 QUANTITY\n(a) Is the price elasticity of supply less than one, equal to one, or greater than one? Explain.\n(b) Calculate consumer surplus at the equilibrium price. Show your work.\n(c) Now suppose the government imposes a per-unit tax of $1 on producers.\n(i) What happens to total revenue received by producers after they pay the tax to the government?\nExplain.\n(i1) Will producer surplus increase, decrease, or stay the same?\n(in) Will total surplus increase, decrease. or stay the same? Explain.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal\n• nano in Buston Bazanun",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Is the price elasticity of supply less than one, equal to one, or greater than one? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate consumer surplus at the equilibrium price. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now suppose the government imposes a per-unit tax of $1 on producers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What happens to total revenue received by producers after they pay the tax to the government?\nExplain.\n(i1) Will producer surplus increase, decrease, or stay the same?\n(in) Will total surplus increase, decrease. or stay the same? Explain.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal\n• nano in Buston Bazanun",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the price elasticity of supply is greater than one and for",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly calculating the consumer surplus and showing the work as",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the total revenue will decrease and explaining that the",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for stating that producer surplus will stay the same OR remain zero.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for stating that total surplus will decrease and for explaining that the",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n5 points: 1+1+3\n(a) 1 point:\n• One point is earned for stating that the price elasticity of supply is greater than one and for\nexplaining that the supply curve is horizontal OR the price elasticity of supply is infinite OR\nthe supply is perfectly elastic.\n(b) 1 point:\n• One point is earned for correctly calculating the consumer surplus and showing the work as\n1/2 × 80 × $4 = $160.\n(c) 3 points:\n• One point is earned for stating that the total revenue will decrease and explaining that the\nquantity will decrease OR the percentage change of quantity demanded is greater than the\npercentage change in price OR demand is elastic in this price range.\n• One point is earned for stating that producer surplus will stay the same OR remain zero.\n• One point is earned for stating that total surplus will decrease and for explaining that the\nquantity decreases OR there is now deadweight loss after the tax is imposed OR the\nconsumer surplus decreases by more than what is transferred to the government and\nproducer surplus stays the same.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2017-APAC-Q3):**\n\nQuestion 3\n5 points: 1+1+3\n(a) 1 point:\n• One point is earned for stating that the price elasticity of supply is greater than one and for\nexplaining that the supply curve is horizontal OR the price elasticity of supply is infinite OR\nthe supply is perfectly elastic.\n(b) 1 point:\n• One point is earned for correctly calculating the consumer surplus and showing the work as\n1/2 × 80 × $4 = $160.\n(c) 3 points:\n• One point is earned for stating that the total revenue will decrease and explaining that the\nquantity will decrease OR the percentage change of quantity demanded is greater than the\npercentage change in price OR demand is elastic in this price range.\n• One point is earned for stating that producer surplus will stay the same OR remain zero.\n• One point is earned for stating that total surplus will decrease and for explaining that the\nquantity decreases OR there is now deadweight loss after the tax is imposed OR the\nconsumer surplus decreases by more than what is transferred to the government and\nproducer surplus stays the same.",
+      "analysis": "**Units:** Unit 2 | **Topics:** Elasticity, Taxes & Tax Incidence\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2）：Elasticity、Taxes & Tax Incidence。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

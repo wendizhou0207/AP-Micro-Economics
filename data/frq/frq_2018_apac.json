@@ -1,0 +1,355 @@
+{
+  "id": "frq-2018-apac",
+  "year": 2018,
+  "set": "APAC",
+  "title": "2018 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2018-APAC-Q1",
+      "examId": "frq-2018-apac",
+      "year": 2018,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition (2018-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Assume that pencils are manufactured in a perfectly competitive market that is in long-run equilibrium.",
+      "promptBody": "1. Assume that pencils are manufactured in a perfectly competitive market that is in long-run equilibrium.\n(a) Draw correctly labeled side-by-side graphs for the pencil market and for a representative firm and show\neach of the following.\n(i) The market price and quantity, labeled PM and QM, respectively\n(ii) The firm's profit-maximizing price and quantity, labeled Pp and Qp, respectively\n(b) What is the relationship between PM and Pp? Explain.\n(c) Rent on the factory building is an important fixed cost in the production of pencils, and the industry\nexperiences significant increases in rent.\n(i) What will happen to the firm's profit-maximizing quantity in the short run? Explain.\n(ii) On your graph in part (a), show the impact of the rent increase and completely shade the area\nrepresenting the firm's profit or loss in the short run.\n(d) As a result of the rent increase, what will happen to each of the following in the long run?\n(i) The number of firms in the market. Explain.\n(ii) The market equilibrium quantity relative to QM and the market equilibrium price\nrelative to PM. Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nJnauthorized copying or reuse of\nany part of this page is illegal.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the pencil market and for a representative firm and show\neach of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market price and quantity, labeled PM and QM, respectively\n(ii) The firm's profit-maximizing price and quantity, labeled Pp and Qp, respectively",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "What is the relationship between PM and Pp? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Rent on the factory building is an important fixed cost in the production of pencils, and the industry\nexperiences significant increases in rent.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "What will happen to the firm's profit-maximizing quantity in the short run? Explain.\n(ii) On your graph in part (a), show the impact of the rent increase and completely shade the area\nrepresenting the firm's profit or loss in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "As a result of the rent increase, what will happen to each of the following in the long run?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The number of firms in the market. Explain.\n(ii) The market equilibrium quantity relative to QM and the market equilibrium price\nrelative to PM. Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nJnauthorized copying or reuse of\nany part of this page is illegal.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for the market with a downward sloping",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a horizontal marginal revenue curve for the firm, at PF.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity at MC=MR, labeled QF.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the ATC curve tangent to the MR curve at QF where ATC is at its",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for stating that PM=PF, and for explaining that the firm is a price taker OR the",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the firm's output will not change in the short run, and for",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for showing an upward shift of the ATC curve and the area representing the",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for stating the number of firms in the market will decrease, and for explaining",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the new market equilibrium quantity will decrease relative to QM",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n9 points (4,1,2,2)\nMARKET\nFIRM\nMC\n/ ATC\n/ ATC\nPM\n• D = MR\nD\nQuantity\nQF\nQuantity\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph for the market with a downward sloping\ndemand curve and an upward sloping supply curve, and for labeling PM and OM-\n• One point is earned for drawing a horizontal marginal revenue curve for the firm, at PF.\n• One point is earned for showing the profit-maximizing quantity at MC=MR, labeled QF.\n• One point is earned for showing the ATC curve tangent to the MR curve at QF where ATC is at its\nminimum.\n(b) 1 points:\n• One point is earned for stating that PM=PF, and for explaining that the firm is a price taker OR the\nfirm accepts the market equilibrium price as given.\n(c) 2 points:\n• One point is earned for stating that the firm's output will not change in the short run, and for\nexplaining that a change in a fixed cost will not affect the firm's marginal cost OR that rent is not a\nvariable cost AND will not affect the firm's marginal cost.\n• One point is earned for showing an upward shift of the ATC curve and the area representing the\nfirm's loss, completely shaded.\n(d) 2 points:\n• One point is earned for stating the number of firms in the market will decrease, and for explaining\nthat some firms will exit the market as a result of the losses incurred in the short run.\n• One point is earned for stating that the new market equilibrium quantity will decrease relative to QM\nand the new market equilibrium price will increase relative to PM and for explaining that the market\nsupply will shift to the left.\n2018 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2018-APAC-Q1):**\n\nQuestion 1\n9 points (4,1,2,2)\nMARKET\nFIRM\nMC\n/ ATC\n/ ATC\nPM\n• D = MR\nD\nQuantity\nQF\nQuantity\n(a) 4 points:\n• One point is earned for drawing a correctly labeled graph for the market with a downward sloping\ndemand curve and an upward sloping supply curve, and for labeling PM and OM-\n• One point is earned for drawing a horizontal marginal revenue curve for the firm, at PF.\n• One point is earned for showing the profit-maximizing quantity at MC=MR, labeled QF.\n• One point is earned for showing the ATC curve tangent to the MR curve at QF where ATC is at its\nminimum.\n(b) 1 points:\n• One point is earned for stating that PM=PF, and for explaining that the firm is a price taker OR the\nfirm accepts the market equilibrium price as given.\n(c) 2 points:\n• One point is earned for stating that the firm's output will not change in the short run, and for\nexplaining that a change in a fixed cost will not affect the firm's marginal cost OR that rent is not a\nvariable cost AND will not affect the firm's marginal cost.\n• One point is earned for showing an upward shift of the ATC curve and the area representing the\nfirm's loss, completely shaded.\n(d) 2 points:\n• One point is earned for stating the number of firms in the market will decrease, and for explaining\nthat some firms will exit the market as a result of the losses incurred in the short run.\n• One point is earned for stating that the new market equilibrium quantity will decrease relative to QM\nand the new market equilibrium price will increase relative to PM and for explaining that the market\nsupply will shift to the left.\n2018 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Perfect Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, C, I, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Perfect Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2018-APAC-Q2",
+      "examId": "frq-2018-apac",
+      "year": 2018,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Taxes & Tax Incidence, Monopoly (2018-APAC-Q2)",
+      "unitTags": [
+        "Unit 4",
+        "Unit 6"
+      ],
+      "topics": [
+        "Taxes & Tax Incidence",
+        "Monopoly",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-monopoly",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2018-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "The graph below depicts the market conditions Zhao, Inc., faces in the zizzles market, where D = demand,\nMSB = marginal social benefit, MR = marginal revenue, MSC = marginal social cost, and MPC = marginal\nprivate cost.\nPrice Per\n& Unit ($)\n50\n40\n35\n27.5\n20\n10\n5\nMSC\n—MPC\n100 150 200 1\n225 250\n300\n400\nD = MSB\n500\n600 Quantity\nMR",
+      "promptBody": "2. The graph below depicts the market conditions Zhao, Inc., faces in the zizzles market, where D = demand,\nMSB = marginal social benefit, MR = marginal revenue, MSC = marginal social cost, and MPC = marginal\nprivate cost.\nPrice Per\n& Unit ($)\n50\n40\n35\n27.5\n20\n10\n5\nMSC\n—MPC\n100 150 200 1\n225 250\n300\n400\nD = MSB\n500\n600 Quantity\nMR\n(a) What two potential sources of market failure exist in the market for Zhao's zizzles? Explain each\npotential source of market failure using the information in the graph.\n(b) Using numerical values from the graph, identify Zhao's profit-maximizing quantity and price.\n(c) Assume a $15 per-unit tax is imposed on the zizzles market. Using numerical values from the graph,\nidentify Zhao's profit-maximizing quantity and price.\n(d) Zhao opposes the $15 per-unit tax analyzed above in part (c) and instead proposes a policy of no\ngovernment intervention. If economic advisers are only interested in maximizing social welfare, would they\nsupport the policy of no government intervention? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nuny par or edit page is trease of",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "What two potential sources of market failure exist in the market for Zhao's zizzles? Explain each\npotential source of market failure using the information in the graph.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using numerical values from the graph, identify Zhao's profit-maximizing quantity and price.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume a $15 per-unit tax is imposed on the zizzles market. Using numerical values from the graph,\nidentify Zhao's profit-maximizing quantity and price.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Zhao opposes the $15 per-unit tax analyzed above in part (c) and instead proposes a policy of no\ngovernment intervention. If economic advisers are only interested in maximizing social welfare, would they\nsupport the policy of no government intervention? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nuny par or edit page is trease of",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating one source of market failure is related to negative externality and",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for stating one source of market failure is related to monopoly and for",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for correctly identifying the profit-maximizing quantity is 150 units and the",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for correctly identifying that with the tax the profit-maximizing quantity is",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "D",
+          "criterion": "• One point is earned for stating that economic advisors would support no government",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (2,1,1,1)\n(a) 2 points:\n• One point is earned for stating one source of market failure is related to negative externality and\nfor explaining that MSC>MPC.\n• One point is earned for stating one source of market failure is related to monopoly and for\nexplaining that P>MR.\n(b) 1 point:\n• One point is earned for correctly identifying the profit-maximizing quantity is 150 units and the\nprofit-maximizing price is $35.\n(c) 1 point:\n• One point is earned for correctly identifying that with the tax the profit-maximizing quantity is\n100 units and the profit-maximizing price is $40.\n(d) 1 point:\n• One point is earned for stating that economic advisors would support no government\nintervention and for explaining using one of the following:\no without intervention the firm would produce the socially efficient (optimal) quantity of\n150 units.\n• without intervention the firm would produce a quantity of 150 units where the DWL is\nzero.\n• without intervention the firm would produce a quantity of 150 units where MSB-MSC.\no with the tax intervention the firm would produce a quantity of 100 units where\nMSB>MSC.\n2018 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2018-APAC-Q2):**\n\nQuestion 2\n5 points (2,1,1,1)\n(a) 2 points:\n• One point is earned for stating one source of market failure is related to negative externality and\nfor explaining that MSC>MPC.\n• One point is earned for stating one source of market failure is related to monopoly and for\nexplaining that P>MR.\n(b) 1 point:\n• One point is earned for correctly identifying the profit-maximizing quantity is 150 units and the\nprofit-maximizing price is $35.\n(c) 1 point:\n• One point is earned for correctly identifying that with the tax the profit-maximizing quantity is\n100 units and the profit-maximizing price is $40.\n(d) 1 point:\n• One point is earned for stating that economic advisors would support no government\nintervention and for explaining using one of the following:\no without intervention the firm would produce the socially efficient (optimal) quantity of\n150 units.\n• without intervention the firm would produce a quantity of 150 units where the DWL is\nzero.\n• without intervention the firm would produce a quantity of 150 units where MSB-MSC.\no with the tax intervention the firm would produce a quantity of 100 units where\nMSB>MSC.\n2018 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 4, Unit 6 | **Topics:** Taxes & Tax Incidence, Monopoly, Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 4, Unit 6）：Taxes & Tax Incidence、Monopoly、Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2018-APAC-Q3",
+      "examId": "frq-2018-apac",
+      "year": 2018,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Elasticity (2018-APAC-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Elasticity",
+        "Price Controls",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Assume milk is produced and sold in a perfectly competitive market. To help milk producers, the government\nimposes an effective price floor on milk. Assume milk producers continue to sell milk only to households after\nthe imposition of the price floor.",
+      "promptBody": "3. Assume milk is produced and sold in a perfectly competitive market. To help milk producers, the government\nimposes an effective price floor on milk. Assume milk producers continue to sell milk only to households after\nthe imposition of the price floor.\n(a) Draw a correctly labeled graph for the milk market and show the price floor, labeled Pp, and the quantity of\nmilk purchased by households, labeled QF-\n(b) Is the market for milk allocatively efficient after the price floor is imposed? Explain.\n(c) On your graph from part (a), shade the area that represents total producer surplus after the price floor is\nimposed.\n(d) Assume the absolute value of price elasticity of demand for milk is 2 throughout the price range. Would total\nconsumer spending on milk increase, decrease, not change, or be indeterminate after the imposition of the\nprice floor? Explain.\n(e) Assume the price floor in the milk market caused the equilibrium price of eggs, a related consumption good,\nto increase.\n(i) Draw a correctly labeled graph of the egg market, and show the effect of the price floor in the milk\nmarket on the egg market.\n(ii) What economic term describes the relationship between milk and egg?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for the milk market and show the price floor, labeled Pp, and the quantity of\nmilk purchased by households, labeled QF-",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Is the market for milk allocatively efficient after the price floor is imposed? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "On your graph from part (a), shade the area that represents total producer surplus after the price floor is\nimposed.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume the absolute value of price elasticity of demand for milk is 2 throughout the price range. Would total\nconsumer spending on milk increase, decrease, not change, or be indeterminate after the imposition of the\nprice floor? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume the price floor in the milk market caused the equilibrium price of eggs, a related consumption good,\nto increase.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Draw a correctly labeled graph of the egg market, and show the effect of the price floor in the milk\nmarket on the egg market.\n(ii) What economic term describes the relationship between milk and egg?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the market for milk with an upward",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for drawing an effective price floor, labeled PF, above the equilibrium price",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating the market is not allocatively efficient after the price floor is",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for completely shading the area representing the producer surplus.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "D",
+          "criterion": "• One point is earned for stating that total consumer spending on milk will decrease, and for",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for the egg market with an upward",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the two goods are substitutes.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n7 points (2,1,1,1,2)\n>D\nQuantity\n(a) 2 points:\n• One point is earned for drawing a correctly labeled graph of the market for milk with an upward\nsloping supply curve and a downward sloping demand curve.\n• One point is earned for drawing an effective price floor, labeled PF, above the equilibrium price\nand for identifying the new quantity of milk, labeled OF, from the demand curve.\n(b) 1 point:\n• One point is earned for stating the market is not allocatively efficient after the price floor is\nimposed and for explaining that marginal benefit is greater than marginal cost (MB > MC).\n(c) 1 point:\n• One point is earned for completely shading the area representing the producer surplus.\n(d) 1 point:\n• One point is earned for stating that total consumer spending on milk will decrease, and for\nexplaining the demand is elastic or that the percentage increase in the price of milk will be less\nthan the percentage decrease in the quantity demanded.\n2018 SCORING GUIDELINES\nQuestion 3 (continued)\nQuantity\n(e) 2 points:\n• One point is earned for drawing a correctly labeled graph for the egg market with an upward\nsloping supply curve and a downward sloping demand curve, and for showing a rightward shift\nin the demand curve for eggs.\n• One point is earned for stating that the two goods are substitutes.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2018-APAC-Q3):**\n\nQuestion 3\n7 points (2,1,1,1,2)\n>D\nQuantity\n(a) 2 points:\n• One point is earned for drawing a correctly labeled graph of the market for milk with an upward\nsloping supply curve and a downward sloping demand curve.\n• One point is earned for drawing an effective price floor, labeled PF, above the equilibrium price\nand for identifying the new quantity of milk, labeled OF, from the demand curve.\n(b) 1 point:\n• One point is earned for stating the market is not allocatively efficient after the price floor is\nimposed and for explaining that marginal benefit is greater than marginal cost (MB > MC).\n(c) 1 point:\n• One point is earned for completely shading the area representing the producer surplus.\n(d) 1 point:\n• One point is earned for stating that total consumer spending on milk will decrease, and for\nexplaining the demand is elastic or that the percentage increase in the price of milk will be less\nthan the percentage decrease in the quantity demanded.\n2018 SCORING GUIDELINES\nQuestion 3 (continued)\nQuantity\n(e) 2 points:\n• One point is earned for drawing a correctly labeled graph for the egg market with an upward\nsloping supply curve and a downward sloping demand curve, and for showing a rightward shift\nin the demand curve for eggs.\n• One point is earned for stating that the two goods are substitutes.",
+      "analysis": "**Units:** Unit 1, Unit 2, Unit 3 | **Topics:** Marginal Analysis & Consumer Choice, Elasticity, Price Controls, Perfect Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 2, Unit 3）：Marginal Analysis & Consumer Choice、Elasticity、Price Controls。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

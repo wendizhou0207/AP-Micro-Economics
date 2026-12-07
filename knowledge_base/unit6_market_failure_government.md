@@ -47,5 +47,10 @@
 
 ## Common Pitfalls & Exam Tips
 * **Pitfall 1:** Pointing the DWL triangle the wrong way on an externality graph! Remember: the **tip** of the DWL triangle **always** points to $Q_{\text{soc}}$ ($MSB = MSC$), and the **base** is at $Q_{\text{mkt}}$ ($MPB = MPC$).
-* **Pitfall 2:** Using a **lump-sum** tax to fix an externality. Only a **per-unit** tax/subsidy shifts $MPC$ or $MPB$ to change $Q_{\text{mkt}}$ to $Q_{\text{soc}}$!
-* **Pitfall 3:** Confusing **public goods** (non-rival, non-excludable) with **government-provided goods** (e.g., public transit or public housing can be rival/excludable).
+* **Pitfall 2 (2022 Set 1 Q2b):** Measuring $MEB$ (or $MEC$) by subtracting the two equilibrium prices ($P_{\text{soc}} - P_{\text{mkt}}$). Always measure the **vertical distance between $MSB$ and $MPB$** (or $MSC$ and $MPC$) **at the same quantity**!
+* **Pitfall 3:** Using a **lump-sum** tax to fix an externality. Only a **per-unit** tax/subsidy shifts $MPC$ or $MPB$ to change $Q_{\text{mkt}}$ to $Q_{\text{soc}}$!
+* **Pitfall 4:** Confusing **public goods** (non-rival, non-excludable) with **government-provided goods** (e.g., public transit or public housing can be rival/excludable).
+
+## Past Exam Citations (2016–2025)
+* **2022 Set 1 Q2a–b:** Positive consumption externality ($MSB > MPB$), identifying $MEB$ as vertical distance between $MSB$ and $MPB$.
+* **2022 Set 2 Q1c / 2021 Set 2 Q2 / 2018 Q2:** Negative production externality ($MSC > MPC$), DWL triangle, and Pigouvian per-unit tax.

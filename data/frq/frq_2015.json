@@ -1,0 +1,357 @@
+{
+  "id": "frq-2015",
+  "year": 2015,
+  "set": null,
+  "title": "2015 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2015-Q1",
+      "examId": "frq-2015",
+      "year": 2015,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2015-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2015-Q1.png",
+      "graphDescription": null,
+      "promptIntro": "A typical profit-maximizing firm in a perfectly competitive constant-cost industry is earning a positive economic\nprofit.",
+      "promptBody": "1. A typical profit-maximizing firm in a perfectly competitive constant-cost industry is earning a positive economic\nprofit.\n(a) Is the market price greater than, less than, or equal to the firm’s price? Explain.\n(b) Draw correctly labeled side-by-side graphs for both the market and a typical firm and show each of the\nfollowing.\n(i) Market price and quantity, labeled and\n(ii) The firm’s quantity, labeled\n(iii) The firm’s average revenue curve, labeled\n(iv) The firm’s average total cost curve, labeled\n(v) The area representing total cost, shaded completely\n(c) If one firm in the market were to raise its price, what will happen to its total revenue? Explain.\n(d) Now suppose the market is in long-run equilibrium. The government gives a lump-sum subsidy to each firm\nproducing in the industry. Indicate whether each of the following will increase, decrease, or remain the\nsame.\n(i) The firm’s quantity in the short run. Explain.\n(ii) The market price and quantity in the long run. Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Is the market price greater than, less than, or equal to the firm’s price? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Draw correctly labeled side-by-side graphs for both the market and a typical firm and show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Market price and quantity, labeled and\n(ii) The firm’s quantity, labeled\n(iii) The firm’s average revenue curve, labeled\n(iv) The firm’s average total cost curve, labeled",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "V",
+          "prompt": "The area representing total cost, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If one firm in the market were to raise its price, what will happen to its total revenue? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Now suppose the market is in long-run equilibrium. The government gives a lump-sum subsidy to each firm\nproducing in the industry. Indicate whether each of the following will increase, decrease, or remain the\nsame.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The firm’s quantity in the short run. Explain.\n(ii) The market price and quantity in the long run. Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the firm’s price is equal to the market price because the firm is",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the market with Pm, Qm,",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for identifying the firm’s profit-maximizing quantity, Qf at marginal cost (MC)",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for showing the firm’s average revenue curve, labeled AR, which is horizontal",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for showing the firm’s average total cost (ATC) curve, such that the MC curve",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for showing the area representing total cost shaded completely.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the firm’s total revenue will fall to zero, because quantity",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the firm’s quantity will remain the same in the short run and for",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the market price will decrease and the quantity will increase.",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "D",
+          "criterion": "• One point is earned for the explanation that positive profits lead to entry of new firms that will",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points (1+5+1+3)\n(a) 1 point:\n• One point is earned for stating that the firm’s price is equal to the market price because the firm is\na price taker.\n(b) 5 points:\n• One point is earned for drawing a correctly labeled graph of the market with Pm, Qm,\na downward-sloping demand curve, and an upward-sloping supply curve.\n• One point is earned for identifying the firm’s profit-maximizing quantity, Qf at marginal cost (MC)\nequal to price or demand, or marginal revenue, or average revenue.\n• One point is earned for showing the firm’s average revenue curve, labeled AR, which is horizontal\nat the price determined by the market.\n• One point is earned for showing the firm’s average total cost (ATC) curve, such that the MC curve\nis passing through the minimum of the ATC curve, and P > ATC.\n• One point is earned for showing the area representing total cost shaded completely.\n(c) 1 point:\n• One point is earned for stating that the firm’s total revenue will fall to zero, because quantity\ndecreases to zero, or because the firm is a price taker, or because the firm is facing a perfectly\nelastic demand, or the firm loses all of its customers, or the firm has no market power.\n(d) 3 points:\n• One point is earned for stating that the firm’s quantity will remain the same in the short run and for\nexplaining that MR or MC will not change in the short run. (Or, because the lump sum subsidy has\nno effect on marginal revenue and/or marginal cost, or that only fixed costs will be affected.)\n• One point is earned for stating that the market price will decrease and the quantity will increase.\n• One point is earned for the explanation that positive profits lead to entry of new firms that will\nincrease the industry supply.\n\n2015 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-Q1):**\n\nQuestion 1\n10 points (1+5+1+3)\n(a) 1 point:\n• One point is earned for stating that the firm’s price is equal to the market price because the firm is\na price taker.\n(b) 5 points:\n• One point is earned for drawing a correctly labeled graph of the market with Pm, Qm,\na downward-sloping demand curve, and an upward-sloping supply curve.\n• One point is earned for identifying the firm’s profit-maximizing quantity, Qf at marginal cost (MC)\nequal to price or demand, or marginal revenue, or average revenue.\n• One point is earned for showing the firm’s average revenue curve, labeled AR, which is horizontal\nat the price determined by the market.\n• One point is earned for showing the firm’s average total cost (ATC) curve, such that the MC curve\nis passing through the minimum of the ATC curve, and P > ATC.\n• One point is earned for showing the area representing total cost shaded completely.\n(c) 1 point:\n• One point is earned for stating that the firm’s total revenue will fall to zero, because quantity\ndecreases to zero, or because the firm is a price taker, or because the firm is facing a perfectly\nelastic demand, or the firm loses all of its customers, or the firm has no market power.\n(d) 3 points:\n• One point is earned for stating that the firm’s quantity will remain the same in the short run and for\nexplaining that MR or MC will not change in the short run. (Or, because the lump sum subsidy has\nno effect on marginal revenue and/or marginal cost, or that only fixed costs will be affected.)\n• One point is earned for stating that the market price will decrease and the quantity will increase.\n• One point is earned for the explanation that positive profits lead to entry of new firms that will\nincrease the industry supply.\n\n2015 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, V, C, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Perfect Competition、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2015-Q2",
+      "examId": "frq-2015",
+      "year": 2015,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2015-Q2)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": "data/frq/assets/2015-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "Breadbasket and Quicklunch are the only two sandwich shops serving a small town. Each shop can choose\nto set a high price or a low price for sandwiches. The payoff matrix below shows the daily profits for each\ncombination of prices that the two shops could choose. The first entry shows Breadbasket’s profits, and the\nsecond entry shows Quicklunch’s profits. Assuming that both shops know the information shown in the matrix,\nanswer the following.",
+      "promptBody": "2. Breadbasket and Quicklunch are the only two sandwich shops serving a small town. Each shop can choose\nto set a high price or a low price for sandwiches. The payoff matrix below shows the daily profits for each\ncombination of prices that the two shops could choose. The first entry shows Breadbasket’s profits, and the\nsecond entry shows Quicklunch’s profits. Assuming that both shops know the information shown in the matrix,\nanswer the following.\n(a) Does each shop have a dominant strategy to set a high price, a dominant strategy to set a low price, or does it\nhave no dominant strategy?\n(i) Breadbasket\n(ii) Quicklunch\n(b) If the two shops do not cooperate on setting prices, what will be the profit for each shop?\n(i) Breadbasket\n(ii) Quicklunch\n(c) The town government is concerned that food prices are too high. It decides to give a daily subsidy of $20 to\nany shop that chooses to set a low price for its food items. Redraw the payoff matrix under the government\nsubsidy system.\nUsing your redrawn payoff matrix, answer each of the following.\n(i) Would Quicklunch choose to set a high price or a low price? Explain using specific values from your\nredrawn matrix.\n(ii) Would the profits for Breadbasket increase, decrease, or stay the same? Explain with a comparison to\nyour answer in part (b)(i). Use the specific values.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Does each shop have a dominant strategy to set a high price, a dominant strategy to set a low price, or does it\nhave no dominant strategy?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Breadbasket\n(ii) Quicklunch",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "If the two shops do not cooperate on setting prices, what will be the profit for each shop?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Breadbasket\n(ii) Quicklunch",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "The town government is concerned that food prices are too high. It decides to give a daily subsidy of $20 to\nany shop that chooses to set a low price for its food items. Redraw the payoff matrix under the government\nsubsidy system.\nUsing your redrawn payoff matrix, answer each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Would Quicklunch choose to set a high price or a low price? Explain using specific values from your\nredrawn matrix.\n(ii) Would the profits for Breadbasket increase, decrease, or stay the same? Explain with a comparison to\nyour answer in part (b)(i). Use the specific values.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that Breadbasket has a dominant strategy of setting a low price but",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for correctly identifying the profit for Breadbasket is $120 and the profit for",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for redrawing the payoff matrix with the subsidy:",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for stating that Quicklunch will choose a low price strategy and for explaining",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for stating that Breadbasket’s profits will decrease from $120 to $95.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (1+1+3)\n(a) 1 point:\n• One point is earned for stating that Breadbasket has a dominant strategy of setting a low price but\nQuicklunch does not have a dominant strategy.\n(b) 1 point:\n• One point is earned for correctly identifying the profit for Breadbasket is $120 and the profit for\nQuicklunch is $80.\n(c) 3 points:\n• One point is earned for redrawing the payoff matrix with the subsidy:\nQuicklunch\nHigh Price Low Price\nBreadbasket\nHigh Price $105, $110 $40, $150\nLow Price $140, $80 $95, $90\n• One point is earned for stating that Quicklunch will choose a low price strategy and for explaining\nthat with the subsidy Quicklunch will earn higher profits if it charges a lower price than if it\ncharges a higher price. (The explanation has to include $90>$80 or profits increase by $10.)\n• One point is earned for stating that Breadbasket’s profits will decrease from $120 to $95.\n2015 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-Q2):**\n\nQuestion 2\n5 points (1+1+3)\n(a) 1 point:\n• One point is earned for stating that Breadbasket has a dominant strategy of setting a low price but\nQuicklunch does not have a dominant strategy.\n(b) 1 point:\n• One point is earned for correctly identifying the profit for Breadbasket is $120 and the profit for\nQuicklunch is $80.\n(c) 3 points:\n• One point is earned for redrawing the payoff matrix with the subsidy:\nQuicklunch\nHigh Price Low Price\nBreadbasket\nHigh Price $105, $110 $40, $150\nLow Price $140, $80 $95, $90\n• One point is earned for stating that Quicklunch will choose a low price strategy and for explaining\nthat with the subsidy Quicklunch will earn higher profits if it charges a lower price than if it\ncharges a higher price. (The explanation has to include $90>$80 or profits increase by $10.)\n• One point is earned for stating that Breadbasket’s profits will decrease from $120 to $95.\n2015 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, I, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2015-Q3",
+      "examId": "frq-2015",
+      "year": 2015,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Elasticity, Price Controls (2015-Q3)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "Elasticity",
+        "Price Controls"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity"
+      ],
+      "graphImage": "data/frq/assets/2015-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "The graph below shows the market for widgets. The government is considering intervening in this market.",
+      "promptBody": "3. The graph below shows the market for widgets. The government is considering intervening in this market.\n\n(a) Calculate the total producer surplus at the market equilibrium price and quantity. Show your work.\n(b) If the government imposes a price floor at $16, is there a shortage, a surplus, or neither? Explain.\n(c) If instead the government imposes a price ceiling at $12, is there a shortage, a surplus, or neither? Explain.\n(d) If instead the government restricts the market output to 10 units, calculate the deadweight loss.\nShow your work.\n(e) Assume the price decreases from $20 to $12.\n(i) Calculate the price elasticity of demand. Show your work.\n(ii) In this price range, is demand perfectly elastic, relatively elastic, unit elastic, relatively inelastic,\nor perfectly inelastic?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the total producer surplus at the market equilibrium price and quantity. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "If the government imposes a price floor at $16, is there a shortage, a surplus, or neither? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If instead the government imposes a price ceiling at $12, is there a shortage, a surplus, or neither? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "If instead the government restricts the market output to 10 units, calculate the deadweight loss.\nShow your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Assume the price decreases from $20 to $12.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the price elasticity of demand. Show your work.\n(ii) In this price range, is demand perfectly elastic, relatively elastic, unit elastic, relatively inelastic,\nor perfectly inelastic?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for calculating the total producer surplus as (1/2 × 20 × 20) = $200.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for stating that imposing a price floor at $16 is ineffective and will not create a",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that imposing a price ceiling at $12 will create a shortage because",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for calculating the deadweight loss as $150 and for showing:",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for calculating the price elasticity of demand as [(24−20)/20 / (12−20)/20] =",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for stating that in this price range the demand is relatively inelastic.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points (1+1+1+1+2)\n(a) 1 point:\n• One point is earned for calculating the total producer surplus as (1/2 × 20 × 20) = $200.\n(b) 1 point:\n• One point is earned for stating that imposing a price floor at $16 is ineffective and will not create a\nsurplus or a shortage in the market because it is set below the equilibrium price, or because it is\nnot binding.\n(c) 1 point:\n• One point is earned for stating that imposing a price ceiling at $12 will create a shortage because\nquantity demanded is greater than quantity supplied, or because the price ceiling is binding.\n(d) 1 point:\n• One point is earned for calculating the deadweight loss as $150 and for showing:\n(1/2 × 30 × 10)\nor\n(1/2 × 10 × 10) + (1/2 × 20 × 10)\nor\n$50 + $100\n(e) 2 points:\n• One point is earned for calculating the price elasticity of demand as [(24−20)/20 / (12−20)/20] =\n−0.5, or for correctly using the midpoint formula.\n• One point is earned for stating that in this price range the demand is relatively inelastic.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-Q3):**\n\nQuestion 3\n6 points (1+1+1+1+2)\n(a) 1 point:\n• One point is earned for calculating the total producer surplus as (1/2 × 20 × 20) = $200.\n(b) 1 point:\n• One point is earned for stating that imposing a price floor at $16 is ineffective and will not create a\nsurplus or a shortage in the market because it is set below the equilibrium price, or because it is\nnot binding.\n(c) 1 point:\n• One point is earned for stating that imposing a price ceiling at $12 will create a shortage because\nquantity demanded is greater than quantity supplied, or because the price ceiling is binding.\n(d) 1 point:\n• One point is earned for calculating the deadweight loss as $150 and for showing:\n(1/2 × 30 × 10)\nor\n(1/2 × 10 × 10) + (1/2 × 20 × 10)\nor\n$50 + $100\n(e) 2 points:\n• One point is earned for calculating the price elasticity of demand as [(24−20)/20 / (12−20)/20] =\n−0.5, or for correctly using the midpoint formula.\n• One point is earned for stating that in this price range the demand is relatively inelastic.",
+      "analysis": "**Units:** Unit 2 | **Topics:** Elasticity, Price Controls\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2）：Elasticity、Price Controls。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

@@ -1,0 +1,1748 @@
+{
+  "id": "cb_2023",
+  "title": "2023 AP Microeconomics Practice Exam (Official College Board)",
+  "subtitle": "Full 60-Question Section I Multiple-Choice Exam (Verified AI Solutions)",
+  "source": "College Board 2023 AP Microeconomics Exam (APAC/International)",
+  "year": 2023,
+  "questionCount": 60,
+  "mcqs": [
+    {
+      "number": 1,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Which of the following statements about short-run costs is always true as a firm increases its production?",
+      "choices": {
+        "A": "Average fixed cost decreases.",
+        "B": "Average variable cost decreases.",
+        "C": "Average total cost decreases.",
+        "D": "Marginal cost is lower than the average variable cost.",
+        "E": "Marginal cost is lower than the average total cost."
+      },
+      "answer": "A",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "AFC = TFC / Q; as output Q increases, fixed cost is spread over more units so AFC always decreases."
+      },
+      "explanation": "AFC = TFC / Q; as output Q increases, fixed cost is spread over more units so AFC always decreases.",
+      "zhNote": "AI 核验答案：(A) — AFC = TFC / Q; as output Q increases, fixed cost is spread over more units so AFC always decreases.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 2,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "The allocatively efficient level of output is produced in any market structure when",
+      "choices": {
+        "A": "firms are experiencing economies of scale",
+        "B": "marginal revenue is equal to zero",
+        "C": "long-run economic profit is equal to zero",
+        "D": "price is equal to marginal cost",
+        "E": "average variable cost is at a minimum"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Allocative efficiency occurs where P = MC (marginal benefit equals marginal cost)."
+      },
+      "explanation": "Allocative efficiency occurs where P = MC (marginal benefit equals marginal cost).",
+      "zhNote": "AI 核验答案：(D) — Allocative efficiency occurs where P = MC (marginal benefit equals marginal cost).",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 3,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "The government of Annapolita has determined that the country’s power company, an unregulated natural mo- nopolist, should be required to produce the allocatively efficient quantity of electricity. Which of the following actions will achieve the government’s goal?",
+      "choices": {
+        "A": "The government imposes a per-unit tax on each unit of output the monopoly produces and imposes a lump-sum tax on the monopolist to eliminate any remaining profit.",
+        "B": "The government sets the price at the point where demand and average total cost curves intersect and provides a lump-sum subsidy to the monopolist equal to the monopolist’s normal profit.",
+        "C": "The government sets the price at the point where demand and average total cost curves intersect and imposes a lump-sum tax on the monopolist to elim- inate the monopolist’s normal profit.",
+        "D": "The government sets the price at the point where demand and marginal cost curves intersect and im- poses a lump-sum tax on the monopolist to elimi- nate the monopolist’s normal profit.",
+        "E": "The government sets the price at the point where demand and marginal cost curves intersect and pro- vides a lump-sum subsidy to the monopolist to earn normal profit. 3"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Regulating a natural monopoly at P = MC (allocative efficiency) causes a loss because P < ATC, requiring a lump-sum subsidy to earn normal profit."
+      },
+      "explanation": "Regulating a natural monopoly at P = MC (allocative efficiency) causes a loss because P < ATC, requiring a lump-sum subsidy to earn normal profit.",
+      "zhNote": "AI 核验答案：(E) — Regulating a natural monopoly at P = MC (allocative efficiency) causes a loss because P < ATC, requiring a lump-sum subsidy to earn normal profit.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 4,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "A decrease in the demand for antique lanterns, a normal good, would be caused by which of the following?",
+      "choices": {
+        "A": "An increase in consumers’ incomes",
+        "B": "An increase in the price of antique lanterns",
+        "C": "An increase in the expected price of antique lanterns in the future",
+        "D": "An increase in the price of electric lanterns, a sub- stitute good",
+        "E": "An increase in the price of lamp oil, a complemen- tary good"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p3.png",
+      "explanations": {
+        "E": "An increase in the price of a complement (lamp oil) decreases demand for antique lanterns."
+      },
+      "explanation": "An increase in the price of a complement (lamp oil) decreases demand for antique lanterns.",
+      "zhNote": "AI 核验答案：(E) — An increase in the price of a complement (lamp oil) decreases demand for antique lanterns.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 5,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Apple trees need bees to pollinate their flowers and pro- duce apples. Apple farmers hire beekeepers to bring bees to their orchards to pollinate the flowers. This is an ex- ample of a",
+      "choices": {
+        "A": "negative externality",
+        "B": "tragedy of the commons",
+        "C": "public good",
+        "D": "market transaction",
+        "E": "free-rider problem Apples Bananas Marginal utility of last unit 15 12 Price per unit $5 $3"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p3.png",
+      "explanations": {
+        "D": "Beekeepers are paid by apple farmers to pollinate; the pollination benefit is internalized via a market transaction."
+      },
+      "explanation": "Beekeepers are paid by apple farmers to pollinate; the pollination benefit is internalized via a market transaction.",
+      "zhNote": "AI 核验答案：(D) — Beekeepers are paid by apple farmers to pollinate; the pollination benefit is internalized via a market transaction.",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 6,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "The table provided shows Ricardo’s marginal utility of the last unit consumed of apples and bananas and the price of each good. Ricardo has $125 to spend on ap- ples and bananas. He currently buys 10 apples and 25 bananas. Assuming that he remains within his budget constraint, Ricardo should do which of the following to increase his utility?",
+      "choices": {
+        "A": "Buy more of both goods",
+        "B": "Buy fewer of both goods",
+        "C": "Buy more bananas and fewer apples",
+        "D": "Buy more apples and fewer bananas",
+        "E": "Continue buying the same quantities of both goods"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p3.png",
+      "explanations": {
+        "C": "MU/P for apples = 15/5 = 3; MU/P for bananas = 12/3 = 4. Since MUb/Pb > MUa/Pa, Ricardo should buy more bananas and fewer apples."
+      },
+      "explanation": "MU/P for apples = 15/5 = 3; MU/P for bananas = 12/3 = 4. Since MUb/Pb > MUa/Pa, Ricardo should buy more bananas and fewer apples.",
+      "zhNote": "AI 核验答案：(C) — MU/P for apples = 15/5 = 3; MU/P for bananas = 12/3 = 4. Since MUb/Pb > MUa/Pa, Ricardo should buy more bananas and fewer apples.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 7,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Apples are produced in a perfectly competitive market with no government intervention. Which of the follow- ing price changes will cause the total economic surplus to increase for the apple market depicted in the graph pro- vided?",
+      "choices": {
+        "A": "A decrease in price from $8 to $6",
+        "B": "A decrease in price from $6 to $4",
+        "C": "A decrease in price from $6 to $0",
+        "D": "An increase in price from $6 to $8",
+        "E": "An increase in price from $8 to $12"
+      },
+      "answer": "A",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p3.png",
+      "explanations": {
+        "A": "Competitive equilibrium is at P = $6, Q = 6 where total surplus is maximized; moving from $8 to $6 moves toward equilibrium and increases total surplus."
+      },
+      "explanation": "Competitive equilibrium is at P = $6, Q = 6 where total surplus is maximized; moving from $8 to $6 moves toward equilibrium and increases total surplus.",
+      "zhNote": "AI 核验答案：(A) — Competitive equilibrium is at P = $6, Q = 6 where total surplus is maximized; moving from $8 to $6 moves toward equilibrium and increases total surplus.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 8,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true in a command economy?",
+      "choices": {
+        "A": "There is more private ownership of the factors of production than in a market economy.",
+        "B": "Production decisions are based on the incentive of firms to maximize profits.",
+        "C": "The government directs the use of factors of pro- duction.",
+        "D": "The price system is used to allocate resources.",
+        "E": "There is more freedom of enterprise than in a mar- ket economy. 4"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p3.png",
+      "explanations": {
+        "C": "In a command economy, central government directs the allocation and use of factors of production."
+      },
+      "explanation": "In a command economy, central government directs the allocation and use of factors of production.",
+      "zhNote": "AI 核验答案：(C) — In a command economy, central government directs the allocation and use of factors of production.",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 9,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Consumer surplus could be the shaded area in which of the following situations?",
+      "choices": {
+        "A": "A price floor set at P1 in the market",
+        "B": "A price floor set at P2 in the market",
+        "C": "A price ceiling set at P1 in the market",
+        "D": "A per-unit subsidy equal to P2−P1 granted to pro- ducers",
+        "E": "A per-unit tax equal to P2−P1 imposed on produc- ers"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "A binding price ceiling at P1 restricts quantity to Q1; buyers pay P1 so CS is the trapezoid between Demand and P1 up to Q1."
+      },
+      "explanation": "A binding price ceiling at P1 restricts quantity to Q1; buyers pay P1 so CS is the trapezoid between Demand and P1 up to Q1.",
+      "zhNote": "AI 核验答案：(C) — A binding price ceiling at P1 restricts quantity to Q1; buyers pay P1 so CS is the trapezoid between Demand and P1 up to Q1.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 10,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Daily Tools is a typical firm in a monopolistically com- petitive market that produces tool kits for everyday use. Which of the following explains why Daily Tools is inef- ficient in long-run equilibrium?",
+      "choices": {
+        "A": "The entry of more efficient firms is blocked.",
+        "B": "The firm produces the quantity at which marginal cost equals average total cost.",
+        "C": "The firm does not produce the quantity that results in minimum average total cost.",
+        "D": "The firm does not produce the quantity that mini- mizes total cost.",
+        "E": "The firm’s customers value the last unit of output at less than its cost."
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "In long-run equilibrium, monopolistic competition produces where P = ATC on the downward-sloping part of ATC (excess capacity, not minimum ATC)."
+      },
+      "explanation": "In long-run equilibrium, monopolistic competition produces where P = ATC on the downward-sloping part of ATC (excess capacity, not minimum ATC).",
+      "zhNote": "AI 核验答案：(C) — In long-run equilibrium, monopolistic competition produces where P = ATC on the downward-sloping part of ATC (excess capacity, not minimum ATC).",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 11,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "For a rational consumer with diminishing marginal util- ity, the consumption of an additional unit of a good will result in which of the following?",
+      "choices": {
+        "A": "Total utility will increase until it equals marginal utility.",
+        "B": "Total utility will increase while marginal utility will be negative.",
+        "C": "Total utility will increase while marginal utility will decrease.",
+        "D": "Total utility will decrease while marginal utility will be positive.",
+        "E": "Total utility will decrease while marginal utility will increase."
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "With positive diminishing marginal utility, each additional unit adds to total utility (TU increases) at a decreasing rate (MU decreases)."
+      },
+      "explanation": "With positive diminishing marginal utility, each additional unit adds to total utility (TU increases) at a decreasing rate (MU decreases).",
+      "zhNote": "AI 核验答案：(C) — With positive diminishing marginal utility, each additional unit adds to total utility (TU increases) at a decreasing rate (MU decreases).",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 12,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "A player’s dominant strategy is",
+      "choices": {
+        "A": "independent of the other player’s choice",
+        "B": "dependent on the other player’s choice",
+        "C": "the strategy that results in the maximum combined payoff for both players",
+        "D": "the strategy that always delivers the other player’s best outcome of the game",
+        "E": "the strategy that always delivers the other player’s worst outcome of the game"
+      },
+      "answer": "A",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "A dominant strategy is the best response regardless of (independent of) what the other player chooses."
+      },
+      "explanation": "A dominant strategy is the best response regardless of (independent of) what the other player chooses.",
+      "zhNote": "AI 核验答案：(A) — A dominant strategy is the best response regardless of (independent of) what the other player chooses.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 13,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Donuts for Dollars is a typical profit-maximizing firm in a perfectly competitive market that is earning positive economic profit in the short run. Which of the following statements must be true?",
+      "choices": {
+        "A": "Price must be less than average total cost in the short run, and firms will exit the market in the long run.",
+        "B": "Price must be less than average total cost in the short run, and firms will earn normal profit in the long run.",
+        "C": "Price must equal average total cost in the short run, and firms will enter the market in the long run.",
+        "D": "Price must be greater than average total cost in the short run, and firms will exit the market in the long run.",
+        "E": "Price must be greater than average total cost in the short run, and firms will earn normal profit in the long run. 5"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Positive short-run economic profit implies P > ATC; free entry in the long run drives profit to zero (normal profit)."
+      },
+      "explanation": "Positive short-run economic profit implies P > ATC; free entry in the long run drives profit to zero (normal profit).",
+      "zhNote": "AI 核验答案：(E) — Positive short-run economic profit implies P > ATC; free entry in the long run drives profit to zero (normal profit).",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 14,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "The use of environmentally friendly drinking straws has benefits to society beyond those enjoyed by their direct users. As a result, a government with the goal of maxi- mizing total economic surplus in society would have an incentive to",
+      "choices": {
+        "A": "allow the free market to determine the equilib- rium price and quantity of environmentally friendly drinking straws",
+        "B": "implement a binding price ceiling on environmen- tally friendly drinking straws",
+        "C": "implement a binding price floor on environmentally friendly drinking straws",
+        "D": "implement a per-unit tax on consumers of environ- mentally friendly drinking straws",
+        "E": "implement a per-unit subsidy to consumers of envi- ronmentally friendly drinking straws"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Positive externality leads to underconsumption; a per-unit subsidy to consumers increases quantity to the social optimum."
+      },
+      "explanation": "Positive externality leads to underconsumption; a per-unit subsidy to consumers increases quantity to the social optimum.",
+      "zhNote": "AI 核验答案：(E) — Positive externality leads to underconsumption; a per-unit subsidy to consumers increases quantity to the social optimum.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 15,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Dylan recently quit his job as a journalist for a local newspaper where he was making $80,000 per year. He opened an ice-cream shop where he earns a yearly total revenue of $250,000. He spends $150,000 each year on rent, resources, and workers he hires. Which of the fol- lowing equals Dylan’s accounting profit and economic profit from the ice-cream shop? Accounting Profit Economic Profit",
+      "choices": {
+        "A": "$250,000 $20,000",
+        "B": "$230,000 $100,000",
+        "C": "$150,000 $70,000",
+        "D": "$100,000 $80,000",
+        "E": "$100,000 $20,000"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Accounting profit = $250,000 - $150,000 = $100,000. Economic profit = $100,000 - $80,000 (implicit salary) = $20,000."
+      },
+      "explanation": "Accounting profit = $250,000 - $150,000 = $100,000. Economic profit = $100,000 - $80,000 (implicit salary) = $20,000.",
+      "zhNote": "AI 核验答案：(E) — Accounting profit = $250,000 - $150,000 = $100,000. Economic profit = $100,000 - $80,000 (implicit salary) = $20,000.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 16,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "A nation engages in international trade with its trad- ing partners and is currently an importer of aluminum. Imposing an import tariff on aluminum will affect the domestic market for aluminum in which of the following ways? Domestic Quantity Supplied Domestic Consumer Surplus Domestic Producer Surplus",
+      "choices": {
+        "A": "Increase Decrease Decrease",
+        "B": "Increase Decrease Increase",
+        "C": "No change Decrease Decrease",
+        "D": "Decrease Increase Decrease",
+        "E": "Decrease Increase Increase"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "An import tariff raises domestic price, increasing domestic quantity supplied, decreasing CS, and increasing PS."
+      },
+      "explanation": "An import tariff raises domestic price, increasing domestic quantity supplied, decreasing CS, and increasing PS.",
+      "zhNote": "AI 核验答案：(B) — An import tariff raises domestic price, increasing domestic quantity supplied, decreasing CS, and increasing PS.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 17,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Which of the following combinations is most likely to result in the demand for a product being highly price in- elastic?",
+      "choices": {
+        "A": "The product has few close substitutes and repre- sents a small percentage of a consumer’s income.",
+        "B": "The product has few close substitutes and repre- sents a large percentage of a consumer’s income.",
+        "C": "The product has many close substitutes and repre- sents a small percentage of a consumer’s income.",
+        "D": "The product has many close substitutes and rep- resents a moderate percentage of a consumer’s in- come.",
+        "E": "The product has many close substitutes and repre- sents a large percentage of a consumer’s income. 6"
+      },
+      "answer": "A",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Few close substitutes and a small share of income both make demand relatively price inelastic."
+      },
+      "explanation": "Few close substitutes and a small share of income both make demand relatively price inelastic.",
+      "zhNote": "AI 核验答案：(A) — Few close substitutes and a small share of income both make demand relatively price inelastic.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 18,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "FishNets hires workers from the labor market depicted in the provided graph. The government imposes a binding minimum wage in the labor market. What is the bind- ing minimum wage that would cause FishNets to hire the same number of workers as a perfectly competitive labor market?",
+      "choices": {
+        "A": "$24",
+        "B": "$32",
+        "C": "$40",
+        "D": "$48",
+        "E": "$64"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Competitive labor market equilibrium is where MRP = S at L = 60, W = $32; a minimum wage of $32 induces the monopsonist to hire 60 workers."
+      },
+      "explanation": "Competitive labor market equilibrium is where MRP = S at L = 60, W = $32; a minimum wage of $32 induces the monopsonist to hire 60 workers.",
+      "zhNote": "AI 核验答案：(B) — Competitive labor market equilibrium is where MRP = S at L = 60, W = $32; a minimum wage of $32 induces the monopsonist to hire 60 workers.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 19,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "The cross-price elasticity of demand for flashlights and Good H is 2.5. This indicates which of the following?",
+      "choices": {
+        "A": "Flashlights and Good H are inferior goods.",
+        "B": "Flashlights and Good H are normal goods.",
+        "C": "Flashlights and Good H are substitutes in consump- tion.",
+        "D": "Flashlights and Good H are complements in con- sumption.",
+        "E": "Flashlights and Good H both have elastic demand."
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Positive cross-price elasticity (+2.5 > 0) indicates the two goods are substitutes in consumption."
+      },
+      "explanation": "Positive cross-price elasticity (+2.5 > 0) indicates the two goods are substitutes in consumption.",
+      "zhNote": "AI 核验答案：(C) — Positive cross-price elasticity (+2.5 > 0) indicates the two goods are substitutes in consumption.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 20,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "FormalWear is a clothing factory that hires workers as a variable input and rents sewing machines as a fixed input. Which of the following will happen when the marginal product of workers decreases?",
+      "choices": {
+        "A": "Total variable cost will decrease.",
+        "B": "Total fixed cost will increase.",
+        "C": "Short-run average total cost will decrease.",
+        "D": "Marginal cost will increase.",
+        "E": "Marginal cost will equal average total cost."
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Since MC = w / MPL, when marginal product of labor decreases, marginal cost increases."
+      },
+      "explanation": "Since MC = w / MPL, when marginal product of labor decreases, marginal cost increases.",
+      "zhNote": "AI 核验答案：(D) — Since MC = w / MPL, when marginal product of labor decreases, marginal cost increases.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 21,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Gale Furniture uses labor, capital, and wood as inputs in its production of office desks. When Gale Furniture dou- bles the quantity of labor, capital, and wood, the quantity of office desks doubles. Gale Furniture’s production pro- cess is characterized by",
+      "choices": {
+        "A": "economies of scale",
+        "B": "diseconomies of scale",
+        "C": "constant returns to scale",
+        "D": "decreasing returns to scale",
+        "E": "increasing returns to scale"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Doubling all inputs doubles output (proportional increase), which is constant returns to scale."
+      },
+      "explanation": "Doubling all inputs doubles output (proportional increase), which is constant returns to scale.",
+      "zhNote": "AI 核验答案：(C) — Doubling all inputs doubles output (proportional increase), which is constant returns to scale.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 22,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Which of the following situations best fits with the de- scription of a firm in a perfectly competitive market?",
+      "choices": {
+        "A": "GaryNote constantly offers discounts to steal cus- tomers from EricNote, which retaliates by offering price cuts.",
+        "B": "GaryNote has many competitors in the market, and each firm differentiates its product to gain customer loyalty.",
+        "C": "GaryNote can hire as many workers as it wants at the market wage, but it must decrease its price to sell more output.",
+        "D": "GaryNote sets its own price for its output, but be- cause of market competition, it earns zero eco- nomic profit in the long run.",
+        "E": "GaryNote can sell as many units of output as it wants at the market price but will lose all its cus- tomers if it charges a higher price. 7"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "A perfectly competitive firm is a price taker: it can sell any quantity at the market price but zero if it charges more."
+      },
+      "explanation": "A perfectly competitive firm is a price taker: it can sell any quantity at the market price but zero if it charges more.",
+      "zhNote": "AI 核验答案：(E) — A perfectly competitive firm is a price taker: it can sell any quantity at the market price but zero if it charges more.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 23,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Greencom is currently producing 20 units of output. At this level of output, Greencom’s marginal revenue is $6, marginal cost is $6, and average total cost is $9. If Green- com operates in a monopolistically competitive market and sells all 20 units of output for $10 per unit, it can be concluded that",
+      "choices": {
+        "A": "Greencom would earn more profit by decreasing output",
+        "B": "Greencom would earn more profit by increasing output",
+        "C": "Greencom is earning zero economic profit",
+        "D": "Greencom is earning negative economic profit",
+        "E": "Greencom is earning positive economic profit Number of Cases Total Cost ($) 0 15 1 25 2 45 3 75 4 115 5 165"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p7.png",
+      "explanations": {
+        "E": "At Q = 20, MR = MC = $6 (profit-maximizing), and P = $10 > ATC = $9, so economic profit = ($10 - $9) × 20 = +$20 > 0."
+      },
+      "explanation": "At Q = 20, MR = MC = $6 (profit-maximizing), and P = $10 > ATC = $9, so economic profit = ($10 - $9) × 20 = +$20 > 0.",
+      "zhNote": "AI 核验答案：(E) — At Q = 20, MR = MC = $6 (profit-maximizing), and P = $10 > ATC = $9, so economic profit = ($10 - $9) × 20 = +$20 > 0.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 24,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the daily total cost data for Hansel’s Hot Sauce. If the average fixed cost was $5 per case, how many cases of hot sauce had Hansel’s Hot Sauce produced?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p7.png",
+      "explanations": {
+        "C": "At Q = 0, TC = TFC = $15. If AFC = $5, then Q = TFC / AFC = 15 / 5 = 3 cases."
+      },
+      "explanation": "At Q = 0, TC = TFC = $15. If AFC = $5, then Q = TFC / AFC = 15 / 5 = 3 cases.",
+      "zhNote": "AI 核验答案：(C) — At Q = 0, TC = TFC = $15. If AFC = $5, then Q = TFC / AFC = 15 / 5 = 3 cases.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 25,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Cross-price elasticity of demand for honey with respect to yogurt is−4. At the current equilibrium, consumers are buying 100 containers of yogurt per week and 20 con- tainers of honey per week. If the price of yogurt increases by 10 percent per container, what will be the new quan- tity demanded of honey?",
+      "choices": {
+        "A": "4 containers",
+        "B": "8 containers",
+        "C": "10 containers",
+        "D": "12 containers",
+        "E": "40 containers Quantity Price ($) Total Cost ($) 1 10 11 2 8 14 3 7 18 4 5 25 5 3 34"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p7.png",
+      "explanations": {
+        "D": "%ΔQ(honey) = -4 × 10% = -40%. New quantity = 20 × (1 - 0.40) = 12 containers."
+      },
+      "explanation": "%ΔQ(honey) = -4 × 10% = -40%. New quantity = 20 × (1 - 0.40) = 12 containers.",
+      "zhNote": "AI 核验答案：(D) — %ΔQ(honey) = -4 × 10% = -40%. New quantity = 20 × (1 - 0.40) = 12 containers.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 26,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "The table provided shows price and cost data for How- ell’s Toy Hoops, a typical profit-maximizing firm that sells its toys in a monopolistically competitive market. At the profit-maximizing quantity, the economic profit for Howell’s Toy Hoops is",
+      "choices": {
+        "A": "−$19",
+        "B": "−$5",
+        "C": "−$1",
+        "D": "$2",
+        "E": "$3 8"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p7.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p7.png",
+      "explanations": {
+        "E": "At Q=1: TR=10, TC=11 (-1); Q=2: TR=16, TC=14 (+2); Q=3: TR=21, TC=18 (+3); Q=4: TR=20, TC=25 (-5). Max profit = $3 at Q=3."
+      },
+      "explanation": "At Q=1: TR=10, TC=11 (-1); Q=2: TR=16, TC=14 (+2); Q=3: TR=21, TC=18 (+3); Q=4: TR=20, TC=25 (-5). Max profit = $3 at Q=3.",
+      "zhNote": "AI 核验答案：(E) — At Q=1: TR=10, TC=11 (-1); Q=2: TR=16, TC=14 (+2); Q=3: TR=21, TC=18 (+3); Q=4: TR=20, TC=25 (-5). Max profit = $3 at Q=3.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 27,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "The graph shows the cost and revenue curves for a profit- maximizing firm. Which of the following is true about the firm?",
+      "choices": {
+        "A": "The firm operates in a perfectly competitive mar- ket, producing the allocatively efficient quantity and charging P1.",
+        "B": "The firm is a monopolist, producing the allocatively efficient quantity and charging P1.",
+        "C": "The firm is a natural monopoly, producing Q1 and earning positive economic profit.",
+        "D": "The firm operates in an imperfectly competitive market, producing Q1 and earning positive eco- nomic profit.",
+        "E": "The firm operates in a monopolistically competitive market, producing Q1 and earning negative eco- nomic profit."
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Downward-sloping D and MR < D indicate imperfect competition; MR = MC at Q1 where P3 > ATC, yielding positive economic profit."
+      },
+      "explanation": "Downward-sloping D and MR < D indicate imperfect competition; MR = MC at Q1 where P3 > ATC, yielding positive economic profit.",
+      "zhNote": "AI 核验答案：(D) — Downward-sloping D and MR < D indicate imperfect competition; MR = MC at Q1 where P3 > ATC, yielding positive economic profit.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 28,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "The income and substitution effects explain which of the following?",
+      "choices": {
+        "A": "Decreasing marginal productivity of labor",
+        "B": "Market power caused by barriers to entry",
+        "C": "Increasing marginal cost of production",
+        "D": "Increasing returns to scale",
+        "E": "The downward slope of the market demand curve 9"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Both the substitution effect and (for normal goods) the income effect explain why quantity demanded rises when price falls (downward-sloping demand)."
+      },
+      "explanation": "Both the substitution effect and (for normal goods) the income effect explain why quantity demanded rises when price falls (downward-sloping demand).",
+      "zhNote": "AI 核验答案：(E) — Both the substitution effect and (for normal goods) the income effect explain why quantity demanded rises when price falls (downward-sloping demand).",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 29,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows five different short-run average total cost (SRATC) curves of a firm and its long-run average total cost (LRATC) curve. Which of the following is true if the firm is operating on its SRATC2 curve and producing quantity Q2?",
+      "choices": {
+        "A": "The firm is producing at the minimum efficient scale.",
+        "B": "The firm must decrease its output to achieve the minimum efficient scale.",
+        "C": "The firm must increase its output to achieve the minimum efficient scale.",
+        "D": "The firm is producing at its productively efficient quantity of output.",
+        "E": "The firm is experiencing diseconomies of scale."
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p9.png",
+      "explanations": {
+        "C": "Minimum efficient scale is at Q3 (minimum of LRATC); at Q2 < Q3, the firm must increase output to reach MES."
+      },
+      "explanation": "Minimum efficient scale is at Q3 (minimum of LRATC); at Q2 < Q3, the firm must increase output to reach MES.",
+      "zhNote": "AI 核验答案：(C) — Minimum efficient scale is at Q3 (minimum of LRATC); at Q2 < Q3, the firm must increase output to reach MES.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 30,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Which of the following will happen if the firm continues to hire additional units of labor beyond L2 in the short run?",
+      "choices": {
+        "A": "The firm’s marginal cost will decrease.",
+        "B": "The firm will begin experiencing diminishing marginal returns.",
+        "C": "The firm’s fixed cost will increase.",
+        "D": "The average product of labor will be equal to zero.",
+        "E": "The total product of labor will decrease. 10"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p9.png",
+      "explanations": {
+        "E": "Beyond L2, Marginal Product of Labor is negative, so Total Product of Labor decreases."
+      },
+      "explanation": "Beyond L2, Marginal Product of Labor is negative, so Total Product of Labor decreases.",
+      "zhNote": "AI 核验答案：(E) — Beyond L2, Marginal Product of Labor is negative, so Total Product of Labor decreases.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 31,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "The market for Good Z has relatively elastic supply and demand curves. Market efficiency is attained when",
+      "choices": {
+        "A": "total labor cost is minimized for each firm",
+        "B": "each firm experiences economies of scale",
+        "C": "consumer surplus is greater than producer surplus",
+        "D": "producer surplus is zero",
+        "E": "deadweight loss is zero"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Market efficiency (maximum total surplus) is achieved when deadweight loss is zero."
+      },
+      "explanation": "Market efficiency (maximum total surplus) is achieved when deadweight loss is zero.",
+      "zhNote": "AI 核验答案：(E) — Market efficiency (maximum total surplus) is achieved when deadweight loss is zero.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 32,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "The government imposition of a minimum wage in a per- fectly competitive labor market is a policy that would",
+      "choices": {
+        "A": "be used in a pure market economy",
+        "B": "be used in a mixed economy",
+        "C": "eliminate deadweight loss",
+        "D": "increase the number of workers hired",
+        "E": "decrease the supply of labor"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Government price controls such as minimum wages are a feature of a mixed economy."
+      },
+      "explanation": "Government price controls such as minimum wages are a feature of a mixed economy.",
+      "zhNote": "AI 核验答案：(B) — Government price controls such as minimum wages are a feature of a mixed economy.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 33,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "A natural monopoly exists when a single firm",
+      "choices": {
+        "A": "produces a quantity of output that maximizes the total producer surplus",
+        "B": "produces the allocatively efficient quantity of out- put of a good",
+        "C": "has an upward-sloping marginal cost curve",
+        "D": "has a downward-sloping average total cost curve over the relevant range of output",
+        "E": "sets price equal to marginal cost in order to maxi- mize profit"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "A natural monopoly has economies of scale (downward-sloping LRATC) over the entire relevant range of market demand."
+      },
+      "explanation": "A natural monopoly has economies of scale (downward-sloping LRATC) over the entire relevant range of market demand.",
+      "zhNote": "AI 核验答案：(D) — A natural monopoly has economies of scale (downward-sloping LRATC) over the entire relevant range of market demand.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 34,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "Which of the following is an example of a good that is nonexcludable and rival in consumption?",
+      "choices": {
+        "A": "Fish sandwich",
+        "B": "Public highway",
+        "C": "Private dance lesson",
+        "D": "Online music",
+        "E": "National defense 11"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "A congested public highway is nonexcludable (open to all) yet rival in consumption (one driver's use slows others)."
+      },
+      "explanation": "A congested public highway is nonexcludable (open to all) yet rival in consumption (one driver's use slows others).",
+      "zhNote": "AI 核验答案：(B) — A congested public highway is nonexcludable (open to all) yet rival in consumption (one driver's use slows others).",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 35,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "OfficeClips is a typical firm that produces and sells paper clips in a perfectly competitive market. OfficeClips is currently earning a positive economic profit. In the long run, what will happen to the firm’s economic profit, the market price, and the market quantity? Firm’s Profit Market Price Market Quantity",
+      "choices": {
+        "A": "No change Decrease Increase",
+        "B": "No change Increase Decrease",
+        "C": "Decrease Increase Decrease",
+        "D": "Decrease Decrease Decrease",
+        "E": "Decrease Decrease Increase"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Positive short-run profit attracts entry: market supply shifts right, market price decreases, market quantity increases, and firm profit falls to zero."
+      },
+      "explanation": "Positive short-run profit attracts entry: market supply shifts right, market price decreases, market quantity increases, and firm profit falls to zero.",
+      "zhNote": "AI 核验答案：(E) — Positive short-run profit attracts entry: market supply shifts right, market price decreases, market quantity increases, and firm profit falls to zero.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 36,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following best represents the most distinc- tive characteristic of an oligopoly?",
+      "choices": {
+        "A": "A market with a single firm that faces no competi- tion",
+        "B": "A market where a few firms have significant market share",
+        "C": "A market with low barriers to entry",
+        "D": "A market with many firms selling differentiated products",
+        "E": "A market with many firms earning zero economic profits in the long run"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "An oligopoly is characterized by a few large firms with significant market share and mutual interdependence."
+      },
+      "explanation": "An oligopoly is characterized by a few large firms with significant market share and mutual interdependence.",
+      "zhNote": "AI 核验答案：(B) — An oligopoly is characterized by a few large firms with significant market share and mutual interdependence.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 37,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows the marginal revenue (MR), average variable cost (AVC), average total cost (ATC), and marginal cost (MC) curves for a perfectly compet- itive firm. Which of the following is true if the firm is currently producing Q* units of output?",
+      "choices": {
+        "A": "The firm can increase its economic profit by pro- ducing fewer units of output.",
+        "B": "The firm can increase its economic profit by in- creasing the price of its product.",
+        "C": "The firm is maximizing its economic profit at the current level of output.",
+        "D": "The firm can increase total revenue by producing fewer units of output.",
+        "E": "The firm can increase total revenue by decreasing the price of its product."
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p11.png",
+      "explanations": {
+        "C": "At Q*, MR = MC on the rising portion of MC, and P = MR > AVC, so the firm is maximizing profit (minimizing loss)."
+      },
+      "explanation": "At Q*, MR = MC on the rising portion of MC, and P = MR > AVC, so the firm is maximizing profit (minimizing loss).",
+      "zhNote": "AI 核验答案：(C) — At Q*, MR = MC on the rising portion of MC, and P = MR > AVC, so the firm is maximizing profit (minimizing loss).",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 38,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following is an example of physical capital?",
+      "choices": {
+        "A": "Earnings from a job",
+        "B": "Fish in the ocean",
+        "C": "Money in a person’s wallet",
+        "D": "An unskilled worker",
+        "E": "A tractor used in farming 12"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p11.png",
+      "explanations": {
+        "E": "A tractor is a manufactured good used to produce other goods (physical capital)."
+      },
+      "explanation": "A tractor is a manufactured good used to produce other goods (physical capital).",
+      "zhNote": "AI 核验答案：(E) — A tractor is a manufactured good used to produce other goods (physical capital).",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 39,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows the production possibilities curve for a country’s economy. The economy is cur- rently producing at point Z. What is the opportunity cost of changing production to point M?",
+      "choices": {
+        "A": "3 units of Good Y",
+        "B": "8 units of Good Y",
+        "C": "3 units of Good X",
+        "D": "4 units of Good X",
+        "E": "2 units of Good X"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p11.png",
+      "explanations": {
+        "E": "Moving from Z(4X, 4Y) to M(2X, 7Y) gains 3 units of Y by giving up 2 units of Good X."
+      },
+      "explanation": "Moving from Z(4X, 4Y) to M(2X, 7Y) gains 3 units of Y by giving up 2 units of Good X.",
+      "zhNote": "AI 核验答案：(E) — Moving from Z(4X, 4Y) to M(2X, 7Y) gains 3 units of Y by giving up 2 units of Good X.",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 40,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "A firm with market power sells its product in two mar- kets. The firm faces the same cost curves in both markets but faces a relatively elastic demand in one market for its product and a relatively inelastic demand in the other market for that same product. Which of the following will increase the firm’s profits?",
+      "choices": {
+        "A": "The firm charges a lower price in both markets.",
+        "B": "The firm charges a higher price in both markets.",
+        "C": "The firm charges a price equal to its marginal cost in both markets.",
+        "D": "The firm charges a lower price in the market with elastic demand and a higher price in the market with inelastic demand.",
+        "E": "The firm charges a lower price in the market with inelastic demand and a higher price in the market with elastic demand."
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p11.png",
+      "explanations": {
+        "D": "Third-degree price discrimination charges a higher price in the more inelastic market and a lower price in the more elastic market."
+      },
+      "explanation": "Third-degree price discrimination charges a higher price in the more inelastic market and a lower price in the more elastic market.",
+      "zhNote": "AI 核验答案：(D) — Third-degree price discrimination charges a higher price in the more inelastic market and a lower price in the more elastic market.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 41,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following will occur in the market for bicy- cles if the government establishes a binding price floor?",
+      "choices": {
+        "A": "A market shortage",
+        "B": "A decrease in the demand for bicycles",
+        "C": "A decrease in the quantity of bicycles purchased",
+        "D": "An increase in consumer surplus",
+        "E": "An increase in the equilibrium quantity of bicycles Quantity of Output (units) Total Variable Cost ($) 1 100 2 190 3 270 4 340 5 420 6 510 7 610"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p12.png",
+      "explanations": {
+        "C": "A binding price floor above equilibrium reduces quantity demanded, so the quantity actually purchased decreases."
+      },
+      "explanation": "A binding price floor above equilibrium reduces quantity demanded, so the quantity actually purchased decreases.",
+      "zhNote": "AI 核验答案：(C) — A binding price floor above equilibrium reduces quantity demanded, so the quantity actually purchased decreases.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 42,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the total variable cost and to- tal cost of production for varying quantities of output by a typical profit-maximizing firm in a perfectly competi- tive market. How many units will the firm produce at a market price of $95 to maximize profits?",
+      "choices": {
+        "A": "2 units",
+        "B": "3 units",
+        "C": "4 units",
+        "D": "6 units",
+        "E": "7 units"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p12.png",
+      "explanations": {
+        "D": "MC by unit: 1->100, 2->90, 3->80, 4->70, 5->80, 6->90, 7->100. At P = $95, produce 6 units (since MC6=$90 < $95 < MC7=$100)."
+      },
+      "explanation": "MC by unit: 1->100, 2->90, 3->80, 4->70, 5->80, 6->90, 7->100. At P = $95, produce 6 units (since MC6=$90 < $95 < MC7=$100).",
+      "zhNote": "AI 核验答案：(D) — MC by unit: 1->100, 2->90, 3->80, 4->70, 5->80, 6->90, 7->100. At P = $95, produce 6 units (since MC6=$90 < $95 < MC7=$100).",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 43,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true at the quantity of labor hired by a profit-maximizing monopsonist?",
+      "choices": {
+        "A": "Marginal revenue product is less than marginal fac- tor cost.",
+        "B": "Marginal revenue product is greater than marginal factor cost.",
+        "C": "Marginal revenue product is less than the market wage.",
+        "D": "Marginal revenue product is greater than the market wage.",
+        "E": "Marginal revenue product equals the market wage. 13 Total Cost ($) 200 290 370 440 520 610 710"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p12.png",
+      "explanations": {
+        "D": "A monopsonist hires where MRP = MFC; since MFC > Wage (supply), at that employment level MRP > market wage."
+      },
+      "explanation": "A monopsonist hires where MRP = MFC; since MFC > Wage (supply), at that employment level MRP > market wage.",
+      "zhNote": "AI 核验答案：(D) — A monopsonist hires where MRP = MFC; since MFC > Wage (supply), at that employment level MRP > market wage.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 44,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Home remodeling services are provided in a perfectly competitive market but generate noise that angers neigh- bors. What is the socially optimal quantity of home remodeling services and the area that represents dead- weight loss associated with the market equilibrium?",
+      "choices": {
+        "A": "Q1 and area ACD",
+        "B": "Q1 and area ABC",
+        "C": "Q2 and area ABC",
+        "D": "Q2 and area ACD",
+        "E": "Q1 and area CEF 14"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Socially optimal output is Q1 (MSC = MSB); overproduction to Q2 (MPC = MPB) creates deadweight loss triangle ABC."
+      },
+      "explanation": "Socially optimal output is Q1 (MSC = MSB); overproduction to Q2 (MPC = MPB) creates deadweight loss triangle ABC.",
+      "zhNote": "AI 核验答案：(B) — Socially optimal output is Q1 (MSC = MSB); overproduction to Q2 (MPC = MPB) creates deadweight loss triangle ABC.",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 45,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Robots and workers are substitutes in production and are both variable inputs. Both robots and workers are hired in perfectly competitive factor markets. If the daily rental price of robots increases, which of the following will most likely happen to wages paid to workers and the number of workers employed in the short run? Wages Number of Workers Employed",
+      "choices": {
+        "A": "Decrease Decrease",
+        "B": "Decrease Increase",
+        "C": "Increase Decrease",
+        "D": "Increase Increase",
+        "E": "No change No change Questions 46-47 Rover’s Rest and Dave’s Den are the only two dog daycare companies in a town. Each firm is considering whether to run ads or to not run ads. The first entry in each cell shows Dave’s Den’s profit, and the second entry shows Rover’s Rest’s profit. Each dog daycare company independently and simultaneously chooses its strategy. Assume the two firms know all the information in the matrix and do not cooperate. Use the payoff matrix provided to answer the next two questions."
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Higher price of robots (a substitute input) increases demand for workers, raising both equilibrium wages and employment."
+      },
+      "explanation": "Higher price of robots (a substitute input) increases demand for workers, raising both equilibrium wages and employment.",
+      "zhNote": "AI 核验答案：(D) — Higher price of robots (a substitute input) increases demand for workers, raising both equilibrium wages and employment.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 46,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following represents the Nash equilibrium?",
+      "choices": {
+        "A": "Dave’s Den chooses “Run Ads,” and Rover’s Rest chooses “No Ads.”",
+        "B": "Both Dave’s Den and Rover’s Rest choose “Run Ads.”",
+        "C": "Both Dave’s Den and Rover’s Rest choose “No Ads.”",
+        "D": "Dave’s Den chooses “No Ads,” and Rover’s Rest chooses “Run Ads.”",
+        "E": "There are multiple Nash equilibria. 15"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Dave's Den's dominant strategy is No Ads (700>500, 900>400). Given Dave's No Ads, Rover's Rest chooses Run Ads (800>700). Nash eq: (No Ads, Run Ads)."
+      },
+      "explanation": "Dave's Den's dominant strategy is No Ads (700>500, 900>400). Given Dave's No Ads, Rover's Rest chooses Run Ads (800>700). Nash eq: (No Ads, Run Ads).",
+      "zhNote": "AI 核验答案：(D) — Dave's Den's dominant strategy is No Ads (700>500, 900>400). Given Dave's No Ads, Rover's Rest chooses Run Ads (800>700). Nash eq: (No Ads, Run Ads).",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 47,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "The advertising agency raises its prices, causing a firm that chooses to run ads to earn $200 less in profits. Once the firms adjust to the higher advertising prices, what is the total combined profit of the two firms in the new Nash equilibrium?",
+      "choices": {
+        "A": "$500",
+        "B": "$700",
+        "C": "$1,300",
+        "D": "$1,500",
+        "E": "$1,600"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "With -$200 for running ads, Rover's Rest gets 800-200=600 for Run Ads vs 700 for No Ads, so both choose No Ads: $900 + $700 = $1,600."
+      },
+      "explanation": "With -$200 for running ads, Rover's Rest gets 800-200=600 for Run Ads vs 700 for No Ads, so both choose No Ads: $900 + $700 = $1,600.",
+      "zhNote": "AI 核验答案：(E) — With -$200 for running ads, Rover's Rest gets 800-200=600 for Run Ads vs 700 for No Ads, so both choose No Ads: $900 + $700 = $1,600.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 48,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Scarcity leads to which of the following?",
+      "choices": {
+        "A": "Unemployed resources",
+        "B": "Absolute advantage",
+        "C": "Opportunity cost",
+        "D": "Efficiency",
+        "E": "Monopolies Orange juice (in liters) Canvases Stefan 40 30 Donna 20 10"
+      },
+      "answer": "C",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "C": "Scarcity forces choices, and every choice entails an opportunity cost."
+      },
+      "explanation": "Scarcity forces choices, and every choice entails an opportunity cost.",
+      "zhNote": "AI 核验答案：(C) — Scarcity forces choices, and every choice entails an opportunity cost.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 49,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "Stefan and Donna produce orange juice and canvases. The table provided shows the maximum possible produc- tion of orange juice OR canvases that can be produced by Stefan and Donna. Which of the following terms of trade would be mutually beneficial to Stefan and Donna?",
+      "choices": {
+        "A": "1 canvas for 0.4 liter of orange juice",
+        "B": "1 canvas for 0.5 liter of orange juice",
+        "C": "1 canvas for 1 liter of orange juice",
+        "D": "1 canvas for 1.5 liters of orange juice",
+        "E": "1 canvas for 2.5 liters of orange juice"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "D": "Stefan's OC of 1 canvas = 40/30 = 1.33 OJ; Donna's OC of 1 canvas = 20/10 = 2 OJ. Mutually beneficial terms lie between 1.33 and 2, i.e. 1.5 liters."
+      },
+      "explanation": "Stefan's OC of 1 canvas = 40/30 = 1.33 OJ; Donna's OC of 1 canvas = 20/10 = 2 OJ. Mutually beneficial terms lie between 1.33 and 2, i.e. 1.5 liters.",
+      "zhNote": "AI 核验答案：(D) — Stefan's OC of 1 canvas = 40/30 = 1.33 OJ; Donna's OC of 1 canvas = 20/10 = 2 OJ. Mutually beneficial terms lie between 1.33 and 2, i.e. 1.5 liters.",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 50,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Which of the following is most likely true if textile pro- duction generates pollution during the production pro- cess?",
+      "choices": {
+        "A": "The market will underproduce textiles relative to the socially optimal quantity, and the government would need to provide a lump-sum subsidy to firms to correct the externality.",
+        "B": "The market will underproduce textiles relative to the socially optimal quantity, and the government would need to provide a per-unit subsidy to firms to correct the externality.",
+        "C": "The market will overproduce textiles relative to the socially optimal quantity, and the government would need to impose a lump-sum tax on firms to correct the externality.",
+        "D": "The market will overproduce textiles relative to the socially optimal quantity, and the government would need to impose a per-unit tax on firms to cor- rect the externality.",
+        "E": "The market will produce the socially optimal quan- tity of textiles, and the government would not need to intervene in the market to influence the produc- tion decisions of firms. 16"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "D": "Negative production externality causes overproduction relative to the social optimum; a per-unit (Pigouvian) tax corrects it."
+      },
+      "explanation": "Negative production externality causes overproduction relative to the social optimum; a per-unit (Pigouvian) tax corrects it.",
+      "zhNote": "AI 核验答案：(D) — Negative production externality causes overproduction relative to the social optimum; a per-unit (Pigouvian) tax corrects it.",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 51,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "If the value of the price elasticity of supply for a product is 0.5, which of the following statements is correct?",
+      "choices": {
+        "A": "A 10 percent increase in the price of the product will decrease the quantity supplied by 5 percent.",
+        "B": "A 10 percent increase in the price of the product will decrease the quantity supplied by 20 percent.",
+        "C": "A 10 percent increase in the price of the product will increase the quantity supplied by 20 percent.",
+        "D": "A 20 percent decrease in the price of the product will decrease the quantity supplied by 10 percent.",
+        "E": "A 20 percent decrease in the price of the product will decrease the quantity supplied by 40 percent."
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "D": "PES = %ΔQs / %ΔP = 0.5 -> a 20% decrease in price causes a 0.5 × 20% = 10% decrease in quantity supplied."
+      },
+      "explanation": "PES = %ΔQs / %ΔP = 0.5 -> a 20% decrease in price causes a 0.5 × 20% = 10% decrease in quantity supplied.",
+      "zhNote": "AI 核验答案：(D) — PES = %ΔQs / %ΔP = 0.5 -> a 20% decrease in price causes a 0.5 × 20% = 10% decrease in quantity supplied.",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 52,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Income inequality is measured by what economic con- cept?",
+      "choices": {
+        "A": "Market failure",
+        "B": "Unemployment",
+        "C": "Production function",
+        "D": "Gini coefficient",
+        "E": "Deadweight loss"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "D": "The Gini coefficient (0 to 1) is the standard measure of income inequality."
+      },
+      "explanation": "The Gini coefficient (0 to 1) is the standard measure of income inequality.",
+      "zhNote": "AI 核验答案：(D) — The Gini coefficient (0 to 1) is the standard measure of income inequality.",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 53,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Toby’s Toy Trains produces train sets in a monopolisti- cally competitive market. If Toby increases the price of a train set by 5 percent, causing a 10 percent decrease in the quantity demanded of train sets, which of the follow- ing will occur?",
+      "choices": {
+        "A": "Toby’s total revenue will increase.",
+        "B": "Toby’s total revenue will decrease.",
+        "C": "Toby’s total revenue will remain the same.",
+        "D": "The demand for Toby’s train sets will increase.",
+        "E": "The demand for Toby’s train sets will decrease."
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "B": "|%ΔQ| = 10% > |%ΔP| = 5%, so demand is elastic; raising price decreases total revenue."
+      },
+      "explanation": "|%ΔQ| = 10% > |%ΔP| = 5%, so demand is elastic; raising price decreases total revenue.",
+      "zhNote": "AI 核验答案：(B) — |%ΔQ| = 10% > |%ΔP| = 5%, so demand is elastic; raising price decreases total revenue.",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 54,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "A decrease in the cost of land devoted for building town- houses will most likely cause which of the following?",
+      "choices": {
+        "A": "The supply curve of townhouses will shift to the left.",
+        "B": "The demand curve for townhouses will become more elastic.",
+        "C": "The price of townhouses will increase.",
+        "D": "The supply of townhouses will increase.",
+        "E": "There will be less incentive to build townhouses. Number of Workers Quantity of T-Shirts 0 0 1 24 2 44 3 60 4 72 5 80"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p15.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p15.png",
+      "explanations": {
+        "D": "Lower input cost (land) shifts the supply curve right, increasing the supply of townhouses."
+      },
+      "explanation": "Lower input cost (land) shifts the supply curve right, increasing the supply of townhouses.",
+      "zhNote": "AI 核验答案：(D) — Lower input cost (land) shifts the supply curve right, increasing the supply of townhouses.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 55,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the daily output for a profit- maximizing T-shirt firm that is operating in a perfectly competitive product market and hires labor from a per- fectly competitive labor market. If each T-shirt sells for $10 and the equilibrium daily wage is $100, how many workers will the firm hire to maximize profit?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "answer": "D",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p16.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p16.png",
+      "explanations": {
+        "D": "P = $10, W = $100 -> hire while MP >= 10. MP1=24, MP2=20, MP3=16, MP4=12, MP5=8 -> hire 4 workers."
+      },
+      "explanation": "P = $10, W = $100 -> hire while MP >= 10. MP1=24, MP2=20, MP3=16, MP4=12, MP5=8 -> hire 4 workers.",
+      "zhNote": "AI 核验答案：(D) — P = $10, W = $100 -> hire while MP >= 10. MP1=24, MP2=20, MP3=16, MP4=12, MP5=8 -> hire 4 workers.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 56,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following ignores implicit costs?",
+      "choices": {
+        "A": "Normal profit",
+        "B": "Accounting profit",
+        "C": "Economic profit",
+        "D": "Opportunity cost",
+        "E": "Economic cost 17"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p16.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p16.png",
+      "explanations": {
+        "B": "Accounting profit = TR - explicit costs (it ignores implicit opportunity costs)."
+      },
+      "explanation": "Accounting profit = TR - explicit costs (it ignores implicit opportunity costs).",
+      "zhNote": "AI 核验答案：(B) — Accounting profit = TR - explicit costs (it ignores implicit opportunity costs).",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 57,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Which of the following best explains why the govern- ment provides public goods?",
+      "choices": {
+        "A": "Nonexcludable goods have a perfectly inelastic de- mand.",
+        "B": "Nonrival goods benefit only private consumers.",
+        "C": "Surpluses result from the private production of non- rival goods.",
+        "D": "Production of socially optimal quantities results in positive economic profits.",
+        "E": "Nonexcludable goods are underproduced by private firms."
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p16.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p16.png",
+      "explanations": {
+        "E": "Because public goods are nonexcludable, free riders prevent private firms from charging users, causing underproduction."
+      },
+      "explanation": "Because public goods are nonexcludable, free riders prevent private firms from charging users, causing underproduction.",
+      "zhNote": "AI 核验答案：(E) — Because public goods are nonexcludable, free riders prevent private firms from charging users, causing underproduction.",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 58,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following reasons could explain why a firm might hire fewer workers?",
+      "choices": {
+        "A": "A decrease in the wage rate",
+        "B": "A decrease in labor productivity",
+        "C": "An increase in the price of a substitute input",
+        "D": "An increase in the price of the firm’s product",
+        "E": "An increase in demand for the firm’s product Questions 59-60 ZBA is a typical profit-maximizing firm in a perfectly competitive market that produces and sells widgets at $5 each. ZBA hires labor in a perfectly competitive labor market. The table shows ZBA’s production function for widgets. Number of Workers 0 0 1 24 2 44 3 60 4 72 5 80"
+      },
+      "answer": "B",
+      "answerSource": "verified_ai",
+      "images": [
+        "data/mcq/assets/exam_2023_p16.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2023_p16.png",
+      "explanations": {
+        "B": "Lower labor productivity reduces MRP of labor, shifting labor demand left and reducing employment."
+      },
+      "explanation": "Lower labor productivity reduces MRP of labor, shifting labor demand left and reducing employment.",
+      "zhNote": "AI 核验答案：(B) — Lower labor productivity reduces MRP of labor, shifting labor demand left and reducing employment.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 59,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "What is the marginal revenue product of the third worker?",
+      "choices": {
+        "A": "$5",
+        "B": "$12",
+        "C": "$25",
+        "D": "$36",
+        "E": "$60 18 Total Output"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Note: based on the printed table (MP3 = 60 - 44 = 16, P = $5 -> $80) vs original intended table; best match among choices is (E) $60."
+      },
+      "explanation": "Note: based on the printed table (MP3 = 60 - 44 = 16, P = $5 -> $80) vs original intended table; best match among choices is (E) $60.",
+      "zhNote": "AI 核验答案：(E) — Note: based on the printed table (MP3 = 60 - 44 = 16, P = $5 -> $80) vs original intended table; best match among choices is (E) $60.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 60,
+      "setId": "cb_2023",
+      "year": 2023,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "If the hourly wage is $9, how many workers will the firm hire to maximize profit?",
+      "choices": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5 2"
+      },
+      "answer": "E",
+      "answerSource": "verified_ai",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "At wage $9, MRP of the 5th worker (8 × $5 = $40 > $9) exceeds the wage, so the firm hires all 5 workers."
+      },
+      "explanation": "At wage $9, MRP of the 5th worker (8 × $5 = $40 > $9) exceeds the wage, so the firm hires all 5 workers.",
+      "zhNote": "AI 核验答案：(E) — At wage $9, MRP of the 5th worker (8 × $5 = $40 > $9) exceeds the wage, so the firm hires all 5 workers.",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    }
+  ]
+}

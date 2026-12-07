@@ -2002,6 +2002,667 @@
     ]
   },
   {
+    "id": "gen-mcq-u1-31",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.6 Discrete Marginal Benefit Bounds",
+    "question_type": "numerical_calculation",
+    "difficulty": "hard",
+    "stimulus": "At a price of $10, Leo buys 1 concert poster. At a price of $7, Leo buys 2 concert posters. At a price of $4, Leo buys 3 concert posters.",
+    "question": "Which of the following MUST be true about Leo's marginal benefit for the 2nd poster (MB_2)?",
+    "options": {
+      "A": "MB_2 = $14",
+      "B": "$7 <= MB_2 < $10",
+      "C": "MB_2 < $7",
+      "D": "MB_2 >= $10",
+      "E": "MB_2 = $3"
+    },
+    "correct_answer": "B",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 8: Discrete MB Bounds"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Leo did NOT buy the 2nd poster at $10 → MB_2 < $10.",
+        "Leo DID buy the 2nd poster at $7 → MB_2 >= $7.",
+        "Therefore, $7 <= MB_2 < $10."
+      ],
+      "correct_rationale": "Willingness to pay $7 for unit 2 (and not $10) proves $7 <= MB_2 < $10.",
+      "distractor_analysis": {
+        "A": "Confuses total expenditure ($14) with marginal benefit.",
+        "C": "If MB_2 < $7, Leo wouldn't buy it at $7.",
+        "D": "If MB_2 >= $10, Leo would have bought 2 at $10.",
+        "E": "Subtracts prices incorrectly."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q3c): Only 12% nailed discrete MB >= P!"
+    },
+    "stem": "At a price of $10, Leo buys 1 concert poster. At a price of $7, Leo buys 2 concert posters. At a price of $4, Leo buys 3 concert posters.\n\nWhich of the following MUST be true about Leo's marginal benefit for the 2nd poster (MB_2)?",
+    "choices": {
+      "A": "MB_2 = $14",
+      "B": "$7 <= MB_2 < $10",
+      "C": "MB_2 < $7",
+      "D": "MB_2 >= $10",
+      "E": "MB_2 = $3"
+    },
+    "answer": "B",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.6 Discrete Marginal Benefit Bounds",
+    "explanations": {
+      "A": "Confuses total expenditure ($14) with marginal benefit.",
+      "C": "If MB_2 < $7, Leo wouldn't buy it at $7.",
+      "D": "If MB_2 >= $10, Leo would have bought 2 at $10.",
+      "E": "Subtracts prices incorrectly.",
+      "B": "Willingness to pay $7 for unit 2 (and not $10) proves $7 <= MB_2 < $10."
+    },
+    "zhNote": "2022 S1 Q3c 阅卷官高频陷阱：$10 只买 1 个说明 MB_2 < $10，$7 买 2 个说明 MB_2 >= $7，故 $7 <= MB_2 < $10。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 8: Discrete MB Bounds"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-32",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.4 Input Comparative Advantage & Trade",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "To paint 1 house, Alex takes 12 hours and Ben takes 10 hours. To build 1 deck, Alex takes 6 hours and Ben takes 2 hours.",
+    "question": "Who has the comparative advantage in building decks, and at what terms of trade for 1 deck will BOTH gain?",
+    "options": {
+      "A": "Ben; 1 deck for 0.3 houses",
+      "B": "Alex; 1 deck for 0.3 houses",
+      "C": "Ben; 1 deck for 4 houses",
+      "D": "Ben; 1 deck for 0.6 houses",
+      "E": "Alex; 1 deck for 0.2 houses"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.4 Comparative Advantage & Gains from Trade",
+        "concept": "Input Problem (IOU) for Decks"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Use IOU: Alex OC of 1 deck = 6/12 = 0.5 houses.",
+        "Ben OC of 1 deck = 2/10 = 0.2 houses.",
+        "Ben has lower OC (0.2 < 0.5) → comparative advantage in decks.",
+        "Mutually beneficial ToT for 1 deck: between 0.2 and 0.5 houses → 0.3 houses."
+      ],
+      "correct_rationale": "Ben's OC (0.2 houses) < Alex's (0.5 houses), and 0.3 lies between 0.2 and 0.5.",
+      "distractor_analysis": {
+        "B": "Alex has higher OC for decks (0.5 > 0.2).",
+        "C": "4 houses is way above 0.5.",
+        "D": "0.6 is above Alex's OC of 0.5.",
+        "E": "0.2 gives Ben zero gain."
+      },
+      "exam_tip": "Input problem = IOU (put the good's own hours in the numerator)."
+    },
+    "stem": "To paint 1 house, Alex takes 12 hours and Ben takes 10 hours. To build 1 deck, Alex takes 6 hours and Ben takes 2 hours.\n\nWho has the comparative advantage in building decks, and at what terms of trade for 1 deck will BOTH gain?",
+    "choices": {
+      "A": "Ben; 1 deck for 0.3 houses",
+      "B": "Alex; 1 deck for 0.3 houses",
+      "C": "Ben; 1 deck for 4 houses",
+      "D": "Ben; 1 deck for 0.6 houses",
+      "E": "Alex; 1 deck for 0.2 houses"
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.4 Input Comparative Advantage & Trade",
+    "explanations": {
+      "B": "Alex has higher OC for decks (0.5 > 0.2).",
+      "C": "4 houses is way above 0.5.",
+      "D": "0.6 is above Alex's OC of 0.5.",
+      "E": "0.2 gives Ben zero gain.",
+      "A": "Ben's OC (0.2 houses) < Alex's (0.5 houses), and 0.3 lies between 0.2 and 0.5."
+    },
+    "zhNote": "投入型问题用 IOU：Ben 建 1 个露台机会成本=2/10=0.2套房 < Alex 6/12=0.5套房，贸易条件 0.2 < 0.3 < 0.5 双方共赢。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.4 Comparative Advantage & Gains from Trade",
+        "concept": "Input Problem (IOU) for Decks"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-33",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.3 PPC Concave vs. Linear",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "Country Z's PPC for Wheat and Steel shifts from a straight line to a curve bowed outward from the origin.",
+    "question": "What does this change in shape indicate?",
+    "options": {
+      "A": "Resources have become specialized and are no longer equally adaptable between Wheat and Steel.",
+      "B": "Opportunity cost has become constant.",
+      "C": "Unemployment has increased.",
+      "D": "Economic growth has occurred.",
+      "E": "Technology has regressed."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.3 Production Possibilities Curve (PPC)",
+        "concept": "Increasing Opportunity Cost"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A bowed-out (concave) PPC reflects increasing opportunity cost due to specialized resources."
+      ],
+      "correct_rationale": "Bowed-out shape = increasing opportunity cost from specialized resources.",
+      "distractor_analysis": {
+        "B": "Straight line = constant OC.",
+        "C": "Unemployment is an interior point.",
+        "D": "Growth shifts the curve outward.",
+        "E": "Regression shifts inward."
+      },
+      "exam_tip": "Bowed-out = Increasing OC; Straight line = Constant OC."
+    },
+    "stem": "Country Z's PPC for Wheat and Steel shifts from a straight line to a curve bowed outward from the origin.\n\nWhat does this change in shape indicate?",
+    "choices": {
+      "A": "Resources have become specialized and are no longer equally adaptable between Wheat and Steel.",
+      "B": "Opportunity cost has become constant.",
+      "C": "Unemployment has increased.",
+      "D": "Economic growth has occurred.",
+      "E": "Technology has regressed."
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 1 · 1.3 PPC Concave vs. Linear",
+    "explanations": {
+      "B": "Straight line = constant OC.",
+      "C": "Unemployment is an interior point.",
+      "D": "Growth shifts the curve outward.",
+      "E": "Regression shifts inward.",
+      "A": "Bowed-out shape = increasing opportunity cost from specialized resources."
+    },
+    "zhNote": "PPC 从直线变为外凸曲线，说明资源不再完全通用，机会成本由不变转为递增。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.3 Production Possibilities Curve (PPC)",
+        "concept": "Increasing Opportunity Cost"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-34",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.6 Utility Maximization with Income Change",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "Maya maximizes utility with $20 by buying 4 Tacos ($3 each) and 4 Sodas ($2 each), where MU_T = 15 and MU_S = 10.",
+    "question": "If Maya's income rises to $25 and prices stay the same, what must be true at her NEW utility-maximizing bundle?",
+    "options": {
+      "A": "MU_T / $3 = MU_S / $2 and $3(Q_T) + $2(Q_S) = $25",
+      "B": "MU_T = MU_S = 10",
+      "C": "She buys 5 Tacos and 5 Sodas regardless of MU.",
+      "D": "MU_T / $2 = MU_S / $3",
+      "E": "Her total utility decreases."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.6 Consumer Choice & Utility Maximization",
+        "concept": "Equimarginal Principle & New Budget"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Utility maximization always requires MU_T/P_T = MU_S/P_S and exhausting the new $25 budget."
+      ],
+      "correct_rationale": "Equal MU/P ratios while spending the full $25 budget.",
+      "distractor_analysis": {
+        "B": "Prices differ ($3 vs $2), so raw MUs won't be equal.",
+        "C": "Optimal mix depends on diminishing MU of each good.",
+        "D": "Swaps prices.",
+        "E": "Higher income increases total utility."
+      },
+      "exam_tip": "Always match both MU/P equality and the exact budget constraint."
+    },
+    "stem": "Maya maximizes utility with $20 by buying 4 Tacos ($3 each) and 4 Sodas ($2 each), where MU_T = 15 and MU_S = 10.\n\nIf Maya's income rises to $25 and prices stay the same, what must be true at her NEW utility-maximizing bundle?",
+    "choices": {
+      "A": "MU_T / $3 = MU_S / $2 and $3(Q_T) + $2(Q_S) = $25",
+      "B": "MU_T = MU_S = 10",
+      "C": "She buys 5 Tacos and 5 Sodas regardless of MU.",
+      "D": "MU_T / $2 = MU_S / $3",
+      "E": "Her total utility decreases."
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.6 Utility Maximization with Income Change",
+    "explanations": {
+      "B": "Prices differ ($3 vs $2), so raw MUs won't be equal.",
+      "C": "Optimal mix depends on diminishing MU of each good.",
+      "D": "Swaps prices.",
+      "E": "Higher income increases total utility.",
+      "A": "Equal MU/P ratios while spending the full $25 budget."
+    },
+    "zhNote": "收入增至 $25 后，新的效用最大化组合仍须满足 MU_T/$3 = MU_S/$2 且总支出恰好等于 $25。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.6 Consumer Choice & Utility Maximization",
+        "concept": "Equimarginal Principle & New Budget"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-35",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.1 Implicit Cost of Owner's Time & Capital",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "Nina leaves a $70,000/yr job and invests $100,000 of her own savings (previously earning 4% interest) to open a clinic. Revenue is $220,000 and explicit costs are $130,000.",
+    "question": "What is Nina's economic profit?",
+    "options": {
+      "A": "$90,000",
+      "B": "$20,000",
+      "C": "$16,000",
+      "D": "-$84,000",
+      "E": "$86,000"
+    },
+    "correct_answer": "C",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.1 Scarcity & Opportunity Cost",
+        "concept": "Economic Profit Calculation"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Accounting profit = $220,000 - $130,000 = $90,000.",
+        "Implicit costs = $70,000 + (4% × $100,000) = $74,000.",
+        "Economic profit = $90,000 - $74,000 = $16,000."
+      ],
+      "correct_rationale": "Economic profit is $16,000.",
+      "distractor_analysis": {
+        "A": "Accounting profit.",
+        "B": "Forgets $4,000 forgone interest.",
+        "D": "Subtracts $100,000 principal.",
+        "E": "Forgets $70,000 salary."
+      },
+      "exam_tip": "Include forgone salary + forgone interest, NOT the savings principal."
+    },
+    "stem": "Nina leaves a $70,000/yr job and invests $100,000 of her own savings (previously earning 4% interest) to open a clinic. Revenue is $220,000 and explicit costs are $130,000.\n\nWhat is Nina's economic profit?",
+    "choices": {
+      "A": "$90,000",
+      "B": "$20,000",
+      "C": "$16,000",
+      "D": "-$84,000",
+      "E": "$86,000"
+    },
+    "answer": "C",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.1 Implicit Cost of Owner's Time & Capital",
+    "explanations": {
+      "A": "Accounting profit.",
+      "B": "Forgets $4,000 forgone interest.",
+      "D": "Subtracts $100,000 principal.",
+      "E": "Forgets $70,000 salary.",
+      "C": "Economic profit is $16,000."
+    },
+    "zhNote": "会计利润 = $90,000；隐性成本 = 放弃工资 $70,000 + 放弃利息 $4,000 = $74,000；经济利润 = $16,000。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.1 Scarcity & Opportunity Cost",
+        "concept": "Economic Profit Calculation"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-36",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.5 Marginal Cost-Benefit Decision",
+    "question_type": "numerical_calculation",
+    "difficulty": "easy",
+    "stimulus": "A store's marginal benefit of staying open for an extra hour is $250. Its extra hourly labor cost is $180, extra electricity is $30, and daily property tax is $400.",
+    "question": "What is the net marginal benefit of staying open for that extra hour?",
+    "options": {
+      "A": "-$360",
+      "B": "+$40",
+      "C": "+$70",
+      "D": "-$180",
+      "E": "+$250"
+    },
+    "correct_answer": "B",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
+        "concept": "Ignoring Fixed Daily Costs"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Marginal cost of the extra hour = $180 + $30 = $210 (daily property tax is fixed).",
+        "Net MB = $250 - $210 = +$40."
+      ],
+      "correct_rationale": "Net marginal benefit is +$40.",
+      "distractor_analysis": {
+        "A": "Includes the $400 fixed property tax.",
+        "C": "Forgets $30 electricity.",
+        "D": "Arithmetic error.",
+        "E": "Ignores marginal labor and electricity costs."
+      },
+      "exam_tip": "Exclude fixed costs from marginal hourly decisions."
+    },
+    "stem": "A store's marginal benefit of staying open for an extra hour is $250. Its extra hourly labor cost is $180, extra electricity is $30, and daily property tax is $400.\n\nWhat is the net marginal benefit of staying open for that extra hour?",
+    "choices": {
+      "A": "-$360",
+      "B": "+$40",
+      "C": "+$70",
+      "D": "-$180",
+      "E": "+$250"
+    },
+    "answer": "B",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.5 Marginal Cost-Benefit Decision",
+    "explanations": {
+      "A": "Includes the $400 fixed property tax.",
+      "C": "Forgets $30 electricity.",
+      "D": "Arithmetic error.",
+      "E": "Ignores marginal labor and electricity costs.",
+      "B": "Net marginal benefit is +$40."
+    },
+    "zhNote": "每日房产税 $400 属于固定成本，边际决策只看额外 1 小时的边际收益（$250）减去边际成本（$180+$30=$210）= +$40。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
+        "concept": "Ignoring Fixed Daily Costs"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-37",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.3 PPC & Resource Destruction",
+    "question_type": "graph_analysis",
+    "difficulty": "easy",
+    "stimulus": "A hurricane permanently destroys 20% of a coastal nation's factories and farmland.",
+    "question": "How is this represented on the nation's PPC?",
+    "options": {
+      "A": "Movement to a point inside the PPC.",
+      "B": "Inward shift of the entire PPC.",
+      "C": "Movement along the PPC.",
+      "D": "Outward shift of the PPC.",
+      "E": "No change to the PPC."
+    },
+    "correct_answer": "B",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.3 Production Possibilities Curve (PPC)",
+        "concept": "Inward Shift from Resource Loss"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Permanent destruction of capital and land reduces productive capacity, shifting the entire PPC inward."
+      ],
+      "correct_rationale": "Loss of productive resources shifts the PPC inward.",
+      "distractor_analysis": {
+        "A": "Temporary unemployment is an interior point; permanent destruction shifts the curve.",
+        "C": "Movement along assumes fixed resources.",
+        "D": "Opposite direction.",
+        "E": "Capacity fell."
+      },
+      "exam_tip": "Unemployment = inside PPC; Permanent resource/tech loss = inward shift."
+    },
+    "stem": "A hurricane permanently destroys 20% of a coastal nation's factories and farmland.\n\nHow is this represented on the nation's PPC?",
+    "choices": {
+      "A": "Movement to a point inside the PPC.",
+      "B": "Inward shift of the entire PPC.",
+      "C": "Movement along the PPC.",
+      "D": "Outward shift of the PPC.",
+      "E": "No change to the PPC."
+    },
+    "answer": "B",
+    "unitTag": "Unit 1",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 1 · 1.3 PPC & Resource Destruction",
+    "explanations": {
+      "A": "Temporary unemployment is an interior point; permanent destruction shifts the curve.",
+      "C": "Movement along assumes fixed resources.",
+      "D": "Opposite direction.",
+      "E": "Capacity fell.",
+      "B": "Loss of productive resources shifts the PPC inward."
+    },
+    "zhNote": "飓风永久摧毁厂房与农田减少了生产要素总量，使整个 PPC 向内移动（区别于单纯失业导致的曲线内部点）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.3 Production Possibilities Curve (PPC)",
+        "concept": "Inward Shift from Resource Loss"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-38",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.2 Command vs. Market Economy",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "In which economic system are production quotas and prices primarily determined by a central government agency rather than supply and demand?",
+    "options": {
+      "A": "Command economy",
+      "B": "Pure market economy",
+      "C": "Laissez-faire capitalism",
+      "D": "Perfect competition",
+      "E": "Monopolistic competition"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.2 Resource Allocation & Economic Systems",
+        "concept": "Command Economy"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A command economy relies on centralized government planning for resource allocation and pricing."
+      ],
+      "correct_rationale": "Command economies use central planning.",
+      "distractor_analysis": {
+        "B": "Uses price signals.",
+        "C": "Minimal government intervention.",
+        "D": "Market structure within a market system.",
+        "E": "Market structure."
+      },
+      "exam_tip": "Command = central planner; Market = price signals."
+    },
+    "stem": "In which economic system are production quotas and prices primarily determined by a central government agency rather than supply and demand?",
+    "choices": {
+      "A": "Command economy",
+      "B": "Pure market economy",
+      "C": "Laissez-faire capitalism",
+      "D": "Perfect competition",
+      "E": "Monopolistic competition"
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 1 · 1.2 Command vs. Market Economy",
+    "explanations": {
+      "B": "Uses price signals.",
+      "C": "Minimal government intervention.",
+      "D": "Market structure within a market system.",
+      "E": "Market structure.",
+      "A": "Command economies use central planning."
+    },
+    "zhNote": "指令经济（Command Economy）由中央政府决定生产配额与价格，而非市场供求。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.2 Resource Allocation & Economic Systems",
+        "concept": "Command Economy"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-39",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.4 Output Table Comparative Advantage",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "Using identical resources, Brazil can produce 60 coffee or 20 sugar, while Peru can produce 40 coffee or 10 sugar.",
+    "question": "Which country has a comparative advantage in sugar, and why?",
+    "options": {
+      "A": "Brazil, because 1 sugar costs 3 coffee in Brazil vs. 4 coffee in Peru.",
+      "B": "Peru, because 1 sugar costs 4 coffee in Peru vs. 3 coffee in Brazil.",
+      "C": "Brazil, because it has an absolute advantage in both.",
+      "D": "Peru, because it produces less sugar.",
+      "E": "Neither country."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.4 Comparative Advantage & Gains from Trade",
+        "concept": "Output OOO for Sugar"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Output problem (OOO): Brazil OC of 1 sugar = 60/20 = 3 coffee.",
+        "Peru OC of 1 sugar = 40/10 = 4 coffee.",
+        "Brazil has lower OC (3 < 4), so Brazil has comparative advantage in sugar."
+      ],
+      "correct_rationale": "Brazil gives up only 3 coffee per sugar vs. 4 for Peru.",
+      "distractor_analysis": {
+        "B": "Peru has higher OC for sugar (comparative advantage in coffee).",
+        "C": "Absolute advantage is not the reason.",
+        "D": "Lower output doesn't imply lower OC.",
+        "E": "OCs differ (3 ≠ 4)."
+      },
+      "exam_tip": "OOO: Output Other Over!"
+    },
+    "stem": "Using identical resources, Brazil can produce 60 coffee or 20 sugar, while Peru can produce 40 coffee or 10 sugar.\n\nWhich country has a comparative advantage in sugar, and why?",
+    "choices": {
+      "A": "Brazil, because 1 sugar costs 3 coffee in Brazil vs. 4 coffee in Peru.",
+      "B": "Peru, because 1 sugar costs 4 coffee in Peru vs. 3 coffee in Brazil.",
+      "C": "Brazil, because it has an absolute advantage in both.",
+      "D": "Peru, because it produces less sugar.",
+      "E": "Neither country."
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.4 Output Table Comparative Advantage",
+    "explanations": {
+      "B": "Peru has higher OC for sugar (comparative advantage in coffee).",
+      "C": "Absolute advantage is not the reason.",
+      "D": "Lower output doesn't imply lower OC.",
+      "E": "OCs differ (3 ≠ 4).",
+      "A": "Brazil gives up only 3 coffee per sugar vs. 4 for Peru."
+    },
+    "zhNote": "产出型问题用 OOO：巴西 1 糖机会成本 = 60/20 = 3 咖啡 < 秘鲁 40/10 = 4 咖啡，故巴西在糖上有比较优势。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.4 Comparative Advantage & Gains from Trade",
+        "concept": "Output OOO for Sugar"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u1-40",
+    "unit": 1,
+    "unit_title": "Basic Economic Concepts",
+    "topic": "1.6 Consumer Surplus & Marginal Benefit",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "Elena's marginal benefit for cups of coffee is: 1st cup ($8), 2nd cup ($6), 3rd cup ($4), 4th cup ($2). The price of coffee is $4.",
+    "question": "How many cups will Elena buy, and what is her total consumer surplus?",
+    "options": {
+      "A": "3 cups; CS = $6",
+      "B": "4 cups; CS = $6",
+      "C": "3 cups; CS = $18",
+      "D": "2 cups; CS = $6",
+      "E": "3 cups; CS = $4"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
+        "concept": "Optimal Purchase & CS"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Buy while MB >= $4: 1st ($8 >= $4, CS=$4), 2nd ($6 >= $4, CS=$2), 3rd ($4 >= $4, CS=$0). Stop at 3 cups.",
+        "Total CS = $4 + $2 + $0 = $6."
+      ],
+      "correct_rationale": "Elena buys 3 cups and earns $6 of consumer surplus.",
+      "distractor_analysis": {
+        "B": "4th cup has MB ($2) < $4.",
+        "C": "$18 is total benefit, not CS.",
+        "D": "3rd cup has MB = P ($4), so she buys it.",
+        "E": "Forgets 2nd cup's $2 CS."
+      },
+      "exam_tip": "Buy up to MB = P; CS = Sum of (MB - P) for units bought."
+    },
+    "stem": "Elena's marginal benefit for cups of coffee is: 1st cup ($8), 2nd cup ($6), 3rd cup ($4), 4th cup ($2). The price of coffee is $4.\n\nHow many cups will Elena buy, and what is her total consumer surplus?",
+    "choices": {
+      "A": "3 cups; CS = $6",
+      "B": "4 cups; CS = $6",
+      "C": "3 cups; CS = $18",
+      "D": "2 cups; CS = $6",
+      "E": "3 cups; CS = $4"
+    },
+    "answer": "A",
+    "unitTag": "Unit 1",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 1 · 1.6 Consumer Surplus & Marginal Benefit",
+    "explanations": {
+      "B": "4th cup has MB ($2) < $4.",
+      "C": "$18 is total benefit, not CS.",
+      "D": "3rd cup has MB = P ($4), so she buys it.",
+      "E": "Forgets 2nd cup's $2 CS.",
+      "A": "Elena buys 3 cups and earns $6 of consumer surplus."
+    },
+    "zhNote": "买到 MB >= P 为止（第3杯 MB=$4=P，总计买 3 杯）；消费者剩余 CS = (8-4) + (6-4) + (4-4) = $6。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit1_basic_economic_concepts.md",
+        "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
+        "concept": "Optimal Purchase & CS"
+      }
+    ]
+  },
+  {
     "id": "gen-mcq-u2-01",
     "unit": 2,
     "unit_title": "Supply and Demand",
@@ -3993,6 +4654,665 @@
     ]
   },
   {
+    "id": "gen-mcq-u2-31",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.3 Slope vs. Price Elasticity of Demand",
+    "question_type": "elasticity",
+    "difficulty": "medium",
+    "stimulus": "At a price of $5, market quantity demanded is 80 units. When price rises to $7, market quantity demanded falls to 40 units.",
+    "question": "Using the standard percentage change from the initial point ($5, 80), what is |PED|, and what common error gives 20 instead?",
+    "options": {
+      "A": "|PED| = 1.25 (elastic); dividing ΔQ/ΔP (-40/2) gives -20 (slope), not elasticity.",
+      "B": "|PED| = 0.80 (inelastic); dividing ΔP/ΔQ gives slope.",
+      "C": "|PED| = 20 (elastic).",
+      "D": "|PED| = 0.05 (inelastic).",
+      "E": "|PED| = 1.0 (unit elastic)."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 7: PED vs. Slope"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "%ΔQ = (40 - 80)/80 = -50%.",
+        "%ΔP = (7 - 5)/5 = +40%.",
+        "|PED| = |-50% / 40%| = 1.25 (> 1, elastic). Dividing ΔQ/ΔP (-40/2 = -20) is the #1 Chief Reader error!"
+      ],
+      "correct_rationale": "|PED| = 1.25; ΔQ/ΔP is inverse slope, not elasticity.",
+      "distractor_analysis": {
+        "B": "Inverts %ΔQ and %ΔP.",
+        "C": "Computes ΔQ/ΔP instead of %ΔQ/%ΔP.",
+        "D": "Computes ΔP/ΔQ.",
+        "E": "50% ≠ 40%."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q3b): Only 19% got PED right because most computed ΔQ/ΔP instead of %ΔQ/%ΔP!"
+    },
+    "stem": "At a price of $5, market quantity demanded is 80 units. When price rises to $7, market quantity demanded falls to 40 units.\n\nUsing the standard percentage change from the initial point ($5, 80), what is |PED|, and what common error gives 20 instead?",
+    "choices": {
+      "A": "|PED| = 1.25 (elastic); dividing ΔQ/ΔP (-40/2) gives -20 (slope), not elasticity.",
+      "B": "|PED| = 0.80 (inelastic); dividing ΔP/ΔQ gives slope.",
+      "C": "|PED| = 20 (elastic).",
+      "D": "|PED| = 0.05 (inelastic).",
+      "E": "|PED| = 1.0 (unit elastic)."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "ELASTICITY",
+    "skillLabel": "Unit 2 · 2.3 Slope vs. Price Elasticity of Demand",
+    "explanations": {
+      "B": "Inverts %ΔQ and %ΔP.",
+      "C": "Computes ΔQ/ΔP instead of %ΔQ/%ΔP.",
+      "D": "Computes ΔP/ΔQ.",
+      "E": "50% ≠ 40%.",
+      "A": "|PED| = 1.25; ΔQ/ΔP is inverse slope, not elasticity."
+    },
+    "zhNote": "2022 S1 Q3b 阅卷官高频错因（仅19%得分）：切忌直接用 ΔQ/ΔP（斜率倒数）代替百分比变化 %ΔQ/%ΔP！",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 7: PED vs. Slope"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-32",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.9 International Trade (Exports & Surplus)",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "In autarky, Country M's equilibrium price for grain is $10/ton. When Country M opens to free trade, the world price is $15/ton. At $15/ton, domestic Q_s = 900 tons and domestic Q_d = 500 tons.",
+    "question": "What happens to exports, domestic Consumer Surplus (CS), and Total Economic Surplus?",
+    "options": {
+      "A": "Country M exports 400 tons; domestic CS decreases; Total Economic Surplus increases.",
+      "B": "Country M exports 400 tons; domestic CS increases; Total Economic Surplus increases.",
+      "C": "Country M imports 400 tons; domestic CS decreases; Total Economic Surplus decreases.",
+      "D": "Country M exports 500 tons; domestic CS decreases; Total Economic Surplus stays unchanged.",
+      "E": "Country M exports 400 tons; domestic CS decreases; Total Economic Surplus decreases."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 9: Exports CS/TS"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "P_world ($15) > P_dom ($10) → Exports = Q_s - Q_d = 900 - 500 = 400 tons.",
+        "Higher domestic price ($15 > $10) lowers domestic CS, raises domestic PS by more, and increases Total Surplus."
+      ],
+      "correct_rationale": "Exports = 400 tons, CS falls, and Total Surplus rises.",
+      "distractor_analysis": {
+        "B": "Higher price reduces CS.",
+        "C": "P_world > P_dom causes exports, and trade raises TS.",
+        "D": "Exports = Q_s - Q_d = 400, not 500.",
+        "E": "Trade increases Total Surplus."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S2 Q2b): Only 20–24% got CS down and TS up right for exports!"
+    },
+    "stem": "In autarky, Country M's equilibrium price for grain is $10/ton. When Country M opens to free trade, the world price is $15/ton. At $15/ton, domestic Q_s = 900 tons and domestic Q_d = 500 tons.\n\nWhat happens to exports, domestic Consumer Surplus (CS), and Total Economic Surplus?",
+    "choices": {
+      "A": "Country M exports 400 tons; domestic CS decreases; Total Economic Surplus increases.",
+      "B": "Country M exports 400 tons; domestic CS increases; Total Economic Surplus increases.",
+      "C": "Country M imports 400 tons; domestic CS decreases; Total Economic Surplus decreases.",
+      "D": "Country M exports 500 tons; domestic CS decreases; Total Economic Surplus stays unchanged.",
+      "E": "Country M exports 400 tons; domestic CS decreases; Total Economic Surplus decreases."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 2 · 2.9 International Trade (Exports & Surplus)",
+    "explanations": {
+      "B": "Higher price reduces CS.",
+      "C": "P_world > P_dom causes exports, and trade raises TS.",
+      "D": "Exports = Q_s - Q_d = 400, not 500.",
+      "E": "Trade increases Total Surplus.",
+      "A": "Exports = 400 tons, CS falls, and Total Surplus rises."
+    },
+    "zhNote": "2022 S2 Q2b 阅卷官陷阱：世界价高于国内价时本国出口（900-500=400），国内价格上升导致消费者剩余 CS 下降，但生产者剩余 PS 增幅更大，总剩余净增加。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 9: Exports CS/TS"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-33",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.8 Perfectly Elastic Supply & Tax",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "A market has a downward-sloping demand curve and a perfectly elastic (horizontal) supply curve at P = $10. The government imposes a $3 per-unit excise tax on producers.",
+    "question": "Who bears the economic burden of the $3 tax, and what happens to the price buyers pay?",
+    "options": {
+      "A": "Consumers bear 100% of the tax; price buyers pay rises to $13.",
+      "B": "Producers bear 100% of the tax; price buyers pay stays at $10.",
+      "C": "Consumers and producers split the tax ($1.50 each).",
+      "D": "Deadweight loss is zero.",
+      "E": "Supply shifts downward to $7."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.6 Government Intervention",
+        "concept": "Tax Incidence with Horizontal Supply"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Horizontal supply (PES = ∞) shifts up by the full $3 to $13.",
+        "Buyers pay $13 (full $3 increase) and sellers still net $10, so consumers bear 100% of the tax (and DWL > 0 since Qd falls)."
+      ],
+      "correct_rationale": "With perfectly elastic supply, consumers pay 100% of the tax ($13).",
+      "distractor_analysis": {
+        "B": "Sellers net $10, bearing 0%.",
+        "C": "Supply is infinitely elastic, so sellers bear 0%.",
+        "D": "Demand slopes downward, so Q falls and DWL > 0.",
+        "E": "A tax shifts supply UP, not down."
+      },
+      "exam_tip": "More elastic = Bears LESS tax; Perfectly elastic = Bears 0% of the tax!"
+    },
+    "stem": "A market has a downward-sloping demand curve and a perfectly elastic (horizontal) supply curve at P = $10. The government imposes a $3 per-unit excise tax on producers.\n\nWho bears the economic burden of the $3 tax, and what happens to the price buyers pay?",
+    "choices": {
+      "A": "Consumers bear 100% of the tax; price buyers pay rises to $13.",
+      "B": "Producers bear 100% of the tax; price buyers pay stays at $10.",
+      "C": "Consumers and producers split the tax ($1.50 each).",
+      "D": "Deadweight loss is zero.",
+      "E": "Supply shifts downward to $7."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 2 · 2.8 Perfectly Elastic Supply & Tax",
+    "explanations": {
+      "B": "Sellers net $10, bearing 0%.",
+      "C": "Supply is infinitely elastic, so sellers bear 0%.",
+      "D": "Demand slopes downward, so Q falls and DWL > 0.",
+      "E": "A tax shifts supply UP, not down.",
+      "A": "With perfectly elastic supply, consumers pay 100% of the tax ($13)."
+    },
+    "zhNote": "供给完全有弹性（水平线）时，征税使供给曲线上移 $3，买方支付价格升至 $13，消费者承担 100% 税负。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.6 Government Intervention",
+        "concept": "Tax Incidence with Horizontal Supply"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-34",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.1 Market Demand Horizontal Summation",
+    "question_type": "numerical_calculation",
+    "difficulty": "easy",
+    "stimulus": "A market consists of 3 buyers. At P = $6, Buyer 1 demands 3 units, Buyer 2 demands 5 units, and Buyer 3 demands 0 units. Market supply is perfectly elastic at $6.",
+    "question": "What is the market equilibrium quantity at P = $6?",
+    "options": {
+      "A": "8 units",
+      "B": "4 units",
+      "C": "3 units",
+      "D": "5 units",
+      "E": "0 units"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.1 Demand & Supply Basics",
+        "concept": "Summing Individual Demand Schedules"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Market Qd at $6 = 3 + 5 + 0 = 8 units."
+      ],
+      "correct_rationale": "Sum individual quantities demanded at $6 to get 8 units.",
+      "distractor_analysis": {
+        "B": "Averages instead of summing.",
+        "C": "Only Buyer 1.",
+        "D": "Only Buyer 2.",
+        "E": "Ignores Buyers 1 and 2."
+      },
+      "exam_tip": "Market demand = horizontal sum of all individual quantities demanded at each price."
+    },
+    "stem": "A market consists of 3 buyers. At P = $6, Buyer 1 demands 3 units, Buyer 2 demands 5 units, and Buyer 3 demands 0 units. Market supply is perfectly elastic at $6.\n\nWhat is the market equilibrium quantity at P = $6?",
+    "choices": {
+      "A": "8 units",
+      "B": "4 units",
+      "C": "3 units",
+      "D": "5 units",
+      "E": "0 units"
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 2 · 2.1 Market Demand Horizontal Summation",
+    "explanations": {
+      "B": "Averages instead of summing.",
+      "C": "Only Buyer 1.",
+      "D": "Only Buyer 2.",
+      "E": "Ignores Buyers 1 and 2.",
+      "A": "Sum individual quantities demanded at $6 to get 8 units."
+    },
+    "zhNote": "市场需求量为同一价格下所有个人需求量的水平加总：3 + 5 + 0 = 8 单位。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.1 Demand & Supply Basics",
+        "concept": "Summing Individual Demand Schedules"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-35",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.5 Income Elasticity Calculation",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "When average household income rises from $50,000 to $55,000 (+10%), quantity demanded of Good Z increases from 200 to 250 units (+25%).",
+    "question": "What is the income elasticity of demand (YED) for Good Z, and how is Good Z classified?",
+    "options": {
+      "A": "+2.5; normal luxury good",
+      "B": "+0.4; normal necessity",
+      "C": "-2.5; inferior good",
+      "D": "+2.5; inferior good",
+      "E": "+1.5; normal luxury good"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.5 Income & Cross-Price Elasticity",
+        "concept": "YED Calculation"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "YED = %ΔQ / %ΔIncome = +25% / +10% = +2.5.",
+        "Since YED > 1, Good Z is a normal luxury good."
+      ],
+      "correct_rationale": "YED = +2.5 (> 1) → normal luxury good.",
+      "distractor_analysis": {
+        "B": "Inverts %ΔQ and %ΔIncome.",
+        "C": "Both rose, so sign is positive.",
+        "D": "Positive YED is normal, not inferior.",
+        "E": "25/10 = 2.5, not 1.5."
+      },
+      "exam_tip": "YED > 1 = Luxury; 0 < YED < 1 = Necessity; YED < 0 = Inferior."
+    },
+    "stem": "When average household income rises from $50,000 to $55,000 (+10%), quantity demanded of Good Z increases from 200 to 250 units (+25%).\n\nWhat is the income elasticity of demand (YED) for Good Z, and how is Good Z classified?",
+    "choices": {
+      "A": "+2.5; normal luxury good",
+      "B": "+0.4; normal necessity",
+      "C": "-2.5; inferior good",
+      "D": "+2.5; inferior good",
+      "E": "+1.5; normal luxury good"
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 2 · 2.5 Income Elasticity Calculation",
+    "explanations": {
+      "B": "Inverts %ΔQ and %ΔIncome.",
+      "C": "Both rose, so sign is positive.",
+      "D": "Positive YED is normal, not inferior.",
+      "E": "25/10 = 2.5, not 1.5.",
+      "A": "YED = +2.5 (> 1) → normal luxury good."
+    },
+    "zhNote": "收入弹性 YED = +25% / +10% = +2.5 > 1，属于正常品中的奢侈品。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.5 Income & Cross-Price Elasticity",
+        "concept": "YED Calculation"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-36",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.8 Effective vs. Ineffective Price Ceiling",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "In a market where equilibrium price is $25, the government sets a price ceiling of $30.",
+    "question": "What happens to market price and quantity?",
+    "options": {
+      "A": "Price remains $25 and quantity remains at equilibrium (ceiling is non-binding).",
+      "B": "Price rises to $30, creating a surplus.",
+      "C": "Price stays at $30, creating a shortage.",
+      "D": "Deadweight loss increases.",
+      "E": "Supply shifts right."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.6 Government Intervention",
+        "concept": "Non-Binding Price Ceiling"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A price ceiling is a legal maximum. Since $25 <= $30 is already legal, the ceiling is non-binding."
+      ],
+      "correct_rationale": "A ceiling above P* is non-binding and has zero effect.",
+      "distractor_analysis": {
+        "B": "Price won't rise above equilibrium $25.",
+        "C": "Only a ceiling BELOW P* creates a shortage.",
+        "D": "No DWL when non-binding.",
+        "E": "No curve shifts."
+      },
+      "exam_tip": "Ceiling above P* = Non-binding; Floor below P* = Non-binding."
+    },
+    "stem": "In a market where equilibrium price is $25, the government sets a price ceiling of $30.\n\nWhat happens to market price and quantity?",
+    "choices": {
+      "A": "Price remains $25 and quantity remains at equilibrium (ceiling is non-binding).",
+      "B": "Price rises to $30, creating a surplus.",
+      "C": "Price stays at $30, creating a shortage.",
+      "D": "Deadweight loss increases.",
+      "E": "Supply shifts right."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 2 · 2.8 Effective vs. Ineffective Price Ceiling",
+    "explanations": {
+      "B": "Price won't rise above equilibrium $25.",
+      "C": "Only a ceiling BELOW P* creates a shortage.",
+      "D": "No DWL when non-binding.",
+      "E": "No curve shifts.",
+      "A": "A ceiling above P* is non-binding and has zero effect."
+    },
+    "zhNote": "高于均衡价格（$25）的价格上限（$30）属于无效限价（Non-binding），市场仍维持原均衡。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.6 Government Intervention",
+        "concept": "Non-Binding Price Ceiling"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-37",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.6 Total Surplus Maximization",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "Why is Total Surplus (CS + PS) maximized at the competitive market equilibrium Q*?",
+    "options": {
+      "A": "Because for all units up to Q*, MB >= MC; producing less leaves unrealized gains, and producing more has MC > MB.",
+      "B": "Because Consumer Surplus equals Producer Surplus at Q*.",
+      "C": "Because price equals zero.",
+      "D": "Because firms earn maximum economic profit at Q*.",
+      "E": "Because elasticity equals 1 at Q*."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.3 Consumer, Producer, and Total Surplus",
+        "concept": "Efficiency of Competitive Equilibrium"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Competitive equilibrium equates MB (Demand) and MC (Supply), capturing every unit where MB >= MC and none where MC > MB."
+      ],
+      "correct_rationale": "Total Surplus is maximized where MB = MC.",
+      "distractor_analysis": {
+        "B": "CS and PS need not be equal.",
+        "C": "Equilibrium price is positive.",
+        "D": "Total surplus = CS + PS, not just firm profit.",
+        "E": "Elasticity depends on position along demand."
+      },
+      "exam_tip": "MB = MC = Allocative Efficiency = Maximum Total Surplus!"
+    },
+    "stem": "Why is Total Surplus (CS + PS) maximized at the competitive market equilibrium Q*?",
+    "choices": {
+      "A": "Because for all units up to Q*, MB >= MC; producing less leaves unrealized gains, and producing more has MC > MB.",
+      "B": "Because Consumer Surplus equals Producer Surplus at Q*.",
+      "C": "Because price equals zero.",
+      "D": "Because firms earn maximum economic profit at Q*.",
+      "E": "Because elasticity equals 1 at Q*."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 2 · 2.6 Total Surplus Maximization",
+    "explanations": {
+      "B": "CS and PS need not be equal.",
+      "C": "Equilibrium price is positive.",
+      "D": "Total surplus = CS + PS, not just firm profit.",
+      "E": "Elasticity depends on position along demand.",
+      "A": "Total Surplus is maximized where MB = MC."
+    },
+    "zhNote": "完全竞争均衡 Q* 处满足 MB = MC，所有 MB >= MC 的交易均已完成，故社会总剩余（CS+PS）最大化。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.3 Consumer, Producer, and Total Surplus",
+        "concept": "Efficiency of Competitive Equilibrium"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-38",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.4 Total Revenue & Elastic Demand",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A streaming service lowers its monthly price from $20 to $16, and subscribers increase from 1,000 to 1,500.",
+    "question": "Using the total revenue test, is demand elastic, inelastic, or unit elastic over this range?",
+    "options": {
+      "A": "Elastic, because lowering price increased total revenue from $20,000 to $24,000.",
+      "B": "Inelastic, because price fell.",
+      "C": "Unit elastic, because subscribers rose by 500.",
+      "D": "Inelastic, because total revenue increased.",
+      "E": "Perfectly elastic."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
+        "concept": "Total Revenue Test"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "TR_1 = $20 × 1,000 = $20,000.",
+        "TR_2 = $16 × 1,500 = $24,000.",
+        "Price fell and TR rose (opposite directions) → Demand is ELASTIC."
+      ],
+      "correct_rationale": "Lower P + Higher TR = Elastic demand.",
+      "distractor_analysis": {
+        "B": "Inelastic demand would lower TR when P falls.",
+        "C": "Unit elastic keeps TR constant.",
+        "D": "P↓ and TR↑ means elastic, not inelastic.",
+        "E": "Perfectly elastic has a fixed price."
+      },
+      "exam_tip": "P and TR move OPPOSITE = Elastic; P and TR move SAME = Inelastic."
+    },
+    "stem": "A streaming service lowers its monthly price from $20 to $16, and subscribers increase from 1,000 to 1,500.\n\nUsing the total revenue test, is demand elastic, inelastic, or unit elastic over this range?",
+    "choices": {
+      "A": "Elastic, because lowering price increased total revenue from $20,000 to $24,000.",
+      "B": "Inelastic, because price fell.",
+      "C": "Unit elastic, because subscribers rose by 500.",
+      "D": "Inelastic, because total revenue increased.",
+      "E": "Perfectly elastic."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 2 · 2.4 Total Revenue & Elastic Demand",
+    "explanations": {
+      "B": "Inelastic demand would lower TR when P falls.",
+      "C": "Unit elastic keeps TR constant.",
+      "D": "P↓ and TR↑ means elastic, not inelastic.",
+      "E": "Perfectly elastic has a fixed price.",
+      "A": "Lower P + Higher TR = Elastic demand."
+    },
+    "zhNote": "降价（$20→$16）使总收益从 $20,000 升至 $24,000，价格与总收益反向变动，说明需求富有弹性（Elastic）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
+        "concept": "Total Revenue Test"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-39",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.9 Tariff Effects on Domestic Stakeholders",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "A small importing country imposes a new tariff on imported steel.",
+    "question": "Which group is made WORSE OFF by the tariff?",
+    "options": {
+      "A": "Domestic steel consumers (and steel-using manufacturers)",
+      "B": "Domestic steel producers",
+      "C": "The domestic government's tax treasury",
+      "D": "Domestic steelworkers",
+      "E": "All of the above"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.7 International Trade",
+        "concept": "Winners & Losers from a Tariff"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Tariffs raise domestic price from P_w to P_w + t, increasing domestic PS and government revenue, while reducing domestic CS."
+      ],
+      "correct_rationale": "Domestic consumers lose surplus from higher prices and reduced consumption.",
+      "distractor_analysis": {
+        "B": "Domestic producers gain PS from higher price and output.",
+        "C": "Government collects tariff revenue.",
+        "D": "More domestic steel production benefits domestic steelworkers.",
+        "E": "Only consumers (and overall society via DWL) lose."
+      },
+      "exam_tip": "Tariff winners: Domestic producers + Government revenue; Losers: Domestic consumers + Total Surplus (DWL)."
+    },
+    "stem": "A small importing country imposes a new tariff on imported steel.\n\nWhich group is made WORSE OFF by the tariff?",
+    "choices": {
+      "A": "Domestic steel consumers (and steel-using manufacturers)",
+      "B": "Domestic steel producers",
+      "C": "The domestic government's tax treasury",
+      "D": "Domestic steelworkers",
+      "E": "All of the above"
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 2 · 2.9 Tariff Effects on Domestic Stakeholders",
+    "explanations": {
+      "B": "Domestic producers gain PS from higher price and output.",
+      "C": "Government collects tariff revenue.",
+      "D": "More domestic steel production benefits domestic steelworkers.",
+      "E": "Only consumers (and overall society via DWL) lose.",
+      "A": "Domestic consumers lose surplus from higher prices and reduced consumption."
+    },
+    "zhNote": "征收进口关税使国内价格上升，国内消费者剩余（以及下游用钢企业）受损，而国内生产商与政府税收受益。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.7 International Trade",
+        "concept": "Winners & Losers from a Tariff"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u2-40",
+    "unit": 2,
+    "unit_title": "Supply and Demand",
+    "topic": "2.2 Double Shift (P Certain, Q Indeterminate)",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "In the market for housing, stricter environmental regulations raise construction costs (reducing supply), while rising incomes increase the demand for housing.",
+    "question": "What happens to the equilibrium price and quantity of housing?",
+    "options": {
+      "A": "Price increases; quantity is indeterminate.",
+      "B": "Quantity increases; price is indeterminate.",
+      "C": "Price decreases; quantity is indeterminate.",
+      "D": "Both price and quantity increase.",
+      "E": "Quantity decreases; price increases."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.2 Market Equilibrium & Disequilibrium",
+        "concept": "S↓ and D↑ Double Shift"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Supply shifts left (P↑, Q↓).",
+        "Demand shifts right (P↑, Q↑).",
+        "Both shifts push Price UP; Quantity moves in opposite directions (indeterminate)."
+      ],
+      "correct_rationale": "Price unambiguously rises; quantity is indeterminate.",
+      "distractor_analysis": {
+        "B": "Reverses which variable is certain.",
+        "C": "Both shifts push price up.",
+        "D": "Supply↓ pulls Q down.",
+        "E": "Demand↑ pulls Q up."
+      },
+      "exam_tip": "S↓ + D↑ → P↑, Q indeterminate."
+    },
+    "stem": "In the market for housing, stricter environmental regulations raise construction costs (reducing supply), while rising incomes increase the demand for housing.\n\nWhat happens to the equilibrium price and quantity of housing?",
+    "choices": {
+      "A": "Price increases; quantity is indeterminate.",
+      "B": "Quantity increases; price is indeterminate.",
+      "C": "Price decreases; quantity is indeterminate.",
+      "D": "Both price and quantity increase.",
+      "E": "Quantity decreases; price increases."
+    },
+    "answer": "A",
+    "unitTag": "Unit 2",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 2 · 2.2 Double Shift (P Certain, Q Indeterminate)",
+    "explanations": {
+      "B": "Reverses which variable is certain.",
+      "C": "Both shifts push price up.",
+      "D": "Supply↓ pulls Q down.",
+      "E": "Demand↑ pulls Q up.",
+      "A": "Price unambiguously rises; quantity is indeterminate."
+    },
+    "zhNote": "供给左移（P↑, Q↓）+ 需求右移（P↑, Q↑）：均衡价格必定上升，均衡数量变化不确定。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.2 Market Equilibrium & Disequilibrium",
+        "concept": "S↓ and D↑ Double Shift"
+      }
+    ]
+  },
+  {
     "id": "gen-mcq-u3-01",
     "unit": 3,
     "unit_title": "Production, Cost, and the Perfect Competition Model",
@@ -5976,6 +7296,662 @@
         "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
         "section": "3.5 The Perfect Competition Model",
         "concept": "P = MR = MC = ATC_min > AVC"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-31",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.6 Perfect Competition Side-by-Side Graph",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "A perfectly competitive constant-cost industry is in long-run equilibrium. Suddenly, a substitute good becomes much more expensive, increasing demand for this industry's product.",
+    "question": "In the SHORT RUN, what happens to market price and a typical firm's output and economic profit?",
+    "options": {
+      "A": "Market price rises; firm output increases; firm earns positive economic profit.",
+      "B": "Market price stays constant; firm output stays constant; profit stays zero.",
+      "C": "Market price falls; firm incurs a loss.",
+      "D": "New firms immediately enter in the short run.",
+      "E": "Firm's MC curve shifts downward."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Short-Run Response to Demand Increase"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Higher substitute price → Market Demand shifts right → Market P rises.",
+        "Firm's horizontal d = MR shifts up → intersects rising MC at higher Q_F → P > ATC_min → positive economic profit."
+      ],
+      "correct_rationale": "Higher market P raises firm MR, expanding firm output and creating short-run profit.",
+      "distractor_analysis": {
+        "B": "That describes the long-run return, not short run.",
+        "C": "Demand increased, not decreased.",
+        "D": "Entry/exit only occurs in the long run.",
+        "E": "MC does not shift."
+      },
+      "exam_tip": "2022 S2 Q1 tested this exact sequence: Market D right → P↑ → Firm profit↑ (80% pass rate)!"
+    },
+    "stem": "A perfectly competitive constant-cost industry is in long-run equilibrium. Suddenly, a substitute good becomes much more expensive, increasing demand for this industry's product.\n\nIn the SHORT RUN, what happens to market price and a typical firm's output and economic profit?",
+    "choices": {
+      "A": "Market price rises; firm output increases; firm earns positive economic profit.",
+      "B": "Market price stays constant; firm output stays constant; profit stays zero.",
+      "C": "Market price falls; firm incurs a loss.",
+      "D": "New firms immediately enter in the short run.",
+      "E": "Firm's MC curve shifts downward."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 3 · 3.6 Perfect Competition Side-by-Side Graph",
+    "explanations": {
+      "B": "That describes the long-run return, not short run.",
+      "C": "Demand increased, not decreased.",
+      "D": "Entry/exit only occurs in the long run.",
+      "E": "MC does not shift.",
+      "A": "Higher market P raises firm MR, expanding firm output and creating short-run profit."
+    },
+    "zhNote": "替代品涨价使市场需求右移、市场价格上升；短期内厂商需求线 d=MR 上移，沿 MC 增产并获得正经济利润（长期才会吸引新厂商进入）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Short-Run Response to Demand Increase"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-32",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.5 Shut-Down Loss vs. Operating Loss",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "At its profit-maximizing output of 100 units (MR = MC = $9), a competitive firm has ATC = $12 and AVC = $7.",
+    "question": "What is the firm's economic loss if it operates vs. if it shuts down in the short run?",
+    "options": {
+      "A": "Operating loss = $300; Shut-down loss = $500 (so it should operate).",
+      "B": "Operating loss = $500; Shut-down loss = $300 (so it should shut down).",
+      "C": "Operating loss = $300; Shut-down loss = $0 (so it should shut down).",
+      "D": "Operating loss = $200; Shut-down loss = $500.",
+      "E": "Operating profit = $200."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
+        "concept": "Operating Loss < Fixed Cost"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Operating loss = ($9 - $12) × 100 = -$300.",
+        "TFC = (ATC - AVC) × Q = ($12 - $7) × 100 = $500 = shut-down loss.",
+        "Since -$300 is better than -$500 (because P=$9 > AVC=$7), it should operate."
+      ],
+      "correct_rationale": "Operating loses $300 vs. $500 fixed-cost loss from shutting down.",
+      "distractor_analysis": {
+        "B": "Swaps the two losses.",
+        "C": "Shutting down still incurs TFC ($500).",
+        "D": "($9 - $12) × 100 = -$300, not -$200.",
+        "E": "P ($9) < ATC ($12), so it's a loss."
+      },
+      "exam_tip": "Shut-down loss is ALWAYS equal to Total Fixed Cost!"
+    },
+    "stem": "At its profit-maximizing output of 100 units (MR = MC = $9), a competitive firm has ATC = $12 and AVC = $7.\n\nWhat is the firm's economic loss if it operates vs. if it shuts down in the short run?",
+    "choices": {
+      "A": "Operating loss = $300; Shut-down loss = $500 (so it should operate).",
+      "B": "Operating loss = $500; Shut-down loss = $300 (so it should shut down).",
+      "C": "Operating loss = $300; Shut-down loss = $0 (so it should shut down).",
+      "D": "Operating loss = $200; Shut-down loss = $500.",
+      "E": "Operating profit = $200."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 3 · 3.5 Shut-Down Loss vs. Operating Loss",
+    "explanations": {
+      "B": "Swaps the two losses.",
+      "C": "Shutting down still incurs TFC ($500).",
+      "D": "($9 - $12) × 100 = -$300, not -$200.",
+      "E": "P ($9) < ATC ($12), so it's a loss.",
+      "A": "Operating loses $300 vs. $500 fixed-cost loss from shutting down."
+    },
+    "zhNote": "继续营业亏损 = ($9-$12)×100 = -$300；停业亏损 = 固定成本 = ($12-$7)×100 = -$500；因 P > AVC，短期应继续营业。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
+        "concept": "Operating Loss < Fixed Cost"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-33",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.2 Cost Curve Intersections (MC, AVC, ATC)",
+    "question_type": "graph_analysis",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "On a correctly drawn short-run cost graph for a firm, where MUST the Marginal Cost (MC) curve intersect the AVC and ATC curves?",
+    "options": {
+      "A": "At the exact minimum points of both AVC and ATC.",
+      "B": "At the exact maximum points of both AVC and ATC.",
+      "C": "To the left of the minimum points of AVC and ATC.",
+      "D": "MC intersects ATC_min, but never intersects AVC.",
+      "E": "MC intersects AFC at its minimum."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "MC Intersects Minimums"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Whenever MC < AC, average cost falls; whenever MC > AC, average cost rises. Thus MC crosses both AVC and ATC at their minimums."
+      ],
+      "correct_rationale": "MC intersects both AVC and ATC at their respective minimums.",
+      "distractor_analysis": {
+        "B": "AVC and ATC are U-shaped (have minimums, not maximums).",
+        "C": "Crossing to the left of minimum violates the math of averages.",
+        "D": "MC intersects both.",
+        "E": "AFC falls continuously and has no minimum."
+      },
+      "exam_tip": "Chief Reader Tip: Readers specifically check that MC passes through the MINIMUM of ATC (and AVC)!"
+    },
+    "stem": "On a correctly drawn short-run cost graph for a firm, where MUST the Marginal Cost (MC) curve intersect the AVC and ATC curves?",
+    "choices": {
+      "A": "At the exact minimum points of both AVC and ATC.",
+      "B": "At the exact maximum points of both AVC and ATC.",
+      "C": "To the left of the minimum points of AVC and ATC.",
+      "D": "MC intersects ATC_min, but never intersects AVC.",
+      "E": "MC intersects AFC at its minimum."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 3 · 3.2 Cost Curve Intersections (MC, AVC, ATC)",
+    "explanations": {
+      "B": "AVC and ATC are U-shaped (have minimums, not maximums).",
+      "C": "Crossing to the left of minimum violates the math of averages.",
+      "D": "MC intersects both.",
+      "E": "AFC falls continuously and has no minimum.",
+      "A": "MC intersects both AVC and ATC at their respective minimums."
+    },
+    "zhNote": "阅卷官作图必查点：MC 曲线必须从下方穿过 AVC 和 ATC 的最低点。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "MC Intersects Minimums"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-34",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.1 Diminishing Marginal Returns in Cost Table",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A firm pays $100 fixed cost and $40 per worker. With 1 worker, output is 10; with 2 workers, output is 25; with 3 workers, output is 35; with 4 workers, output is 40.",
+    "question": "With which worker do diminishing marginal returns set in?",
+    "options": {
+      "A": "The 2nd worker",
+      "B": "The 3rd worker",
+      "C": "The 4th worker",
+      "D": "The 1st worker",
+      "E": "Diminishing returns do not occur."
+    },
+    "correct_answer": "B",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.1 The Production Function (Short Run vs. Long Run)",
+        "concept": "Identifying Onset of Diminishing Returns"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "MP_1 = 10; MP_2 = 25 - 10 = 15 (rising); MP_3 = 35 - 25 = 10 (< 15, falling!); MP_4 = 40 - 35 = 5."
+      ],
+      "correct_rationale": "MP peaks at the 2nd worker (15) and falls at the 3rd worker (10).",
+      "distractor_analysis": {
+        "A": "MP rises from 10 to 15 on the 2nd worker.",
+        "C": "MP already fell on the 3rd worker.",
+        "D": "1st worker sets baseline MP = 10.",
+        "E": "MP falls from 15 to 10 to 5."
+      },
+      "exam_tip": "Compute MP for EVERY worker first, then find the first worker where MP decreases."
+    },
+    "stem": "A firm pays $100 fixed cost and $40 per worker. With 1 worker, output is 10; with 2 workers, output is 25; with 3 workers, output is 35; with 4 workers, output is 40.\n\nWith which worker do diminishing marginal returns set in?",
+    "choices": {
+      "A": "The 2nd worker",
+      "B": "The 3rd worker",
+      "C": "The 4th worker",
+      "D": "The 1st worker",
+      "E": "Diminishing returns do not occur."
+    },
+    "answer": "B",
+    "unitTag": "Unit 3",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 3 · 3.1 Diminishing Marginal Returns in Cost Table",
+    "explanations": {
+      "A": "MP rises from 10 to 15 on the 2nd worker.",
+      "C": "MP already fell on the 3rd worker.",
+      "D": "1st worker sets baseline MP = 10.",
+      "E": "MP falls from 15 to 10 to 5.",
+      "B": "MP peaks at the 2nd worker (15) and falls at the 3rd worker (10)."
+    },
+    "zhNote": "MP_1=10，MP_2=15（上升），MP_3=10（开始下降），故边际报酬递减从第 3 名工人开始。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.1 The Production Function (Short Run vs. Long Run)",
+        "concept": "Identifying Onset of Diminishing Returns"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-35",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.5 Profit-Maximization When P = ATC_min",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "A perfectly competitive firm faces a market price equal to the minimum of its ATC curve ($20).",
+    "question": "What is the firm's profit-maximizing decision and economic profit?",
+    "options": {
+      "A": "Produce where MR = MC = $20; earn zero economic profit (normal profit).",
+      "B": "Shut down because economic profit is zero.",
+      "C": "Produce where MR > MC.",
+      "D": "Earn positive accounting and economic profit.",
+      "E": "Lower price to $18 to sell more."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Break-Even Equilibrium"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "At P = ATC_min, MR = MC intersects at ATC_min, giving (P - ATC) × Q = $0 economic profit (normal profit)."
+      ],
+      "correct_rationale": "Produce at MR = MC and earn zero economic profit.",
+      "distractor_analysis": {
+        "B": "Normal profit covers all opportunity costs, so the firm stays open.",
+        "C": "Maximizes profit at MR = MC.",
+        "D": "Accounting profit is positive, but economic profit is zero.",
+        "E": "Price taker cannot change market price."
+      },
+      "exam_tip": "At P = ATC_min, the firm breaks even (economic profit = $0, normal profit)."
+    },
+    "stem": "A perfectly competitive firm faces a market price equal to the minimum of its ATC curve ($20).\n\nWhat is the firm's profit-maximizing decision and economic profit?",
+    "choices": {
+      "A": "Produce where MR = MC = $20; earn zero economic profit (normal profit).",
+      "B": "Shut down because economic profit is zero.",
+      "C": "Produce where MR > MC.",
+      "D": "Earn positive accounting and economic profit.",
+      "E": "Lower price to $18 to sell more."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 3 · 3.5 Profit-Maximization When P = ATC_min",
+    "explanations": {
+      "B": "Normal profit covers all opportunity costs, so the firm stays open.",
+      "C": "Maximizes profit at MR = MC.",
+      "D": "Accounting profit is positive, but economic profit is zero.",
+      "E": "Price taker cannot change market price.",
+      "A": "Produce at MR = MC and earn zero economic profit."
+    },
+    "zhNote": "当市场价格等于 ATC 最低点时，厂商按 MR=MC 生产，经济利润为零（正常利润），会计利润为正，继续经营。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Break-Even Equilibrium"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-36",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.3 Economies vs. Diseconomies of Scale",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "",
+    "question": "Which of the following explains why a firm might experience ECONOMIES OF SCALE as it expands its plant size in the long run?",
+    "options": {
+      "A": "Greater specialization of labor and management, and ability to use larger, more efficient machinery.",
+      "B": "Fixed capital becomes overcrowded in the short run.",
+      "C": "Communication and bureaucracy slow down decision-making.",
+      "D": "Average fixed cost falls as output rises.",
+      "E": "Marginal product of labor diminishes."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "Causes of Economies of Scale"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "In the long run (all inputs variable), larger scale enables specialization and volume discounts/efficient equipment, lowering LRATC."
+      ],
+      "correct_rationale": "Specialization and indivisible efficient capital drive economies of scale.",
+      "distractor_analysis": {
+        "B": "Short-run diminishing returns.",
+        "C": "Causes diseconomies of scale (rising LRATC).",
+        "D": "There are no fixed costs in the long run.",
+        "E": "Short-run diminishing returns."
+      },
+      "exam_tip": "Specialization = Economies of scale (LRATC↓); Bureaucracy = Diseconomies of scale (LRATC↑)."
+    },
+    "stem": "Which of the following explains why a firm might experience ECONOMIES OF SCALE as it expands its plant size in the long run?",
+    "choices": {
+      "A": "Greater specialization of labor and management, and ability to use larger, more efficient machinery.",
+      "B": "Fixed capital becomes overcrowded in the short run.",
+      "C": "Communication and bureaucracy slow down decision-making.",
+      "D": "Average fixed cost falls as output rises.",
+      "E": "Marginal product of labor diminishes."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 3 · 3.3 Economies vs. Diseconomies of Scale",
+    "explanations": {
+      "B": "Short-run diminishing returns.",
+      "C": "Causes diseconomies of scale (rising LRATC).",
+      "D": "There are no fixed costs in the long run.",
+      "E": "Short-run diminishing returns.",
+      "A": "Specialization and indivisible efficient capital drive economies of scale."
+    },
+    "zhNote": "长期规模经济（LRATC 下降）源于劳动与管理的专业化分工以及大型高效设备的使用。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "Causes of Economies of Scale"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-37",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.6 Perfect Competition Long-Run Entry/Exit",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "A perfectly competitive constant-cost industry is in long-run equilibrium at P = $10. A sudden decrease in consumer income (for a normal good) shifts market demand left.",
+    "question": "In the NEW long-run equilibrium, compared to the original long-run equilibrium, what happens to the number of firms, market quantity, and market price?",
+    "options": {
+      "A": "Fewer firms, lower market quantity, and price returns to $10.",
+      "B": "Fewer firms, lower market quantity, and lower price.",
+      "C": "More firms, higher market quantity, and price returns to $10.",
+      "D": "Same number of firms, lower price.",
+      "E": "Fewer firms, same market quantity, and price returns to $10."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Long-Run Exit in Constant-Cost Industry"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Short run: D left → P < $10 → losses.",
+        "Long run: Firms exit → Market S shifts left → P rises back to $10 (ATC_min) → fewer firms and smaller total market quantity."
+      ],
+      "correct_rationale": "Firms exit until P returns to $10, leaving fewer firms and lower market Q.",
+      "distractor_analysis": {
+        "B": "In a constant-cost industry, P returns to $10.",
+        "C": "Losses cause exit, not entry.",
+        "D": "Exit restores P = $10.",
+        "E": "Lower demand means smaller market Q."
+      },
+      "exam_tip": "Constant-cost industry: Demand↓ → Short-run loss → Exit → S left → P returns to original ATC_min, Q_mkt is lower."
+    },
+    "stem": "A perfectly competitive constant-cost industry is in long-run equilibrium at P = $10. A sudden decrease in consumer income (for a normal good) shifts market demand left.\n\nIn the NEW long-run equilibrium, compared to the original long-run equilibrium, what happens to the number of firms, market quantity, and market price?",
+    "choices": {
+      "A": "Fewer firms, lower market quantity, and price returns to $10.",
+      "B": "Fewer firms, lower market quantity, and lower price.",
+      "C": "More firms, higher market quantity, and price returns to $10.",
+      "D": "Same number of firms, lower price.",
+      "E": "Fewer firms, same market quantity, and price returns to $10."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 3 · 3.6 Perfect Competition Long-Run Entry/Exit",
+    "explanations": {
+      "B": "In a constant-cost industry, P returns to $10.",
+      "C": "Losses cause exit, not entry.",
+      "D": "Exit restores P = $10.",
+      "E": "Lower demand means smaller market Q.",
+      "A": "Firms exit until P returns to $10, leaving fewer firms and lower market Q."
+    },
+    "zhNote": "成本不变行业需求下降：短期亏损→长期厂商退出→市场供给左移→价格回升至原 $10，但行业厂商数量和市场总产量均永久减少。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Long-Run Exit in Constant-Cost Industry"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-38",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.2 Calculating TC from MC and FC",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A firm's Total Fixed Cost is $50. Its Marginal Cost for the 1st, 2nd, and 3rd units is $20, $15, and $25, respectively.",
+    "question": "What is the firm's Average Total Cost (ATC) when producing 3 units?",
+    "options": {
+      "A": "$36.67",
+      "B": "$20.00",
+      "C": "$60.00",
+      "D": "$110.00",
+      "E": "$25.00"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "TC = TFC + Sum(MC)"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "TVC(3) = MC_1 + MC_2 + MC_3 = $20 + $15 + $25 = $60.",
+        "TC(3) = TFC + TVC = $50 + $60 = $110.",
+        "ATC(3) = $110 / 3 = $36.67."
+      ],
+      "correct_rationale": "TC = $50 + $60 = $110, so ATC = $110 / 3 = $36.67.",
+      "distractor_analysis": {
+        "B": "$20 is AVC ($60/3), forgetting TFC.",
+        "C": "$60 is TVC, not ATC.",
+        "D": "$110 is TC, not ATC.",
+        "E": "$25 is MC_3."
+      },
+      "exam_tip": "Sum of MCs from 1 to Q equals Total Variable Cost (TVC), NOT Total Cost—don't forget to add TFC!"
+    },
+    "stem": "A firm's Total Fixed Cost is $50. Its Marginal Cost for the 1st, 2nd, and 3rd units is $20, $15, and $25, respectively.\n\nWhat is the firm's Average Total Cost (ATC) when producing 3 units?",
+    "choices": {
+      "A": "$36.67",
+      "B": "$20.00",
+      "C": "$60.00",
+      "D": "$110.00",
+      "E": "$25.00"
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 3 · 3.2 Calculating TC from MC and FC",
+    "explanations": {
+      "B": "$20 is AVC ($60/3), forgetting TFC.",
+      "C": "$60 is TVC, not ATC.",
+      "D": "$110 is TC, not ATC.",
+      "E": "$25 is MC_3.",
+      "A": "TC = $50 + $60 = $110, so ATC = $110 / 3 = $36.67."
+    },
+    "zhNote": "前 Q 单位 MC 之和等于总可变成本 TVC（20+15+25=$60），加上固定成本 TFC=$50 得 TC=$110，再除以 3 得 ATC=$36.67。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "TC = TFC + Sum(MC)"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-39",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.4 Price Taker Demand Curve",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "Why is the demand curve faced by a single perfectly competitive firm horizontal, even though the market demand curve is downward-sloping?",
+    "options": {
+      "A": "Because the firm is so small relative to the market and sells an identical product, so it can sell any quantity at the prevailing market price.",
+      "B": "Because consumers have perfectly inelastic demand for the product.",
+      "C": "Because the firm has a patent.",
+      "D": "Because fixed costs are zero.",
+      "E": "Because the firm's supply curve is vertical."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Price-Taking Behavior"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Each firm has negligible market share and identical goods, so buyers will pay the market price P* for all the firm's output, and $0 above P*."
+      ],
+      "correct_rationale": "Negligible size + identical goods makes each firm a price taker with horizontal d = MR = P*.",
+      "distractor_analysis": {
+        "B": "Market demand is downward-sloping.",
+        "C": "Patents create monopolies.",
+        "D": "Unrelated.",
+        "E": "Firm's SR supply is upward-sloping MC above AVC_min."
+      },
+      "exam_tip": "Market D slopes down; Individual competitive firm d = MR = P is horizontal."
+    },
+    "stem": "Why is the demand curve faced by a single perfectly competitive firm horizontal, even though the market demand curve is downward-sloping?",
+    "choices": {
+      "A": "Because the firm is so small relative to the market and sells an identical product, so it can sell any quantity at the prevailing market price.",
+      "B": "Because consumers have perfectly inelastic demand for the product.",
+      "C": "Because the firm has a patent.",
+      "D": "Because fixed costs are zero.",
+      "E": "Because the firm's supply curve is vertical."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 3 · 3.4 Price Taker Demand Curve",
+    "explanations": {
+      "B": "Market demand is downward-sloping.",
+      "C": "Patents create monopolies.",
+      "D": "Unrelated.",
+      "E": "Firm's SR supply is upward-sloping MC above AVC_min.",
+      "A": "Negligible size + identical goods makes each firm a price taker with horizontal d = MR = P*."
+    },
+    "zhNote": "完全竞争市场总需求曲线向右下方倾斜，但单个厂商规模极小且产品同质，只能被动接受市场价格，故面临水平需求曲线。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.5 The Perfect Competition Model",
+        "concept": "Price-Taking Behavior"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u3-40",
+    "unit": 3,
+    "unit_title": "Production, Cost, and the Perfect Competition Model",
+    "topic": "3.6 Per-Unit Subsidy on Competitive Firm",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "A perfectly competitive firm is in short-run equilibrium. Suppose the government gives this firm (and all firms in the industry) a $3 per-unit production subsidy.",
+    "question": "In the short run (holding market price fixed for an individual firm), how do the firm's MC and ATC curves shift?",
+    "options": {
+      "A": "Both MC and ATC shift downward by $3.",
+      "B": "Only ATC shifts downward; MC is unchanged.",
+      "C": "Both MC and ATC shift upward by $3.",
+      "D": "Only MC shifts downward; ATC is unchanged.",
+      "E": "Neither curve shifts."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "Per-Unit Subsidy Cost Shift"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A $3 per-unit subsidy reduces variable cost by $3 on every unit, shifting MC, AVC, and ATC downward by $3."
+      ],
+      "correct_rationale": "Per-unit subsidies lower MC, AVC, and ATC by $3.",
+      "distractor_analysis": {
+        "B": "True for a lump-sum subsidy, not per-unit.",
+        "C": "A tax shifts costs up; a subsidy shifts costs down.",
+        "D": "ATC = AFC + AVC also drops by $3.",
+        "E": "Per-unit subsidies shift variable cost curves."
+      },
+      "exam_tip": "Per-unit = shifts MC, AVC, ATC; Lump-sum = shifts AFC, ATC only."
+    },
+    "stem": "A perfectly competitive firm is in short-run equilibrium. Suppose the government gives this firm (and all firms in the industry) a $3 per-unit production subsidy.\n\nIn the short run (holding market price fixed for an individual firm), how do the firm's MC and ATC curves shift?",
+    "choices": {
+      "A": "Both MC and ATC shift downward by $3.",
+      "B": "Only ATC shifts downward; MC is unchanged.",
+      "C": "Both MC and ATC shift upward by $3.",
+      "D": "Only MC shifts downward; ATC is unchanged.",
+      "E": "Neither curve shifts."
+    },
+    "answer": "A",
+    "unitTag": "Unit 3",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 3 · 3.6 Per-Unit Subsidy on Competitive Firm",
+    "explanations": {
+      "B": "True for a lump-sum subsidy, not per-unit.",
+      "C": "A tax shifts costs up; a subsidy shifts costs down.",
+      "D": "ATC = AFC + AVC also drops by $3.",
+      "E": "Per-unit subsidies shift variable cost curves.",
+      "A": "Per-unit subsidies lower MC, AVC, and ATC by $3."
+    },
+    "zhNote": "从量补贴降低每单位可变成本，使 MC、AVC 和 ATC 均向下移动 $3。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit3_production_cost_perfect_competition.md",
+        "section": "3.2 Short-Run & Long-Run Production Costs",
+        "concept": "Per-Unit Subsidy Cost Shift"
       }
     ]
   },
@@ -7968,6 +9944,664 @@
     ]
   },
   {
+    "id": "gen-mcq-u4-31",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.2 Per-Unit Tax on Monopoly (Chief Reader Pitfall)",
+    "question_type": "graph_analysis",
+    "difficulty": "hard",
+    "stimulus": "An unregulated single-price monopoly produces Q_M < Q_C (socially optimal output). A policymaker proposes a $5 per-unit excise tax on the monopoly to eliminate deadweight loss.",
+    "question": "Why will this per-unit tax FAIL to achieve the socially optimal output Q_C?",
+    "options": {
+      "A": "The tax shifts MC upward/leftward, which decreases Q_M even further away from Q_C and increases deadweight loss.",
+      "B": "The tax shifts MC downward, causing overproduction.",
+      "C": "The tax only affects fixed costs, leaving Q_M unchanged.",
+      "D": "The monopoly will pass 0% of the tax to consumers.",
+      "E": "The tax makes MR = D."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 1: Per-Unit Tax on Monopoly"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A monopoly already underproduces (Q_M < Q_C).",
+        "A per-unit tax shifts MC up/left, moving MR = MC to an EVEN SMALLER quantity, widening the gap from Q_C."
+      ],
+      "correct_rationale": "Higher MC reduces Q_M further below Q_C.",
+      "distractor_analysis": {
+        "B": "Taxes raise MC, not lower it.",
+        "C": "Per-unit taxes shift MC (only lump-sum taxes affect FC).",
+        "D": "Monopoly raises P_M when MC shifts up.",
+        "E": "MR stays below D."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q1b): Only 10% got this full point—always connect 'tax → MC↑ → Q↓ further from Q_C'!"
+    },
+    "stem": "An unregulated single-price monopoly produces Q_M < Q_C (socially optimal output). A policymaker proposes a $5 per-unit excise tax on the monopoly to eliminate deadweight loss.\n\nWhy will this per-unit tax FAIL to achieve the socially optimal output Q_C?",
+    "choices": {
+      "A": "The tax shifts MC upward/leftward, which decreases Q_M even further away from Q_C and increases deadweight loss.",
+      "B": "The tax shifts MC downward, causing overproduction.",
+      "C": "The tax only affects fixed costs, leaving Q_M unchanged.",
+      "D": "The monopoly will pass 0% of the tax to consumers.",
+      "E": "The tax makes MR = D."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 4 · 4.2 Per-Unit Tax on Monopoly (Chief Reader Pitfall)",
+    "explanations": {
+      "B": "Taxes raise MC, not lower it.",
+      "C": "Per-unit taxes shift MC (only lump-sum taxes affect FC).",
+      "D": "Monopoly raises P_M when MC shifts up.",
+      "E": "MR stays below D.",
+      "A": "Higher MC reduces Q_M further below Q_C."
+    },
+    "zhNote": "2022 S1 Q1b 阅卷官低分陷阱（仅10%得分）：对垄断征从量税会使 MC 上移，导致垄断产量进一步下降，离社会最优产量 Q_C 更远！",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 1: Per-Unit Tax on Monopoly"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-32",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.1 Revenue Max vs. Profit Max (Chief Reader Pitfall)",
+    "question_type": "conceptual",
+    "difficulty": "hard",
+    "stimulus": "A single-price monopoly is currently producing the exact quantity that maximizes its TOTAL REVENUE. Now suppose it produces one additional unit beyond that quantity.",
+    "question": "What will be true of Marginal Revenue (MR), and what happens if the firm lowers price by 10% from that point?",
+    "options": {
+      "A": "MR is negative, and lowering price by 10% increases quantity demanded by less than 10% (inelastic range).",
+      "B": "MR is positive, and lowering price by 10% increases quantity demanded by more than 10%.",
+      "C": "MR equals zero, and demand is unit elastic.",
+      "D": "MR is negative because of diminishing marginal returns.",
+      "E": "MR equals MC."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 2: MR=0 vs MR=MC"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Total revenue is maximized where MR = 0 (unit elastic).",
+        "Producing beyond that enters the inelastic range where MR < 0 and |%ΔQ| < |%ΔP| (< 10%)."
+      ],
+      "correct_rationale": "Beyond TR-max, MR < 0 and demand is inelastic (< 10% Q response to 10% P drop).",
+      "distractor_analysis": {
+        "B": "Describes the elastic range to the left of TR-max.",
+        "C": "Describes the exact TR-max point, not one unit beyond it.",
+        "D": "MR < 0 is due to inelastic demand (price effect > output effect), not diminishing returns.",
+        "E": "MR = MC is profit max, where MR > 0."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q1c): Only 25% explained MR < 0 via TR-max at MR = 0!"
+    },
+    "stem": "A single-price monopoly is currently producing the exact quantity that maximizes its TOTAL REVENUE. Now suppose it produces one additional unit beyond that quantity.\n\nWhat will be true of Marginal Revenue (MR), and what happens if the firm lowers price by 10% from that point?",
+    "choices": {
+      "A": "MR is negative, and lowering price by 10% increases quantity demanded by less than 10% (inelastic range).",
+      "B": "MR is positive, and lowering price by 10% increases quantity demanded by more than 10%.",
+      "C": "MR equals zero, and demand is unit elastic.",
+      "D": "MR is negative because of diminishing marginal returns.",
+      "E": "MR equals MC."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 4 · 4.1 Revenue Max vs. Profit Max (Chief Reader Pitfall)",
+    "explanations": {
+      "B": "Describes the elastic range to the left of TR-max.",
+      "C": "Describes the exact TR-max point, not one unit beyond it.",
+      "D": "MR < 0 is due to inelastic demand (price effect > output effect), not diminishing returns.",
+      "E": "MR = MC is profit max, where MR > 0.",
+      "A": "Beyond TR-max, MR < 0 and demand is inelastic (< 10% Q response to 10% P drop)."
+    },
+    "zhNote": "2022 S1 Q1c 阅卷官陷阱（仅25%得分）：总收益最大化在 MR=0，超过该产量后进入缺乏弹性区间（MR < 0），降价 10% 时需求量增幅小于 10%。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 2: MR=0 vs MR=MC"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-33",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.2 Natural Monopoly Regulation & Subsidy",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A natural monopoly faces Demand P = 50 - 0.5Q. At the socially optimal quantity Q = 80, P = MC = $10 and ATC = $16.",
+    "question": "If regulators impose a price ceiling at P = $10, what is the firm's total revenue and economic profit/loss, and what subsidy is needed?",
+    "options": {
+      "A": "TR = $800; Economic loss = $480; requires $480 lump-sum subsidy.",
+      "B": "TR = $800; Economic profit = $480; no subsidy needed.",
+      "C": "TR = $1,280; Economic loss = $480; requires $480 per-unit subsidy.",
+      "D": "TR = $800; Economic profit = $0.",
+      "E": "TR = $480; Economic loss = $800."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 10: Natural Monopoly P=MC Loss"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "TR = $10 × 80 = $800.",
+        "Profit = (P - ATC) × Q = ($10 - $16) × 80 = -$480 (loss of $480).",
+        "Requires a $480 lump-sum subsidy to stay in business."
+      ],
+      "correct_rationale": "TR = $800, loss = $480, needing a $480 lump-sum subsidy.",
+      "distractor_analysis": {
+        "B": "P ($10) < ATC ($16) is a loss, not profit.",
+        "C": "A per-unit subsidy would shift MC and change Q; lump-sum covers the loss.",
+        "D": "Zero profit occurs at P = ATC, not P = MC.",
+        "E": "Swaps TR and loss."
+      },
+      "exam_tip": "2022 S2 Q3c: P = MC gives TR = $10 × 80 = $800 and a loss requiring a lump-sum subsidy!"
+    },
+    "stem": "A natural monopoly faces Demand P = 50 - 0.5Q. At the socially optimal quantity Q = 80, P = MC = $10 and ATC = $16.\n\nIf regulators impose a price ceiling at P = $10, what is the firm's total revenue and economic profit/loss, and what subsidy is needed?",
+    "choices": {
+      "A": "TR = $800; Economic loss = $480; requires $480 lump-sum subsidy.",
+      "B": "TR = $800; Economic profit = $480; no subsidy needed.",
+      "C": "TR = $1,280; Economic loss = $480; requires $480 per-unit subsidy.",
+      "D": "TR = $800; Economic profit = $0.",
+      "E": "TR = $480; Economic loss = $800."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 4 · 4.2 Natural Monopoly Regulation & Subsidy",
+    "explanations": {
+      "B": "P ($10) < ATC ($16) is a loss, not profit.",
+      "C": "A per-unit subsidy would shift MC and change Q; lump-sum covers the loss.",
+      "D": "Zero profit occurs at P = ATC, not P = MC.",
+      "E": "Swaps TR and loss.",
+      "A": "TR = $800, loss = $480, needing a $480 lump-sum subsidy."
+    },
+    "zhNote": "自然垄断按 P=MC ($10) 管制：TR = $10×80 = $800，亏损 = ($10-$16)×80 = -$480，需 $480 一次性补贴维持运营。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 10: Natural Monopoly P=MC Loss"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-34",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.5 Game Theory (2x2 Matrix with Dominant Strategy)",
+    "question_type": "game_theory",
+    "difficulty": "medium",
+    "stimulus": "Two coffee shops, Brew (Row) and Roast (Column), choose Open Early or Open Late. Payoffs (Brew, Roast): (Early, Early) = (30, 30); (Early, Late) = (45, 15); (Late, Early) = (15, 45); (Late, Late) = (25, 25).",
+    "question": "What is the Nash equilibrium, and is it jointly optimal (highest combined profit)?",
+    "options": {
+      "A": "(Early, Early); yes, combined profit (60) is higher than any other cell.",
+      "B": "(Late, Late); yes.",
+      "C": "(Early, Late); no.",
+      "D": "(Late, Early); no.",
+      "E": "No Nash equilibrium."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.5 Oligopoly & Game Theory",
+        "concept": "Non-Dilemma Dominant Strategy Game"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Check Brew: if Roast plays Early, 30 > 15 (Early). If Roast plays Late, 45 > 25 (Early). Early is dominant!",
+        "By symmetry, Early is dominant for Roast → (Early, Early) is Nash equilibrium, and 30+30=60 is higher than any other cell."
+      ],
+      "correct_rationale": "Both have a dominant strategy to Open Early, achieving (30, 30).",
+      "distractor_analysis": {
+        "B": "Both would deviate to Early (45 > 25).",
+        "C": "Roast would deviate to Early (30 > 15).",
+        "D": "Brew would deviate to Early (30 > 15).",
+        "E": "(Early, Early) is a pure-strategy Nash eq."
+      },
+      "exam_tip": "Not every 2×2 game is a Prisoner's Dilemma—always check the actual numbers!"
+    },
+    "stem": "Two coffee shops, Brew (Row) and Roast (Column), choose Open Early or Open Late. Payoffs (Brew, Roast): (Early, Early) = (30, 30); (Early, Late) = (45, 15); (Late, Early) = (15, 45); (Late, Late) = (25, 25).\n\nWhat is the Nash equilibrium, and is it jointly optimal (highest combined profit)?",
+    "choices": {
+      "A": "(Early, Early); yes, combined profit (60) is higher than any other cell.",
+      "B": "(Late, Late); yes.",
+      "C": "(Early, Late); no.",
+      "D": "(Late, Early); no.",
+      "E": "No Nash equilibrium."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "GAME_THEORY",
+    "skillLabel": "Unit 4 · 4.5 Game Theory (2x2 Matrix with Dominant Strategy)",
+    "explanations": {
+      "B": "Both would deviate to Early (45 > 25).",
+      "C": "Roast would deviate to Early (30 > 15).",
+      "D": "Brew would deviate to Early (30 > 15).",
+      "E": "(Early, Early) is a pure-strategy Nash eq.",
+      "A": "Both have a dominant strategy to Open Early, achieving (30, 30)."
+    },
+    "zhNote": "双方占优策略均为早开门（Early），唯一纳什均衡为 (Early, Early)，且 (30,30) 本身就是双方联合利润最高点。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.5 Oligopoly & Game Theory",
+        "concept": "Non-Dilemma Dominant Strategy Game"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-35",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.3 Perfect Price Discrimination Graph",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "A monopolist with constant MC = $20 and Demand P = 100 - Q switches from single-price monopoly to perfect (first-degree) price discrimination.",
+    "question": "What are the monopolist's output, Consumer Surplus, and Deadweight Loss under perfect price discrimination?",
+    "options": {
+      "A": "Q = 80, CS = $0, DWL = $0",
+      "B": "Q = 40, CS = $800, DWL = $800",
+      "C": "Q = 80, CS = $3,200, DWL = $0",
+      "D": "Q = 40, CS = $0, DWL = $0",
+      "E": "Q = 80, CS = $0, DWL = $800"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.3 Price Discrimination",
+        "concept": "Perfect Price Discrimination Numbers"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Under perfect price discrimination, MR = D → set P = MC: 100 - Q = 20 → Q = 80.",
+        "Every buyer pays their exact WTP, so CS = $0 and DWL = $0 (all $3,200 surplus goes to firm profit)."
+      ],
+      "correct_rationale": "Q = 80 (competitive output), CS = $0, DWL = $0.",
+      "distractor_analysis": {
+        "B": "Single-price monopoly outcome.",
+        "C": "$3,200 goes to Producer Surplus/Profit, not CS.",
+        "D": "Output expands to Q = 80.",
+        "E": "DWL is eliminated ($0)."
+      },
+      "exam_tip": "1st-degree price discrimination: Q = Q_c, DWL = 0, CS = 0!"
+    },
+    "stem": "A monopolist with constant MC = $20 and Demand P = 100 - Q switches from single-price monopoly to perfect (first-degree) price discrimination.\n\nWhat are the monopolist's output, Consumer Surplus, and Deadweight Loss under perfect price discrimination?",
+    "choices": {
+      "A": "Q = 80, CS = $0, DWL = $0",
+      "B": "Q = 40, CS = $800, DWL = $800",
+      "C": "Q = 80, CS = $3,200, DWL = $0",
+      "D": "Q = 40, CS = $0, DWL = $0",
+      "E": "Q = 80, CS = $0, DWL = $800"
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 4 · 4.3 Perfect Price Discrimination Graph",
+    "explanations": {
+      "B": "Single-price monopoly outcome.",
+      "C": "$3,200 goes to Producer Surplus/Profit, not CS.",
+      "D": "Output expands to Q = 80.",
+      "E": "DWL is eliminated ($0).",
+      "A": "Q = 80 (competitive output), CS = $0, DWL = $0."
+    },
+    "zhNote": "完全价格歧视下 MR = D，产量扩至完全竞争水平 Q=80（100-Q=20），DWL=0，消费者剩余 CS=0 全部转化为厂商利润。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.3 Price Discrimination",
+        "concept": "Perfect Price Discrimination Numbers"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-36",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.4 Monopolistic Competition Tangency",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "",
+    "question": "In long-run equilibrium for a monopolistically competitive firm, why is the Demand curve TANGENT to the ATC curve at Q* rather than intersecting it?",
+    "options": {
+      "A": "If D crossed above ATC at any quantity, the firm could earn positive economic profit, which would attract entry until D is just tangent to ATC (max profit = $0).",
+      "B": "Because P = MC at Q*.",
+      "C": "Because ATC is horizontal.",
+      "D": "Because the firm is a price taker.",
+      "E": "Because MR = ATC."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.4 Monopolistic Competition",
+        "concept": "Zero-Profit Tangency Condition"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Free entry drives maximum attainable economic profit to zero, meaning D touches ATC at Q* (P = ATC) and lies below ATC everywhere else (tangency)."
+      ],
+      "correct_rationale": "Tangency ensures zero maximum profit (P = ATC at Q*, P < ATC elsewhere).",
+      "distractor_analysis": {
+        "B": "P > MC in monopolistic competition.",
+        "C": "ATC is U-shaped.",
+        "D": "Firms have downward-sloping D.",
+        "E": "P = ATC, not MR = ATC."
+      },
+      "exam_tip": "Tangency occurs to the LEFT of ATC_min because D slopes downward!"
+    },
+    "stem": "In long-run equilibrium for a monopolistically competitive firm, why is the Demand curve TANGENT to the ATC curve at Q* rather than intersecting it?",
+    "choices": {
+      "A": "If D crossed above ATC at any quantity, the firm could earn positive economic profit, which would attract entry until D is just tangent to ATC (max profit = $0).",
+      "B": "Because P = MC at Q*.",
+      "C": "Because ATC is horizontal.",
+      "D": "Because the firm is a price taker.",
+      "E": "Because MR = ATC."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 4 · 4.4 Monopolistic Competition Tangency",
+    "explanations": {
+      "B": "P > MC in monopolistic competition.",
+      "C": "ATC is U-shaped.",
+      "D": "Firms have downward-sloping D.",
+      "E": "P = ATC, not MR = ATC.",
+      "A": "Tangency ensures zero maximum profit (P = ATC at Q*, P < ATC elsewhere)."
+    },
+    "zhNote": "垄断竞争长期均衡中，需求曲线 D 与 ATC 相切于利润最大化产量处（P=ATC），确保最大经济利润为 0 且切点位于 ATC 最低点左侧。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.4 Monopolistic Competition",
+        "concept": "Zero-Profit Tangency Condition"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-37",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.2 Monopoly Profit & Deadweight Loss",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A monopoly sets MR = MC at Q = 30. At Q = 30, Demand price is $50, MC is $20, and ATC is $35. Competitive equilibrium (D = MC) is at Q = 50.",
+    "question": "What is the monopoly's economic profit, and what is the Deadweight Loss (assuming linear D and constant MC = $20)?",
+    "options": {
+      "A": "Profit = $450; DWL = $300",
+      "B": "Profit = $900; DWL = $600",
+      "C": "Profit = $450; DWL = $600",
+      "D": "Profit = $1,500; DWL = $300",
+      "E": "Profit = $300; DWL = $450"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Profit Rectangle & DWL Triangle"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Profit = ($50 - $35) × 30 = $450.",
+        "DWL = 1/2 × (50 - 30) × ($50 - $20) = 1/2 × 20 × 30 = $300."
+      ],
+      "correct_rationale": "Profit = $450 and DWL = $300.",
+      "distractor_analysis": {
+        "B": "Uses MC ($20) instead of ATC ($35) for profit, and forgets 1/2 in DWL.",
+        "C": "Forgets 1/2 in DWL.",
+        "D": "$1,500 is TR ($50 × 30).",
+        "E": "Swaps Profit and DWL."
+      },
+      "exam_tip": "Profit uses (P - ATC); DWL uses (P - MC)!"
+    },
+    "stem": "A monopoly sets MR = MC at Q = 30. At Q = 30, Demand price is $50, MC is $20, and ATC is $35. Competitive equilibrium (D = MC) is at Q = 50.\n\nWhat is the monopoly's economic profit, and what is the Deadweight Loss (assuming linear D and constant MC = $20)?",
+    "choices": {
+      "A": "Profit = $450; DWL = $300",
+      "B": "Profit = $900; DWL = $600",
+      "C": "Profit = $450; DWL = $600",
+      "D": "Profit = $1,500; DWL = $300",
+      "E": "Profit = $300; DWL = $450"
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 4 · 4.2 Monopoly Profit & Deadweight Loss",
+    "explanations": {
+      "B": "Uses MC ($20) instead of ATC ($35) for profit, and forgets 1/2 in DWL.",
+      "C": "Forgets 1/2 in DWL.",
+      "D": "$1,500 is TR ($50 × 30).",
+      "E": "Swaps Profit and DWL.",
+      "A": "Profit = $450 and DWL = $300."
+    },
+    "zhNote": "垄断利润 = (P - ATC) × Q = ($50-$35)×30 = $450；无谓损失 DWL = 1/2 × (Qc-Qm) × (Pm-MC) = 1/2×20×30 = $300。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Profit Rectangle & DWL Triangle"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-38",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.5 Game Theory (Repeated vs. One-Shot)",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "Why are two oligopolists MORE likely to sustain a collusive high-price outcome in an indefinitely repeated game than in a one-shot game?",
+    "options": {
+      "A": "Because firms can punish a rival who cheats today by undercutting prices in future periods (e.g., tit-for-tat), making long-run cooperation more profitable than one-time cheating.",
+      "B": "Because repeated games eliminate the incentive to maximize profit.",
+      "C": "Because demand becomes perfectly inelastic in repeated games.",
+      "D": "Because marginal cost falls to zero over time.",
+      "E": "Because antitrust laws allow price fixing in repeated games."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.5 Oligopoly & Game Theory",
+        "concept": "Repeated Games & Retaliation"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Future retaliation deters short-term cheating when firms value future profits."
+      ],
+      "correct_rationale": "Threat of future punishment sustains cooperation in repeated games.",
+      "distractor_analysis": {
+        "B": "Firms still maximize long-run profit.",
+        "C": "Demand elasticity is unrelated.",
+        "D": "Costs don't drop to zero.",
+        "E": "Price fixing remains illegal."
+      },
+      "exam_tip": "One-shot Prisoner's Dilemma → Cheat; Infinitely repeated → Cooperation can be sustained via punishment!"
+    },
+    "stem": "Why are two oligopolists MORE likely to sustain a collusive high-price outcome in an indefinitely repeated game than in a one-shot game?",
+    "choices": {
+      "A": "Because firms can punish a rival who cheats today by undercutting prices in future periods (e.g., tit-for-tat), making long-run cooperation more profitable than one-time cheating.",
+      "B": "Because repeated games eliminate the incentive to maximize profit.",
+      "C": "Because demand becomes perfectly inelastic in repeated games.",
+      "D": "Because marginal cost falls to zero over time.",
+      "E": "Because antitrust laws allow price fixing in repeated games."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 4 · 4.5 Game Theory (Repeated vs. One-Shot)",
+    "explanations": {
+      "B": "Firms still maximize long-run profit.",
+      "C": "Demand elasticity is unrelated.",
+      "D": "Costs don't drop to zero.",
+      "E": "Price fixing remains illegal.",
+      "A": "Threat of future punishment sustains cooperation in repeated games."
+    },
+    "zhNote": "在无限重复博弈中，一方今日违约会招致对手未来报复（如以牙还牙策略），使长期合作的贴现收益高于单次违约收益。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.5 Oligopoly & Game Theory",
+        "concept": "Repeated Games & Retaliation"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-39",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.2 Monopoly Price Ceiling Below MC",
+    "question_type": "graph_analysis",
+    "difficulty": "hard",
+    "stimulus": "A single-price monopoly has constant MC = $20 and faces Demand P = 100 - Q (MR = 100 - 2Q). Regulators impose a price ceiling of $15.",
+    "question": "What happens in the market?",
+    "options": {
+      "A": "The monopoly shuts down (Q = 0) because $15 < MC ($20) on every unit, creating a shortage.",
+      "B": "The monopoly produces Q = 85 units.",
+      "C": "The monopoly produces Q = 40 units.",
+      "D": "Deadweight loss becomes zero.",
+      "E": "The monopoly earns positive economic profit."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Price Ceiling Below MC"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "With constant MC = $20 and zero fixed cost, AVC = MC = $20.",
+        "At P_ceiling = $15 < $20, every unit sold loses $5, so the firm produces Q = 0 (shuts down)."
+      ],
+      "correct_rationale": "P < MC = AVC forces the firm to produce Q = 0.",
+      "distractor_analysis": {
+        "B": "At $15, Qd = 85, but Qs = 0 (shortage of 85).",
+        "C": "Q=40 was unregulated monopoly output.",
+        "D": "Q=0 maximizes DWL.",
+        "E": "Loses money on every unit."
+      },
+      "exam_tip": "A price ceiling set BELOW MC/AVC causes shortages or shut-down!"
+    },
+    "stem": "A single-price monopoly has constant MC = $20 and faces Demand P = 100 - Q (MR = 100 - 2Q). Regulators impose a price ceiling of $15.\n\nWhat happens in the market?",
+    "choices": {
+      "A": "The monopoly shuts down (Q = 0) because $15 < MC ($20) on every unit, creating a shortage.",
+      "B": "The monopoly produces Q = 85 units.",
+      "C": "The monopoly produces Q = 40 units.",
+      "D": "Deadweight loss becomes zero.",
+      "E": "The monopoly earns positive economic profit."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 4 · 4.2 Monopoly Price Ceiling Below MC",
+    "explanations": {
+      "B": "At $15, Qd = 85, but Qs = 0 (shortage of 85).",
+      "C": "Q=40 was unregulated monopoly output.",
+      "D": "Q=0 maximizes DWL.",
+      "E": "Loses money on every unit.",
+      "A": "P < MC = AVC forces the firm to produce Q = 0."
+    },
+    "zhNote": "当价格上限（$15）低于边际成本 MC（$20）时，每生产一单位都亏损，厂商将停产（Q=0），市场出现严重短缺。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Price Ceiling Below MC"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u4-40",
+    "unit": 4,
+    "unit_title": "Imperfect Competition",
+    "topic": "4.1 Why Monopolies Never Produce on Inelastic Demand",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "",
+    "question": "Why will a profit-maximizing monopolist with positive marginal cost (MC > 0) NEVER choose a price-quantity combination on the inelastic portion of its demand curve?",
+    "options": {
+      "A": "Because on the inelastic portion, MR < 0, so raising price (reducing Q) both increases Total Revenue AND lowers Total Cost, strictly increasing profit.",
+      "B": "Because MR > P on the inelastic portion.",
+      "C": "Because MC is negative on the inelastic portion.",
+      "D": "Because consumers refuse to buy on the inelastic portion.",
+      "E": "Because ATC is minimized on the elastic portion."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.1 Characteristics of Imperfectly Competitive Markets",
+        "concept": "Elasticity & Monopoly Profit"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "On the inelastic portion, MR < 0. Cutting output raises TR (since MR < 0) and lowers TC (since MC > 0), guaranteeing higher profit."
+      ],
+      "correct_rationale": "Raising price from the inelastic region raises TR and cuts TC.",
+      "distractor_analysis": {
+        "B": "MR < P always for single-price monopoly.",
+        "C": "MC > 0.",
+        "D": "Consumers still buy at low prices, but it's unprofitable for the firm.",
+        "E": "Unrelated to ATC_min."
+      },
+      "exam_tip": "MR = MC > 0 is only possible where MR > 0 (the ELASTIC portion of Demand)!"
+    },
+    "stem": "Why will a profit-maximizing monopolist with positive marginal cost (MC > 0) NEVER choose a price-quantity combination on the inelastic portion of its demand curve?",
+    "choices": {
+      "A": "Because on the inelastic portion, MR < 0, so raising price (reducing Q) both increases Total Revenue AND lowers Total Cost, strictly increasing profit.",
+      "B": "Because MR > P on the inelastic portion.",
+      "C": "Because MC is negative on the inelastic portion.",
+      "D": "Because consumers refuse to buy on the inelastic portion.",
+      "E": "Because ATC is minimized on the elastic portion."
+    },
+    "answer": "A",
+    "unitTag": "Unit 4",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 4 · 4.1 Why Monopolies Never Produce on Inelastic Demand",
+    "explanations": {
+      "B": "MR < P always for single-price monopoly.",
+      "C": "MC > 0.",
+      "D": "Consumers still buy at low prices, but it's unprofitable for the firm.",
+      "E": "Unrelated to ATC_min.",
+      "A": "Raising price from the inelastic region raises TR and cuts TC."
+    },
+    "zhNote": "在需求缺乏弹性区间 MR < 0，减产提价既能增加总收益 TR，又能减少总成本 TC，利润必然上升，故利润最大化垄断者绝不在缺乏弹性区间生产。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.1 Characteristics of Imperfectly Competitive Markets",
+        "concept": "Elasticity & Monopoly Profit"
+      }
+    ]
+  },
+  {
     "id": "gen-mcq-u5-01",
     "unit": 5,
     "unit_title": "Factor Markets",
@@ -9954,6 +12588,665 @@
     ]
   },
   {
+    "id": "gen-mcq-u5-31",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.2 Derived Demand Causal Chain (Chief Reader Pitfall)",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "A competitive industry produces avocados and hires farmworkers in a competitive labor market. The government gives consumers a per-unit subsidy to buy avocados.",
+    "question": "Which explanation accurately traces the effect on a farm's Marginal Revenue Product of Labor (MRP_L) curve?",
+    "options": {
+      "A": "The consumer subsidy increases demand for avocados, which raises the market price of avocados, shifting MRP_L up/right.",
+      "B": "The consumer subsidy lowers the wage of farmworkers, shifting MRP_L left.",
+      "C": "The consumer subsidy increases worker productivity (MP_L) directly.",
+      "D": "The consumer subsidy shifts labor supply right.",
+      "E": "MRP_L is unchanged because the subsidy goes to consumers, not firms."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 5: Derived Demand Chain"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Consumer subsidy → Market Demand for avocados rises → Market Price of avocados rises → MRP_L (= MP_L × P) shifts up/right."
+      ],
+      "correct_rationale": "Subsidy → Product Demand↑ → Product Price↑ → MRP_L right.",
+      "distractor_analysis": {
+        "B": "Wage doesn't shift MRP_L.",
+        "C": "Subsidy changes P, not MP_L.",
+        "D": "Affects labor demand, not supply.",
+        "E": "Higher product demand raises P, shifting derived demand."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q2c): Only 13% got this point because they skipped 'product price rises'!"
+    },
+    "stem": "A competitive industry produces avocados and hires farmworkers in a competitive labor market. The government gives consumers a per-unit subsidy to buy avocados.\n\nWhich explanation accurately traces the effect on a farm's Marginal Revenue Product of Labor (MRP_L) curve?",
+    "choices": {
+      "A": "The consumer subsidy increases demand for avocados, which raises the market price of avocados, shifting MRP_L up/right.",
+      "B": "The consumer subsidy lowers the wage of farmworkers, shifting MRP_L left.",
+      "C": "The consumer subsidy increases worker productivity (MP_L) directly.",
+      "D": "The consumer subsidy shifts labor supply right.",
+      "E": "MRP_L is unchanged because the subsidy goes to consumers, not firms."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 5 · 5.2 Derived Demand Causal Chain (Chief Reader Pitfall)",
+    "explanations": {
+      "B": "Wage doesn't shift MRP_L.",
+      "C": "Subsidy changes P, not MP_L.",
+      "D": "Affects labor demand, not supply.",
+      "E": "Higher product demand raises P, shifting derived demand.",
+      "A": "Subsidy → Product Demand↑ → Product Price↑ → MRP_L right."
+    },
+    "zhNote": "2022 S1 Q2c 阅卷官陷阱（仅13%得分）：消费补贴传导链必须写明“补贴→产品需求上升→产品价格上升→MRP_L 右移”。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 5: Derived Demand Chain"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-32",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.4 Monopsony Explanation (Chief Reader Pitfall)",
+    "question_type": "conceptual",
+    "difficulty": "hard",
+    "stimulus": "A firm transitions from hiring workers in a perfectly competitive labor market to being the sole employer (monopsony) in the region, with the same MRP_L and labor supply (S_L) curves.",
+    "question": "Which statement accurately explains why the monopsony hires FEWER workers?",
+    "options": {
+      "A": "A monopsony faces an upward-sloping supply curve and must raise the wage for all workers to hire one more, so MFC > W (higher MFC than a competitive firm where MFC = W), leading it to hire fewer workers.",
+      "B": "A monopsony pays a lower wage, so fewer workers want to work there.",
+      "C": "A monopsony's MRP_L curve shifts left.",
+      "D": "A monopsony has constant MFC = W.",
+      "E": "A monopsony maximizes employment instead of profit."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 4: Monopsony MFC > W"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Competitive firm: constant MFC = W.",
+        "Monopsony: upward S_L → must raise wage for all existing workers → MFC > W → MRP = MFC occurs at a smaller L_M < L_C."
+      ],
+      "correct_rationale": "Higher MFC (MFC > W vs. constant MFC = W) reduces profit-maximizing employment.",
+      "distractor_analysis": {
+        "B": "Incomplete! Chief Reader specifically rejected 'pays a lower wage' without explaining MFC > W.",
+        "C": "MRP_L is unchanged.",
+        "D": "Constant MFC = W describes competition.",
+        "E": "Monopsony maximizes profit at MRP = MFC."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q2d): Only 8% earned this point—always explain WHY MFC > W!"
+    },
+    "stem": "A firm transitions from hiring workers in a perfectly competitive labor market to being the sole employer (monopsony) in the region, with the same MRP_L and labor supply (S_L) curves.\n\nWhich statement accurately explains why the monopsony hires FEWER workers?",
+    "choices": {
+      "A": "A monopsony faces an upward-sloping supply curve and must raise the wage for all workers to hire one more, so MFC > W (higher MFC than a competitive firm where MFC = W), leading it to hire fewer workers.",
+      "B": "A monopsony pays a lower wage, so fewer workers want to work there.",
+      "C": "A monopsony's MRP_L curve shifts left.",
+      "D": "A monopsony has constant MFC = W.",
+      "E": "A monopsony maximizes employment instead of profit."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 5 · 5.4 Monopsony Explanation (Chief Reader Pitfall)",
+    "explanations": {
+      "B": "Incomplete! Chief Reader specifically rejected 'pays a lower wage' without explaining MFC > W.",
+      "C": "MRP_L is unchanged.",
+      "D": "Constant MFC = W describes competition.",
+      "E": "Monopsony maximizes profit at MRP = MFC.",
+      "A": "Higher MFC (MFC > W vs. constant MFC = W) reduces profit-maximizing employment."
+    },
+    "zhNote": "2022 S1 Q2d 阅卷官陷阱（仅8%得分）：解释买方垄断雇佣量更少，不能只说“工资更低”，必须写出“MFC > W（增雇一人需给所有人加薪），而完全竞争 MFC = W 恒定”。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 4: Monopsony MFC > W"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-33",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.3 Profit Change from Last Worker Hired",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A competitive firm sells apples at $5/bushel and hires workers at a competitive wage of $20/hour. The marginal product of the last worker hired is 6 bushels/hour.",
+    "question": "What is the change in the firm's hourly profit from hiring this last worker?",
+    "options": {
+      "A": "+$10/hour",
+      "B": "+$30/hour",
+      "C": "-$14/hour",
+      "D": "+$20/hour",
+      "E": "+$6/hour"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "2022 S1 Q2c(i) Profit Change"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "MRP = P × MP = $5 × 6 = $30/hour.",
+        "MFC = Wage = $20/hour.",
+        "ΔProfit = MRP - MFC = $30 - $20 = +$10/hour."
+      ],
+      "correct_rationale": "MRP ($30) - MFC ($20) = +$10/hour.",
+      "distractor_analysis": {
+        "B": "$30 is MRP, forgetting to subtract wage ($20).",
+        "C": "Subtracts 6 - 20 without multiplying by $5.",
+        "D": "$20 is the wage.",
+        "E": "6 is MP, not dollar profit."
+      },
+      "exam_tip": "Show '$30 - $20 = $10' on FRQs—never just write '$10' without showing the arithmetic!"
+    },
+    "stem": "A competitive firm sells apples at $5/bushel and hires workers at a competitive wage of $20/hour. The marginal product of the last worker hired is 6 bushels/hour.\n\nWhat is the change in the firm's hourly profit from hiring this last worker?",
+    "choices": {
+      "A": "+$10/hour",
+      "B": "+$30/hour",
+      "C": "-$14/hour",
+      "D": "+$20/hour",
+      "E": "+$6/hour"
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 5 · 5.3 Profit Change from Last Worker Hired",
+    "explanations": {
+      "B": "$30 is MRP, forgetting to subtract wage ($20).",
+      "C": "Subtracts 6 - 20 without multiplying by $5.",
+      "D": "$20 is the wage.",
+      "E": "6 is MP, not dollar profit.",
+      "A": "MRP ($30) - MFC ($20) = +$10/hour."
+    },
+    "zhNote": "最后一名工人的小时利润增量 = MRP - MFC = ($5 × 6) - $20 = $30 - $20 = +$10/小时。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "2022 S1 Q2c(i) Profit Change"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-34",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.4 Monopsony Graph Reading (Wage & Employment)",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "For a monopsony, MRP intersects MRC at L = 50 workers, where MRC = $28 and MRP = $28. At L = 50 workers, the labor supply curve (S_L) is at $18/hour. MRP intersects S_L at L = 70 workers and W = $22/hour.",
+    "question": "How many workers will the monopsony hire, and what wage will it pay?",
+    "options": {
+      "A": "50 workers at $18/hour",
+      "B": "50 workers at $28/hour",
+      "C": "70 workers at $22/hour",
+      "D": "50 workers at $22/hour",
+      "E": "70 workers at $18/hour"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony L_M and W_M"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "L_M is at MRP = MRC → 50 workers.",
+        "W_M is read DOWN from S_L at L = 50 → $18/hour."
+      ],
+      "correct_rationale": "Hire 50 workers (MRP = MRC) and pay $18/hour (on S_L).",
+      "distractor_analysis": {
+        "B": "Reads wage off MRC instead of S_L.",
+        "C": "Competitive labor market outcome.",
+        "D": "Mixes L_M with W_C.",
+        "E": "Mixes L_C with W_M."
+      },
+      "exam_tip": "Monopsony: L from MRP = MRC, W from Supply!"
+    },
+    "stem": "For a monopsony, MRP intersects MRC at L = 50 workers, where MRC = $28 and MRP = $28. At L = 50 workers, the labor supply curve (S_L) is at $18/hour. MRP intersects S_L at L = 70 workers and W = $22/hour.\n\nHow many workers will the monopsony hire, and what wage will it pay?",
+    "choices": {
+      "A": "50 workers at $18/hour",
+      "B": "50 workers at $28/hour",
+      "C": "70 workers at $22/hour",
+      "D": "50 workers at $22/hour",
+      "E": "70 workers at $18/hour"
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 5 · 5.4 Monopsony Graph Reading (Wage & Employment)",
+    "explanations": {
+      "B": "Reads wage off MRC instead of S_L.",
+      "C": "Competitive labor market outcome.",
+      "D": "Mixes L_M with W_C.",
+      "E": "Mixes L_C with W_M.",
+      "A": "Hire 50 workers (MRP = MRC) and pay $18/hour (on S_L)."
+    },
+    "zhNote": "买方垄断：雇佣量看 MRP = MRC（50人），工资向下落到供给曲线 S_L 上读取（$18/小时）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony L_M and W_M"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-35",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.3 Least-Cost vs. Profit-Max Input Table",
+    "question_type": "numerical_calculation",
+    "difficulty": "hard",
+    "stimulus": "A firm sells output at $2/unit in a competitive market. Labor costs $10/worker and Capital costs $20/machine. Currently, MP_L = 15 and MP_K = 30.",
+    "question": "What is true about cost minimization and profit maximization at this input mix?",
+    "options": {
+      "A": "Cost IS minimized (MP_L/P_L = MP_K/P_K = 1.5), and profit IS NOT maximized (MRP/P = 3 > 1, so hire more of both).",
+      "B": "Both cost minimization and profit maximization are achieved.",
+      "C": "Cost is NOT minimized; hire more capital and less labor.",
+      "D": "Profit IS maximized, but cost is not minimized.",
+      "E": "Hire less of both labor and capital."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.3 Least-Cost Combination of Inputs",
+        "concept": "Checking Both Input Conditions"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "MP_L/P_L = 15/10 = 1.5; MP_K/P_K = 30/20 = 1.5 → Cost is minimized!",
+        "MRP_L/P_L = (15×$2)/$10 = 3 > 1; MRP_K/P_K = (30×$2)/$20 = 3 > 1 → Hire MORE of both to maximize profit."
+      ],
+      "correct_rationale": "Least-cost holds (1.5 = 1.5), but MRP/P = 3 > 1 means expanding both increases profit.",
+      "distractor_analysis": {
+        "B": "MRP/P = 3 ≠ 1.",
+        "C": "1.5 = 1.5, so mix ratio is already least-cost.",
+        "D": "Opposite.",
+        "E": "MRP > P means expand, not contract."
+      },
+      "exam_tip": "1) Check MP_L/P_L = MP_K/P_K (least-cost); 2) Check MRP/P = 1 (profit-max)."
+    },
+    "stem": "A firm sells output at $2/unit in a competitive market. Labor costs $10/worker and Capital costs $20/machine. Currently, MP_L = 15 and MP_K = 30.\n\nWhat is true about cost minimization and profit maximization at this input mix?",
+    "choices": {
+      "A": "Cost IS minimized (MP_L/P_L = MP_K/P_K = 1.5), and profit IS NOT maximized (MRP/P = 3 > 1, so hire more of both).",
+      "B": "Both cost minimization and profit maximization are achieved.",
+      "C": "Cost is NOT minimized; hire more capital and less labor.",
+      "D": "Profit IS maximized, but cost is not minimized.",
+      "E": "Hire less of both labor and capital."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 5 · 5.3 Least-Cost vs. Profit-Max Input Table",
+    "explanations": {
+      "B": "MRP/P = 3 ≠ 1.",
+      "C": "1.5 = 1.5, so mix ratio is already least-cost.",
+      "D": "Opposite.",
+      "E": "MRP > P means expand, not contract.",
+      "A": "Least-cost holds (1.5 = 1.5), but MRP/P = 3 > 1 means expanding both increases profit."
+    },
+    "zhNote": "MP_L/P_L = MP_K/P_K = 1.5（已实现成本最小化）；但 MRP/P = 1.5 × $2 = 3 > 1，故应同时增雇劳动与资本以实现利润最大化。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.3 Least-Cost Combination of Inputs",
+        "concept": "Checking Both Input Conditions"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-36",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.2 Labor Supply Shifter (Immigration)",
+    "question_type": "graph_analysis",
+    "difficulty": "easy",
+    "stimulus": "A large wave of skilled software engineers immigrates to Country A.",
+    "question": "In the competitive market for software engineers in Country A, what happens to labor supply, equilibrium wage, and equilibrium employment?",
+    "options": {
+      "A": "Labor supply shifts right; wage falls; employment rises.",
+      "B": "Labor supply shifts left; wage rises; employment falls.",
+      "C": "Labor demand shifts right; wage rises; employment rises.",
+      "D": "Both demand and supply shift left.",
+      "E": "Wage stays constant."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.2 Perfectly Competitive Factor (Labor) Market",
+        "concept": "Population/Immigration Shifter"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "More available workers shifts Labor Supply right → W* falls and L* rises."
+      ],
+      "correct_rationale": "Immigration shifts labor supply right, lowering W and raising L.",
+      "distractor_analysis": {
+        "B": "Opposite direction.",
+        "C": "Immigration shifts labor supply, not demand.",
+        "D": "Supply shifts right.",
+        "E": "Market wage adjusts downward."
+      },
+      "exam_tip": "More workers → S_L right → W↓, L↑."
+    },
+    "stem": "A large wave of skilled software engineers immigrates to Country A.\n\nIn the competitive market for software engineers in Country A, what happens to labor supply, equilibrium wage, and equilibrium employment?",
+    "choices": {
+      "A": "Labor supply shifts right; wage falls; employment rises.",
+      "B": "Labor supply shifts left; wage rises; employment falls.",
+      "C": "Labor demand shifts right; wage rises; employment rises.",
+      "D": "Both demand and supply shift left.",
+      "E": "Wage stays constant."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 5 · 5.2 Labor Supply Shifter (Immigration)",
+    "explanations": {
+      "B": "Opposite direction.",
+      "C": "Immigration shifts labor supply, not demand.",
+      "D": "Supply shifts right.",
+      "E": "Market wage adjusts downward.",
+      "A": "Immigration shifts labor supply right, lowering W and raising L."
+    },
+    "zhNote": "移民增加使熟练工程师劳动力供给曲线右移，均衡工资下降、雇佣量上升。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.2 Perfectly Competitive Factor (Labor) Market",
+        "concept": "Population/Immigration Shifter"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-37",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.1 MRP in Monopoly Output Market",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A monopolist hires 2 workers to produce 10 units sold at $12 each (TR = $120). Hiring a 3rd worker raises output to 14 units, which forces the monopolist to lower its price on all units to $10 (TR = $140).",
+    "question": "What is the Marginal Revenue Product (MRP) of the 3rd worker?",
+    "options": {
+      "A": "$20",
+      "B": "$40",
+      "C": "$48",
+      "D": "$140",
+      "E": "$4"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.1 Derived Demand & Factor Markets Overview",
+        "concept": "MRP = ΔTR / ΔL"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "TR(2) = 10 × $12 = $120.",
+        "TR(3) = 14 × $10 = $140.",
+        "MRP_3 = ΔTR / ΔL = $140 - $120 = $20."
+      ],
+      "correct_rationale": "MRP_3 = $140 - $120 = $20.",
+      "distractor_analysis": {
+        "B": "Multiplies MP (4) × new price ($10) = $40, ignoring the price cut on the first 10 units!",
+        "C": "Multiplies MP (4) × old price ($12).",
+        "D": "$140 is Total Revenue, not MRP.",
+        "E": "4 is MP_3 in units, not dollars."
+      },
+      "exam_tip": "For a monopolist in the output market, compute ΔTR = TR(L) - TR(L-1) directly—do NOT multiply MP × P!"
+    },
+    "stem": "A monopolist hires 2 workers to produce 10 units sold at $12 each (TR = $120). Hiring a 3rd worker raises output to 14 units, which forces the monopolist to lower its price on all units to $10 (TR = $140).\n\nWhat is the Marginal Revenue Product (MRP) of the 3rd worker?",
+    "choices": {
+      "A": "$20",
+      "B": "$40",
+      "C": "$48",
+      "D": "$140",
+      "E": "$4"
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 5 · 5.1 MRP in Monopoly Output Market",
+    "explanations": {
+      "B": "Multiplies MP (4) × new price ($10) = $40, ignoring the price cut on the first 10 units!",
+      "C": "Multiplies MP (4) × old price ($12).",
+      "D": "$140 is Total Revenue, not MRP.",
+      "E": "4 is MP_3 in units, not dollars.",
+      "A": "MRP_3 = $140 - $120 = $20."
+    },
+    "zhNote": "产品市场为垄断时，MRP 不能用 MP×P（会忽略前10单位降价损失），必须直接算 ΔTR = $140 - $120 = $20。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.1 Derived Demand & Factor Markets Overview",
+        "concept": "MRP = ΔTR / ΔL"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-38",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.2 Minimum Wage in Competitive Labor Market",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "In a competitive labor market, equilibrium is W = $12/hr and L = 500 workers. The government imposes a binding minimum wage of $15/hr. At $15/hr, firms demand 400 workers and 650 workers want to work.",
+    "question": "What is the resulting unemployment (surplus of labor), and how many workers are actually hired?",
+    "options": {
+      "A": "Unemployment = 250 workers; 400 workers are hired.",
+      "B": "Unemployment = 100 workers; 400 workers are hired.",
+      "C": "Unemployment = 150 workers; 500 workers are hired.",
+      "D": "Unemployment = 250 workers; 650 workers are hired.",
+      "E": "No unemployment."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.2 Perfectly Competitive Factor (Labor) Market",
+        "concept": "Competitive Minimum Wage Unemployment"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "At $15, firms hire min(Qd, Qs) = 400 workers.",
+        "Labor surplus (unemployment) = Qs - Qd = 650 - 400 = 250 workers."
+      ],
+      "correct_rationale": "400 workers are hired and 250 workers are unemployed.",
+      "distractor_analysis": {
+        "B": "100 is job loss from 500 to 400, not total unemployment at $15.",
+        "C": "500 was old equilibrium.",
+        "D": "Firms only hire Qd = 400.",
+        "E": "Binding floor above $12 creates a surplus."
+      },
+      "exam_tip": "Unemployment at a binding minimum wage = Q_s - Q_d (the full horizontal gap between S and D)."
+    },
+    "stem": "In a competitive labor market, equilibrium is W = $12/hr and L = 500 workers. The government imposes a binding minimum wage of $15/hr. At $15/hr, firms demand 400 workers and 650 workers want to work.\n\nWhat is the resulting unemployment (surplus of labor), and how many workers are actually hired?",
+    "choices": {
+      "A": "Unemployment = 250 workers; 400 workers are hired.",
+      "B": "Unemployment = 100 workers; 400 workers are hired.",
+      "C": "Unemployment = 150 workers; 500 workers are hired.",
+      "D": "Unemployment = 250 workers; 650 workers are hired.",
+      "E": "No unemployment."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 5 · 5.2 Minimum Wage in Competitive Labor Market",
+    "explanations": {
+      "B": "100 is job loss from 500 to 400, not total unemployment at $15.",
+      "C": "500 was old equilibrium.",
+      "D": "Firms only hire Qd = 400.",
+      "E": "Binding floor above $12 creates a surplus.",
+      "A": "400 workers are hired and 250 workers are unemployed."
+    },
+    "zhNote": "完全竞争市场 $15 最低工资下，厂商只雇佣 Qd = 400 人，失业（劳动力过剩）= Qs - Qd = 650 - 400 = 250 人。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.2 Perfectly Competitive Factor (Labor) Market",
+        "concept": "Competitive Minimum Wage Unemployment"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-39",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.4 Minimum Wage Raising Employment in Monopsony",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "",
+    "question": "Under what condition can a binding minimum wage INCREASE both the wage rate AND employment in a labor market?",
+    "options": {
+      "A": "When the labor market is a monopsony and the minimum wage is set between the monopsony wage (W_m) and the competitive wage (W_c).",
+      "B": "When the labor market is perfectly competitive.",
+      "C": "When the minimum wage is set below the monopsony wage.",
+      "D": "When labor supply is perfectly elastic.",
+      "E": "Never; minimum wages always reduce employment."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony Minimum Wage Exception"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "In a monopsony, a moderate minimum wage flattens MRC at W_min up to S_L, removing the monopsony's incentive to restrict hiring to keep wages low."
+      ],
+      "correct_rationale": "In monopsony, a minimum wage between W_m and W_c increases both W and L.",
+      "distractor_analysis": {
+        "B": "Competitive markets always lose employment under a binding minimum wage.",
+        "C": "Below W_m is non-binding.",
+        "D": "Horizontal supply means competitive, not monopsony.",
+        "E": "Monopsony is the classic AP Micro exception."
+      },
+      "exam_tip": "Monopsony + Minimum wage between W_m and W_c → W↑ AND L↑!"
+    },
+    "stem": "Under what condition can a binding minimum wage INCREASE both the wage rate AND employment in a labor market?",
+    "choices": {
+      "A": "When the labor market is a monopsony and the minimum wage is set between the monopsony wage (W_m) and the competitive wage (W_c).",
+      "B": "When the labor market is perfectly competitive.",
+      "C": "When the minimum wage is set below the monopsony wage.",
+      "D": "When labor supply is perfectly elastic.",
+      "E": "Never; minimum wages always reduce employment."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 5 · 5.4 Minimum Wage Raising Employment in Monopsony",
+    "explanations": {
+      "B": "Competitive markets always lose employment under a binding minimum wage.",
+      "C": "Below W_m is non-binding.",
+      "D": "Horizontal supply means competitive, not monopsony.",
+      "E": "Monopsony is the classic AP Micro exception.",
+      "A": "In monopsony, a minimum wage between W_m and W_c increases both W and L."
+    },
+    "zhNote": "只有在买方垄断劳动力市场中，将最低工资设在买方垄断工资 Wm 与竞争工资 Wc 之间时，才能同时提高工资和雇佣量。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony Minimum Wage Exception"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u5-40",
+    "unit": 5,
+    "unit_title": "Factor Markets",
+    "topic": "5.3 Factor Price Increase & Substitution",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "A firm is currently minimizing cost where MP_L / P_L = MP_K / P_K. Suddenly, the rental price of Capital (P_K) doubles while P_L stays constant.",
+    "question": "How should the firm adjust its input mix to restore cost minimization?",
+    "options": {
+      "A": "Use more Labor and less Capital until MP_L / P_L = MP_K / P_K again.",
+      "B": "Use more Capital and less Labor.",
+      "C": "Keep the mix unchanged.",
+      "D": "Shut down.",
+      "E": "Double its use of both inputs."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.3 Least-Cost Combination of Inputs",
+        "concept": "Input Substitution When P_K Rises"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "When P_K doubles, MP_K / P_K is cut in half, so MP_L / P_L > MP_K / P_K.",
+        "Labor now gives more output per dollar, so substitute Labor for Capital."
+      ],
+      "correct_rationale": "Substitute toward Labor (higher MP/P) and away from Capital.",
+      "distractor_analysis": {
+        "B": "Capital is now twice as expensive per unit of output.",
+        "C": "Equality is broken when P_K doubles.",
+        "D": "Not implied.",
+        "E": "Should reduce relatively expensive capital."
+      },
+      "exam_tip": "P_K↑ → MP_K/P_K↓ → Use more L, less K."
+    },
+    "stem": "A firm is currently minimizing cost where MP_L / P_L = MP_K / P_K. Suddenly, the rental price of Capital (P_K) doubles while P_L stays constant.\n\nHow should the firm adjust its input mix to restore cost minimization?",
+    "choices": {
+      "A": "Use more Labor and less Capital until MP_L / P_L = MP_K / P_K again.",
+      "B": "Use more Capital and less Labor.",
+      "C": "Keep the mix unchanged.",
+      "D": "Shut down.",
+      "E": "Double its use of both inputs."
+    },
+    "answer": "A",
+    "unitTag": "Unit 5",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 5 · 5.3 Factor Price Increase & Substitution",
+    "explanations": {
+      "B": "Capital is now twice as expensive per unit of output.",
+      "C": "Equality is broken when P_K doubles.",
+      "D": "Not implied.",
+      "E": "Should reduce relatively expensive capital.",
+      "A": "Substitute toward Labor (higher MP/P) and away from Capital."
+    },
+    "zhNote": "资本租金 P_K 翻倍使 MP_K/P_K 减半并低于 MP_L/P_L，厂商应多雇劳动、少用资本以恢复成本最小化。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.3 Least-Cost Combination of Inputs",
+        "concept": "Input Substitution When P_K Rises"
+      }
+    ]
+  },
+  {
     "id": "gen-mcq-u6-01",
     "unit": 6,
     "unit_title": "Market Failure and the Role of Government",
@@ -11933,6 +15226,664 @@
         "file": "knowledge_base/unit6_market_failure_government.md",
         "section": "6.1 Socially Efficient and Inefficient Market Outcomes",
         "concept": "Moral Hazard"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-31",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.2 Measuring MEB/MEC on Externality Graph (Chief Reader Pitfall)",
+    "question_type": "numerical_calculation",
+    "difficulty": "hard",
+    "stimulus": "On a positive consumption externality graph, MPB intersects MPC (= MSC) at Q_mkt = 40 and P_mkt = $5. MSB intersects MSC (= MPC) at Q_soc = 60 and P_soc = $7. At Q = 60, MPB = $4.",
+    "question": "What is the Marginal External Benefit (MEB) per unit?",
+    "options": {
+      "A": "$3 (vertical distance MSB - MPB = $7 - $4 at Q = 60)",
+      "B": "$2 (difference between equilibrium prices $7 - $5)",
+      "C": "$7",
+      "D": "$5",
+      "E": "$20"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 6: MEB Vertical Gap"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "MEB is ALWAYS the vertical distance between MSB and MPB at the SAME quantity.",
+        "At Q = 60: MSB = $7 and MPB = $4 → MEB = $7 - $4 = $3."
+      ],
+      "correct_rationale": "MEB = MSB - MPB at the same quantity = $7 - $4 = $3.",
+      "distractor_analysis": {
+        "B": "Subtracting P_soc ($7) - P_mkt ($5) = $2 is the #1 Chief Reader mistake on this question!",
+        "C": "$7 is P_soc.",
+        "D": "$5 is P_mkt.",
+        "E": "20 is Q_soc - Q_mkt."
+      },
+      "exam_tip": "Chief Reader Pitfall (2022 S1 Q2b): NEVER subtract P_soc - P_mkt to get MEB/MEC—measure vertically at one Q!"
+    },
+    "stem": "On a positive consumption externality graph, MPB intersects MPC (= MSC) at Q_mkt = 40 and P_mkt = $5. MSB intersects MSC (= MPC) at Q_soc = 60 and P_soc = $7. At Q = 60, MPB = $4.\n\nWhat is the Marginal External Benefit (MEB) per unit?",
+    "choices": {
+      "A": "$3 (vertical distance MSB - MPB = $7 - $4 at Q = 60)",
+      "B": "$2 (difference between equilibrium prices $7 - $5)",
+      "C": "$7",
+      "D": "$5",
+      "E": "$20"
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 6 · 6.2 Measuring MEB/MEC on Externality Graph (Chief Reader Pitfall)",
+    "explanations": {
+      "B": "Subtracting P_soc ($7) - P_mkt ($5) = $2 is the #1 Chief Reader mistake on this question!",
+      "C": "$7 is P_soc.",
+      "D": "$5 is P_mkt.",
+      "E": "20 is Q_soc - Q_mkt.",
+      "A": "MEB = MSB - MPB at the same quantity = $7 - $4 = $3."
+    },
+    "zhNote": "2022 S1 Q2b 阅卷官高频陷阱：MEB/MEC 必须是同一产量下 MSB 与 MPB（或 MSC 与 MPC）的垂直距离（$7-$4=$3），绝不是两个均衡价格之差（$7-$5=$2）！",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfall 6: MEB Vertical Gap"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-32",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.2 Identifying Externality Graph Curves",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "In a market graph, the Marginal Social Cost (MSC) curve lies parallel and ABOVE the Marginal Private Cost (MPC) curve, while MSB = MPB.",
+    "question": "What type of market failure is shown, and how does Q_mkt compare to Q_soc?",
+    "options": {
+      "A": "Negative production externality; Q_mkt > Q_soc (overproduction).",
+      "B": "Positive production externality; Q_mkt < Q_soc.",
+      "C": "Negative consumption externality; Q_mkt > Q_soc.",
+      "D": "Positive consumption externality; Q_mkt < Q_soc.",
+      "E": "Public good; underprovision."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "MSC > MPC Graph"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "MSC > MPC with MSB = MPB indicates an external production cost (negative production externality).",
+        "MPB = MPC occurs at a larger quantity than MSB = MSC → Q_mkt > Q_soc."
+      ],
+      "correct_rationale": "MSC > MPC = Negative production externality → overproduction.",
+      "distractor_analysis": {
+        "B": "Positive production externality has MSC < MPC.",
+        "C": "Consumption externalities shift MSB relative to MPB.",
+        "D": "Positive consumption has MSB > MPB.",
+        "E": "Different market failure."
+      },
+      "exam_tip": "Cost curves (MSC/MPC) = Production externality; Benefit curves (MSB/MPB) = Consumption externality."
+    },
+    "stem": "In a market graph, the Marginal Social Cost (MSC) curve lies parallel and ABOVE the Marginal Private Cost (MPC) curve, while MSB = MPB.\n\nWhat type of market failure is shown, and how does Q_mkt compare to Q_soc?",
+    "choices": {
+      "A": "Negative production externality; Q_mkt > Q_soc (overproduction).",
+      "B": "Positive production externality; Q_mkt < Q_soc.",
+      "C": "Negative consumption externality; Q_mkt > Q_soc.",
+      "D": "Positive consumption externality; Q_mkt < Q_soc.",
+      "E": "Public good; underprovision."
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 6 · 6.2 Identifying Externality Graph Curves",
+    "explanations": {
+      "B": "Positive production externality has MSC < MPC.",
+      "C": "Consumption externalities shift MSB relative to MPB.",
+      "D": "Positive consumption has MSB > MPB.",
+      "E": "Different market failure.",
+      "A": "MSC > MPC = Negative production externality → overproduction."
+    },
+    "zhNote": "MSC 位于 MPC 上方（且 MSB=MPB）代表负生产外部性，市场产量 Q_mkt > 社会最优产量 Q_soc（过度生产）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "MSC > MPC Graph"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-33",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.2 Externality DWL Triangle Orientation",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "On a graph of a negative production externality (MSC > MPC), the market produces at Q_mkt (where MPB = MPC) instead of Q_soc (where MSB = MSC).",
+    "question": "Which triangle represents the Deadweight Loss (DWL)?",
+    "options": {
+      "A": "The triangle between MSC and MSB from Q_soc to Q_mkt, with its tip pointing left at Q_soc.",
+      "B": "The triangle between MSC and MPC from 0 to Q_soc.",
+      "C": "The triangle between MSB and MPC from Q_mkt to Q_soc, pointing right at Q_mkt.",
+      "D": "The area below MSB and above P_mkt.",
+      "E": "Zero, because MPB = MPC."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "DWL Triangle Tip Points to Q_soc"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "For units from Q_soc to Q_mkt, MSC > MSB, so total surplus falls by the triangle between MSC and MSB, pointing left to Q_soc."
+      ],
+      "correct_rationale": "DWL sits between MSC and MSB from Q_soc to Q_mkt, pointing to Q_soc.",
+      "distractor_analysis": {
+        "B": "Not DWL.",
+        "C": "Tip ALWAYS points to Q_soc, never Q_mkt.",
+        "D": "Describes consumer surplus.",
+        "E": "DWL > 0 whenever Q_mkt ≠ Q_soc."
+      },
+      "exam_tip": "Externality DWL tip ALWAYS points to Q_soc (where MSB = MSC)!"
+    },
+    "stem": "On a graph of a negative production externality (MSC > MPC), the market produces at Q_mkt (where MPB = MPC) instead of Q_soc (where MSB = MSC).\n\nWhich triangle represents the Deadweight Loss (DWL)?",
+    "choices": {
+      "A": "The triangle between MSC and MSB from Q_soc to Q_mkt, with its tip pointing left at Q_soc.",
+      "B": "The triangle between MSC and MPC from 0 to Q_soc.",
+      "C": "The triangle between MSB and MPC from Q_mkt to Q_soc, pointing right at Q_mkt.",
+      "D": "The area below MSB and above P_mkt.",
+      "E": "Zero, because MPB = MPC."
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 6 · 6.2 Externality DWL Triangle Orientation",
+    "explanations": {
+      "B": "Not DWL.",
+      "C": "Tip ALWAYS points to Q_soc, never Q_mkt.",
+      "D": "Describes consumer surplus.",
+      "E": "DWL > 0 whenever Q_mkt ≠ Q_soc.",
+      "A": "DWL sits between MSC and MSB from Q_soc to Q_mkt, pointing to Q_soc."
+    },
+    "zhNote": "外部性无谓损失（DWL）三角形的尖端永远指向社会最优产量 Q_soc（MSB=MSC 处）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "DWL Triangle Tip Points to Q_soc"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-34",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.3 Classifying Goods (2x2 Matrix)",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "A congested toll-free city bridge during rush hour allows anyone to drive onto it, and each extra car slows down all other drivers.",
+    "question": "During rush hour, how is this bridge classified?",
+    "options": {
+      "A": "Common resource (rival and non-excludable)",
+      "B": "Public good (non-rival and non-excludable)",
+      "C": "Club good (non-rival and excludable)",
+      "D": "Private good (rival and excludable)",
+      "E": "Natural monopoly"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.3 Types of Goods (Rivalry & Excludability)",
+        "concept": "Congested Bridge = Common Resource"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Toll-free = Non-excludable.",
+        "Congestion (each car slows others) = Rival.",
+        "Non-excludable + Rival = Common resource."
+      ],
+      "correct_rationale": "Congested and toll-free makes the bridge a common resource.",
+      "distractor_analysis": {
+        "B": "Uncongested toll-free bridge is a public good; congestion makes it rival!",
+        "C": "Requires a toll (excludable).",
+        "D": "Requires a toll (excludable).",
+        "E": "Cost structure, not good type."
+      },
+      "exam_tip": "Watch for 'congested' vs. 'uncrowded' on AP Micro questions—congestion turns non-rival into RIVAL!"
+    },
+    "stem": "A congested toll-free city bridge during rush hour allows anyone to drive onto it, and each extra car slows down all other drivers.\n\nDuring rush hour, how is this bridge classified?",
+    "choices": {
+      "A": "Common resource (rival and non-excludable)",
+      "B": "Public good (non-rival and non-excludable)",
+      "C": "Club good (non-rival and excludable)",
+      "D": "Private good (rival and excludable)",
+      "E": "Natural monopoly"
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 6 · 6.3 Classifying Goods (2x2 Matrix)",
+    "explanations": {
+      "B": "Uncongested toll-free bridge is a public good; congestion makes it rival!",
+      "C": "Requires a toll (excludable).",
+      "D": "Requires a toll (excludable).",
+      "E": "Cost structure, not good type.",
+      "A": "Congested and toll-free makes the bridge a common resource."
+    },
+    "zhNote": "不收费（非排他）且拥堵（每多一辆车都会降低他人通行效率=竞争性）的城市桥梁属于共有资源（Common Resource）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.3 Types of Goods (Rivalry & Excludability)",
+        "concept": "Congested Bridge = Common Resource"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-35",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.5 Income Distribution & Tax Type",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "A city charges a flat $200 annual vehicle registration fee to every car-owning household. Household X earns $20,000/yr and Household Y earns $100,000/yr; each owns 1 car.",
+    "question": "With respect to household income, how is this $200 flat fee classified?",
+    "options": {
+      "A": "Regressive, because Household X pays 1.0% of income while Household Y pays 0.2% of income.",
+      "B": "Proportional, because both pay $200.",
+      "C": "Progressive, because Household Y has higher income.",
+      "D": "Pigouvian, because it equals MEC.",
+      "E": "Neutral, because it is a lump-sum fee."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.5 Income Inequality & Taxation",
+        "concept": "Flat Dollar Tax = Regressive"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Average tax rate = Tax / Income: X pays $200/$20,000 = 1.0%; Y pays $200/$100,000 = 0.2%.",
+        "Average tax rate falls as income rises → Regressive."
+      ],
+      "correct_rationale": "Flat dollar fees take a larger % of lower incomes → Regressive.",
+      "distractor_analysis": {
+        "B": "Proportional means equal PERCENTAGE of income, not equal dollars.",
+        "C": "Average tax rate falls with income.",
+        "D": "Unrelated to externality size.",
+        "E": "In tax incidence, lump-sum dollar fees are regressive with respect to income."
+      },
+      "exam_tip": "Flat % of income = Proportional; Flat $ amount = Regressive!"
+    },
+    "stem": "A city charges a flat $200 annual vehicle registration fee to every car-owning household. Household X earns $20,000/yr and Household Y earns $100,000/yr; each owns 1 car.\n\nWith respect to household income, how is this $200 flat fee classified?",
+    "choices": {
+      "A": "Regressive, because Household X pays 1.0% of income while Household Y pays 0.2% of income.",
+      "B": "Proportional, because both pay $200.",
+      "C": "Progressive, because Household Y has higher income.",
+      "D": "Pigouvian, because it equals MEC.",
+      "E": "Neutral, because it is a lump-sum fee."
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 6 · 6.5 Income Distribution & Tax Type",
+    "explanations": {
+      "B": "Proportional means equal PERCENTAGE of income, not equal dollars.",
+      "C": "Average tax rate falls with income.",
+      "D": "Unrelated to externality size.",
+      "E": "In tax incidence, lump-sum dollar fees are regressive with respect to income.",
+      "A": "Flat dollar fees take a larger % of lower incomes → Regressive."
+    },
+    "zhNote": "固定金额税费（如每人/每车 $200）对收入而言属于累退税（Regressive），因为低收入者税负占收入比例（1%）高于高收入者（0.2%）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.5 Income Inequality & Taxation",
+        "concept": "Flat Dollar Tax = Regressive"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-36",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.2 Correcting Positive Externality With Subsidy",
+    "question_type": "graph_analysis",
+    "difficulty": "medium",
+    "stimulus": "Flu shots generate a positive consumption externality (MSB > MPB). Currently, 2 million shots are administered, whereas the socially optimal quantity is 3 million.",
+    "question": "If the government gives a per-unit subsidy equal to the Marginal External Benefit (MEB) at 3 million shots, what happens?",
+    "options": {
+      "A": "Quantity rises to 3 million and deadweight loss is eliminated.",
+      "B": "Quantity falls below 2 million.",
+      "C": "A lump-sum subsidy would achieve the same 3 million.",
+      "D": "Quantity rises above 3 million.",
+      "E": "MSC shifts upward."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "Optimal Pigouvian Subsidy"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "A per-unit subsidy equal to MEB at Q_soc aligns private incentives with social optimum, expanding Q from 2M to 3M and eliminating DWL."
+      ],
+      "correct_rationale": "Per-unit subsidy = MEB moves Q_mkt to Q_soc and eliminates DWL.",
+      "distractor_analysis": {
+        "B": "Subsidies increase quantity.",
+        "C": "Lump-sum subsidies don't shift MC/MPB.",
+        "D": "Subsidy = MEB hits Q_soc exactly.",
+        "E": "MSC doesn't shift up."
+      },
+      "exam_tip": "Per-unit tax = MEC fixes negative externality; Per-unit subsidy = MEB fixes positive externality."
+    },
+    "stem": "Flu shots generate a positive consumption externality (MSB > MPB). Currently, 2 million shots are administered, whereas the socially optimal quantity is 3 million.\n\nIf the government gives a per-unit subsidy equal to the Marginal External Benefit (MEB) at 3 million shots, what happens?",
+    "choices": {
+      "A": "Quantity rises to 3 million and deadweight loss is eliminated.",
+      "B": "Quantity falls below 2 million.",
+      "C": "A lump-sum subsidy would achieve the same 3 million.",
+      "D": "Quantity rises above 3 million.",
+      "E": "MSC shifts upward."
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "GRAPH_ANALYSIS",
+    "skillLabel": "Unit 6 · 6.2 Correcting Positive Externality With Subsidy",
+    "explanations": {
+      "B": "Subsidies increase quantity.",
+      "C": "Lump-sum subsidies don't shift MC/MPB.",
+      "D": "Subsidy = MEB hits Q_soc exactly.",
+      "E": "MSC doesn't shift up.",
+      "A": "Per-unit subsidy = MEB moves Q_mkt to Q_soc and eliminates DWL."
+    },
+    "zhNote": "正消费外部性通过发放等于社会最优产量处 MEB 的从量补贴，使产量增至 300 万并消除无谓损失。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "Optimal Pigouvian Subsidy"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-37",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.3 Public Goods vs. Private Goods",
+    "question_type": "conceptual",
+    "difficulty": "easy",
+    "stimulus": "",
+    "question": "Which pair of characteristics defines a PURE PUBLIC GOOD?",
+    "options": {
+      "A": "Non-rival in consumption and non-excludable",
+      "B": "Rival in consumption and excludable",
+      "C": "Rival in consumption and non-excludable",
+      "D": "Non-rival in consumption and excludable",
+      "E": "Provided by a private monopoly"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.3 Types of Goods (Rivalry & Excludability)",
+        "concept": "Pure Public Good Definition"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Pure public goods are both non-rival and non-excludable (e.g., national defense, flood control)."
+      ],
+      "correct_rationale": "Non-rival + Non-excludable = Pure Public Good.",
+      "distractor_analysis": {
+        "B": "Private good.",
+        "C": "Common resource.",
+        "D": "Club good.",
+        "E": "Not a requirement (and monopolies usually exclude non-payers)."
+      },
+      "exam_tip": "Public good = Non-rival + Non-excludable."
+    },
+    "stem": "Which pair of characteristics defines a PURE PUBLIC GOOD?",
+    "choices": {
+      "A": "Non-rival in consumption and non-excludable",
+      "B": "Rival in consumption and excludable",
+      "C": "Rival in consumption and non-excludable",
+      "D": "Non-rival in consumption and excludable",
+      "E": "Provided by a private monopoly"
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 6 · 6.3 Public Goods vs. Private Goods",
+    "explanations": {
+      "B": "Private good.",
+      "C": "Common resource.",
+      "D": "Club good.",
+      "E": "Not a requirement (and monopolies usually exclude non-payers).",
+      "A": "Non-rival + Non-excludable = Pure Public Good."
+    },
+    "zhNote": "纯公共物品的两大特征：非竞争性（Non-rival）与非排他性（Non-excludable）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.3 Types of Goods (Rivalry & Excludability)",
+        "concept": "Pure Public Good Definition"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-38",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.5 Lorenz Curve Area & Gini Calculation",
+    "question_type": "numerical_calculation",
+    "difficulty": "medium",
+    "stimulus": "In Country L, the area between the 45-degree line and the Lorenz curve is 0.12, and the area below the Lorenz curve is 0.38.",
+    "question": "What is Country L's Gini coefficient?",
+    "options": {
+      "A": "0.24",
+      "B": "0.12",
+      "C": "0.316",
+      "D": "0.76",
+      "E": "0.50"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.5 Income Inequality & Taxation",
+        "concept": "Gini = A / (A + B)"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Area A = 0.12; Area B = 0.38 → A + B = 0.12 + 0.38 = 0.50.",
+        "Gini = A / (A + B) = 0.12 / 0.50 = 0.24."
+      ],
+      "correct_rationale": "Gini = 0.12 / (0.12 + 0.38) = 0.24.",
+      "distractor_analysis": {
+        "B": "Forgets to divide by A + B (0.50).",
+        "C": "Divides A / B (0.12 / 0.38) instead of A / (A + B).",
+        "D": "Computes B / (A + B).",
+        "E": "Total area under 45° line."
+      },
+      "exam_tip": "Watch out for the common trap: Gini = A / (A + B), NOT A / B!"
+    },
+    "stem": "In Country L, the area between the 45-degree line and the Lorenz curve is 0.12, and the area below the Lorenz curve is 0.38.\n\nWhat is Country L's Gini coefficient?",
+    "choices": {
+      "A": "0.24",
+      "B": "0.12",
+      "C": "0.316",
+      "D": "0.76",
+      "E": "0.50"
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 6 · 6.5 Lorenz Curve Area & Gini Calculation",
+    "explanations": {
+      "B": "Forgets to divide by A + B (0.50).",
+      "C": "Divides A / B (0.12 / 0.38) instead of A / (A + B).",
+      "D": "Computes B / (A + B).",
+      "E": "Total area under 45° line.",
+      "A": "Gini = 0.12 / (0.12 + 0.38) = 0.24."
+    },
+    "zhNote": "基尼系数 = A / (A + B) = 0.12 / (0.12 + 0.38) = 0.12 / 0.50 = 0.24，切勿错算成 A / B！",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.5 Income Inequality & Taxation",
+        "concept": "Gini = A / (A + B)"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-39",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.4 Lump-Sum vs. Per-Unit Tax on Externality",
+    "question_type": "conceptual",
+    "difficulty": "medium",
+    "stimulus": "",
+    "question": "Why is a lump-sum tax on a polluting steel mill ineffective at reducing pollution to the socially optimal level in the short run?",
+    "options": {
+      "A": "Because a lump-sum tax only increases Fixed Cost (and ATC) without shifting Marginal Private Cost (MPC), so the mill's profit-maximizing output Q_mkt stays unchanged.",
+      "B": "Because a lump-sum tax shifts MPC downward.",
+      "C": "Because steel mills do not maximize profit.",
+      "D": "Because lump-sum taxes are illegal.",
+      "E": "Because a lump-sum tax eliminates consumer surplus."
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.4 Government Intervention in Different Market Structures",
+        "concept": "Why Lump-Sum Tax Fails to Fix Externalities"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Output is chosen where MPB = MPC. Since a lump-sum tax leaves MPC unchanged, short-run output stays at Q_mkt > Q_soc."
+      ],
+      "correct_rationale": "Lump-sum taxes don't shift MPC, leaving Q_mkt unchanged.",
+      "distractor_analysis": {
+        "B": "Lump-sum taxes don't shift MPC at all.",
+        "C": "Firms still maximize profit.",
+        "D": "Not true.",
+        "E": "Price and Q don't change in the short run."
+      },
+      "exam_tip": "To change Q_mkt → must shift MC/MPC → must use a PER-UNIT tax!"
+    },
+    "stem": "Why is a lump-sum tax on a polluting steel mill ineffective at reducing pollution to the socially optimal level in the short run?",
+    "choices": {
+      "A": "Because a lump-sum tax only increases Fixed Cost (and ATC) without shifting Marginal Private Cost (MPC), so the mill's profit-maximizing output Q_mkt stays unchanged.",
+      "B": "Because a lump-sum tax shifts MPC downward.",
+      "C": "Because steel mills do not maximize profit.",
+      "D": "Because lump-sum taxes are illegal.",
+      "E": "Because a lump-sum tax eliminates consumer surplus."
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "CONCEPTUAL",
+    "skillLabel": "Unit 6 · 6.4 Lump-Sum vs. Per-Unit Tax on Externality",
+    "explanations": {
+      "B": "Lump-sum taxes don't shift MPC at all.",
+      "C": "Firms still maximize profit.",
+      "D": "Not true.",
+      "E": "Price and Q don't change in the short run.",
+      "A": "Lump-sum taxes don't shift MPC, leaving Q_mkt unchanged."
+    },
+    "zhNote": "一次性税（Lump-sum tax）只增加固定成本与 ATC，不移动边际私人成本 MPC，因此短期内无法减少污染产量。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.4 Government Intervention in Different Market Structures",
+        "concept": "Why Lump-Sum Tax Fails to Fix Externalities"
+      }
+    ]
+  },
+  {
+    "id": "gen-mcq-u6-40",
+    "unit": 6,
+    "unit_title": "Market Failure and the Role of Government",
+    "topic": "6.2 Coase Theorem Bargaining Range",
+    "question_type": "numerical_calculation",
+    "difficulty": "hard",
+    "stimulus": "A bakery's early-morning oven heat warms a neighboring florist's shop, imposing $300/week in flower spoilage. Installing a vent costs the bakery $180/week. Transaction costs are zero.",
+    "question": "If the bakery holds the legal right to run its ovens without a vent, what payment range from the florist to the bakery will result in the vent being installed?",
+    "options": {
+      "A": "Any payment between $180/week and $300/week",
+      "B": "Any payment between $0 and $180/week",
+      "C": "Any payment above $300/week",
+      "D": "No payment can achieve an agreement.",
+      "E": "Exactly $500/week"
+    },
+    "correct_answer": "A",
+    "knowledge_base_links": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "Coase Bargaining Range"
+      }
+    ],
+    "explanation": {
+      "step_by_step": [
+        "Bakery needs at least $180/week to cover the vent cost.",
+        "Florist is willing to pay up to $300/week to avoid $300 spoilage.",
+        "Any payment strictly between $180 and $300 makes both better off!"
+      ],
+      "correct_rationale": "Both benefit from a payment between $180 and $300/week.",
+      "distractor_analysis": {
+        "B": "Below $180, the bakery loses money installing the vent.",
+        "C": "Above $300, the florist prefers suffering the $300 spoilage.",
+        "D": "Since $180 < $300, bargaining succeeds.",
+        "E": "Exceeds florist's $300 harm."
+      },
+      "exam_tip": "Coase bargaining range = [Cost of abatement, Harm avoided]."
+    },
+    "stem": "A bakery's early-morning oven heat warms a neighboring florist's shop, imposing $300/week in flower spoilage. Installing a vent costs the bakery $180/week. Transaction costs are zero.\n\nIf the bakery holds the legal right to run its ovens without a vent, what payment range from the florist to the bakery will result in the vent being installed?",
+    "choices": {
+      "A": "Any payment between $180/week and $300/week",
+      "B": "Any payment between $0 and $180/week",
+      "C": "Any payment above $300/week",
+      "D": "No payment can achieve an agreement.",
+      "E": "Exactly $500/week"
+    },
+    "answer": "A",
+    "unitTag": "Unit 6",
+    "skillTag": "NUMERICAL_CALCULATION",
+    "skillLabel": "Unit 6 · 6.2 Coase Theorem Bargaining Range",
+    "explanations": {
+      "B": "Below $180, the bakery loses money installing the vent.",
+      "C": "Above $300, the florist prefers suffering the $300 spoilage.",
+      "D": "Since $180 < $300, bargaining succeeds.",
+      "E": "Exceeds florist's $300 harm.",
+      "A": "Both benefit from a payment between $180 and $300/week."
+    },
+    "zhNote": "科斯谈判区间：面包店至少需要 $180 弥补成本，花店最多愿付 $300 避免损失，故双方在 $180–$300/周之间均能达成协议。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/unit6_market_failure_government.md",
+        "section": "6.2 Externalities",
+        "concept": "Coase Bargaining Range"
       }
     ]
   }

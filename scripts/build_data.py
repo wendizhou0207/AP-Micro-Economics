@@ -127,6 +127,14 @@ def normalize_mcq(item: dict[str, Any], idx: int, source: str, year: int | None 
     if isinstance(q_type, str):
         q_type = q_type.lower().replace(" ", "_")
 
+    raw_pitfalls = item.get("common_pitfalls") or item.get("commonMistakes") or []
+    if isinstance(raw_pitfalls, str):
+        pitfalls = [raw_pitfalls.strip()] if raw_pitfalls.strip() else []
+    elif isinstance(raw_pitfalls, list):
+        pitfalls = [str(x).strip() for x in raw_pitfalls if str(x).strip()]
+    else:
+        pitfalls = []
+
     return {
         "id": item.get("id") or f"{source}-mcq-{idx}",
         "number": item.get("number") or idx,
@@ -151,6 +159,7 @@ def normalize_mcq(item: dict[str, Any], idx: int, source: str, year: int | None 
         "graphType": item.get("graphType") or infer_graph_type(unit_num, q_type, stem),
         "graphNote": item.get("graphDescription") or item.get("graph_description") or item.get("graphNote") or "",
         "images": item.get("images") or [],
+        "answerSource": item.get("answerSource") or "",
         "source": source,
         "year": year or item.get("year"),
     }
@@ -175,6 +184,14 @@ def normalize_frq(item: dict[str, Any], idx: int, source: str, year: int | None 
         })
     points = item.get("points") or item.get("totalPoints") or (sum(p.get("points", 1) for p in parts) if parts else (10 if is_long else 5))
 
+    raw_pitfalls = item.get("common_pitfalls") or item.get("commonMistakes") or []
+    if isinstance(raw_pitfalls, str):
+        pitfalls = [raw_pitfalls.strip()] if raw_pitfalls.strip() else []
+    elif isinstance(raw_pitfalls, list):
+        pitfalls = [str(x).strip() for x in raw_pitfalls if str(x).strip()]
+    else:
+        pitfalls = []
+
     return {
         "id": item.get("id") or f"{source}-frq-q{idx}",
         "number": item.get("number") or idx,
@@ -198,7 +215,8 @@ def normalize_frq(item: dict[str, Any], idx: int, source: str, year: int | None 
         "analysis": item.get("analysis") or "",
         "zhNote": item.get("zhNote") or "",
         "kbRefs": normalize_kb_refs(item.get("kbRefs") or item.get("knowledge_base_links") or [], unit_num),
-        "commonPitfalls": item.get("common_pitfalls") or [],
+        "commonPitfalls": pitfalls,
+        "chiefReaderNotes": item.get("chiefReaderNotes") or "",
         "graphImage": item.get("graphImage") or "",
         "graphDescription": item.get("graphDescription") or "",
         "graphType": item.get("graphType") or infer_graph_type(unit_num, str(item.get("question_types") or ""), str(item.get("title") or "")),
@@ -263,6 +281,14 @@ def make_exam_obj(
     badge_class: str = "badge-blue",
     year: int | None = None,
 ) -> dict[str, Any]:
+    raw_pitfalls = item.get("common_pitfalls") or item.get("commonMistakes") or []
+    if isinstance(raw_pitfalls, str):
+        pitfalls = [raw_pitfalls.strip()] if raw_pitfalls.strip() else []
+    elif isinstance(raw_pitfalls, list):
+        pitfalls = [str(x).strip() for x in raw_pitfalls if str(x).strip()]
+    else:
+        pitfalls = []
+
     return {
         "id": exam_id,
         "category": tags[0] if tags else "generated",
@@ -404,6 +430,7 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
     # 3. Past Official FRQs (data/frq/)
     frq_dir = DATA_DIR / "frq"
     frq_by_year: dict[int, list[dict[str, Any]]] = {}
+    frq_apac_by_year: dict[int, list[dict[str, Any]]] = {}
     frq_exam_entries: list[dict[str, Any]] = []
     if frq_dir.exists():
         for jf in sorted(frq_dir.glob("frq_*.json"), reverse=True):
@@ -417,15 +444,19 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
                 yr_int = int(ym.group(1)) if ym else None
             exam_id = (raw.get("id") if isinstance(raw, dict) else None) or f"past-{jf.stem}"
             title = (raw.get("title") if isinstance(raw, dict) else None) or jf.stem.replace("_", " ").upper()
+            is_apac = "apac" in jf.stem.lower() or (isinstance(raw, dict) and str(raw.get("set", "")).upper() == "APAC")
             normed = [normalize_frq(it, i, source="past", year=yr_int) for i, it in enumerate(items, 1)]
             all_frqs.extend(normed)
-            if yr_int and yr_int not in frq_by_year:
-                frq_by_year[yr_int] = normed
+            if yr_int:
+                if is_apac:
+                    frq_apac_by_year[yr_int] = normed
+                elif yr_int not in frq_by_year:
+                    frq_by_year[yr_int] = normed
             frq_exam_entries.append(
                 make_exam_obj(
                     exam_id=exam_id,
                     title=title,
-                    subtitle=f"{len(normed)} Official Free-Response Questions (20 pts · 60 min)",
+                    subtitle=f"{len(normed)} Official Free-Response Questions ({'APAC' if is_apac else 'North America'} · 20 pts)",
                     mcqs=[],
                     frqs=normed,
                     tags=["past-frq"],
@@ -435,10 +466,11 @@ def collect_data_files() -> tuple[dict[str, Any], list[dict[str, Any]], list[dic
                 )
             )
 
-    # 4. Pair matching Official MCQ + Official FRQ into Official Full Exams (e.g. 2017)
-    for yr in sorted(set(mcq_by_year.keys()) & set(frq_by_year.keys()), reverse=True):
+    # 4. Pair matching Official MCQ + Official FRQ into Official Full Exams (2012–2025, preferring APAC FRQ)
+    all_frq_years = set(frq_by_year.keys()) | set(frq_apac_by_year.keys())
+    for yr in sorted(set(mcq_by_year.keys()) & all_frq_years, reverse=True):
         m_list = mcq_by_year[yr]
-        f_list = frq_by_year[yr]
+        f_list = frq_apac_by_year.get(yr) or frq_by_year[yr]
         full_id = f"official-full-{yr}"
         exams[full_id] = make_exam_obj(
             exam_id=full_id,

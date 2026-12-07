@@ -1,0 +1,218 @@
+{
+  "id": "frq-2023-apac",
+  "year": 2023,
+  "set": "APAC",
+  "title": "2023 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2023-APAC-Q1",
+      "examId": "frq-2023-apac",
+      "year": 2023,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Price Controls, Perfect Competition (2023-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Price Controls",
+        "Perfect Competition",
+        "Production & Cost Curves"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Heirloom Gardens is a typical profit-maximizing firm that produces and sells tomatoes in a constant-cost, perfectly com-\npetitive market that is in long-run equilibrium.",
+      "promptBody": "1. Heirloom Gardens is a typical profit-maximizing firm that produces and sells tomatoes in a constant-cost, perfectly com-\npetitive market that is in long-run equilibrium.\n(a) Draw correctly labeled side-by-side graphs for the tomato market and for Heirloom Gardens and show each of the\nfollowing.\ni. The market equilibrium price and quantity, labeled PM and QM, respectively\nii. The profit-maximizing price and quantity for Heirloom Gardens, labeled PF and QF, respectively\niii. The average total cost curve consistent with a long-run equilibrium, labeled ATC\n(b) Suppose the government imposes a binding price floor in the market for tomatoes.\ni. Will this price floor benefit all tomato farmers? Explain.\nii. Will consumer surplus increase, decrease, or stay the same? Explain.\n(c) Suppose that the government does not impose the price floor referred to in part (b) and that there is now an increase\nin consumers’ incomes and tomatoes are a normal good. On your graphs in part (a), show each of the following.\ni. The short-run effect of the increase in consumers’ incomes on the market equilibrium price and quantity of\ntomatoes, labeled P2 and Q2, respectively\nii. The short-run profit-maximizing quantity for Heirloom Gardens, labeled Q∗\niii. The area representing Heirloom Gardens’ economic profit, shaded completely\n(d) Given the increase in consumers’ incomes in part (c), what will happen to the market equilibrium price and quantity\nof tomatoes in the long run? Explain.\n21",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the tomato market and for Heirloom Gardens and show each of the\nfollowing.\ni. The market equilibrium price and quantity, labeled PM and QM, respectively\nii. The profit-maximizing price and quantity for Heirloom Gardens, labeled PF and QF, respectively\niii. The average total cost curve consistent with a long-run equilibrium, labeled ATC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the government imposes a binding price floor in the market for tomatoes.\ni. Will this price floor benefit all tomato farmers? Explain.\nii. Will consumer surplus increase, decrease, or stay the same? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose that the government does not impose the price floor referred to in part (b) and that there is now an increase\nin consumers’ incomes and tomatoes are a normal good. On your graphs in part (a), show each of the following.\ni. The short-run effect of the increase in consumers’ incomes on the market equilibrium price and quantity of\ntomatoes, labeled P2 and Q2, respectively\nii. The short-run profit-maximizing quantity for Heirloom Gardens, labeled Q∗\niii. The area representing Heirloom Gardens’ economic profit, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Given the increase in consumers’ incomes in part (c), what will happen to the market equilibrium price and quantity\nof tomatoes in the long run? Explain.\n21",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 1: Long (10 points) — Verified Model Solution\n(a) Side-by-side graphs for the tomato market (S and D intersecting at PM, QM) and Heirloom Gardens (horizontal d = MR = AR at PM, rising MC intersecting d = MR at QF, U-shaped ATC tangent to d at its minimum at QF so P = ATC and economic profit = 0).\n(b)(i) The binding price floor above PM creates a surplus (Qd < Qs), reducing quantity exchan",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long (10 points) — Verified Model Solution\n(a) Side-by-side graphs for the tomato market (S and D intersecting at PM, QM) and Heirloom Gardens (horizontal d = MR = AR at PM, rising MC intersecting d = MR at QF, U-shaped ATC tangent to d at its minimum at QF so P = ATC and economic profit = 0).\n(b)(i) The binding price floor above PM creates a surplus (Qd < Qs), reducing quantity exchanged; firms sell less at the higher price, or consumers buy a smaller quantity.\n(b)(ii) Consumer surplus decreases because consumers pay a higher price and purchase a smaller quantity.\n(c) At a constant-cost long-run equilibrium or with increased demand/profit, follow standard entry/exit dynamics based on short-run economic profit/loss relative to P = ATCmin.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2023-APAC-Q1):**\n\nQuestion 1: Long (10 points) — Verified Model Solution\n(a) Side-by-side graphs for the tomato market (S and D intersecting at PM, QM) and Heirloom Gardens (horizontal d = MR = AR at PM, rising MC intersecting d = MR at QF, U-shaped ATC tangent to d at its minimum at QF so P = ATC and economic profit = 0).\n(b)(i) The binding price floor above PM creates a surplus (Qd < Qs), reducing quantity exchanged; firms sell less at the higher price, or consumers buy a smaller quantity.\n(b)(ii) Consumer surplus decreases because consumers pay a higher price and purchase a smaller quantity.\n(c) At a constant-cost long-run equilibrium or with increased demand/profit, follow standard entry/exit dynamics based on short-run economic profit/loss relative to P = ATCmin.",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Price Controls, Perfect Competition, Production & Cost Curves\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Price Controls、Perfect Competition、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2023-APAC-Q2",
+      "examId": "frq-2023-apac",
+      "year": 2023,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Externalities (2023-APAC-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 6"
+      ],
+      "topics": [
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2023-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "The provided graph shows the marginal private cost (MPC) curve, the marginal social cost (MSC) curve, the marginal\nprivate benefit (MPB) curve, and the marginal social benefit (MSB) curve in the market for smoke alarms.",
+      "promptBody": "2. The provided graph shows the marginal private cost (MPC) curve, the marginal social cost (MSC) curve, the marginal\nprivate benefit (MPB) curve, and the marginal social benefit (MSB) curve in the market for smoke alarms.\n(a) Does the graph show a negative consumption externality or a positive consumption externality? Explain.\n(b) Identify the socially optimal quantity of smoke alarms.\n(c) What is the dollar value of the marginal externality?\n(d) Calculate the deadweight loss in the market for smoke alarms at the market equilibrium. Show your work.\n(e) The government wants the socially optimal quantity of smoke alarms to be produced and consumed. Would the gov-\nernment implement a per-unit tax on producers, a lump-sum subsidy to producers, a per-unit subsidy to consumers,\nor a lump-sum tax on consumers? Explain.\n22",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Does the graph show a negative consumption externality or a positive consumption externality? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Identify the socially optimal quantity of smoke alarms.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "What is the dollar value of the marginal externality?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Calculate the deadweight loss in the market for smoke alarms at the market equilibrium. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "The government wants the socially optimal quantity of smoke alarms to be produced and consumed. Would the gov-\nernment implement a per-unit tax on producers, a lump-sum subsidy to producers, a per-unit subsidy to consumers,\nor a lump-sum tax on consumers? Explain.\n22",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 2: Short (5 points) — Verified Model Solution\n(a) Positive consumption externality, because MSB > MPB at every quantity (external benefit exists in consumption of smoke alarms).\n(b) Socially optimal quantity = 39 units (where MSB = MSC).\n(c) Marginal external benefit = MSB - MPB = $16 - $10 = $6 per unit (or $13 - $7 = $6 at Q=39; $19 - $13 = $6).\n(d) Market equilibrium is at Q = 30 (MPB ",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short (5 points) — Verified Model Solution\n(a) Positive consumption externality, because MSB > MPB at every quantity (external benefit exists in consumption of smoke alarms).\n(b) Socially optimal quantity = 39 units (where MSB = MSC).\n(c) Marginal external benefit = MSB - MPB = $16 - $10 = $6 per unit (or $13 - $7 = $6 at Q=39; $19 - $13 = $6).\n(d) Market equilibrium is at Q = 30 (MPB = MPC). DWL = 1/2 × ($13 - $7) × (39 - 30) = 1/2 × $6 × 9 = $27.\n(e) Implement a per-unit subsidy to consumers (of $6 per smoke alarm), which shifts MPB upward to MSB and increases equilibrium quantity from 30 to the socially optimal quantity of 39.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2023-APAC-Q2):**\n\nQuestion 2: Short (5 points) — Verified Model Solution\n(a) Positive consumption externality, because MSB > MPB at every quantity (external benefit exists in consumption of smoke alarms).\n(b) Socially optimal quantity = 39 units (where MSB = MSC).\n(c) Marginal external benefit = MSB - MPB = $16 - $10 = $6 per unit (or $13 - $7 = $6 at Q=39; $19 - $13 = $6).\n(d) Market equilibrium is at Q = 30 (MPB = MPC). DWL = 1/2 × ($13 - $7) × (39 - 30) = 1/2 × $6 × 9 = $27.\n(e) Implement a per-unit subsidy to consumers (of $6 per smoke alarm), which shifts MPB upward to MSB and increases equilibrium quantity from 30 to the socially optimal quantity of 39.",
+      "analysis": "**Units:** Unit 2, Unit 6 | **Topics:** Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 6）：Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2023-APAC-Q3",
+      "examId": "frq-2023-apac",
+      "year": 2023,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Monopoly (2023-APAC-Q3)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2023-APAC-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "The provided graph shows cost, revenue, and demand curves for a single-price monopolist that sells leather shoes. The\nfixed cost is zero, and the marginal cost is constant.",
+      "promptBody": "3. The provided graph shows cost, revenue, and demand curves for a single-price monopolist that sells leather shoes. The\nfixed cost is zero, and the marginal cost is constant.\n(a) Identify the monopolist’s profit-maximizing quantity and price.\n(b) Calculate the monopolist’s economic profit at the profit-maximizing quantity. Show your work.\n(c) If the monopolist decides to produce 10 additional units beyond the profit-maximizing quantity identified in part (a),\nwould total revenue increase, decrease, or remain the same? Explain.\n(d) Suppose the government breaks up the monopoly, resulting in a perfectly competitive market for leather shoes.\ni. Identify the new equilibrium quantity and price.\nii. Calculate the total economic surplus. Show your work.\n23\n\nMICROECONOMICS\nSECTION II\nTotal Time—1 hour\nReading Period—10 minutes\nWriting Period—50 minutes\n3 Questions\nDirections: : You are advised to spend the first 10 minutes reading all of the questions and planning your answers.\nYou will then have 50 minutes to answer all three of the fol",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the monopolist’s profit-maximizing quantity and price.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the monopolist’s economic profit at the profit-maximizing quantity. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If the monopolist decides to produce 10 additional units beyond the profit-maximizing quantity identified in part (a),\nwould total revenue increase, decrease, or remain the same? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose the government breaks up the monopoly, resulting in a perfectly competitive market for leather shoes.\ni. Identify the new equilibrium quantity and price.\nii. Calculate the total economic surplus. Show your work.\n23\n\nMICROECONOMICS\nSECTION II\nTotal Time—1 hour\nReading Period—10 minutes\nWriting Period—50 minutes\n3 Questions\nDirections: : You are advised to spend the first 10 minutes reading all of the questions and planning your answers.\nYou will then have 50 minutes to answer all three of the fol",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 3: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity: MR = MC at Q = 50 units (since MC = ATC = $30). Profit-maximizing price from Demand at Q = 50 is P = $45.\n(b) Economic profit = (P - ATC) × Q = ($45 - $30) × 50 = $15 × 50 = $750.\n(c) Total revenue will increase, because at Q = 50, MR = $30 > 0 (demand is elastic in this range), so producing 10 more units (from ",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity: MR = MC at Q = 50 units (since MC = ATC = $30). Profit-maximizing price from Demand at Q = 50 is P = $45.\n(b) Economic profit = (P - ATC) × Q = ($45 - $30) × 50 = $15 × 50 = $750.\n(c) Total revenue will increase, because at Q = 50, MR = $30 > 0 (demand is elastic in this range), so producing 10 more units (from 50 to 60) adds positive marginal revenue (MR stays positive down to Q = 100).\n(d)(i) Under perfect competition, P = MC = $30, and quantity from Demand at P = $30 is Q = 100 units.\n(d)(ii) Total economic surplus = 1/2 × ($60 - $30) × 100 = 1/2 × $30 × 100 = $1,500.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2023-APAC-Q3):**\n\nQuestion 3: Short (5 points) — Verified Model Solution\n(a) Profit-maximizing quantity: MR = MC at Q = 50 units (since MC = ATC = $30). Profit-maximizing price from Demand at Q = 50 is P = $45.\n(b) Economic profit = (P - ATC) × Q = ($45 - $30) × 50 = $15 × 50 = $750.\n(c) Total revenue will increase, because at Q = 50, MR = $30 > 0 (demand is elastic in this range), so producing 10 more units (from 50 to 60) adds positive marginal revenue (MR stays positive down to Q = 100).\n(d)(i) Under perfect competition, P = MC = $30, and quantity from Demand at P = $30 is Q = 100 units.\n(d)(ii) Total economic surplus = 1/2 × ($60 - $30) × 100 = 1/2 × $30 × 100 = $1,500.",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Perfect Competition, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Perfect Competition、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

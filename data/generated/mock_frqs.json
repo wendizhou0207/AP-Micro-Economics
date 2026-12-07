@@ -671,5 +671,230 @@
       "Comparing MP (10) directly to wage ($36) instead of MRP ($40).",
       "Using AP instead of MP in the least-cost ratio."
     ]
+  },
+  {
+    "id": "gen-frq-10",
+    "number": 10,
+    "type": "Long FRQ",
+    "title": "Monopoly: Consumer Surplus, Per-Unit Tax vs. Price Ceiling & Revenue Maximization",
+    "suggestedMinutes": 25,
+    "points": 10,
+    "unitTag": "Unit 4",
+    "skillTag": "MONOPOLY",
+    "topics": [
+      "4.1 Imperfect Competition",
+      "4.2 Monopoly",
+      "2.3 Price Elasticity of Demand"
+    ],
+    "question_types": [
+      "graph_analysis",
+      "elasticity",
+      "numerical_calculation"
+    ],
+    "promptTitle": "SolarGrid Patented Micro-Inverter Monopoly",
+    "promptIntro": "SolarGrid holds a patent on a high-efficiency micro-inverter, making it the sole producer in the market. SolarGrid is currently maximizing profit in the short run and earning positive economic profit.",
+    "promptBody": "Use the monopoly model to analyze SolarGrid's profit-maximizing equilibrium, government regulation options, and revenue-maximizing output.",
+    "promptTask": "Answer parts (a) through (c) below. Clearly label all axes, curves, and points on your graph.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw a correctly labeled graph for SolarGrid showing: (i) Demand (D) and Marginal Revenue (MR) curves starting at the vertical axis; (ii) Marginal Cost (MC) and Average Total Cost (ATC) curves consistent with positive economic profit; (iii) Profit-maximizing quantity Q_M and price P_M; (iv) Completely shaded area of Consumer Surplus (CS).",
+        "points": 4,
+        "scoringGuidelines": "1 pt: Downward D and MR starting at vertical axis with MR below D. 1 pt: Rising MC intersecting MR at Q_M on horizontal axis. 1 pt: P_M on vertical axis from D above Q_M, with ATC below P_M at Q_M and MC passing through ATC_min. 1 pt: Completely shaded triangle below D and above P_M from 0 to Q_M.",
+        "graphRequirements": "Vertical axis = Price/Cost ($), Horizontal axis = Quantity (Q). D and MR start at vertical axis; MC intersects MR at Q_M; P_M on D above Q_M; ATC < P_M at Q_M; CS shaded below D and above P_M."
+      },
+      {
+        "part": "b",
+        "prompt": "Regulators want SolarGrid to produce the socially optimal quantity Q_C. (i) Could a per-unit tax induce SolarGrid to produce Q_C? Explain. (ii) On your graph from part (a), label a price ceiling P_C that would induce SolarGrid to produce Q_C, and label Q_C on the horizontal axis. (iii) At P_C, will SolarGrid earn positive economic profit if P_C lies above ATC at Q_C? Explain.",
+        "points": 3,
+        "scoringGuidelines": "1 pt: No, a per-unit tax shifts MC up/left, which decreases profit-maximizing output even further away from Q_C. 1 pt: P_C and Q_C labeled at D = MC intersection. 1 pt: Yes, because P_C > ATC at Q_C."
+      },
+      {
+        "part": "c",
+        "prompt": "Now suppose instead of maximizing profit, SolarGrid produces the quantity that maximizes TOTAL REVENUE. (i) If SolarGrid produces one additional unit beyond the revenue-maximizing quantity, would Marginal Revenue be positive, negative, or zero? Explain. (ii) At that higher output, if SolarGrid lowers its price by 10%, will quantity demanded increase by more than 10%, less than 10%, or exactly 10%?",
+        "points": 3,
+        "scoringGuidelines": "1 pt: Negative. 1 pt: Total revenue is maximized where MR = 0, so producing one more unit moves into the inelastic range where MR < 0 (TR falls). 1 pt: Increase by less than 10% (inelastic demand)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 10,
+      "breakdown": [
+        "Part (a): 4 points (D/MR from axis, MR=MC -> Q_M, P_M & ATC, Shaded CS)",
+        "Part (b): 3 points (Per-unit tax fails, P_C & Q_C at D=MC, Profit check)",
+        "Part (c): 3 points (MR negative + MR=0 explanation, <10% inelastic response)"
+      ]
+    },
+    "modelAnswer": "(a) [Graph] Downward-sloping D and MR starting at the vertical axis (MR twice as steep). Rising MC intersects MR at Q_M. Extending up from Q_M to D gives P_M. U-shaped ATC lies below P_M at Q_M with MC passing through ATC_min. CS is the shaded triangle below D and above P_M from Q = 0 to Q_M.\n(b) (i) No. A per-unit tax shifts SolarGrid's MC curve upward (leftward), which reduces its profit-maximizing quantity further below Q_C. (ii) P_C and Q_C are labeled at the intersection of D and MC. (iii) Yes, because P_C > ATC at Q_C.\n(c) (i) Marginal revenue would be negative, because total revenue is maximized where MR = 0; producing beyond that quantity puts the firm in the inelastic portion of demand where MR < 0 and total revenue declines. (ii) Quantity demanded will increase by less than 10% (demand is price inelastic).",
+    "analysis": "Modeled directly on the **2022 Set 1 Q1 Chief Reader Report** (Global Mean 4.09/10), targeting the exact three lowest-scoring checkpoints: (1) per-unit tax shifts MC up and worsens monopoly underproduction (only 10% pass rate), (2) TR-max occurs at $MR=0$, not $MR=MC$ (25% pass rate), and (3) starting D/MR at the vertical axis to bound CS (55% pass rate).",
+    "zhNote": "直击 2022 Set 1 Q1 阅卷官低分陷阱：1) 垄断图 D 与 MR 必须从纵轴出发以便完整阴影标出消费者剩余 CS；2) 对垄断征从量税会使 MC 上移、产量更低（偏离 Q_C 更远）；3) 总收益最大化在 MR=0，超过该产量后进入缺乏弹性区间，MR < 0，降价 10% 需求量增幅小于 10%。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfalls 1, 2, 3 (Monopoly Tax, MR=0, Vertical Axis)"
+      },
+      {
+        "file": "knowledge_base/unit4_imperfect_competition.md",
+        "section": "4.2 Monopoly",
+        "concept": "Monopoly CS, Price Ceiling & TR Max"
+      }
+    ],
+    "common_pitfalls": [
+      "Floating D and MR away from the vertical axis, leaving CS unclosed.",
+      "Claiming a per-unit tax moves a monopoly toward Q_soc.",
+      "Confusing MR = MC (profit max) with MR = 0 (revenue max)."
+    ]
+  },
+  {
+    "id": "gen-frq-11",
+    "number": 11,
+    "type": "Short FRQ",
+    "title": "Positive Consumption Externality, Derived Demand & Monopsony",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 6",
+    "skillTag": "EXT-FACTOR",
+    "topics": [
+      "6.2 Externalities",
+      "5.2 Changes in Factor Demand",
+      "5.4 Monopsonistic Markets"
+    ],
+    "question_types": [
+      "externalities",
+      "factor_markets",
+      "numerical_calculation"
+    ],
+    "promptTitle": "NutriBerry Positive Externality & Labor Market",
+    "promptIntro": "BerryCo grows and sells blueberries in a perfectly competitive product market. Consuming blueberries generates a positive consumption externality. At the current market equilibrium (MPB = MPC), price is $6/lb and quantity is 500 lbs. At the socially optimal quantity (MSB = MSC) of 700 lbs, MSB = MSC = $8/lb, while MPB = $5/lb.",
+    "promptBody": "BerryCo hires workers in a perfectly competitive labor market at a wage of $24/hour, and the marginal product of the last worker hired is 5 lbs/hour.",
+    "promptTask": "Answer parts (a) through (d) below. Show your work for all calculations.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Identify the dollar value of the Marginal External Benefit (MEB) per pound of blueberries at 700 lbs. Show your work.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: MEB = $3/lb (MSB - MPB = $8 - $5 = $3, measured as the vertical distance between MSB and MPB at Q_soc = 700 lbs)."
+      },
+      {
+        "part": "b",
+        "prompt": "Calculate the change in BerryCo's hourly profit from hiring the last worker at the competitive market equilibrium price of $6/lb. Show your work.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: ΔProfit = MRP - MFC = ($6 × 5) - $24 = $30 - $24 = $6/hour."
+      },
+      {
+        "part": "c",
+        "prompt": "Suppose the government gives consumers a $3/lb per-unit subsidy for buying blueberries. Explain how this subsidy affects BerryCo's Marginal Revenue Product of Labor (MRP_L) curve.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: The consumer subsidy increases consumer demand for blueberries, which raises the market price of blueberries, shifting BerryCo's MRP_L curve up/right."
+      },
+      {
+        "part": "d",
+        "prompt": "Now suppose BerryCo becomes the sole employer of farmworkers in the region (a monopsony). Compared to the competitive labor market, will the number of workers BerryCo hires increase, decrease, or stay the same? Explain using Marginal Factor Cost (MFC / MRC).",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Decrease. 1 pt: A monopsony faces an upward-sloping labor supply curve and must pay a higher wage to all workers to hire an extra worker, so MFC > W (MFC lies above S_L), whereas MFC = W is constant in a competitive labor market; higher MFC leads to fewer workers hired."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 1 point (MEB = $8 - $5 = $3)",
+        "Part (b): 1 point (ΔProfit = $30 - $24 = $6)",
+        "Part (c): 1 point (Subsidy -> D↑ -> P↑ -> MRP↑)",
+        "Part (d): 2 points (Decrease + MFC > W vs constant MFC = W)"
+      ]
+    },
+    "modelAnswer": "(a) MEB is the vertical distance between MSB and MPB at a given quantity: $8 - $5 = $3 per pound.\n(b) MRP = P × MP = $6 × 5 = $30. MFC = Wage = $24. Change in hourly profit = $30 - $24 = $6/hour.\n(c) A per-unit subsidy to consumers increases consumer demand for blueberries, raising the market price received by BerryCo. Because MRP_L = MP_L × P, BerryCo's MRP_L curve shifts upward (to the right).\n(d) The number of workers hired will decrease. Unlike a competitive firm with constant MFC = W, a monopsony faces an upward-sloping labor supply curve and must raise the wage for all workers to hire an additional worker, making MFC > W (higher MFC), which incentivizes hiring fewer workers.",
+    "analysis": "Modeled on the **2022 Set 1 Q2 Chief Reader Report** (Mean 1.33/5): targets the vertical-gap MEB trap (50%), showing arithmetic on $\\Delta \\pi = MRP - MFC$ (34%), the full 3-step derived-demand causal chain (13%), and the $MRC > W$ monopsony explanation (8%).",
+    "zhNote": "直击 2022 Set 1 Q2 阅卷官三大易错点：1) MEB 是同一产量下 MSB 与 MPB 的垂直距离（$8-$5=$3），不能用两个均衡价格相减；2) 消费补贴传导链必须写全：补贴→需求增加→产品价格上升→MRP_L 右移；3) 买方垄断减雇必须写出 MRC > W（增雇一人需给所有人加薪）。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfalls 4, 5, 6 (Monopsony MRC>W, Derived Demand, MEB)"
+      },
+      {
+        "file": "knowledge_base/unit5_factor_markets.md",
+        "section": "5.4 Monopsony (Single Buyer of Labor)",
+        "concept": "Monopsony vs. Competitive Labor Market"
+      }
+    ],
+    "common_pitfalls": [
+      "Subtracting P_soc ($8) - P_mkt ($6) = $2 instead of MSB - MPB ($8 - $5 = $3).",
+      "Skipping 'market price rises' in the consumer subsidy -> MRP explanation.",
+      "Writing 'monopsony pays lower wage' without explaining MFC > W."
+    ]
+  },
+  {
+    "id": "gen-frq-12",
+    "number": 12,
+    "type": "Short FRQ",
+    "title": "Market Demand Summation, Perfectly Elastic Supply, PED & Discrete MB",
+    "suggestedMinutes": 13,
+    "points": 5,
+    "unitTag": "Unit 2",
+    "skillTag": "ELAST-MB",
+    "topics": [
+      "2.1 Demand",
+      "2.3 Price Elasticity of Demand",
+      "1.6 Marginal Analysis"
+    ],
+    "question_types": [
+      "graph_analysis",
+      "elasticity",
+      "numerical_calculation"
+    ],
+    "promptTitle": "Craft Cider Market Schedule & Individual Marginal Benefit",
+    "promptIntro": "There are three buyers in the market for craft cider: Mia, Noah, and Owen. Their individual quantities demanded at various prices are: At P = $8 (Mia: 1, Noah: 1, Owen: 0); At P = $6 (Mia: 2, Noah: 2, Owen: 2); At P = $4 (Mia: 3, Noah: 3, Owen: 4).",
+    "promptBody": "Assume the market supply curve for craft cider is perfectly elastic at a price of $6.",
+    "promptTask": "Answer parts (a) through (c) below. Show your work.",
+    "parts": [
+      {
+        "part": "a",
+        "prompt": "Draw a correctly labeled graph of the craft cider market showing the market demand (D) curve, the perfectly elastic supply (S) curve, and the market equilibrium price and quantity.",
+        "points": 2,
+        "scoringGuidelines": "1 pt: Downward-sloping D and horizontal S at P = $6. 1 pt: Market equilibrium labeled at P = $6 and Q = 6 (2 + 2 + 2 = 6).",
+        "graphRequirements": "Vertical axis = P, Horizontal axis = Q. Horizontal S at $6, downward D intersecting S at Q = 6."
+      },
+      {
+        "part": "b",
+        "prompt": "(i) Calculate the price elasticity of market demand (in absolute value) when price rises from $6 to $8 (using either standard percentage change from $6 or midpoint formula). Show your work. (ii) Based on your value, is market demand elastic, inelastic, or unit elastic over this range?",
+        "points": 2,
+        "scoringGuidelines": "1 pt: At P=$6, Q_mkt=6; at P=$8, Q_mkt=2. Standard: |(-4/6) / (2/6)| = |-66.7% / 33.3%| = 2.0 (or Midpoint: |(-4/4) / (2/7)| = 1 / 0.2857 = 3.5). 1 pt: Elastic (since |PED| > 1)."
+      },
+      {
+        "part": "c",
+        "prompt": "Could Mia's marginal benefit for her 2nd bottle of craft cider be $5.00? Explain.",
+        "points": 1,
+        "scoringGuidelines": "1 pt: No, because Mia is willing to buy 2 bottles at a price of $6, which means her marginal benefit for the 2nd bottle must be at least $6.00 (MB_2 >= $6, and < $8 since she buys only 1 at $8)."
+      }
+    ],
+    "rubric": {
+      "totalPoints": 5,
+      "breakdown": [
+        "Part (a): 2 points (Horizontal S at $6 + D, Q_mkt = 6)",
+        "Part (b): 2 points (PED calculation = 2.0 or 3.5 + Elastic)",
+        "Part (c): 1 point (No, MB_2 >= $6)"
+      ]
+    },
+    "modelAnswer": "(a) [Graph] Horizontal supply curve S at P = $6 intersecting downward-sloping market demand D at P = $6 and Q = 2 + 2 + 2 = 6.\n(b) (i) At P = $6, Q_mkt = 6. At P = $8, Q_mkt = 1 + 1 + 0 = 2. Using standard percentage change from $6: %ΔQ = (2 - 6)/6 = -66.67%; %ΔP = ($8 - $6)/$6 = +33.33%; |PED| = 66.67% / 33.33% = 2.0 (Midpoint formula gives 3.5). (ii) Elastic, because |PED| > 1.\n(c) No. Because Mia chooses to buy a 2nd bottle when the price is $6, her marginal benefit for the 2nd bottle must be greater than or equal to $6.00 (and less than $8.00).",
+    "analysis": "Modeled on the **2022 Set 1 Q3 Chief Reader Report** (Mean 1.79/5): targets horizontal summation of market demand, drawing horizontal perfectly elastic supply, avoiding the slope-vs-elasticity mistake (19% pass rate), and proving discrete $MB \\ge P$ bounds (12% pass rate).",
+    "zhNote": "直击 2022 Set 1 Q3 阅卷官易错点：1) 完全弹性供给 S 为水平线，市场需求量为个人需求量水平相加（2+2+2=6）；2) 弹性必须用百分比变化而非斜率 ΔQ/ΔP；3) Mia 在 $6 时愿买第2瓶，说明第2瓶的边际收益 MB_2 >= $6，不可能是 $5。",
+    "kbRefs": [
+      {
+        "file": "knowledge_base/chief_reader_pitfalls.md",
+        "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
+        "concept": "Pitfalls 7, 8 (PED vs Slope, Discrete MB Bounds)"
+      },
+      {
+        "file": "knowledge_base/unit2_supply_and_demand.md",
+        "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
+        "concept": "PED Calculation"
+      }
+    ],
+    "common_pitfalls": [
+      "Calculating elasticity as ΔQ / ΔP = -4 / 2 = -2 (slope) instead of %ΔQ / %ΔP.",
+      "Using one individual's quantity instead of market quantity.",
+      "Drawing an upward-sloping supply curve when told supply is perfectly elastic."
+    ]
   }
 ]

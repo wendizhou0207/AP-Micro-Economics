@@ -1,0 +1,349 @@
+{
+  "id": "frq-2013-apac",
+  "year": 2013,
+  "set": "APAC",
+  "title": "2013 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2013-APAC-Q1",
+      "examId": "frq-2013-apac",
+      "year": 2013,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2013-APAC-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly",
+        "Monopolistic Competition"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Rice is produced in a perfectly competitive industry. Grand Farm is a typical firm in the rice industry earning a\npositive economic profit.",
+      "promptBody": "1. Rice is produced in a perfectly competitive industry. Grand Farm is a typical firm in the rice industry earning a\npositive economic profit.\n(a) Using correctly labeled side-by-side graphs for the rice industry and Grand Farm, show each of the\nfollowing in the short run.\n(i) The industry price and quantity, labeled\n\nand\n\n(ii) Grand Farm’s demand curve and marginal revenue curve, labeled\n\nand\n\n(iii) Grand Farm’s quantity of output, labeled\n\n(iv) Grand Farm’s profit, shaded completely\n(b) In the long run, what happens to each of the following?\n(i) The number of firms in the industry. Explain.\n(ii) The equilibrium price; does it increase, decrease, or remain the same relative to\n\n?\n(c) Suppose Lori’s Quick Eats sells fried rice in a monopolistically competitive fast-food industry.\nLori’s Quick Eats is earning positive economic profits in the short run. Using a correctly labeled graph\nfor this monopolistically competitive firm, show each of the following in the short run.\n(i) The demand and marginal revenue curves, labeled\n\nand\n\n(ii) The marginal cost and average total cost curves, labeled MC and ATC\n(iii) The profit-maximizing price and quantity, labeled\n\nand\n\n(d) Draw a correctly labeled graph for Lori’s Quick Eats in long-run equilibrium showing the demand curve and\nthe long-run average total cost curve.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using correctly labeled side-by-side graphs for the rice industry and Grand Farm, show each of the\nfollowing in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The industry price and quantity, labeled\n\nand\n\n(ii) Grand Farm’s demand curve and marginal revenue curve, labeled\n\nand\n\n(iii) Grand Farm’s quantity of output, labeled\n\n(iv) Grand Farm’s profit, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "In the long run, what happens to each of the following?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The number of firms in the industry. Explain.\n(ii) The equilibrium price; does it increase, decrease, or remain the same relative to\n\n?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose Lori’s Quick Eats sells fried rice in a monopolistically competitive fast-food industry.\nLori’s Quick Eats is earning positive economic profits in the short run. Using a correctly labeled graph\nfor this monopolistically competitive firm, show each of the following in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The demand and marginal revenue curves, labeled\n\nand\n\n(ii) The marginal cost and average total cost curves, labeled MC and ATC\n(iii) The profit-maximizing price and quantity, labeled\n\nand",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Draw a correctly labeled graph for Lori’s Quick Eats in long-run equilibrium showing the demand curve and\nthe long-run average total cost curve.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for a correctly labeled graph of the market with a downward-",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "S",
+          "criterion": "• One point is earned for showing a horizontal D and MR curve for the firm labeled",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "S",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity,",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "S",
+          "criterion": "• One point is earned for showing the area representing economic profit, shaded",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the number of firms will increase and for",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "One point is earned for stating that the equilibrium price decreases or is lower",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "One point is earned for drawing a correctly labeled graph with a downward sloping",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for drawing the average total cost curve, ATC, with the upward",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "One point is earned for identifying the profit maximizing quantity,",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the price,",
+          "points": 1
+        },
+        {
+          "point": 11,
+          "part": "D",
+          "criterion": "One point is earned for a correctly labeled graph showing a long-run average total",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n11 points\n\n\n(a) 4 points:\nOne point is earned for a correctly labeled graph of the market with a downward-\nsloping demand curve and upward sloping supply curve with the equilibrium\nidentified a\n•\ns\n\nand\n\n.\n• One point is earned for showing a horizontal D and MR curve for the firm labeled\n\nand\n\n• One point is earned for showing the profit-maximizing quantity,\n\nat\n\n• One point is earned for showing the area representing economic profit, shaded\n(b) 2 points:\n• One point is earned for stating that the number of firms will increase and for\nexplaining that new firms will enter the market.\nOne point is earned for stating that the equilibrium price decreases or is lower\nthan\n•\n\n.\n2013 SCORING GUIDELINES\nQuestion 1 (continued)\n•\n\n(c) 4 points:\nOne point is earned for drawing a correctly labeled graph with a downward sloping\ndemand curve,\n\nwith the marginal revenue curve\n\nbelow it.\n• One point is earned for drawing the average total cost curve, ATC, with the upward\nsloping marginal cost curve, MC passing through the lowest point of the ATC\ncurve.\nOne point is earned for identifying the profit maximizing quantity,\n•\n\nat\n\n.\n• One point is earned for identifying the price,\n\non the demand curve at\n\nand\nabove ATC.\n\n(d) 1 point:\nOne point is earned for a correctly labeled graph showing a long-run average total\ncost curve tangent to a downward-sloping demand curve.\n•\n2013 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-APAC-Q1):**\n\nQuestion 1\n11 points\n\n\n(a) 4 points:\nOne point is earned for a correctly labeled graph of the market with a downward-\nsloping demand curve and upward sloping supply curve with the equilibrium\nidentified a\n•\ns\n\nand\n\n.\n• One point is earned for showing a horizontal D and MR curve for the firm labeled\n\nand\n\n• One point is earned for showing the profit-maximizing quantity,\n\nat\n\n• One point is earned for showing the area representing economic profit, shaded\n(b) 2 points:\n• One point is earned for stating that the number of firms will increase and for\nexplaining that new firms will enter the market.\nOne point is earned for stating that the equilibrium price decreases or is lower\nthan\n•\n\n.\n2013 SCORING GUIDELINES\nQuestion 1 (continued)\n•\n\n(c) 4 points:\nOne point is earned for drawing a correctly labeled graph with a downward sloping\ndemand curve,\n\nwith the marginal revenue curve\n\nbelow it.\n• One point is earned for drawing the average total cost curve, ATC, with the upward\nsloping marginal cost curve, MC passing through the lowest point of the ATC\ncurve.\nOne point is earned for identifying the profit maximizing quantity,\n•\n\nat\n\n.\n• One point is earned for identifying the price,\n\non the demand curve at\n\nand\nabove ATC.\n\n(d) 1 point:\nOne point is earned for a correctly labeled graph showing a long-run average total\ncost curve tangent to a downward-sloping demand curve.\n•\n2013 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly, Monopolistic Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, I, C, I, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Perfect Competition、Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2013-APAC-Q2",
+      "examId": "frq-2013-apac",
+      "year": 2013,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Oligopoly & Game Theory (2013-APAC-Q2)",
+      "unitTags": [
+        "Unit 4"
+      ],
+      "topics": [
+        "Oligopoly & Game Theory"
+      ],
+      "kbRefs": [
+        "unit4-imperfect-competition",
+        "unit4-game-theory"
+      ],
+      "graphImage": "data/frq/assets/2013-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "Attaburger and Beefsteak are the only two fast-food hamburger restaurants in a small town. Each firm can\nchoose to set a high price or a low price for a hamburger meal. The payoff matrix below shows the daily profits\nfor any combination of strategies the two restaurants can choose. The payoff for Attaburger is listed first; the\npayoff for Beefsteak is listed second. Assume both restaurants have complete information.",
+      "promptBody": "2. Attaburger and Beefsteak are the only two fast-food hamburger restaurants in a small town. Each firm can\nchoose to set a high price or a low price for a hamburger meal. The payoff matrix below shows the daily profits\nfor any combination of strategies the two restaurants can choose. The payoff for Attaburger is listed first; the\npayoff for Beefsteak is listed second. Assume both restaurants have complete information.\n\n(a) If Attaburger selects a high price, what strategy will Beefsteak select? Explain using the dollar values in the\npayoff matrix.\n(b) Does Beefsteak have a dominant strategy? Explain using the dollar values in the payoff matrix.\n(c) Assume that Attaburger and Beefsteak collude, both agreeing to choose high prices in order to maximize\ntheir joint profit at $23. If such an agreement is not legally enforceable, does Attaburger have an incentive to\nbreak the agreement? Explain using specific values.\n(d) Instead of colluding, the firms simultaneously select their prices. In the Nash equilibrium, what are the daily\nprofits for each of the following?\n(i) Attaburger\n(ii) Beefsteak\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "If Attaburger selects a high price, what strategy will Beefsteak select? Explain using the dollar values in the\npayoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Does Beefsteak have a dominant strategy? Explain using the dollar values in the payoff matrix.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume that Attaburger and Beefsteak collude, both agreeing to choose high prices in order to maximize\ntheir joint profit at $23. If such an agreement is not legally enforceable, does Attaburger have an incentive to\nbreak the agreement? Explain using specific values.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Instead of colluding, the firms simultaneously select their prices. In the Nash equilibrium, what are the daily\nprofits for each of the following?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Attaburger\n(ii) Beefsteak\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for stating that charging a low price is better for Beefsteak",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "One point is earned for stating that Beefsteak does not have a dominant strategy. If",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "One point is earned for stating that Attaburger has an incentive to break the",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "One point is earned for stating that Attaburger earns $12, and Beefsteak earns $8. •",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n4 points\n\n(a) 1point:\nOne point is earned for stating that charging a low price is better for Beefsteak\nbecause it makes greater profit:\n•\n\n.\n(b) 1 point:\nOne point is earned for stating that Beefsteak does not have a dominant strategy. If\nAttaburer selects high, Beefsteak does better by selecting low\n•\n\n, and if\nAttaburger selects low, Beefsteak does better by selecting high\n\n.\n(c) 1 point:\nOne point is earned for stating that Attaburger has an incentive to break the\nagreement, since it can earn higher profit\n•\n\nby charging a lower price.\n(d) 1 point:\nOne point is earned for stating that Attaburger earns $12, and Beefsteak earns $8. •\n2013 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-APAC-Q2):**\n\nQuestion 2\n4 points\n\n(a) 1point:\nOne point is earned for stating that charging a low price is better for Beefsteak\nbecause it makes greater profit:\n•\n\n.\n(b) 1 point:\nOne point is earned for stating that Beefsteak does not have a dominant strategy. If\nAttaburer selects high, Beefsteak does better by selecting low\n•\n\n, and if\nAttaburger selects low, Beefsteak does better by selecting high\n\n.\n(c) 1 point:\nOne point is earned for stating that Attaburger has an incentive to break the\nagreement, since it can earn higher profit\n•\n\nby charging a lower price.\n(d) 1 point:\nOne point is earned for stating that Attaburger earns $12, and Beefsteak earns $8. •\n2013 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 4 | **Topics:** Oligopoly & Game Theory\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 4）：Oligopoly & Game Theory。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2013-APAC-Q3",
+      "examId": "frq-2013-apac",
+      "year": 2013,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition (2013-APAC-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2013-APAC-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "Umbrellas are produced by a perfectly competitive, constant-cost industry. In the short run, the equilibrium price\nis $7 per umbrella and the typical firm is operating with a loss. The typical firm has the total cost function shown\nin the table below.\nDaily Output Total Cost per Day\n0 $10\n1 $13\n2 $18\n3 $24\n4 $32\n5 $45\n6 $60",
+      "promptBody": "3. Umbrellas are produced by a perfectly competitive, constant-cost industry. In the short run, the equilibrium price\nis $7 per umbrella and the typical firm is operating with a loss. The typical firm has the total cost function shown\nin the table below.\nDaily Output Total Cost per Day\n0 $10\n1 $13\n2 $18\n3 $24\n4 $32\n5 $45\n6 $60\n(a) Using a correctly labeled graph, draw the demand curve for a typical firm in this industry.\n(b) Using the data above, determine each of the following for the typical firm.\n(i) Total fixed cost\n(ii) The loss-minimizing level of output\n(iii) The value of losses at the output level you found in part (b)(ii)\n(c) Explain why the typical firm chooses to operate despite incurring a loss in the short run.\n(d) If the total cost per day remains unchanged in the long run, what is the long-run equilibrium price for\numbrellas?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using a correctly labeled graph, draw the demand curve for a typical firm in this industry.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Using the data above, determine each of the following for the typical firm.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Total fixed cost\n(ii) The loss-minimizing level of output\n(iii) The value of losses at the output level you found in part (b)(ii)",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Explain why the typical firm chooses to operate despite incurring a loss in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "If the total cost per day remains unchanged in the long run, what is the long-run equilibrium price for\numbrellas?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for a correctly labeled graph showing a horizontal demand",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "One point is earned for identifying the total fixed cost, $10.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "One point is earned for stating that the loss-minimizing output is 3",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "One point is earned for stating the dollar value of the loss,",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "One point is earned for stating that the firm continues to produce because it is",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "D",
+          "criterion": "One point is earned for stating that the long-run equilibrium price for umbrellas",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points\n\n(a) 1 point:\nOne point is earned for a correctly labeled graph showing a horizontal demand\ncurve, D, for the firm at $7.\n•\n\n(b) 3 points:\nOne point is earned for identifying the total fixed cost, $10.\nOne point is earned for stating that the loss-minimizing output is 3\nOne point is earned for stating the dollar value of the loss,\n•\n•\n.\n•\n\n(c) 1 point:\nOne point is earned for stating that the firm continues to produce because it is\ncovering its variable cost, or\n•\n\n.\n(d) 1 point:\nOne point is earned for stating that the long-run equilibrium price for umbrellas\nis $8.\n•\nB",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2013-APAC-Q3):**\n\nQuestion 3\n6 points\n\n(a) 1 point:\nOne point is earned for a correctly labeled graph showing a horizontal demand\ncurve, D, for the firm at $7.\n•\n\n(b) 3 points:\nOne point is earned for identifying the total fixed cost, $10.\nOne point is earned for stating that the loss-minimizing output is 3\nOne point is earned for stating the dollar value of the loss,\n•\n•\n.\n•\n\n(c) 1 point:\nOne point is earned for stating that the firm continues to produce because it is\ncovering its variable cost, or\n•\n\n.\n(d) 1 point:\nOne point is earned for stating that the long-run equilibrium price for umbrellas\nis $8.\n•\nB",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Perfect Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Perfect Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

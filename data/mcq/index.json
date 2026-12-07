@@ -1,12 +1,12 @@
 {
-  "totalQuestions": 830,
+  "totalQuestions": 1490,
   "unitDistribution": {
-    "Unit 1": 139,
-    "Unit 2": 170,
-    "Unit 3": 185,
-    "Unit 4": 166,
-    "Unit 5": 89,
-    "Unit 6": 81
+    "Unit 1": 229,
+    "Unit 2": 277,
+    "Unit 3": 314,
+    "Unit 4": 278,
+    "Unit 5": 245,
+    "Unit 6": 147
   },
   "sets": [
     {
@@ -27,6 +27,42 @@
       "year": 2012
     },
     {
+      "id": "cb_2013",
+      "title": "2013 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2013_mcqs.json",
+      "source": "College Board 2013 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2013
+    },
+    {
+      "id": "cb_2014",
+      "title": "2014 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2014_mcqs.json",
+      "source": "College Board 2014 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2014
+    },
+    {
+      "id": "cb_2015",
+      "title": "2015 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2015_mcqs.json",
+      "source": "College Board 2015 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2015
+    },
+    {
+      "id": "cb_2016",
+      "title": "2016 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2016_mcqs.json",
+      "source": "College Board 2016 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2016
+    },
+    {
       "id": "cb_2017",
       "title": "2017 AP Microeconomics Practice Exam (Official College Board)",
       "file": "data/mcq/exam_2017_mcqs.json",
@@ -34,6 +70,69 @@
       "questionCount": 59,
       "hasFullExplanations": false,
       "year": 2017
+    },
+    {
+      "id": "cb_2018",
+      "title": "2018 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2018_mcqs.json",
+      "source": "College Board 2018 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2018
+    },
+    {
+      "id": "cb_2019",
+      "title": "2019 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2019_mcqs.json",
+      "source": "College Board 2019 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2019
+    },
+    {
+      "id": "cb_2021",
+      "title": "2021 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2021_mcqs.json",
+      "source": "College Board 2021 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": false,
+      "year": 2021
+    },
+    {
+      "id": "cb_2022",
+      "title": "2022 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2022_mcqs.json",
+      "source": "College Board 2022 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": true,
+      "year": 2022
+    },
+    {
+      "id": "cb_2023",
+      "title": "2023 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2023_mcqs.json",
+      "source": "College Board 2023 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": true,
+      "year": 2023
+    },
+    {
+      "id": "cb_2024",
+      "title": "2024 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2024_mcqs.json",
+      "source": "College Board 2024 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": true,
+      "year": 2024
+    },
+    {
+      "id": "cb_2025",
+      "title": "2025 AP Microeconomics Practice Exam (Official College Board)",
+      "file": "data/mcq/exam_2025_mcqs.json",
+      "source": "College Board 2025 AP Microeconomics Exam (APAC/International)",
+      "questionCount": 60,
+      "hasFullExplanations": true,
+      "year": 2025
     },
     {
       "id": "crackap_ap_micro",

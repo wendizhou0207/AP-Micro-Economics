@@ -11,6 +11,23 @@
     "frq_weight_percent": 33.35,
     "calculator_policy": "Four-function calculator permitted on both sections"
   },
+  "reference_guides": [
+    {
+      "id": "ref-formulas",
+      "title": "Master Formulas, Graphs & Exam Strategies",
+      "file": "knowledge_base/formulas_and_graphs_cheat_sheet.md"
+    },
+    {
+      "id": "ref-patterns",
+      "title": "High-Frequency Exam Patterns (2012–2026)",
+      "file": "knowledge_base/high_frequency_exam_patterns.md"
+    },
+    {
+      "id": "ref-pitfalls",
+      "title": "Chief Reader Pitfalls & Scoring Rules",
+      "file": "knowledge_base/chief_reader_pitfalls.md"
+    }
+  ],
   "units": [
     {
       "unit": 1,

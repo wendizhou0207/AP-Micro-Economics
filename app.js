@@ -755,6 +755,7 @@
                 <span class="q-num-badge">Q${m.number}</span>
                 <span class="badge ${ok ? 'badge-green' : 'badge-red'}">${ok ? 'Correct' : ua ? `Your Answer: ${ua} · Key: ${m.answer}` : `Skipped · Key: ${m.answer}`}</span>
                 <span class="badge badge-blue">${esc(m.unitTag)}</span>
+                ${m.answerSource === 'verified_ai' ? '<span class="badge badge-gold">AI-Verified Key</span>' : ''}
               </div>
               ${(m.kbRefs || []).map((r) => `<button class="btn btn-outline btn-sm kb-jump-btn" data-file="${esc(r.file)}" type="button">📚 ${esc(r.concept || r.section || 'View KB')}</button>`).join('')}
             </div>
@@ -836,7 +837,8 @@
             <div>
               <div class="graph-card">${graph.svg}<div class="graph-caption">${esc(graph.caption)}</div></div>
               ${(f.parts || []).length ? `<h4>Scoring Rubric</h4><ul>${f.parts.map((p) => `<li><strong>(${esc(p.part)}) [${p.points} pt]:</strong> ${esc(p.scoringGuidelines)}</li>`).join('')}</ul>` : ''}
-              ${(f.commonPitfalls || []).length ? `<h4>Common Pitfalls</h4><ul>${f.commonPitfalls.map((cp) => `<li>${esc(cp)}</li>`).join('')}</ul>` : ''}
+              ${f.chiefReaderNotes ? `<div class="zh-note-box"><strong>Chief Reader Notes:</strong> ${esc(f.chiefReaderNotes)}</div>` : ''}
+              ${(() => { const pf = Array.isArray(f.commonPitfalls) ? f.commonPitfalls : (f.commonPitfalls ? [f.commonPitfalls] : []); return pf.length ? `<h4>Common Pitfalls / Chief Reader Mistakes</h4><ul>${pf.map((cp) => `<li>${esc(cp)}</li>`).join('')}</ul>` : ''; })()}
             </div>
           </div>
         </div>`;

@@ -25,3 +25,5 @@ This knowledge base is aligned with the **College Board AP Microeconomics Course
 | **Unit 5** | Factor Markets | 10–13% | [unit5_factor_markets.md](./unit5_factor_markets.md) |
 | **Unit 6** | Market Failure and the Role of Government | 8–13% | [unit6_market_failure_government.md](./unit6_market_failure_government.md) |
 | **Ref** | Master Formulas, Graphs & Exam Strategies | All Units | [formulas_and_graphs_cheat_sheet.md](./formulas_and_graphs_cheat_sheet.md) |
+| **Patterns** | High-Frequency Exam Patterns (2012–2026) | All Units | [high_frequency_exam_patterns.md](./high_frequency_exam_patterns.md) |
+| **Pitfalls** | Chief Reader Pitfalls & Scoring Rules | All Units | [chief_reader_pitfalls.md](./chief_reader_pitfalls.md) |

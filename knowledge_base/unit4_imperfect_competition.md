@@ -52,6 +52,13 @@
   * **Collusion / Cartels:** Firms act together like a monopoly to restrict output and raise price; unstable because each firm has an incentive to **cheat** (produce more).
 
 ## Common Pitfalls & Exam Tips
-* **Pitfall 1:** Reading a monopolist's price off the $MR = MC$ intersection instead of going **up to the Demand curve**!
-* **Pitfall 2:** On a natural monopoly graph, forgetting that $P = MC$ regulation creates a **loss** (requiring a subsidy) because $MC$ lies below $ATC$ whenever $ATC$ is falling.
-* **Pitfall 3:** In game theory matrices, mixing up which payoff belongs to which player. Always check the key (usually **Row player = first/left number**, **Column player = second/right number**).
+* **Pitfall 1:** Reading a monopolist's price off the $MR = MC$ intersection instead of going **up to the Demand curve**! Also start $D$ and $MR$ at the vertical axis so Consumer Surplus is properly bounded *(2022 Set 1 Q1a)*.
+* **Pitfall 2 (2022 Set 1 Q1b — 10% pass rate):** A **per-unit tax** on a monopoly shifts $MC$ **up/left** and **reduces** $Q_M$ even further below $Q_C$—it does *not* fix monopoly DWL!
+* **Pitfall 3 (2022 Set 1 Q1c — 25% pass rate):** Total revenue is maximized at **$MR = 0$** (unit elastic), NOT at $MR = MC$. Beyond TR-max, $MR < 0$ (inelastic range).
+* **Pitfall 4 (2022 Set 2 Q3c):** On a natural monopoly graph, $P = MC$ regulation creates a **loss** (requiring a lump-sum subsidy) because $MC < ATC$ whenever $ATC$ is falling (economies of scale).
+* **Pitfall 5:** In game theory matrices, always check the payoff key and cite **both** rival choices when proving a dominant strategy.
+
+## Past Exam Citations (2016–2025)
+* **2022 Set 1 Q1 / 2023 Set 2 Q3 / 2019 Set 1 Q1:** Single-price monopoly, CS shading, per-unit tax vs. price ceiling, and $MR=0$ revenue max.
+* **2022 Set 2 Q3 / 2021 Set 2 Q1:** Natural monopoly regulation ($P=MC$ vs. $P=ATC$) and economies of scale.
+* **2026 Q1 / 2025 Set 1 Q3 / 2024 Set 1 Q3 / 2019 Set 1 & 2 Q3:** 2×2 Oligopoly Game Theory payoff matrices (dominant strategy, Nash equilibrium, matrix modification).

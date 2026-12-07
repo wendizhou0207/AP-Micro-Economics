@@ -1,0 +1,322 @@
+{
+  "id": "frq-2019-apac",
+  "year": 2019,
+  "set": "APAC",
+  "title": "2019 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2019-APAC-Q1",
+      "examId": "frq-2019-apac",
+      "year": 2019,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Production & Cost Curves, Monopoly (2019-APAC-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "L&P Power is a natural monopoly supplying electricity for a city. The firm produces the profit-maximizing\nquantity of electricity and earns a positive economic profit.",
+      "promptBody": "1. L&P Power is a natural monopoly supplying electricity for a city. The firm produces the profit-maximizing\nquantity of electricity and earns a positive economic profit.\n(a) Describe a condition that distinguishes a natural monopoly from a typical monopoly.\n(b) Draw a correctly labeled graph for the natural monopoly market in which L&P Power operates and show\neach of the following.\n(1) The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The area representing economic profit, shaded completely\n(c) Suppose the government wants to regulate L&P to produce the maximum quantity that would allow it to\nearn zero economic profit. On your graph in part (b), show the maximum quantity it will produce to earn\nzero economic profit, labeled QR, and price, labeled PR\n(d) Suppose instead the government wants to regulate L&P to produce the allocatively efficient quantity.\n(i) Does L&P earn positive economic profit if it produces the allocatively efficient quantity? Explain.\n(ii) Under what condition will L&P agree to produce the allocatively efficient quantity?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Describe a condition that distinguishes a natural monopoly from a typical monopoly.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Draw a correctly labeled graph for the natural monopoly market in which L&P Power operates and show\neach of the following.\n(1) The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The area representing economic profit, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose the government wants to regulate L&P to produce the maximum quantity that would allow it to\nearn zero economic profit. On your graph in part (b), show the maximum quantity it will produce to earn\nzero economic profit, labeled QR, and price, labeled PR",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Suppose instead the government wants to regulate L&P to produce the allocatively efficient quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Does L&P earn positive economic profit if it produces the allocatively efficient quantity? Explain.\n(ii) Under what condition will L&P agree to produce the allocatively efficient quantity?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for describing any of the following conditions that distinguish a natural monopoly",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for drawing a correctly labeled graph showing downward-sloping demand (D)",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity, labeled QM, where MR = MC.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for showing the profit-maximizing price, labeled PM, from the demand curve at QM.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for showing the downward sloping or horizontal marginal cost (MC) curve below",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for completely shading the correct area of economic profit.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "B",
+          "criterion": "One point is earned for showing the maximum quantity on the graph from part (b) that would allow L&P",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "One point is earned for stating that L&P does not earn positive economic profit at the allocatively",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that L&P will need to be subsidized by the government.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n9 Points (1, 5, 1, 2)\n(a) 1 Point\nOne point is earned for describing any of the following conditions that distinguish a natural monopoly\nfrom a typical monopoly.\nThe firm has decreasing average total cost over the entire range of market demand.\nThe firm experiences economies of scale over the entire range of market demand.\no\nThe firm has a marginal cost curve that is constant or decreases over the entire range\nof market demand.\nThe firm's average total cost decreases everywhere.\n(b) 5 points\nPrice, Cost\nPM\nEconomic Profit\nPr\n- ATC\n- MC\nQM\nQuantity\nMR\n• One point is earned for drawing a correctly labeled graph showing downward-sloping demand (D)\nand marginal revenue (MR) curves with the MR curve below the demand curve.\n• One point is earned for showing the profit-maximizing quantity, labeled QM, where MR = MC.\n• One point is earned for showing the profit-maximizing price, labeled PM, from the demand curve at QM.\n• One point is earned for showing the downward sloping or horizontal marginal cost (MC) curve below\nthe downward sloping average total cost (ATC) curve, over the entire range of demand.\n• One point is earned for completely shading the correct area of economic profit.\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\nOne point is earned for showing the maximum quantity on the graph from part (b) that would allow L&P\nto earn zero economic profits, labeled QR, and the price, labeled PR, where the average total cost curve\ncrosses the demand curve (PREATCED).\n(d) 2 Points\nOne point is earned for stating that L&P does not earn positive economic profit at the allocatively\nefficient quantity and for explaining that the price at which the MC curve intersects the demand curve\nis less than the average total cost and therefore the firm is incurring a loss.\n• One point is earned for stating that L&P will need to be subsidized by the government.\n2019 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2019-APAC-Q1):**\n\nQuestion 1\n9 Points (1, 5, 1, 2)\n(a) 1 Point\nOne point is earned for describing any of the following conditions that distinguish a natural monopoly\nfrom a typical monopoly.\nThe firm has decreasing average total cost over the entire range of market demand.\nThe firm experiences economies of scale over the entire range of market demand.\no\nThe firm has a marginal cost curve that is constant or decreases over the entire range\nof market demand.\nThe firm's average total cost decreases everywhere.\n(b) 5 points\nPrice, Cost\nPM\nEconomic Profit\nPr\n- ATC\n- MC\nQM\nQuantity\nMR\n• One point is earned for drawing a correctly labeled graph showing downward-sloping demand (D)\nand marginal revenue (MR) curves with the MR curve below the demand curve.\n• One point is earned for showing the profit-maximizing quantity, labeled QM, where MR = MC.\n• One point is earned for showing the profit-maximizing price, labeled PM, from the demand curve at QM.\n• One point is earned for showing the downward sloping or horizontal marginal cost (MC) curve below\nthe downward sloping average total cost (ATC) curve, over the entire range of demand.\n• One point is earned for completely shading the correct area of economic profit.\n2019 SCORING GUIDELINES\nQuestion 1 (continued)\nOne point is earned for showing the maximum quantity on the graph from part (b) that would allow L&P\nto earn zero economic profits, labeled QR, and the price, labeled PR, where the average total cost curve\ncrosses the demand curve (PREATCED).\n(d) 2 Points\nOne point is earned for stating that L&P does not earn positive economic profit at the allocatively\nefficient quantity and for explaining that the price at which the MC curve intersects the demand curve\nis less than the average total cost and therefore the firm is incurring a loss.\n• One point is earned for stating that L&P will need to be subsidized by the government.\n2019 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2019-APAC-Q2",
+      "examId": "frq-2019-apac",
+      "year": 2019,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Elasticity (2019-APAC-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "A movie theater company obtains the following estimated elasticities of demand.\n• The absolute value of the short-run price elasticity of demand for movie tickets is 0.85.\n• The absolute value of the long-run price elasticity of demand for movie tickets is 3.2.\n• The cross-price elasticity of demand for good X, another product sold by the theater, with respect to the\nprice of movie tickets is - 0.26.\n• The income elasticity of demand for movie tickets is 0.75.\nAnswer each of the following by referring to the given elasticities.",
+      "promptBody": "2. A movie theater company obtains the following estimated elasticities of demand.\n• The absolute value of the short-run price elasticity of demand for movie tickets is 0.85.\n• The absolute value of the long-run price elasticity of demand for movie tickets is 3.2.\n• The cross-price elasticity of demand for good X, another product sold by the theater, with respect to the\nprice of movie tickets is - 0.26.\n• The income elasticity of demand for movie tickets is 0.75.\nAnswer each of the following by referring to the given elasticities.\n(a) If the theater raises movie ticket prices by 10 percent, by what percentage and in what direction will the\nquantity demanded for movie tickets change in the short run?\n(b) Explain why the short-run price elasticity of demand for movie tickets differs from the long-run price\nelasticity of demand for movie tickets.\n(c) What will happen to total revenue from movie ticket sales in the long run if movie ticket prices increase?\nExplain using the relative percentage changes in price and quantity.\n(d) Are movie tickets a normal good or an inferior good? Explain.\n(e) Given the increase in the price of movie tickets in part (a), what would be the impact on the demand for\ngood X? Use the appropriate graph for good X to illustrate your answer.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "If the theater raises movie ticket prices by 10 percent, by what percentage and in what direction will the\nquantity demanded for movie tickets change in the short run?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Explain why the short-run price elasticity of demand for movie tickets differs from the long-run price\nelasticity of demand for movie tickets.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "What will happen to total revenue from movie ticket sales in the long run if movie ticket prices increase?\nExplain using the relative percentage changes in price and quantity.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Are movie tickets a normal good or an inferior good? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Given the increase in the price of movie tickets in part (a), what would be the impact on the demand for\ngood X? Use the appropriate graph for good X to illustrate your answer.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for stating that the quantity demanded will decrease by 8.5%.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "One point is earned for explaining that consumers have more substitutes for the good in the long run",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "One point is earned for stating that total revenue will decrease, and for explaining that demand",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "One point is earned for stating that movie tickets are a normal good and for explaining that",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "One point is earned for drawing a correctly-labeled graph showing a leftward shift of the",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n5 points (1,1,1,1,1)\n(a) 1 point:\nOne point is earned for stating that the quantity demanded will decrease by 8.5%.\n(b) 1 point:\nOne point is earned for explaining that consumers have more substitutes for the good in the long run\nthat are not available in the short run or there is more time to adjust in the long run.\n(c) 1 point:\nOne point is earned for stating that total revenue will decrease, and for explaining that demand\nis more elastic in the long run (3.2 > 1) so the percentage decrease in quantity will be larger than\nthe percentage increase in price.\n(d) 1 point:\nOne point is earned for stating that movie tickets are a normal good and for explaining that\na normal good is a good with a positive income elasticity of demand (0.75 > 0).\n(e) 1 point:\ndemand curve.\nOne point is earned for drawing a correctly-labeled graph showing a leftward shift of the\nMarket for Good X\nPrice\nQuantity\n2019 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2019-APAC-Q2):**\n\nQuestion 2\n5 points (1,1,1,1,1)\n(a) 1 point:\nOne point is earned for stating that the quantity demanded will decrease by 8.5%.\n(b) 1 point:\nOne point is earned for explaining that consumers have more substitutes for the good in the long run\nthat are not available in the short run or there is more time to adjust in the long run.\n(c) 1 point:\nOne point is earned for stating that total revenue will decrease, and for explaining that demand\nis more elastic in the long run (3.2 > 1) so the percentage decrease in quantity will be larger than\nthe percentage increase in price.\n(d) 1 point:\nOne point is earned for stating that movie tickets are a normal good and for explaining that\na normal good is a good with a positive income elasticity of demand (0.75 > 0).\n(e) 1 point:\ndemand curve.\nOne point is earned for drawing a correctly-labeled graph showing a leftward shift of the\nMarket for Good X\nPrice\nQuantity\n2019 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2019-APAC-Q3",
+      "examId": "frq-2019-apac",
+      "year": 2019,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "International Trade & Tariffs (2019-APAC-Q3)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "International Trade & Tariffs"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-trade-tariffs"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "In the small country of A groIsland, the equilibrium price of wheat is $10 per bushel. Wheat is produced in\na competitive industry. The world market price of wheat is $20 per bushel.",
+      "promptBody": "3. In the small country of A groIsland, the equilibrium price of wheat is $10 per bushel. Wheat is produced in\na competitive industry. The world market price of wheat is $20 per bushel.\n(a) Assume that Agrolsland currently does not engage in international trade in wheat. Draw a correctly labeled\ngraph to illustrate the market for wheat in Agrolsland and indicate the following.\n(1) The equilibrium price, labeled $10\n(11) The equilibrium quantity, labeled Q*\n(iii) The domestic producer surplus, shaded completely and labeled PS\n(b) On the graph from part (a), show each of the following for Agrolsland if it engages in free trade in the world\nwheat market.\n(i) The world price of a bushel of wheat, labeled $20\n(ii) The quantity of wheat supplied by domestic producers, labeled Qp\n(i11) The domestic consumer surplus after trade, shaded completely and labeled CS\n(c) Given your answers in part (b), how does each of the following change if Agrolsland engages in\ninternational trade in the wheat market?\n(i) The domestic consumer surplus\n(i1) The domestic producer surplus\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Assume that Agrolsland currently does not engage in international trade in wheat. Draw a correctly labeled\ngraph to illustrate the market for wheat in Agrolsland and indicate the following.\n(1) The equilibrium price, labeled $10\n(11) The equilibrium quantity, labeled Q*\n(iii) The domestic producer surplus, shaded completely and labeled PS",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "On the graph from part (a), show each of the following for Agrolsland if it engages in free trade in the world\nwheat market.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The world price of a bushel of wheat, labeled $20\n(ii) The quantity of wheat supplied by domestic producers, labeled Qp\n(i11) The domestic consumer surplus after trade, shaded completely and labeled CS",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Given your answers in part (b), how does each of the following change if Agrolsland engages in\ninternational trade in the wheat market?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The domestic consumer surplus\n(i1) The domestic producer surplus\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.\nany part of this page is illegal.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "S",
+          "criterion": "• One point is earned drawing a correctly labeled graph of the market for wheat and for showing",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "S",
+          "criterion": "• One point is earned for completely shading the correct area of producer surplus and labeling it PS.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for showing the world price of a bushel of wheat on the graph at $20 and",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for completely shading the correct area of consumer surplus and labeling",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "One point is earned for stating that the domestic consumer surplus decreases and the domestic",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n5 Points (2, 2, 1)\n(a) 2 points\nCS\nS\n$20---\n$10--\nPS\nQ*\nQp Quantity\n• One point is earned drawing a correctly labeled graph of the market for wheat and for showing\nthe equilibrium price at $10 and the equilibrium quantity, labeled Q*.\n• One point is earned for completely shading the correct area of producer surplus and labeling it PS.\n(b) 2 points\n• One point is earned for showing the world price of a bushel of wheat on the graph at $20 and\nfor showing the quantity of wheat produced domestically, labeled Op, from original supply curve.\n• One point is earned for completely shading the correct area of consumer surplus and labeling\nit CS.\n(c) 1 point\nOne point is earned for stating that the domestic consumer surplus decreases and the domestic\nproducer surplus increases.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2019-APAC-Q3):**\n\nQuestion 3\n5 Points (2, 2, 1)\n(a) 2 points\nCS\nS\n$20---\n$10--\nPS\nQ*\nQp Quantity\n• One point is earned drawing a correctly labeled graph of the market for wheat and for showing\nthe equilibrium price at $10 and the equilibrium quantity, labeled Q*.\n• One point is earned for completely shading the correct area of producer surplus and labeling it PS.\n(b) 2 points\n• One point is earned for showing the world price of a bushel of wheat on the graph at $20 and\nfor showing the quantity of wheat produced domestically, labeled Op, from original supply curve.\n• One point is earned for completely shading the correct area of consumer surplus and labeling\nit CS.\n(c) 1 point\nOne point is earned for stating that the domestic consumer surplus decreases and the domestic\nproducer surplus increases.",
+      "analysis": "**Units:** Unit 2 | **Topics:** International Trade & Tariffs\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2）：International Trade & Tariffs。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

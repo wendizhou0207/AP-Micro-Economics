@@ -1,0 +1,381 @@
+{
+  "id": "frq-2016-apac",
+  "year": 2016,
+  "set": "APAC",
+  "title": "2016 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2016-APAC-Q1",
+      "examId": "frq-2016-apac",
+      "year": 2016,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Production & Cost Curves, Monopoly (2016-APAC-Q1)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Kohelis Mining is a monopoly and is currently operating at a loss.",
+      "promptBody": "1. Kohelis Mining is a monopoly and is currently operating at a loss.\n(a) Draw a correctly labeled graph and show each of the following.\n(i) The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The average total cost curve, labeled ATC\n(iv) The allocatively efficient quantity, labeled QA\n(b) Suppose the government grants Kohelis Mining a lump-sum subsidy such that the firm earns\nzero economic profit.\n(i) On your graph from part (a), shade the area of the subsidy.\n(ii) Will the profit-maximizing quantity increase, decrease, or remain the same? Explain.\n(c) Suppose instead the government provides Kohelis Mining a per-unit subsidy such that the firm\nearns zero economic profit.\n(i) Will the profit-maximizing quantity increase, decrease, or remain the same? Explain.\n(ii) Will the price paid by consumers increase, decrease, or remain the same?\n(d) In this market, will the lump-sum or the per-unit subsidy lead to an increase in the total consumer surplus,\nor is the change indeterminate? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing quantity, labeled QM\n(ii) The profit-maximizing price, labeled PM\n(iii) The average total cost curve, labeled ATC\n(iv) The allocatively efficient quantity, labeled QA",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the government grants Kohelis Mining a lump-sum subsidy such that the firm earns\nzero economic profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "On your graph from part (a), shade the area of the subsidy.\n(ii) Will the profit-maximizing quantity increase, decrease, or remain the same? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Suppose instead the government provides Kohelis Mining a per-unit subsidy such that the firm\nearns zero economic profit.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Will the profit-maximizing quantity increase, decrease, or remain the same? Explain.\n(ii) Will the price paid by consumers increase, decrease, or remain the same?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "In this market, will the lump-sum or the per-unit subsidy lead to an increase in the total consumer surplus,\nor is the change indeterminate? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph with a downward sloping demand",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the profit-maximizing quantity labeled , at .",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for identifying price, on the demand curve above .",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for drawing the average total cost curve, , completely above the",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the allocatively efficient quantity, labeled .",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for shading the area of the lump-sum subsidy.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the profit-maximizing quantity remains the same",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the per-unit subsidy increases the profit-maximizing",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the price paid by consumers decreases.",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "D",
+          "criterion": "• One point is earned for stating that a per-unit subsidy increases consumer surplus",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 points\n\n(a) 5 points:\n• One point is earned for drawing a correctly labeled graph with a downward sloping demand\ncurve and downward-sloping marginal revenue curve below the demand curve\n• One point is earned for identifying the profit-maximizing quantity labeled , at .\n• One point is earned for identifying price, on the demand curve above .\n• One point is earned for drawing the average total cost curve, , completely above the\ndemand curve.\n• One point is earned for identifying the allocatively efficient quantity, labeled .\n(b) 2 points:\n• One point is earned for shading the area of the lump-sum subsidy.\n• One point is earned for stating that the profit-maximizing quantity remains the same\nbecause marginal cost does not shift, or marginal revenue does not shift, or the subsidy\nonly affects fixed cost, total cost, or total revenue.\n(c) 2 points:\n• One point is earned for stating that the per-unit subsidy increases the profit-maximizing\nquantity because marginal cost decreases or marginal revenue increases.\n• One point is earned for stating that the price paid by consumers decreases.\n(d) 1 point:\n• One point is earned for stating that a per-unit subsidy increases consumer surplus\nbecause the per-unit subsidy results in a lower price to consumers.\n2016 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2016-APAC-Q1):**\n\nQuestion 1\n10 points\n\n(a) 5 points:\n• One point is earned for drawing a correctly labeled graph with a downward sloping demand\ncurve and downward-sloping marginal revenue curve below the demand curve\n• One point is earned for identifying the profit-maximizing quantity labeled , at .\n• One point is earned for identifying price, on the demand curve above .\n• One point is earned for drawing the average total cost curve, , completely above the\ndemand curve.\n• One point is earned for identifying the allocatively efficient quantity, labeled .\n(b) 2 points:\n• One point is earned for shading the area of the lump-sum subsidy.\n• One point is earned for stating that the profit-maximizing quantity remains the same\nbecause marginal cost does not shift, or marginal revenue does not shift, or the subsidy\nonly affects fixed cost, total cost, or total revenue.\n(c) 2 points:\n• One point is earned for stating that the per-unit subsidy increases the profit-maximizing\nquantity because marginal cost decreases or marginal revenue increases.\n• One point is earned for stating that the price paid by consumers decreases.\n(d) 1 point:\n• One point is earned for stating that a per-unit subsidy increases consumer surplus\nbecause the per-unit subsidy results in a lower price to consumers.\n2016 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, I, C, I, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2016-APAC-Q2",
+      "examId": "frq-2016-apac",
+      "year": 2016,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Elasticity (2016-APAC-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Elasticity",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2016-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "Kerri goes shopping for volleyballs. The table below shows the dollar value of the total benefit she receives from\nbuying various quantities of volleyballs.\nVolleyballs Total Benefit\n0 $0\n1 $50\n2 $95\n3 $125\n4 $146\n5 $156\n6 $160\n7 $161",
+      "promptBody": "2. Kerri goes shopping for volleyballs. The table below shows the dollar value of the total benefit she receives from\nbuying various quantities of volleyballs.\nVolleyballs Total Benefit\n0 $0\n1 $50\n2 $95\n3 $125\n4 $146\n5 $156\n6 $160\n7 $161\n(a) Calculate the marginal benefit Kerri receives from buying the third volleyball.\n(b) Assume the price of each volleyball is $9.\n(i) Calculate Kerri’s total consumer surplus if she buys two volleyballs. Show your work.\n(ii) How many volleyballs should Kerri buy to maximize her total consumer surplus from volleyballs?\nExplain using marginal analysis.\n(c) Assume that the market for volleyballs is perfectly competitive and that soccer balls are a substitute\nfor volleyballs.\n(i) Draw a correctly labeled graph of the market for volleyballs, and label the equilibrium price\nas P1 and the equilibrium quantity as Q1.\n(ii) If the price of soccer balls decreases, show the effect on the equilibrium price and quantity of\nvolleyballs on your graph in part c(i).\n(d) Assume instead that a 10 percent increase in income causes the demand for volleyballs to fall\nby 5 percent.\n(i) Calculate the income elasticity of demand for volleyballs.\n(ii) Does the value of the income elasticity indicate that volleyballs are a normal good or an\ninferior good? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Calculate the marginal benefit Kerri receives from buying the third volleyball.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume the price of each volleyball is $9.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate Kerri’s total consumer surplus if she buys two volleyballs. Show your work.\n(ii) How many volleyballs should Kerri buy to maximize her total consumer surplus from volleyballs?\nExplain using marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume that the market for volleyballs is perfectly competitive and that soccer balls are a substitute\nfor volleyballs.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Draw a correctly labeled graph of the market for volleyballs, and label the equilibrium price\nas P1 and the equilibrium quantity as Q1.\n(ii) If the price of soccer balls decreases, show the effect on the equilibrium price and quantity of\nvolleyballs on your graph in part c(i).",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume instead that a 10 percent increase in income causes the demand for volleyballs to fall\nby 5 percent.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Calculate the income elasticity of demand for volleyballs.\n(ii) Does the value of the income elasticity indicate that volleyballs are a normal good or an\ninferior good? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that the marginal benefit of the volleyball is $30.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for the correct calculation of the total consumer surplus and showing",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating that Kerri should buy 5 volleyballs to maximize her total",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for the volleyball market.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for showing a leftward shift of the demand curve for volleyballs,",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "D",
+          "criterion": "• One point is earned for correctly calculating the income elasticity of demand for volleyballs:",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "D",
+          "criterion": "• One point is earned for stating that volleyballs are inferior goods because the income",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n7 points\n(a) 1 point:\n• One point is earned for stating that the marginal benefit of the volleyball is $30.\n(b) 2 points:\n• One point is earned for the correct calculation of the total consumer surplus and showing\nthe work.\n• One point is earned for stating that Kerri should buy 5 volleyballs to maximize her total\nconsumer surplus, and for explaining that the marginal benefit from purchasing the fifth\nball is $10 which is greater than the price, $9. The marginal benefit from the ball is less\nthan the price.\n(c) 2 points:\n• One point is earned for drawing a correctly labeled graph for the volleyball market.\n• One point is earned for showing a leftward shift of the demand curve for volleyballs,\nresulting in a lower equilibrium price and quantity.\n(d) 2 points:\n• One point is earned for correctly calculating the income elasticity of demand for volleyballs:\n, and\n• One point is earned for stating that volleyballs are inferior goods because the income\nelasticity is negative indicating that an increase in income decreases the demand for\nvolleyballs.\n\n\n2016 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2016-APAC-Q2):**\n\nQuestion 2\n7 points\n(a) 1 point:\n• One point is earned for stating that the marginal benefit of the volleyball is $30.\n(b) 2 points:\n• One point is earned for the correct calculation of the total consumer surplus and showing\nthe work.\n• One point is earned for stating that Kerri should buy 5 volleyballs to maximize her total\nconsumer surplus, and for explaining that the marginal benefit from purchasing the fifth\nball is $10 which is greater than the price, $9. The marginal benefit from the ball is less\nthan the price.\n(c) 2 points:\n• One point is earned for drawing a correctly labeled graph for the volleyball market.\n• One point is earned for showing a leftward shift of the demand curve for volleyballs,\nresulting in a lower equilibrium price and quantity.\n(d) 2 points:\n• One point is earned for correctly calculating the income elasticity of demand for volleyballs:\n, and\n• One point is earned for stating that volleyballs are inferior goods because the income\nelasticity is negative indicating that an increase in income decreases the demand for\nvolleyballs.\n\n\n2016 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 1, Unit 2, Unit 3 | **Topics:** Marginal Analysis & Consumer Choice, Elasticity, Perfect Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, I, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 2, Unit 3）：Marginal Analysis & Consumer Choice、Elasticity、Perfect Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2016-APAC-Q3",
+      "examId": "frq-2016-apac",
+      "year": 2016,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2016-APAC-Q3)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "CleanIt is a perfectly competitive, profit-maximizing trash collection firm. CleanIt hires workers\nin a perfectly competitive labor market.",
+      "promptBody": "3. CleanIt is a perfectly competitive, profit-maximizing trash collection firm. CleanIt hires workers\nin a perfectly competitive labor market.\n(a) Draw side-by-side graphs for the labor market and for CleanIt and show each of the following.\n(i) The market wage, labeled , and the quantity of workers hired in the market, labeled LM\n(ii) The marginal factor (resource) cost curve, labeled MFC\n(iii) The marginal revenue product curve, labeled MRP\n(iv) The wage paid by the firm, labeled WF, and the quantity of workers hired by the firm, labeled LF\n(b) Assume that CleanIt is the only firm in the industry to adopt a new technology. The new technology\nincreases the productivity of CleanIt’s workers.\n(i) In the short run, will the wage paid by CleanIt be higher than, lower than, or equal to WF? Explain.\n(ii) In the short run, will the number of workers hired by CleanIt increase, decrease, or stay the same?\nExplain.\n(c) CleanIt uses capital in the form of trucks, which it rents for $10,000 each. The marginal product of the\nlast truck used is 100,000 units. If CleanIt is minimizing its costs and the marginal product of the last worker\nhired is 500 units, calculate the wage. Show your work.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw side-by-side graphs for the labor market and for CleanIt and show each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The market wage, labeled , and the quantity of workers hired in the market, labeled LM\n(ii) The marginal factor (resource) cost curve, labeled MFC\n(iii) The marginal revenue product curve, labeled MRP\n(iv) The wage paid by the firm, labeled WF, and the quantity of workers hired by the firm, labeled LF",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Assume that CleanIt is the only firm in the industry to adopt a new technology. The new technology\nincreases the productivity of CleanIt’s workers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "In the short run, will the wage paid by CleanIt be higher than, lower than, or equal to WF? Explain.\n(ii) In the short run, will the number of workers hired by CleanIt increase, decrease, or stay the same?\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "CleanIt uses capital in the form of trucks, which it rents for $10,000 each. The marginal product of the\nlast truck used is 100,000 units. If CleanIt is minimizing its costs and the marginal product of the last worker\nhired is 500 units, calculate the wage. Show your work.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the labor market with an",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for CleanIt showing a downward",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the equilibrium wage, labeled equal to and",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for stating that wage paid by CleanIt will be equal to because the",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the number of workers hired by CleanIt will increase",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for correctly calculating the wage and for showing the work.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n6 points\n(a) 3 points:\n• One point is earned for drawing a correctly labeled graph of the labor market with an\nupward-sloping labor supply curve and a downward-sloping labor demand curve, and for\nshowing the equilibrium wage, , and the equilibrium quantity, .\n• One point is earned for drawing a correctly labeled graph for CleanIt showing a downward\nmarginal revenue product curve, , and a horizontal labor supply curve, labeled\n.\n• One point is earned for showing the equilibrium wage, labeled equal to and\n, and the equilibrium quantity of workers hired, labeled .\n(b) 2 points\n• One point is earned for stating that wage paid by CleanIt will be equal to because the\nfirm is a wage taker; or because there is no change in W ; or because stays\nconstant.\n• One point is earned for stating that the number of workers hired by CleanIt will increase\nbecause the marginal product of labor increases or there is an increase in the of\nworkers, or the curve shifts to the right.\n(c) 1 point:\n• One point is earned for correctly calculating the wage and for showing the work.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2016-APAC-Q3):**\n\nQuestion 3\n6 points\n(a) 3 points:\n• One point is earned for drawing a correctly labeled graph of the labor market with an\nupward-sloping labor supply curve and a downward-sloping labor demand curve, and for\nshowing the equilibrium wage, , and the equilibrium quantity, .\n• One point is earned for drawing a correctly labeled graph for CleanIt showing a downward\nmarginal revenue product curve, , and a horizontal labor supply curve, labeled\n.\n• One point is earned for showing the equilibrium wage, labeled equal to and\n, and the equilibrium quantity of workers hired, labeled .\n(b) 2 points\n• One point is earned for stating that wage paid by CleanIt will be equal to because the\nfirm is a wage taker; or because there is no change in W ; or because stays\nconstant.\n• One point is earned for stating that the number of workers hired by CleanIt will increase\nbecause the marginal product of labor increases or there is an increase in the of\nworkers, or the curve shifts to the right.\n(c) 1 point:\n• One point is earned for correctly calculating the wage and for showing the work.",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, I, C) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "frq-2015-apac",
+  "year": 2015,
+  "set": "APAC",
+  "title": "2015 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2015-APAC-Q1",
+      "examId": "frq-2015-apac",
+      "year": 2015,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Monopoly (2015-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Elasticity",
+        "Monopoly",
+        "Monopolistic Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Raphael’s hair salon is a monopoly in a small town and is currently earning an economic profit.",
+      "promptBody": "1. Raphael’s hair salon is a monopoly in a small town and is currently earning an economic profit.\n(a) Draw a correctly labeled graph for Raphael and include the curves that are necessary to identify the\nfollowing.\n(i) The profit-maximizing price and quantity of haircuts, labeled and\n(ii) The area representing economic profits, shaded completely\n(b) Does Raphael’s hair salon produce the allocatively efficient quantity? Explain.\n(c) Assume that Raphael signs a new lease with an increase in rent, a fixed cost. Will the price of haircuts\nprovided by Raphael increase, decrease, or stay the same in the short run? Explain.\n(d) Assume that new hair salons enter the market and that the market becomes monopolistically competitive.\nAnswer each of the following.\n(i) The entry of new hair salons creates close substitutes for each individual salon’s services. As a result,\nwill the demand for Raphael’s hair salon become more elastic or become less elastic, or will there be\nno change in the elasticity?\n(iii) In long-run equilibrium, will Raphael’s hair salon produce the productively efficient quantity? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph for Raphael and include the curves that are necessary to identify the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The profit-maximizing price and quantity of haircuts, labeled and\n(ii) The area representing economic profits, shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Does Raphael’s hair salon produce the allocatively efficient quantity? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Assume that Raphael signs a new lease with an increase in rent, a fixed cost. Will the price of haircuts\nprovided by Raphael increase, decrease, or stay the same in the short run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume that new hair salons enter the market and that the market becomes monopolistically competitive.\nAnswer each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The entry of new hair salons creates close substitutes for each individual salon’s services. As a result,\nwill the demand for Raphael’s hair salon become more elastic or become less elastic, or will there be\nno change in the elasticity?\n(iii) In long-run equilibrium, will Raphael’s hair salon produce the productively efficient quantity? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a graph with correctly labeled axes, downward sloping",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the profit-maximizing quantity, Qm , at MR=MC.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the price, Pm, derived from the demand curve above Qm.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for drawing MC passing through the minimum point on a u-shape",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "A",
+          "criterion": "• One point is earned for showing the area that represents the profit, completely shaded.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "B",
+          "criterion": "• One point is earned for stating no with the explanation that at Qm, P>MC.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the price stays the same because rent is a fixed cost that",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the demand becomes more elastic.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for stating that Raphael’s demand curve shifts to the left.",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "D",
+          "criterion": "• One point is earned for stating that Raphael’s hair salon does not produce the productively",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 Points (5+1+1+3)\n(a) 5 points:\n• One point is earned for drawing a graph with correctly labeled axes, downward sloping\ndemand curve, and MR below the demand curve.\n• One point is earned for identifying the profit-maximizing quantity, Qm , at MR=MC.\n• One point is earned for identifying the price, Pm, derived from the demand curve above Qm.\n• One point is earned for drawing MC passing through the minimum point on a u-shape\nATC curve (or correct MC/ATC).\n• One point is earned for showing the area that represents the profit, completely shaded.\n(b) 1 point:\n• One point is earned for stating no with the explanation that at Qm, P>MC.\n(c) 1 point:\n• One point is earned for stating that the price stays the same because rent is a fixed cost that\naffects only the ATC or does not affect the MC (or does not affect the marginal values).\n(d) 3 points:\n• One point is earned for stating that the demand becomes more elastic.\n• One point is earned for stating that Raphael’s demand curve shifts to the left.\n• One point is earned for stating that Raphael’s hair salon does not produce the productively\nefficient quantity because the quantity Raphael produces does not minimize long-run ATC\n(or Q is to the left of the minimum point on ATC).\n\n2015 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-APAC-Q1):**\n\nQuestion 1\n10 Points (5+1+1+3)\n(a) 5 points:\n• One point is earned for drawing a graph with correctly labeled axes, downward sloping\ndemand curve, and MR below the demand curve.\n• One point is earned for identifying the profit-maximizing quantity, Qm , at MR=MC.\n• One point is earned for identifying the price, Pm, derived from the demand curve above Qm.\n• One point is earned for drawing MC passing through the minimum point on a u-shape\nATC curve (or correct MC/ATC).\n• One point is earned for showing the area that represents the profit, completely shaded.\n(b) 1 point:\n• One point is earned for stating no with the explanation that at Qm, P>MC.\n(c) 1 point:\n• One point is earned for stating that the price stays the same because rent is a fixed cost that\naffects only the ATC or does not affect the MC (or does not affect the marginal values).\n(d) 3 points:\n• One point is earned for stating that the demand becomes more elastic.\n• One point is earned for stating that Raphael’s demand curve shifts to the left.\n• One point is earned for stating that Raphael’s hair salon does not produce the productively\nefficient quantity because the quantity Raphael produces does not minimize long-run ATC\n(or Q is to the left of the minimum point on ATC).\n\n2015 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Elasticity, Monopoly, Monopolistic Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, C, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Elasticity、Monopoly、Monopolistic Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2015-APAC-Q2",
+      "examId": "frq-2015-apac",
+      "year": 2015,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Price Controls (2015-APAC-Q2)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "Price Controls"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "The market for apartments in the town of Westville is currently in equilibrium, and consumers are renting 700\napartments at a price of $1,000 per apartment.",
+      "promptBody": "2. The market for apartments in the town of Westville is currently in equilibrium, and consumers are renting 700\napartments at a price of $1,000 per apartment.\n(a) Assuming that the supply of apartments is perfectly inelastic, draw a correctly labeled graph for the\napartment market and label the equilibrium price and quantity using the values above.\n(b) Now assume the government imposes a price (rent) ceiling of $800 for an apartment. On your graph in part\n(a), show the following.\n(i) The price ceiling at $800\n(ii) The quantity demanded, labeled as\n(iii) The quantity supplied, labeled as\n(c) On your graph, shade completely the area representing the consumer surplus after the imposition of the price\nceiling.\n(d) Calculate the dollar value of the producer surplus after the imposition of the price ceiling. Show your work.\n(e) Explain why the imposition of the price ceiling does not result in a deadweight loss.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Assuming that the supply of apartments is perfectly inelastic, draw a correctly labeled graph for the\napartment market and label the equilibrium price and quantity using the values above.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Now assume the government imposes a price (rent) ceiling of $800 for an apartment. On your graph in part\n(a), show the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The price ceiling at $800\n(ii) The quantity demanded, labeled as\n(iii) The quantity supplied, labeled as",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "On your graph, shade completely the area representing the consumer surplus after the imposition of the price\nceiling.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Calculate the dollar value of the producer surplus after the imposition of the price ceiling. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Explain why the imposition of the price ceiling does not result in a deadweight loss.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "One point is earned for drawing a graph with correctly labeled axes, supply, demand,",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "One point is earned for showing the price ceiling of $800 below $1000.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "One point is earned for showing",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for showing Qs derived from the supply curve at $800.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "One point is earned for showing the area representing the consumer surplus",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "D",
+          "criterion": "One point is earned for calculating the producer surplus:",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "E",
+          "criterion": "One point is earned for the explanation that the quantity supplied does not change after",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n7 Points (1+3+1+1+1)\n(a) 1 point:\nOne point is earned for drawing a graph with correctly labeled axes, supply, demand,\nand identifying equilibrium price and quantity as $1000 and 700.\n(b) 3 points:\nOne point is earned for showing the price ceiling of $800 below $1000.\nOne point is earned for showing\n•\n•\n• Qd derived from the demand curve at $800.\n• One point is earned for showing Qs derived from the supply curve at $800.\n(c) 1 point:\nOne point is earned for showing the area representing the consumer surplus\nshaded completely.\nNote: If the supply curve from part (a) is not perfectly inelastic, no points can be awarded in parts (d) and (e).\n(d) 1 point:\nOne point is earned for calculating the producer surplus:\n•\n• $800×700 = $560,000.\n(e) 1 point:\nOne point is earned for the explanation that the quantity supplied does not change after\nthe imposition of the price ceiling.\n•\n\n2015 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-APAC-Q2):**\n\nQuestion 2\n7 Points (1+3+1+1+1)\n(a) 1 point:\nOne point is earned for drawing a graph with correctly labeled axes, supply, demand,\nand identifying equilibrium price and quantity as $1000 and 700.\n(b) 3 points:\nOne point is earned for showing the price ceiling of $800 below $1000.\nOne point is earned for showing\n•\n•\n• Qd derived from the demand curve at $800.\n• One point is earned for showing Qs derived from the supply curve at $800.\n(c) 1 point:\nOne point is earned for showing the area representing the consumer surplus\nshaded completely.\nNote: If the supply curve from part (a) is not perfectly inelastic, no points can be awarded in parts (d) and (e).\n(d) 1 point:\nOne point is earned for calculating the producer surplus:\n•\n• $800×700 = $560,000.\n(e) 1 point:\nOne point is earned for the explanation that the quantity supplied does not change after\nthe imposition of the price ceiling.\n•\n\n2015 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2 | **Topics:** Price Controls\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2）：Price Controls。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2015-APAC-Q3",
+      "examId": "frq-2015-apac",
+      "year": 2015,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Production & Cost Curves (2015-APAC-Q3)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2015-APAC-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "Coldbox Corporation hires its workers in a perfectly competitive labor market and produces and sells frozen peas\nin a perfectly competitive product market. The market price for frozen peas is $4 per bag. The table below shows\nColdbox’ short-run production of frozen peas. Labor is the only variable input. Coldbox Corporation’s fixed cost\nis $500.\nNumber of\nWorkers\nBags of\nFrozen Peas\n0 0\n1 60\n2 140\n3 250\n4 320\n5 380\n6 400",
+      "promptBody": "3. Coldbox Corporation hires its workers in a perfectly competitive labor market and produces and sells frozen peas\nin a perfectly competitive product market. The market price for frozen peas is $4 per bag. The table below shows\nColdbox’ short-run production of frozen peas. Labor is the only variable input. Coldbox Corporation’s fixed cost\nis $500.\nNumber of\nWorkers\nBags of\nFrozen Peas\n0 0\n1 60\n2 140\n3 250\n4 320\n5 380\n6 400\n(a) When Coldbox hires the second worker, does it experience diminishing returns? Explain.\n(b) Calculate the average fixed cost if Coldbox hires 3 workers. Show your work.\n(c) If the wage is $200 per worker, identify the profit-maximizing number of workers for Coldbox. Explain\nusing marginal analysis.\n(d) If the price of frozen peas decreases by $2 per bag, would the number of workers hired by Coldbox be more\nthan, less than, or equal to the number of workers you identified in part (c) ? Explain.\n(e) Suppose that Coldbox hires workers from a monopsonistic labor market. Would the wage be higher, lower,\nor equal to the equilibrium wage in a perfectly competitive labor market?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "When Coldbox hires the second worker, does it experience diminishing returns? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Calculate the average fixed cost if Coldbox hires 3 workers. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If the wage is $200 per worker, identify the profit-maximizing number of workers for Coldbox. Explain\nusing marginal analysis.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "If the price of frozen peas decreases by $2 per bag, would the number of workers hired by Coldbox be more\nthan, less than, or equal to the number of workers you identified in part (c) ? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose that Coldbox hires workers from a monopsonistic labor market. Would the wage be higher, lower,\nor equal to the equilibrium wage in a perfectly competitive labor market?\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating that diminishing returns does not set in with the second",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for calculating the AFC = $500 ÷ 250 = $2.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the profit-maximizing number of workers is 5.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for stating that the number of workers hired will be less than",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the wage will be lower.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n5 Points (1+1+1+1+1)\n(a) 1 point:\n• One point is earned for stating that diminishing returns does not set in with the second\nworker because the marginal product, MP, is increasing (MP of the first worker is 60\nand the MP of the second worker is 80).\n(b) 1 point:\n• One point is earned for calculating the AFC = $500 ÷ 250 = $2.\n(c) 1 point:\n• One point is earned for stating that the profit-maximizing number of workers is 5.\nThe MRP of the fifth worker is $240 > the wage rate $200. For the sixth worker,\nthe MRP is $80 < the wage rate of $200.\n(d) 1 point:\n• One point is earned for stating that the number of workers hired will be less than\nthe number of workers in part (c), because the decrease in the price of peas decreases\nthe marginal revenue product of labor (MRP).\n(e) 1 point:\n• One point is earned for stating that the wage will be lower.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2015-APAC-Q3):**\n\nQuestion 3\n5 Points (1+1+1+1+1)\n(a) 1 point:\n• One point is earned for stating that diminishing returns does not set in with the second\nworker because the marginal product, MP, is increasing (MP of the first worker is 60\nand the MP of the second worker is 80).\n(b) 1 point:\n• One point is earned for calculating the AFC = $500 ÷ 250 = $2.\n(c) 1 point:\n• One point is earned for stating that the profit-maximizing number of workers is 5.\nThe MRP of the fifth worker is $240 > the wage rate $200. For the sixth worker,\nthe MRP is $80 < the wage rate of $200.\n(d) 1 point:\n• One point is earned for stating that the number of workers hired will be less than\nthe number of workers in part (c), because the decrease in the price of peas decreases\nthe marginal revenue product of labor (MRP).\n(e) 1 point:\n• One point is earned for stating that the wage will be lower.",
+      "analysis": "**Units:** Unit 1, Unit 3, Unit 5 | **Topics:** Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 3, Unit 5）：Perfect Competition、Production & Cost Curves、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

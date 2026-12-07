@@ -1,0 +1,364 @@
+{
+  "id": "frq-2014",
+  "year": 2014,
+  "set": null,
+  "title": "2014 AP Microeconomics FRQ",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2014-Q1",
+      "examId": "frq-2014",
+      "year": 2014,
+      "set": null,
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2014-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Monopoly"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2014-Q1.png",
+      "graphDescription": null,
+      "promptIntro": "The graph below shows the demand curve (D), marginal revenue curve (MR), marginal cost curve (MC),\naverage total cost curve (ATC), and long-run average total cost curve (LRATC) for a monopolist.",
+      "promptBody": "1. The graph below shows the demand curve (D), marginal revenue curve (MR), marginal cost curve (MC),\naverage total cost curve (ATC), and long-run average total cost curve (LRATC) for a monopolist.\n\n(a) Using the numbers given in the graph, identify each of the following for the profit-maximizing monopolist.\n(i) The quantity produced\n(ii) The price\n(iii) The allocatively efficient quantity\n(b) At the profit-maximizing quantity from part (a)(i), is the monopolist experiencing economies of scale?\nExplain.\n(c) Now assume that the monopolist produces 10 units. Using the numbers given in the graph, calculate each of\nthe following. Show your work.\n(i) The monopolist’s economic profit\n(ii) The consumer surplus\n(iii) The deadweight loss\n(d) At what quantity is demand unit elastic?\n(e) Suppose the monopolist perfectly price discriminates and chooses the quantity that maximizes profit.\nDetermine the dollar value of each of the following.\n(i) The monopolist’s profit\n(ii) The consumer surplus",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using the numbers given in the graph, identify each of the following for the profit-maximizing monopolist.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The quantity produced\n(ii) The price\n(iii) The allocatively efficient quantity",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "At the profit-maximizing quantity from part (a)(i), is the monopolist experiencing economies of scale?\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now assume that the monopolist produces 10 units. Using the numbers given in the graph, calculate each of\nthe following. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The monopolist’s economic profit\n(ii) The consumer surplus\n(iii) The deadweight loss",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "At what quantity is demand unit elastic?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Suppose the monopolist perfectly price discriminates and chooses the quantity that maximizes profit.\nDetermine the dollar value of each of the following.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The monopolist’s profit\n(ii) The consumer surplus",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the profit-maximizing quantity, Q = 4.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the profit-maximizing price, P = $40.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for identifying the allocatively efficient output, Q = 8.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the firm is not experiencing economies of scale and for explaining that the LRATC is not downward sloping as output increases or LRATC remains constant as output increases.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for correctly showing the calculation for the monopolist's economic profit: π = (P - ATC) × Q = ($10 - $20) × 10 = -$100 (or loss of $100).",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for correctly showing the calculation of consumer surplus: CS = 1/2 ($60 - $10) × 10 = $250.",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "C",
+          "criterion": "• One point is earned for correctly showing the calculation of the deadweight loss: DWL = 1/2 ($20 - $10) × (10 - 8) = $10.",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for identifying the quantity at which demand is unit elastic, Q = 6.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "E",
+          "criterion": "• One point is earned for correctly determining the monopolist's profit: 1/2[($60 - $20) × 8] = $160.",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "E",
+          "criterion": "• One point is earned for correctly determining the consumer surplus as zero.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: 10 points (3 + 1 + 3 + 1 + 2)\n(a) 3 points:\n• One point is earned for identifying the profit-maximizing quantity, Q = 4.\n• One point is earned for identifying the profit-maximizing price, P = $40.\n• One point is earned for identifying the allocatively efficient output, Q = 8.\n(b) 1 point:\n• One point is earned for stating that the firm is not experiencing economies of scale and for explaining that the LRATC is not downward sloping as output increases or LRATC remains constant as output increases.\n(c) 3 points:\n• One point is earned for correctly showing the calculation for the monopolist's economic profit: π = (P - ATC) × Q = ($10 - $20) × 10 = -$100 (or loss of $100).\n• One point is earned for correctly showing the calculation of consumer surplus: CS = 1/2 ($60 - $10) × 10 = $250.\n• One point is earned for correctly showing the calculation of the deadweight loss: DWL = 1/2 ($20 - $10) × (10 - 8) = $10.\n(d) 1 point:\n• One point is earned for identifying the quantity at which demand is unit elastic, Q = 6.\n(e) 2 points:\n• One point is earned for correctly determining the monopolist's profit: 1/2[($60 - $20) × 8] = $160.\n• One point is earned for correctly determining the consumer surplus as zero.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-Q1):**\n\nQuestion 1: 10 points (3 + 1 + 3 + 1 + 2)\n(a) 3 points:\n• One point is earned for identifying the profit-maximizing quantity, Q = 4.\n• One point is earned for identifying the profit-maximizing price, P = $40.\n• One point is earned for identifying the allocatively efficient output, Q = 8.\n(b) 1 point:\n• One point is earned for stating that the firm is not experiencing economies of scale and for explaining that the LRATC is not downward sloping as output increases or LRATC remains constant as output increases.\n(c) 3 points:\n• One point is earned for correctly showing the calculation for the monopolist's economic profit: π = (P - ATC) × Q = ($10 - $20) × 10 = -$100 (or loss of $100).\n• One point is earned for correctly showing the calculation of consumer surplus: CS = 1/2 ($60 - $10) × 10 = $250.\n• One point is earned for correctly showing the calculation of the deadweight loss: DWL = 1/2 ($20 - $10) × (10 - 8) = $10.\n(d) 1 point:\n• One point is earned for identifying the quantity at which demand is unit elastic, Q = 6.\n(e) 2 points:\n• One point is earned for correctly determining the monopolist's profit: 1/2[($60 - $20) × 8] = $160.\n• One point is earned for correctly determining the consumer surplus as zero.",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 4 | **Topics:** Perfect Competition, Production & Cost Curves, Monopoly\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, C, I, D, E, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 4）：Perfect Competition、Production & Cost Curves、Monopoly。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2014-Q2",
+      "examId": "frq-2014",
+      "year": 2014,
+      "set": null,
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Factor / Labor Markets (2014-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2014-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "Ray’s Stable hires workers in a perfectly competitive factor market for unskilled labor.",
+      "promptBody": "2. Ray’s Stable hires workers in a perfectly competitive factor market for unskilled labor.\n(a) Using correctly labeled side-by-side graphs for the labor market and Ray’s Stable, show each of the\nfollowing.\n(i) The equilibrium wage and quantity for unskilled labor, labeled and respectively\n(ii) The wage paid by Ray’s Stable and the quantity of unskilled labor hired, labeled and\nrespectively\n(b) Is the marginal factor cost of unskilled labor for Ray’s Stable greater than, less than, or equal to ?\nExplain.\n(c) Now assume that the government imposes an effective minimum wage for unskilled labor.\n(i) Show the minimum wage on your graphs in part (a), labeled\n(ii) On the labor market graph in part (a), show the quantity of unskilled labor supplied in the labor market\nas a result of the minimum wage, labeled\n(iii) As a result of the new minimum wage, will the marginal revenue product of the last worker hired by\nRay’s Stable increase, decrease, or stay the same?",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using correctly labeled side-by-side graphs for the labor market and Ray’s Stable, show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The equilibrium wage and quantity for unskilled labor, labeled and respectively\n(ii) The wage paid by Ray’s Stable and the quantity of unskilled labor hired, labeled and\nrespectively",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Is the marginal factor cost of unskilled labor for Ray’s Stable greater than, less than, or equal to ?\nExplain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Now assume that the government imposes an effective minimum wage for unskilled labor.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Show the minimum wage on your graphs in part (a), labeled\n(ii) On the labor market graph in part (a), show the quantity of unskilled labor supplied in the labor market\nas a result of the minimum wage, labeled\n(iii) As a result of the new minimum wage, will the marginal revenue product of the last worker hired by\nRay’s Stable increase, decrease, or stay the same?",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the labor market with an upward-sloping labor supply curve and a downward-sloping labor demand curve and for correctly identifying the equilibrium wage, WE, and quantity, QE.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph showing Ray's Stable demand curve for labor (MRP) and a horizontal labor supply curve (S = MFC) and showing the equilibrium wage, WR (= WE), and quantity, QR.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for stating that Ray's Stable's marginal factor cost is equal to WE, and for explaining that the firm is a wage taker in the labor market and/or the market sets the wage.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "C",
+          "criterion": "• One point is earned for showing the minimum wage, WMIN, on the graph in part (a) above the equilibrium wage WE.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for showing the quantity supplied of unskilled labor, QS, derived from the supply curve at WMIN.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the marginal revenue product of the last worker hired will increase.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: 6 points (2 + 1 + 3)\n(a) 2 points:\n• One point is earned for drawing a correctly labeled graph of the labor market with an upward-sloping labor supply curve and a downward-sloping labor demand curve and for correctly identifying the equilibrium wage, WE, and quantity, QE.\n• One point is earned for drawing a correctly labeled graph showing Ray's Stable demand curve for labor (MRP) and a horizontal labor supply curve (S = MFC) and showing the equilibrium wage, WR (= WE), and quantity, QR.\n(b) 1 point:\n• One point is earned for stating that Ray's Stable's marginal factor cost is equal to WE, and for explaining that the firm is a wage taker in the labor market and/or the market sets the wage.\n(c) 3 points:\n• One point is earned for showing the minimum wage, WMIN, on the graph in part (a) above the equilibrium wage WE.\n• One point is earned for showing the quantity supplied of unskilled labor, QS, derived from the supply curve at WMIN.\n• One point is earned for stating that the marginal revenue product of the last worker hired will increase.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-Q2):**\n\nQuestion 2: 6 points (2 + 1 + 3)\n(a) 2 points:\n• One point is earned for drawing a correctly labeled graph of the labor market with an upward-sloping labor supply curve and a downward-sloping labor demand curve and for correctly identifying the equilibrium wage, WE, and quantity, QE.\n• One point is earned for drawing a correctly labeled graph showing Ray's Stable demand curve for labor (MRP) and a horizontal labor supply curve (S = MFC) and showing the equilibrium wage, WR (= WE), and quantity, QR.\n(b) 1 point:\n• One point is earned for stating that Ray's Stable's marginal factor cost is equal to WE, and for explaining that the firm is a wage taker in the labor market and/or the market sets the wage.\n(c) 3 points:\n• One point is earned for showing the minimum wage, WMIN, on the graph in part (a) above the equilibrium wage WE.\n• One point is earned for showing the quantity supplied of unskilled labor, QS, derived from the supply curve at WMIN.\n• One point is earned for stating that the marginal revenue product of the last worker hired will increase.",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 5 | **Topics:** Perfect Competition, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, C, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 5）：Perfect Competition、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2014-Q3",
+      "examId": "frq-2014",
+      "year": 2014,
+      "set": null,
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Taxes & Tax Incidence (2014-Q3)",
+      "unitTags": [
+        "Unit 2"
+      ],
+      "topics": [
+        "Taxes & Tax Incidence"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand"
+      ],
+      "graphImage": "data/frq/assets/2014-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "Assume that gasoline is sold in a competitive market in which demand is relatively inelastic and supply is\nrelatively elastic.",
+      "promptBody": "3. Assume that gasoline is sold in a competitive market in which demand is relatively inelastic and supply is\nrelatively elastic.\n(a) Draw a correctly labeled graph of the gasoline market. On your graph show the equilibrium price and\nquantity of gasoline, labeled and\n(b) Suppose the government imposes a $2 per unit tax on the producers of gasoline. On your graph from\npart (a), show each of the following after the tax is imposed.\n(i) The price paid by buyers, labeled\n(ii) The after-tax price received by sellers, labeled\n(iii) The quantity, labeled\n(c) Using the labeling on your graph, explain how to calculate the total tax revenue collected by the\ngovernment.\n(d) Will the tax burden fall entirely on buyers, entirely on sellers, more on buyers and less on sellers, more on\nsellers and less on buyers, or equally on buyers and sellers? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw a correctly labeled graph of the gasoline market. On your graph show the equilibrium price and\nquantity of gasoline, labeled and",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose the government imposes a $2 per unit tax on the producers of gasoline. On your graph from\npart (a), show each of the following after the tax is imposed.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "The price paid by buyers, labeled\n(ii) The after-tax price received by sellers, labeled\n(iii) The quantity, labeled",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Using the labeling on your graph, explain how to calculate the total tax revenue collected by the\ngovernment.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Will the tax burden fall entirely on buyers, entirely on sellers, more on buyers and less on sellers, more on\nsellers and less on buyers, or equally on buyers and sellers? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for drawing a correctly labeled graph of the gasoline market showing the equilibrium price, PE, and quantity, QE.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for showing PB above PE, derived from the D curve at QT.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "B",
+          "criterion": "• One point is earned for showing PS below PE, derived from the S curve at QT.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "B",
+          "criterion": "• One point is earned for showing QT less than QE.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "C",
+          "criterion": "• One point is earned for correctly calculating the total tax revenue based on the labeling of the graph: (PB - PS) × QT or $2 × QT.",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "D",
+          "criterion": "• One point is earned for explaining that the tax burden will fall more on buyers and less on sellers because the demand curve is more inelastic than the supply curve.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: 6 points (1 + 3 + 1 + 1)\n(a) 1 point:\n• One point is earned for drawing a correctly labeled graph of the gasoline market showing the equilibrium price, PE, and quantity, QE.\n(b) 3 points:\n• One point is earned for showing PB above PE, derived from the D curve at QT.\n• One point is earned for showing PS below PE, derived from the S curve at QT.\n• One point is earned for showing QT less than QE.\n(c) 1 point:\n• One point is earned for correctly calculating the total tax revenue based on the labeling of the graph: (PB - PS) × QT or $2 × QT.\n(d) 1 point:\n• One point is earned for explaining that the tax burden will fall more on buyers and less on sellers because the demand curve is more inelastic than the supply curve.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-Q3):**\n\nQuestion 3: 6 points (1 + 3 + 1 + 1)\n(a) 1 point:\n• One point is earned for drawing a correctly labeled graph of the gasoline market showing the equilibrium price, PE, and quantity, QE.\n(b) 3 points:\n• One point is earned for showing PB above PE, derived from the D curve at QT.\n• One point is earned for showing PS below PE, derived from the S curve at QT.\n• One point is earned for showing QT less than QE.\n(c) 1 point:\n• One point is earned for correctly calculating the total tax revenue based on the labeling of the graph: (PB - PS) × QT or $2 × QT.\n(d) 1 point:\n• One point is earned for explaining that the tax burden will fall more on buyers and less on sellers because the demand curve is more inelastic than the supply curve.",
+      "analysis": "**Units:** Unit 2 | **Topics:** Taxes & Tax Incidence\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, I, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2）：Taxes & Tax Incidence。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

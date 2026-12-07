@@ -41,6 +41,11 @@
 * **Minimum Wage in a Monopsony:** Unlike in a competitive labor market (where a binding minimum wage causes unemployment), a carefully set minimum wage **between $W_m$ and $W_c$** can **increase both employment AND wages** in a monopsony!
 
 ## Common Pitfalls & Exam Tips
-* **Pitfall 1:** In a monopsony graph, reading the wage off the $MRP = MRC$ intersection instead of going **down to the labor supply curve ($S_L$)**! (Mirror opposite of monopoly, where you go *up* to Demand).
-* **Pitfall 2:** Confusing $MP_L$ with $MRP_L$. Always multiply $MP_L$ by $P$ (or $MR$) before comparing to the wage $W$!
-* **Pitfall 3:** Forgetting the $1$-ratio rule: least-cost requires $\frac{MP_L}{P_L} = \frac{MP_K}{P_K}$, whereas profit-maximization requires $\frac{MRP_L}{P_L} = \frac{MRP_K}{P_K} = 1$.
+* **Pitfall 1 (2022 Set 1 Q2d — 8% pass rate):** When explaining why a monopsony hires fewer workers than a competitive market, you **must** state that $MRC > W$ ($MRC$ lies above $S_L$) because the monopsonist must raise the wage for **all** workers to hire an additional worker (whereas $MRC = W$ is constant for a competitive firm).
+* **Pitfall 2 (2022 Set 1 Q2c(ii) — 13% pass rate):** When explaining a derived-demand shift from a consumer subsidy, state the full chain: subsidy $\rightarrow$ product demand rises $\rightarrow$ product price rises $\rightarrow$ $MRP_L$ ($= MP_L \times P$) shifts right!
+* **Pitfall 3:** Confusing $MP_L$ with $MRP_L$. Always multiply $MP_L$ by $P$ (or $MR$) before comparing to the wage $W$, and show arithmetic (`$30 - $20 = $10`) on "Calculate" prompts!
+* **Pitfall 4:** Forgetting the $1$-ratio rule: least-cost requires $\frac{MP_L}{P_L} = \frac{MP_K}{P_K}$, whereas profit-maximization requires $\frac{MRP_L}{P_L} = \frac{MRP_K}{P_K} = 1$.
+
+## Past Exam Citations (2016–2025)
+* **2025 Set 2 Q2 / 2024 Set 2 Q2 / 2021 Set 1 Q2:** Competitive factor markets, $MRP = MP \times P$, derived demand shifters, and minimum wage effects.
+* **2022 Set 1 Q2c–d:** Profit change from last worker hired ($\Delta \pi = MRP - MFC$), consumer subsidy effect on $MRP$, and monopsony vs. competitive hiring.

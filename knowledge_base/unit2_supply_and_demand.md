@@ -72,5 +72,11 @@
 
 ## Common Pitfalls & Exam Tips
 * **Pitfall 1:** Calling a price ceiling above $P^*$ or a price floor below $P^*$ "binding." They are **non-binding** and have **zero effect** on equilibrium!
-* **Pitfall 2:** Forgetting that **elasticity is not the same as slope**. On a linear demand curve, slope is constant, but elasticity falls as you move down and right.
+* **Pitfall 2:** Forgetting that **elasticity is not the same as slope**. In *2022 Set 1 Q3b(i)*, only 19% calculated PED correctly because many computed $\Delta Q/\Delta P$ instead of $\%\Delta Q / \%\Delta P$. On a linear demand curve, slope is constant, but elasticity falls as you move down and right.
 * **Pitfall 3:** In tax incidence problems, statutory incidence (who writes the check to the government) does **not** affect economic incidence (who actually bears the burden via price changes).
+* **Pitfall 4 (2022 Set 2 Q2b):** When $P_{\text{world}} > P_{\text{dom}}$, a country **exports** ($Q_s - Q_d$), domestic **CS decreases**, domestic **PS increases**, and **Total Surplus increases**.
+
+## Past Exam Citations (2016–2025)
+* **2025 Set 1 Q2 / 2022 Set 2 Q2 / 2026 Q3:** International trade, exports/imports, CS/PS changes, and tariffs.
+* **2024 Set 1 Q2 / 2022 Set 1 Q1 & Q3 / 2019 Set 2 Q2:** Excise tax incidence, DWL triangles, and price elasticity of demand.
+* **2025 Set 2 Q1 / 2023 Set 1 Q1 / 2021 Set 1 Q1:** Price controls (ceilings/floors) and market disequilibrium.

@@ -1,0 +1,1772 @@
+{
+  "id": "cb_2021",
+  "title": "2021 AP Microeconomics Practice Exam (Official College Board)",
+  "subtitle": "Full 60-Question Section I Multiple-Choice Exam (Official Answer Key)",
+  "source": "College Board 2021 AP Microeconomics Exam (APAC/International)",
+  "year": 2021,
+  "questionCount": 60,
+  "mcqs": [
+    {
+      "number": 1,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Raheem is currently working as a financial an- alyst earning $75,000 a year and is considering quitting his current job to start an art gallery. The estimated annual revenue from the art gallery is $175,000. The annual cost of labor, advertising, and acquiring the art inventory is $125,000. What are Raheem's accounting and economic profits if he opens the art gallery?",
+      "choices": {
+        "A": "Accounting profit is -$25,000, and eco- nomic profit is $50,000.",
+        "B": "Accounting profit is $100,000, and economic profit is $50,000.",
+        "C": "Accounting profit is $50,000, and economic profit is -$25,000.",
+        "D": "Accounting profit is $100,000, and economic profit is -$25,000.",
+        "E": "Accounting profit is $50,000, and economic profit is $100,000."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 2,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "Suppose a firm's production process exhibits dis- economies of scale. How and why will costs change if the firm reduces its output?",
+      "choices": {
+        "A": "Long-run average total cost will increase be- cause it becomes more difficult for the firm to manage its workforce.",
+        "B": "Long-run average fixed costs will increase because the firm produces fewer units of out- put.",
+        "C": "Long-run average total cost will decrease be- cause it becomes easier for the firm to man- age its workforce.",
+        "D": "Long-run average fixed costs will decrease because the firm produces fewer units of out- put.",
+        "E": "Long-run average total cost will decrease be- cause it becomes more difficult for the firm to manage its workforce. AP Micro ONOMICS ION I and 10 minutes estions ts below is followed by five suggested answers or comple- n the corresponding circle on the answer sheet."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 3,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "What does the minimum efficient scale measure?",
+      "choices": {
+        "A": "The smallest output level at which short-run average total cost is minimized.",
+        "B": "The smallest output level at which short-run total cost is minimized.",
+        "C": "The smallest output level at which long-run average total cost is minimized.",
+        "D": "The largest output level at which long-run av- erage total cost is minimized.",
+        "E": "The largest output level at which long-run to- tal cost is minimized."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 4,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "If a binding minimum wage increases in a per- fectly competitive labor market, then which of the following will likely occur in the labor market?",
+      "choices": {
+        "A": "The supply of workers will increase.",
+        "B": "The supply of workers will decrease.",
+        "C": "The demand for workers will increase.",
+        "D": "The demand for workers will decrease.",
+        "E": "The quantity of workers supplied will in- crease."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 5,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Assume that the government imposes a binding price ceiling on a market for an inferior good. Which of the following is most likely to occur in the market if consumers' incomes increase?",
+      "choices": {
+        "A": "The market demand will shift to the right.",
+        "B": "The market supply will shift to the right.",
+        "C": "The shortage in the market will decrease.",
+        "D": "The surplus in the market will increase.",
+        "E": "The market price will increase."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 6,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the number of labor hours required to produce a cell phone or a unit of lumber in Estonia and in Finland. Unit of Lumber Cell Phone 5 hours 20 hours Estonia 20 hours 4 hours Finland Based on the information in the table, which of the following is true?",
+      "choices": {
+        "A": "Estonia has a comparative advantage in pro- ducing lumber.",
+        "B": "Finland has a comparative advantage in pro- ducing cell phones.",
+        "C": "Finland has an absolute advantage in produc- ing lumber.",
+        "D": "Estonia has both the absolute and compara- tive advantages in producing lumber.",
+        "E": "Neither country has a comparative advantage in producing cell phones"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p2.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p2.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 7,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Which of the following will shift the demand curve for a factor of production to the left?",
+      "choices": {
+        "A": "A decrease in the price of the factor of pro- duction",
+        "B": "A decrease in the price of a substitute factor of production",
+        "C": "An increase in the price of the product pro- duced by the factor",
+        "D": "An increase in the marginal product of the factor",
+        "E": "An improvement in technology used by the factor of production AP Micro"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p2.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p2.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 8,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Suppose the market for health-care workers is perfectly competitive. Which of the following will happen in the market for health-care work- ers in the short run if the demand for health care increases?",
+      "choices": {
+        "A": "The supply curve of health-care workers will shift to the right.",
+        "B": "The supply curve of health-care workers will shift to the left",
+        "C": "The demand curve for health-care workers will shift to the right.",
+        "D": "The demand curve for health-care workers will shift to the left.",
+        "E": "Neither the demand curve nor the supply curve of health-care workers will shift."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p2.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p2.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 9,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "If the supply of fish increases, there will be",
+      "choices": {
+        "A": "an increase in the demand for chicken, a sub- stitute good",
+        "B": "an increase in the demand for fish",
+        "C": "an increase in the price of fish tacos",
+        "D": "a decrease in the price of fish",
+        "E": "a decrease in the supply of potatoes, a com- plementary good"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p2.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p2.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 10,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "What will happen to the price and quantity of footballs as a result of an increase in the price of leather used to make footballs?",
+      "choices": {
+        "A": "Price will increase, and quantity will in- crease.",
+        "B": "Price will increase, and quantity will de- crease.",
+        "C": "Price will decrease, and quantity will in- crease.",
+        "D": "Price will decrease, and quantity will de- crease.",
+        "E": "Price will not change, and quantity will not change."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p2.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p2.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 11,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "Suppose hot dogs and hamburgers are substitutes in consumption. If the supply of hot dogs de- creases, which of the following will happen in the market for hamburgers?",
+      "choices": {
+        "A": "The supply curve for hamburgers will shift to the right.",
+        "B": "The supply curve for hamburgers will shift to the left.",
+        "C": "The demand curve for hamburgers will shift to the right.",
+        "D": "The demand curve for hamburgers will shift to the left.",
+        "E": "Both the demand curve and supply curve for hamburgers will shift to the left."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p3.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 12,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "Mary manages a manufacturing plant. Two inputs are used to produce the product. To minimize the costs of production, Mary should continue to hire inputs up to the level at which the",
+      "choices": {
+        "A": "price of each input is equal",
+        "B": "marginal product of each input is equal",
+        "C": "(marginal product × price) of each input is equal",
+        "D": "(marginal product ÷ price) of each input is equal",
+        "E": "(marginal product - price) of each input is equal"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p3.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 13,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Pickleco, a pickle-producing firm, hires labor and capital in perfectly competitive factor markets. The firm is minimizing its costs at the current pro- duction level. The marginal product of labor is 100 units and the marginal product of capital is 60 units. If the rental price of capital is $12, what is the wage Pickleco is paying its workers?",
+      "choices": {
+        "A": "$5.00",
+        "B": "$8.3ął",
+        "C": "$12.00",
+        "D": "$20.00",
+        "E": "$40.00 AP Micro"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p3.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 14,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "At a given quantity of output of a firm, if the marginal product of capital equals the marginal product of labor and the wage rate equals the rental rate of capital, then",
+      "choices": {
+        "A": "the firm is producing that quantity at the low- est cost",
+        "B": "the firm should use more capital and less la- bor to minimize cost",
+        "C": "the firm should use less capital and more la- bor to minimize cost",
+        "D": "the firm should use more of both inputs to increase quantity",
+        "E": "the firm should use less of both inputs to in- crease quantity Total Benefit Total Cost Hours at the library 12 10 2 20 13 26 18 4 25 31 33 33 6 42 35"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p3.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 15,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the total benefits and costs of studying at the library. If the student is rational, the optimal number of hours to spend at the library is",
+      "choices": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5",
+        "E": "6"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p3.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p3.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 16,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "In relation to tacos, the cross-price elasticity of demand for Good X is negative. What would be the result if the price of tacos increases?",
+      "choices": {
+        "A": "There will be a movement up the demand curve for Good X because it is a complement to tacos.",
+        "B": "There will be a movement down the demand curve for Good X because it is a complement to tacos.",
+        "C": "The demand for Good X will increase be- cause it is a substitute for tacos.",
+        "D": "The demand for Good X will decrease be- cause it is a complement to tacos.",
+        "E": "The demand for Good X will increase be- cause tacos and Good X are normal goods."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p4.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 17,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "Which of the following is true for a perfectly competitive, decreasing-cost industry?",
+      "choices": {
+        "A": "The price of inputs will decrease as the num- ber of firms in the industry decreases.",
+        "B": "The long-run market supply curve will be downward sloping.",
+        "C": "Firms earn positive economic profit in the long run.",
+        "D": "Firms do not have a shutdown condition.",
+        "E": "There are no economies of scale."
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p4.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 18,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "A monopsonistic labor market has a",
+      "choices": {
+        "A": "single employer of labor",
+        "B": "horizontal labor supply curve",
+        "C": "labor force of identically skilled workers",
+        "D": "backward bending labor supply curve",
+        "E": "demand curve for labor that is perfectly elas- tic AP Micro"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p4.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 19,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "With capital held constant, when Zane employs one additional worker, the marginal product of Which economic labor decreases by 5 units. concept best characterizes Zane's production pro- cess?",
+      "choices": {
+        "A": "Diminishing marginal returns",
+        "B": "Increasing marginal returns",
+        "C": "Constant returns to scale",
+        "D": "Economies of scale",
+        "E": "Diseconomies of scale"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p4.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p4.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 20,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Downtown Tech Company and Uptown Tech Co Tech Company is deciding whether to charge a hig is deciding whether to invest in research and devel actions taken by the other firm, which are listed in Downtown Tech Company's profit, and the second and simultaneously selects an action. Each firm kn the strategies each firm can choose. Downtown Tech Company High Pr Low Pri The Nash equilibrium to this game, if one exists, is",
+      "choices": {
+        "A": "High Price, Research and Development",
+        "B": "Low Price, Advertising",
+        "C": "High Price, Advertising",
+        "D": "Low Price, Research and Development",
+        "E": "None of the strategy pairs represents a Nash e"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p5.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 21,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "In a command economy, the quantity of computer produced would be determined by",
+      "choices": {
+        "A": "factory owners",
+        "B": "the government",
+        "C": "consumers and producers",
+        "D": "international trade",
+        "E": "the wealthy"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p5.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 22,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "If a firm experiences economies of scale over the er tire range of output, the long-run average cost curv will be",
+      "choices": {
+        "A": "U-shaped",
+        "B": "upward sloping",
+        "C": "downward sloping",
+        "D": "horizontal",
+        "E": "below the marginal cost curve"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p5.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 23,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Which of the following is always true about a negative externality?",
+      "choices": {
+        "A": "It can be corrected by the government subsidizing the good or activity that creates the externality.",
+        "B": "It results in a market output that is smaller than the socially optimal output.",
+        "C": "It results in a market output that is greater than the socially optimal output.",
+        "D": "It results in a larger deadweight loss than a positive externality does.",
+        "E": "It results in a smaller deadweight loss than a positive externality does."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p5.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p5.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 24,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "Where on a graph of a production possibilities curve would a point showing that an economy is using its resources efficiently be located?",
+      "choices": {
+        "A": "On the production possibilities curve",
+        "B": "Inside the production possibilities curve",
+        "C": "Beyond the production possibilities curve",
+        "D": "On the y-axis and below the production possi- bilities curve",
+        "E": "On the x-axis and below the production possi- bilities curve"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 25,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "If the imposition of a per-unit tax on a good reduces the total consumer surplus by more than the reduc- tion of total producer surplus in a competitive mar- ket, then which of the following must be true?",
+      "choices": {
+        "A": "The price sellers receive decreases by more than the amount of the tax.",
+        "B": "The price buyers pay increases by more than the amount of the tax.",
+        "C": "Demand is less elastic than supply.",
+        "D": "Demand is more elastic than supply.",
+        "E": "Demand and supply are both unit elastic."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 26,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "A 10 percent increase in Sandra's income causes Sandra's consumption of milk to decrease from 10 cartons to 6 cartons. Sandra's income elasticity of demand for milk is",
+      "choices": {
+        "A": "greater than zero and therefore milk is a neces- sity",
+        "B": "greater than zero and therefore milk is a normal good",
+        "C": "less than zero and therefore milk is a normal good",
+        "D": "less than zero and therefore milk is an inferior good",
+        "E": "greater than one and therefore milk is a neces- sity АР Micro"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 27,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Which of the following is NOT an effective way to manage the inefficiency resulting from a negative externality?",
+      "choices": {
+        "A": "Government intervention in the form of obliga- tory controls",
+        "B": "Per-unit taxes",
+        "C": "Assignment of property rights",
+        "D": "Lump-sum taxes",
+        "E": "Private negotiations among affected parties"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 28,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "A firm's short-run production function uses capital and labor as inputs. Assume the quantity of capital is fixed in the short run. The marginal product of la- bor will decrease as more labor is used in the short run because each unit of labor will have",
+      "choices": {
+        "A": "zero units of capital to work with",
+        "B": "fewer units of capital to work with",
+        "C": "an increase in the capital-to-labor ratio",
+        "D": "more units of capital to work with",
+        "E": "an infinite number of units of capital to work with Quantity Demanded Quantity Supplied Price (Units) (Units) $1 100 500 200 400 $2 $3 300 300 $4 200 400 $5 500 100"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 29,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table provided shows the market demand and supply schedules for wheat. Which of the following is true?",
+      "choices": {
+        "A": "At a price of $1, there is excess supply of wheat and the price will decrease.",
+        "B": "At a price of $2, there is excess demand for wheat and the price will decrease.",
+        "C": "At a price of $3, there is excess demand for wheat and the price will increase.",
+        "D": "At a price of $4, there is excess supply of wheat and the price will decrease.",
+        "E": "At a price of $5, there is excess demand for wheat and the price will increase. Price, Cost MSC = MPC •MSB * MPB Quantity"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p6.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p6.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 30,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "The diagram provided illustrates the marginal pri- vate benefit (MPB), marginal social benefit (MSB), marginal private cost (MPC), and marginal social cost (MSC) measured in dollars for a competitive market. Assume that the goal of the government is to in- crease efficiency in the market. The cost of a govern- ment intervention that increases market output from Q1 to Q2 is $1.2 million. The intervention will defi- nitely improve market efficiency if the area of",
+      "choices": {
+        "A": "A is greater than $1.2 million",
+        "B": "B is less than $1.2 million",
+        "C": "C is less than $1.2 million",
+        "D": "A + B is greater than or equal to $1.2 million",
+        "E": "B + C is greater than or equal to $1.2 million"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 31,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Assume that Larry spends his entire allowance on the purchase of pretzels and ice-cream cones. The price of a bag of pretzels is $1, and the price of an ice-cream cone is $2. At his current consumption combination, the marginal utility of pretzels is 20 and of ice-cream cones is 60. To maximize his util- ity, Larry should",
+      "choices": {
+        "A": "buy more of both goods",
+        "B": "buy less of both goods",
+        "C": "buy more pretzels and fewer ice-cream cones",
+        "D": "buy fewer pretzels and more ice-cream cones",
+        "E": "maintain his current consumption level AP Micro"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 32,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "As the quantity of a good increases, which of the fol- lowing is true in the elastic region of a monopolist's demand curve?",
+      "choices": {
+        "A": "Marginal revenue and total revenue are nega- tive.",
+        "B": "Marginal revenue is increasing, and total rev- enue is positive.",
+        "C": "Marginal revenue is decreasing, and total rev- enue is negative.",
+        "D": "Marginal revenue is positive, and total revenue is increasing.",
+        "E": "Marginal revenue is negative, and average rev- enue is decreasing."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 33,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following is true of the marginal rev- enue curve for a monopolistically competitive firm?",
+      "choices": {
+        "A": "It is the same as the demand curve because there are many firms in the market.",
+        "B": "It is the same as the demand curve because marginal revenue is always equal to price.",
+        "C": "It is upward sloping because total revenue in- creases as the quantity sold increases.",
+        "D": "It lies below the demand curve because the firm must lower its price for all units in order to in- crease sales.",
+        "E": "It lies below the demand curve because marginal revenue increases when price de- creases."
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 34,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "1.A",
+      "stem": "Which of the following is true about price (P), marginal cost (MC), marginal revenue MR, and eco- nomic profit of a monopolistically competitive firm in long-run equilibrium?",
+      "choices": {
+        "A": "P > MC; Marginal revenue is below demand; Economic profit is zero",
+        "B": "P < MC; Marginal revenue is below demand; Economic profit is positive",
+        "C": "P > MC; Marginal revenue is above demand; Economic profit is positive",
+        "D": "P = MR = MC; Marginal revenue is equal to demand; Economic profit is zero",
+        "E": "P = MR = MC; Marginal revenue is above de- mand; Economic profit is positive"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 35,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "A monopoly is producing the allocatively efficient output if, for the last unit produced,",
+      "choices": {
+        "A": "price equals minimum average total cost",
+        "B": "price equals marginal cost",
+        "C": "marginal cost equals marginal revenue",
+        "D": "marginal cost equals average variable cost",
+        "E": "marginal revenue equals average variable cost"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p8.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 36,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following is always true for a firm with monopsony power?",
+      "choices": {
+        "A": "The marginal revenue product curve is upward- sloping.",
+        "B": "The marginal revenue product curve lies above the input demand curve.",
+        "C": "The marginal factor cost curve lies above the input supply curve.",
+        "D": "The marginal factor cost curve lies above the input demand curve.",
+        "E": "The input demand curve lies above the marginal factor cost curve."
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p8.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 37,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "National defense is generally provided by the public sector for which of the following reasons?",
+      "choices": {
+        "A": "The opportunity cost of privately providing na- tional defense is too high.",
+        "B": "The government always provides the socially optimal quantity.",
+        "C": "National defense is a natural monopoly.",
+        "D": "National defense is subject to negative external- ities.",
+        "E": "The benefits of national defense are mostly non- rival and nonexcludable. AP Micro Qz Quantity"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p8.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 38,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows the demand (D), marginal revenne (MR), marginal cost (MC), and average total cost (ITC) curves for a monopolist. If a regulatory agency requires that the monopolist set a price that earns the monopolist a normal profit, what price will the monopolist set?",
+      "choices": {
+        "A": "PI",
+        "B": "R",
+        "C": "B",
+        "D": "P4",
+        "E": "Ps Combination A B 1 2 D E 4 5"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p8.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p8.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 39,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 1",
+      "unitName": "Basic Economic Concepts",
+      "skillTag": "2.A",
+      "stem": "The table above shows six possible combinations of all currently available resources and technology. Th B to combination C is",
+      "choices": {
+        "A": "1 house",
+        "B": "2 houses",
+        "C": "100,000 bushels of grain",
+        "D": "850,000 bushels of grain",
+        "E": "950,000 bushels of grain Bids Hi Evergreen Bids Lo"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p9.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit1/basic-economic-concepts"
+      ]
+    },
+    {
+      "number": 40,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Evergreen and Nature View are bidding for a land each firm's total weekly profit will be for each co profits of Evergreen, and the second entry shows tl independently and simultaneously, and each firm k the strategies. Which of the following describes the",
+      "choices": {
+        "A": "Evergreen does not have a dominant strategy. I",
+        "B": "Evergreen's dominant strategy is to bid high. N",
+        "C": "Evergreen's dominant strategy is to bid low. Na",
+        "D": "Evergreen's dominant strategy is to bid high. N",
+        "E": "Evergreen's dominant strategy is to bid low. Na AP Micro Grain (inbushels) uses 1,000,000 950,000 850,000 700,000 400,000 houses and grain that a country can produce in a year using opportunity cost of changing production from combination Nature View Bids Low Bids High $5, $5 SO, $6 gh $6, SO $3, $3 scaping contract. The payoff matrix provided shows what mbination of bids. The first entry in each cell shows the le profits of Nature View. Evergreen and Nature View act nows all the information about the payoffs associated with r dominant strategies? lature View's dominant strategy is to bid high. ature View does not have a dominant strategy. ture View's dominant strategy is to bid high. ature View's dominant strategy is to bid high. ture View's dominant strategy is to bid low 11"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p9.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p9.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 41,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "In the short run, a firm in a perfectly competitive in- dustry will definitely",
+      "choices": {
+        "A": "shut down if total revenue is less than total vari- able cost",
+        "B": "produce the market equilibrium output to max- imize profit",
+        "C": "earn zero economic profit",
+        "D": "cover all of its fixed costs",
+        "E": "charge a price lower than its competitors to in- crease its sales Price, Cost MR ATC D Quantity"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p10.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 42,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "The graph above shows the demand (D), marginal revenue (MR), marginal cost (MC), and average to- tal cost (ATC) curves for a monopoly. Based on the information in the graph provided, what is the profit- maximizing quantity for a monopolist that engages in perfect price discrimination?",
+      "choices": {
+        "A": "20",
+        "B": "Q1",
+        "C": "22",
+        "D": "23",
+        "E": "24 AP Micro 1 Price (S) Quantity demanded 2 7 3 4 5 4 3 7 2 1"
+      },
+      "answer": "D",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p10.png",
+      "explanations": {
+        "D": "Official College Board Answer Key: (D)."
+      },
+      "explanation": "Official College Board Answer Key: (D).",
+      "zhNote": "官方真题答案：(D)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 43,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "A profit-maximizing monopolist faces the mar- ket demand schedule provided and has a constant marginal cost of $5. If the monopolist engages in perfect price discrimination, its total revenue will equal which of the following?",
+      "choices": {
+        "A": "$10",
+        "B": "$15",
+        "C": "$25",
+        "D": "$35",
+        "E": "$45"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p10.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 44,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "Which of the following is NOT an example of phys- ical capital?",
+      "choices": {
+        "A": "A delivery truck",
+        "B": "A warehouse",
+        "C": "Office furniture",
+        "D": "Machinery",
+        "E": "Land"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p10.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 45,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "2.A",
+      "stem": "If the absolute value of the price elasticity of demand for Good X is 0.5, then a 10 percent decrease in the price of Good X will result in which of the follow- ing?",
+      "choices": {
+        "A": "A 5% decrease in the quantity demanded of Good X",
+        "B": "A 5% increase in the quantity demanded of Good X",
+        "C": "A 5% increase in revenues from the sale of Good X",
+        "D": "A 10%decrease in revenues from the sale of Good X",
+        "E": "A 10% increase in revenues from the sale of Good X 2 Supply 4 ° Price ($) Quantity 10 15"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p10.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p10.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 46,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "What is the price elasticity of supply between $3 and $4 in the graph above?",
+      "choices": {
+        "A": "It is greater than 1, and the supply is relatively inelastic",
+        "B": "It is greater than 1, and the supply is relatively elastic.",
+        "C": "It is equal to 1, and the supply is unit elastic.",
+        "D": "It is less tha: 1, and the supply is relatively elas- tic.",
+        "E": "It is less than 1, and the supply is relatively in- elastic. АР Micro MC CATC AVC 0 0.5 1 1.5 2 2.5 3 3.5 4 4.5 5 Quantity in Tons"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p11.png",
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 47,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The graph above shows the marginal cost (MC), av- erage total cost (ATC), and average variable cost (AVC) curves for a firm. If the market price is 100 per ton, the firm will maximize profits or minimize losses by doing which of the following?",
+      "choices": {
+        "A": "Producing O tons and shutting down in the short run",
+        "B": "Producing 0 tons and exiting the market in the long run",
+        "C": "Producing 1 ton and earning zero economic profit",
+        "D": "Producing 1.5 tons and earning zero economic profit",
+        "E": "Producing 2 tons and earning zero economic profit MC Cost, Price ATC _ AVC •MR = d Quantity"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p11.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p11.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 48,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "2.A",
+      "stem": "The graph provided shows the demand (d), marginal revenue (MR), marginal cost (MC), and average total cost (ATC) curves for a perfectly competitive firm. In order to maximize short-run profits, this perfectly competitive firm should produce at which of the fol- lowing quantities of production?",
+      "choices": {
+        "A": "Zero",
+        "B": "Q1",
+        "C": "22",
+        "D": "Q3",
+        "E": "24"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p12.png",
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 49,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "2.A",
+      "stem": "A perfectly competitive firm finds that for the last shirt that it produces and sells, the marginal revenue is $20 and the marginal cost is $22. The firm should",
+      "choices": {
+        "A": "charge $22 to maximize profit",
+        "B": "produce more shirts to increase profit",
+        "C": "produce fewer shirts to increase profit",
+        "D": "hire more workers to increase production",
+        "E": "shut down if the average variable cost is less than $20 AP Micro MC \" Cost, Price Quantity _ Qz MR"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p12.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 50,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 4",
+      "unitName": "Imperfect Competition",
+      "skillTag": "2.A",
+      "stem": "Given the information in the graph provided, what is the monopolist's profit-maximizing quantity and price combination?",
+      "choices": {
+        "A": "21, PI",
+        "B": "23, B",
+        "C": "Qг, Pz",
+        "D": "22, P4",
+        "E": "21, PS"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p12.png",
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit4/imperfect-competition"
+      ]
+    },
+    {
+      "number": 51,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "2.A",
+      "stem": "Public goods are under produced in a competitive market because the free-rider problem causes",
+      "choices": {
+        "A": "supply to be perfectly elastic",
+        "B": "a price ceiling to become binding",
+        "C": "consumers to not reveal their true demand",
+        "D": "positive externalities to increase",
+        "E": "demand to be perfectly inelastic 4"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [
+        "data/mcq/assets/exam_2021_p12.png"
+      ],
+      "graphDescription": "Refer to official exam figure: data/mcq/assets/exam_2021_p12.png",
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 52,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Which of the following will result in the short run if the government imposes a binding quota?",
+      "choices": {
+        "A": "A decrease in the price paid by consumers",
+        "B": "A rightward shift in the supply curve",
+        "C": "A leftward shift in the demand curve",
+        "D": "An increase in consumer surplus",
+        "E": "A deadweight loss"
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    },
+    {
+      "number": 53,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "People must make choices among available options because people",
+      "choices": {
+        "A": "are irrational",
+        "B": "have limited wants",
+        "C": "have limited resources",
+        "D": "are not provided goods by the government",
+        "E": "do not receive positive benefits from consuming certain goods Total Products Number of Number of Workers Units of Capital (Quantity) 5 1 1 S 2 7 5 4 10 S 12"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 54,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "Suppose labor and capital can be hired in a compet- itive market. The wage is $15 per worker and the rental rate of capital is $10 per unit. Based on the table, what are the average variable cost (AVC) and average total cost (ATC f producing units of out- put? 10",
+      "choices": {
+        "A": "AVC is $5 and ATC is $12",
+        "B": "AVC is $6 and ATC is $11",
+        "C": "AVC is $15 and ATC is $25",
+        "D": "AVC is $60 and ATC is $110",
+        "E": "AVC is $105 and ATC is $175 AP Micro"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 55,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "A perfectly competitive market produces the so- cially efficient level of output when the marginal so- cial benefit of the last unit of output produced is",
+      "choices": {
+        "A": "equal to the marginal social cost",
+        "B": "less than the marginal social cost",
+        "C": "zero",
+        "D": "greater than the total producer surplus",
+        "E": "equal to the total producer surplus"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 56,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 5",
+      "unitName": "Factor Markets",
+      "skillTag": "1.A",
+      "stem": "According to the law of demand, which of the fol- lowing occurs when the price of a good increases?",
+      "choices": {
+        "A": "The demand for the good decreases.",
+        "B": "The quantity demanded of a substitute good de- creases.",
+        "C": "The quantity demanded of a complementary good increases.",
+        "D": "The quantity demanded of the good increases.",
+        "E": "The quantity demanded of the good decreases."
+      },
+      "answer": "E",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "E": "Official College Board Answer Key: (E)."
+      },
+      "explanation": "Official College Board Answer Key: (E).",
+      "zhNote": "官方真题答案：(E)。",
+      "kbRefs": [
+        "unit5/factor-markets"
+      ]
+    },
+    {
+      "number": 57,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "A short-run production function shows the relation- ship between a firm's inputs and the output it pro- duces when the firm",
+      "choices": {
+        "A": "does not vary any of its inputs",
+        "B": "has at least one fixed input",
+        "C": "varies all of its inputs",
+        "D": "has constant marginal cost",
+        "E": "has no fixed costs"
+      },
+      "answer": "B",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "B": "Official College Board Answer Key: (B)."
+      },
+      "explanation": "Official College Board Answer Key: (B).",
+      "zhNote": "官方真题答案：(B)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 58,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 3",
+      "unitName": "Production, Cost, and the Perfect Competition Model",
+      "skillTag": "1.A",
+      "stem": "A market supply curve is more elastic in the long run than in the short run because",
+      "choices": {
+        "A": "producers' marginal costs are increasing",
+        "B": "the quantity demanded increases at a steady rate",
+        "C": "there are no fixed inputs in the long run",
+        "D": "of constant returns to scale in production",
+        "E": "of diseconomies of scale in production IS"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit3/production-and-costs"
+      ]
+    },
+    {
+      "number": 59,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 6",
+      "unitName": "Market Failure and the Role of Government",
+      "skillTag": "1.A",
+      "stem": "A Lorenz curve can be used to",
+      "choices": {
+        "A": "show the historical pattern of production",
+        "B": "forecast production costs",
+        "C": "show inequality in the income distribution",
+        "D": "show economies and diseconomies of scale",
+        "E": "show the shape of the long-run supply curve END OF S"
+      },
+      "answer": "C",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "C": "Official College Board Answer Key: (C)."
+      },
+      "explanation": "Official College Board Answer Key: (C).",
+      "zhNote": "官方真题答案：(C)。",
+      "kbRefs": [
+        "unit6/market-failure"
+      ]
+    },
+    {
+      "number": 60,
+      "setId": "cb_2021",
+      "year": 2021,
+      "unitTag": "Unit 2",
+      "unitName": "Supply and Demand",
+      "skillTag": "1.A",
+      "stem": "Josephine is buying candy and gum. If she is maxi- mizing her utility for the combination of candy and gum she buys, which of the following must hold?",
+      "choices": {
+        "A": "Marginal utility of candy ÷ price of candy = marginal utility of gum ÷ price of gum",
+        "B": "Total utility of candy ÷ price of candy = total utility of gum ÷ price of gum",
+        "C": "Marginal utility of candy ÷ total utility of candy = marginal utility of gum ÷ total utility of gum",
+        "D": "Marginal utility of candy × price of candy = marginal utility of gum × price of gum",
+        "E": "Total utility of candy × price of candy = total utility of gum × price of gum"
+      },
+      "answer": "A",
+      "answerSource": "official",
+      "images": [],
+      "graphDescription": null,
+      "explanations": {
+        "A": "Official College Board Answer Key: (A)."
+      },
+      "explanation": "Official College Board Answer Key: (A).",
+      "zhNote": "官方真题答案：(A)。",
+      "kbRefs": [
+        "unit2/supply-and-demand"
+      ]
+    }
+  ]
+}

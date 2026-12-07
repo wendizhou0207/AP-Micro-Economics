@@ -1,0 +1,355 @@
+{
+  "id": "frq-2014-apac",
+  "year": 2014,
+  "set": "APAC",
+  "title": "2014 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2014-APAC-Q1",
+      "examId": "frq-2014-apac",
+      "year": 2014,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Perfect Competition, Production & Cost Curves (2014-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 6"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit6-market-failure"
+      ],
+      "graphImage": null,
+      "graphDescription": null,
+      "promptIntro": "Assume soybeans are produced by a perfectly competitive, constant-cost industry. Fresh Farm is a typical firm\nproducing soybeans and is currently operating with an economic loss.",
+      "promptBody": "1. Assume soybeans are produced by a perfectly competitive, constant-cost industry. Fresh Farm is a typical firm\nproducing soybeans and is currently operating with an economic loss.\n(a) Using a correctly labeled graph for Fresh Farm, show each of the following in the short run.\n(i) (ii) The marginal cost curve and average total cost, labeled MC and ATC, respectively\nFresh Farm’s price and loss-minimizing quantity, labeled PF and QF, respectively\n(iii) The average variable cost curve, labeled AVC\n(b) Suppose that newspapers have recently reported that excessive soybean consumption can cause health\nproblems. As a result, will the new loss-minimizing quantity for Fresh Farm be greater than, less than, or\nequal to QF in the short run? Explain.\n(c) Is the long-run market supply for soybeans perfectly inelastic, relatively inelastic, unit elastic, relatively\nelastic, or perfectly elastic?\n(d) Assume now that the soybean market is in a long-run equilibrium and that fertilizers used in soybean\nproduction cause water pollution. Using a correctly labeled graph for the soybean market, show each of the\nfollowing.\n(i) Market equilibrium quantity and price, labeled QM and PM\n(ii) (iii) Marginal social cost curve, labeled MSC\nSocially optimal quantity, labeled QS\n(iv) The area representing deadweight loss, shaded completely\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Using a correctly labeled graph for Fresh Farm, show each of the following in the short run.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "(ii) The marginal cost curve and average total cost, labeled MC and ATC, respectively\nFresh Farm’s price and loss-minimizing quantity, labeled PF and QF, respectively\n(iii) The average variable cost curve, labeled AVC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Suppose that newspapers have recently reported that excessive soybean consumption can cause health\nproblems. As a result, will the new loss-minimizing quantity for Fresh Farm be greater than, less than, or\nequal to QF in the short run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Is the long-run market supply for soybeans perfectly inelastic, relatively inelastic, unit elastic, relatively\nelastic, or perfectly elastic?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Assume now that the soybean market is in a long-run equilibrium and that fertilizers used in soybean\nproduction cause water pollution. Using a correctly labeled graph for the soybean market, show each of the\nfollowing.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Market equilibrium quantity and price, labeled QM and PM\n(ii) (iii) Marginal social cost curve, labeled MSC\nSocially optimal quantity, labeled QS\n(iv) The area representing deadweight loss, shaded completely\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for showing an upward sloping MC curve going through",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "A",
+          "criterion": "• One point is earned for a correctly labeled graph of the typical firm, Fresh Farm,",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "A",
+          "criterion": "• One point is earned for showing the profit-maximizing quantity,",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "A",
+          "criterion": "• One point is earned for showing the AVC curve below the price line at QF.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "B",
+          "criterion": "• One point is earned for stating that the new quantity will be less than QF,",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the long-run market supply for soybeans",
+          "points": 1
+        },
+        {
+          "point": 7,
+          "part": "D",
+          "criterion": "• One point is earned for drawing a correctly labeled graph for the soybean market showing",
+          "points": 1
+        },
+        {
+          "point": 8,
+          "part": "D",
+          "criterion": "• One point is earned for drawing the marginal social cost curve above the supply curve.",
+          "points": 1
+        },
+        {
+          "point": 9,
+          "part": "D",
+          "criterion": "• One point is earned for showing the socially optimal quantity,",
+          "points": 1
+        },
+        {
+          "point": 10,
+          "part": "D",
+          "criterion": "• One point is earned for showing the area representing the deadweight loss,",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1\n10 Points (4+1+1+4)\n(a) 4 points:\n• One point is earned for showing an upward sloping MC curve going through\nthe minimum point of the ATC curve.\n• One point is earned for a correctly labeled graph of the typical firm, Fresh Farm,\nwith a horizontal demand curve below ATC, showing PF.\n• One point is earned for showing the profit-maximizing quantity,\nQF at MC=MR or MC=P if P is horizontal.\n• One point is earned for showing the AVC curve below the price line at QF.\n(b) 1 point:\n• One point is earned for stating that the new quantity will be less than QF,\nsince demand decreases or price decreases.\n(c) 1 point:\n• One point is earned for stating that the long-run market supply for soybeans\nis perfectly elastic.\n2014 SCORING GUIDELINES\nQuestion 1 (continued)\n(d) 4 points:\n• One point is earned for drawing a correctly labeled graph for the soybean market showing\na downward sloping demand curve (or MSB), supply curve (or MPC), equilibrium quantity,\nQM, and price, PM.\n• One point is earned for drawing the marginal social cost curve above the supply curve.\n• One point is earned for showing the socially optimal quantity,\nQS, at MSB=MSC or D=MSC.\n• One point is earned for showing the area representing the deadweight loss,\nshaded completely.\n2014 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-APAC-Q1):**\n\nQuestion 1\n10 Points (4+1+1+4)\n(a) 4 points:\n• One point is earned for showing an upward sloping MC curve going through\nthe minimum point of the ATC curve.\n• One point is earned for a correctly labeled graph of the typical firm, Fresh Farm,\nwith a horizontal demand curve below ATC, showing PF.\n• One point is earned for showing the profit-maximizing quantity,\nQF at MC=MR or MC=P if P is horizontal.\n• One point is earned for showing the AVC curve below the price line at QF.\n(b) 1 point:\n• One point is earned for stating that the new quantity will be less than QF,\nsince demand decreases or price decreases.\n(c) 1 point:\n• One point is earned for stating that the long-run market supply for soybeans\nis perfectly elastic.\n2014 SCORING GUIDELINES\nQuestion 1 (continued)\n(d) 4 points:\n• One point is earned for drawing a correctly labeled graph for the soybean market showing\na downward sloping demand curve (or MSB), supply curve (or MPC), equilibrium quantity,\nQM, and price, PM.\n• One point is earned for drawing the marginal social cost curve above the supply curve.\n• One point is earned for showing the socially optimal quantity,\nQS, at MSB=MSC or D=MSC.\n• One point is earned for showing the area representing the deadweight loss,\nshaded completely.\n2014 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 6 | **Topics:** Perfect Competition, Production & Cost Curves, Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, I, B, C, D, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 6）：Perfect Competition、Production & Cost Curves、Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2014-APAC-Q2",
+      "examId": "frq-2014-apac",
+      "year": 2014,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Elasticity, Price Controls (2014-APAC-Q2)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3"
+      ],
+      "topics": [
+        "Elasticity",
+        "Price Controls",
+        "Perfect Competition"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition"
+      ],
+      "graphImage": "data/frq/assets/2014-APAC-Q2.png",
+      "graphDescription": null,
+      "promptIntro": "The graph above shows the perfectly competitive corn market.",
+      "promptBody": "2. The graph above shows the perfectly competitive corn market.\n(a) Between the prices of $9 and $11, is the demand for corn relatively elastic, perfectly elastic, unit elastic,\nrelatively inelastic, or perfectly inelastic? Explain using specific values.\nSuppose the government is considering different programs to help corn farmers in the market represented above.\n(b) Program 1: The government establishes a price floor at $11. How much corn will be purchased by\nconsumers?\n(c) Program 2: The government guarantees a market price of $11 by purchasing all the surplus corn. How much\ncorn will the government need to purchase?\n(d) Program 3: The government pays farmers to switch to wheat production. Redraw the graph of the corn\nmarket above including the numbers, and show the shift that illustrates how paying farmers to switch to\nwheat production can achieve a market price of $11 for corn.\n(e) Program 4: The government successfully markets corn as an export.\n(i) Explain how increasing exports can achieve a market price of $11.\n(ii) Calculate the producer surplus when the government successfully raises the price of corn to $11 by\nmarketing it as an export. Show your work.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Between the prices of $9 and $11, is the demand for corn relatively elastic, perfectly elastic, unit elastic,\nrelatively inelastic, or perfectly inelastic? Explain using specific values.\nSuppose the government is considering different programs to help corn farmers in the market represented above.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Program 1: The government establishes a price floor at $11. How much corn will be purchased by\nconsumers?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Program 2: The government guarantees a market price of $11 by purchasing all the surplus corn. How much\ncorn will the government need to purchase?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Program 3: The government pays farmers to switch to wheat production. Redraw the graph of the corn\nmarket above including the numbers, and show the shift that illustrates how paying farmers to switch to\nwheat production can achieve a market price of $11 for corn.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Program 4: The government successfully markets corn as an export.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "I",
+          "prompt": "Explain how increasing exports can achieve a market price of $11.\n(ii) Calculate the producer surplus when the government successfully raises the price of corn to $11 by\nmarketing it as an export. Show your work.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "O",
+          "criterion": "One point is earned for stating that demand is elastic because:",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "C",
+          "criterion": "One point is earned for stating that 40 units are purchased by consumers.",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for stating that the government purchases 75 – 40 = 35 units.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for redrawing the graph so that the supply curve shifts to the left",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for stating that the increase in export will increase the demand",
+          "points": 1
+        },
+        {
+          "point": 6,
+          "part": "E",
+          "criterion": "• One point is earned for calculating the producer surplus.",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2\n6 Points (1+1+1+1+2)\n(a) 1point:\n•\no\nOne point is earned for stating that demand is elastic because:\n(can use any one of the following as an explanation)\nCalculated percentage change in quantity is greater than the calculated percentage\nchange in price.\nCalculated elasticity is greater than 1.\nThe total revenue increases from $440 to $540 when price decreases from $11 to $9.\no\no\n(b) 1 point:\n•\n(c) 1 point:\nOne point is earned for stating that 40 units are purchased by consumers.\n• One point is earned for stating that the government purchases 75 – 40 = 35 units.\n(d) 1 point:\n• One point is earned for redrawing the graph so that the supply curve shifts to the left\nresulting in PE = $11 and QE = 40.\n(e) 2 points:\n• One point is earned for stating that the increase in export will increase the demand\nfor corn or shifts the demand curve to the right.\n• One point is earned for calculating the producer surplus.\nPS = ½ × ($11−$1) × 75 = ½ × $10 × 75 = $375.\n2014 SCORING GUIDELINES",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-APAC-Q2):**\n\nQuestion 2\n6 Points (1+1+1+1+2)\n(a) 1point:\n•\no\nOne point is earned for stating that demand is elastic because:\n(can use any one of the following as an explanation)\nCalculated percentage change in quantity is greater than the calculated percentage\nchange in price.\nCalculated elasticity is greater than 1.\nThe total revenue increases from $440 to $540 when price decreases from $11 to $9.\no\no\n(b) 1 point:\n•\n(c) 1 point:\nOne point is earned for stating that 40 units are purchased by consumers.\n• One point is earned for stating that the government purchases 75 – 40 = 35 units.\n(d) 1 point:\n• One point is earned for redrawing the graph so that the supply curve shifts to the left\nresulting in PE = $11 and QE = 40.\n(e) 2 points:\n• One point is earned for stating that the increase in export will increase the demand\nfor corn or shifts the demand curve to the right.\n• One point is earned for calculating the producer surplus.\nPS = ½ × ($11−$1) × 75 = ½ × $10 × 75 = $375.\n2014 SCORING GUIDELINES",
+      "analysis": "**Units:** Unit 2, Unit 3 | **Topics:** Elasticity, Price Controls, Perfect Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E, I) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3）：Elasticity、Price Controls、Perfect Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2014-APAC-Q3",
+      "examId": "frq-2014-apac",
+      "year": 2014,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Perfect Competition, Factor / Labor Markets (2014-APAC-Q3)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Perfect Competition",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2014-APAC-Q3.png",
+      "graphDescription": null,
+      "promptIntro": "Schmitt’s Bakery sells cookies in a perfectly competitive market and hires workers from a perfectly competitive\nlabor market. Labor is the only variable input for Schmitt’s Bakery. The table below shows the workers hired\nper day, quantity of cookies produced per day, and total costs per day for Schmitt’s Bakery. The price of a\ncookie is $0.50.\nNumber of\nWorkers Hired\nQuantity of\nCookies\nTotal Cost\n0 0 1 45 2 105 3 145 4 180 5 195 6 200 $10\n$25\n$40\n$55\n$70\n$85\n$100",
+      "promptBody": "3. Schmitt’s Bakery sells cookies in a perfectly competitive market and hires workers from a perfectly competitive\nlabor market. Labor is the only variable input for Schmitt’s Bakery. The table below shows the workers hired\nper day, quantity of cookies produced per day, and total costs per day for Schmitt’s Bakery. The price of a\ncookie is $0.50.\nNumber of\nWorkers Hired\nQuantity of\nCookies\nTotal Cost\n0 0 1 45 2 105 3 145 4 180 5 195 6 200 $10\n$25\n$40\n$55\n$70\n$85\n$100\n(a) When the firm hires the third worker, does it experience diminishing marginal returns?\n(b) What is the marginal revenue product of the third worker?\n(c) Based on the figures in the table above, what is the wage rate?\n(d) What is the profit-maximizing number of workers?\n(e) If the demand for cookies increases, will Schmitt’s Bakery hire more, fewer, or the same number of\nworkers? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "When the firm hires the third worker, does it experience diminishing marginal returns?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "What is the marginal revenue product of the third worker?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Based on the figures in the table above, what is the wage rate?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "What is the profit-maximizing number of workers?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "If the demand for cookies increases, will Schmitt’s Bakery hire more, fewer, or the same number of\nworkers? Explain.\nTHIS PAGE MAY BE USED FOR TAKING NOTES AND PLANNING YOUR ANSWERS.\nNOTES WRITTEN ON THIS PAGE WILL NOT BE SCORED.\nWRITE ALL YOUR RESPONSES ON THE LINED PAGES.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "• One point is earned for stating yes.",
+          "points": 1
+        },
+        {
+          "point": 2,
+          "part": "B",
+          "criterion": "• One point is earned for calculating the MRP of the third worker:",
+          "points": 1
+        },
+        {
+          "point": 3,
+          "part": "C",
+          "criterion": "• One point is earned for identifying the wage rate, $15.",
+          "points": 1
+        },
+        {
+          "point": 4,
+          "part": "D",
+          "criterion": "• One point is earned for identifying the profit-maximizing number of workers is 4.",
+          "points": 1
+        },
+        {
+          "point": 5,
+          "part": "E",
+          "criterion": "• One point is earned for stating that Schmitt’s Bakery will hire more workers,",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3\n5 Points (1+1+1+1+1)\n(a) 1 point:\n• One point is earned for stating yes.\n(b) 1 point:\n• One point is earned for calculating the MRP of the third worker:\n40 × $0.50 or $20.\n(c) 1 point:\n• One point is earned for identifying the wage rate, $15.\n(d) 1 point:\n• One point is earned for identifying the profit-maximizing number of workers is 4.\n(e) 1 point:\n• One point is earned for stating that Schmitt’s Bakery will hire more workers,\nbecause the increase in demand for cookies increases the MRP or VMP or price\nor marginal revenue.",
+      "answerSource": "official",
+      "modelAnswer": "**Official College Board Scoring Guidelines (2014-APAC-Q3):**\n\nQuestion 3\n5 Points (1+1+1+1+1)\n(a) 1 point:\n• One point is earned for stating yes.\n(b) 1 point:\n• One point is earned for calculating the MRP of the third worker:\n40 × $0.50 or $20.\n(c) 1 point:\n• One point is earned for identifying the wage rate, $15.\n(d) 1 point:\n• One point is earned for identifying the profit-maximizing number of workers is 4.\n(e) 1 point:\n• One point is earned for stating that Schmitt’s Bakery will hire more workers,\nbecause the increase in demand for cookies increases the MRP or VMP or price\nor marginal revenue.",
+      "analysis": "**Units:** Unit 3, Unit 5 | **Topics:** Perfect Competition, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 5）：Perfect Competition、Factor / Labor Markets。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}

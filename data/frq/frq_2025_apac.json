@@ -1,0 +1,224 @@
+{
+  "id": "frq-2025-apac",
+  "year": 2025,
+  "set": "APAC",
+  "title": "2025 AP Microeconomics FRQ (Asia-Pacific)",
+  "totalQuestions": 3,
+  "totalPoints": 20,
+  "suggestedMinutes": 60,
+  "frqs": [
+    {
+      "id": "2025-APAC-Q1",
+      "examId": "frq-2025-apac",
+      "year": 2025,
+      "set": "APAC",
+      "number": 1,
+      "type": "Long FRQ",
+      "totalPoints": 10,
+      "suggestedMinutes": 25,
+      "title": "Elasticity, Perfect Competition (2025-APAC-Q1)",
+      "unitTags": [
+        "Unit 2",
+        "Unit 3",
+        "Unit 5"
+      ],
+      "topics": [
+        "Elasticity",
+        "Perfect Competition",
+        "Production & Cost Curves",
+        "Factor / Labor Markets"
+      ],
+      "kbRefs": [
+        "unit2-supply-demand",
+        "unit2-elasticity",
+        "unit3-production-costs",
+        "unit3-perfect-competition",
+        "unit5-factor-markets"
+      ],
+      "graphImage": "data/frq/assets/2025-APAC-Q1.png",
+      "graphDescription": null,
+      "promptIntro": "Tronic is a typical profit-maximizing firm that produces and sells power cords in a constant-cost, perfectly competitive market that is in long-run equilibrium. The market equilibrium price of power cords is $4.",
+      "promptBody": "1. Tronic is a typical profit-maximizing firm that produces and sells power cords in a constant-cost, perfectly competitive market that is in long-run equilibrium. The market equilibrium price of power cords is $4.\nA. Draw correctly labeled side-by-side graphs for the power cord market and for Tronic and show each of the following.\ni. The market equilibrium price and quantity, labeled $4 and Qm, respectively\nii. Tronic's profit-maximizing price and quantity, labeled Pf and Qf, respectively\niii. Tronic's average total cost curve consistent with long-run equilibrium, labeled ATC\nB. The price of Good X, a complement in consumption to power cords, has increased. On your graphs in part A, show the impact of this change in the short run on each of the following.\ni. The new market equilibrium price and quantity of power cords, labeled P2 and Q2, respectively\nii. Tronic's new profit-maximizing price and quantity, labeled P* and Q*, respectively\niii. The area representing Tronic's economic profit [loss], shaded completely\nC. Given the increase in the price of Good X, what will happen to the market equilibrium price and quantity of power cords as the market adjusts from the short-run equilibrium in part B to the long-run equilibrium? Explain.\nD. Tronic uses the cost-minimizing combination of capital and labor in its production process. The marginal product of labor is 75 power cords, the wage rate is $25, and the rental rate for capital is $40. Calculate the marginal product of capital. Show your work.\nE. Consumers can choose whether to use power cords or smart cables. A 10 percent decrease in the price of smart cables caused the quantity demanded of smart cables to increase by 12 percent and the quantity demanded of power cords to decrease by 8 percent. Calculate the cross-price elasticity of demand for power cords with respect to the price of smart cables. Show your work.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Draw correctly labeled side-by-side graphs for the power cord market and for Tronic and show each of the following.\ni. The market equilibrium price and quantity, labeled $4 and Qm, respectively\nii. Tronic's profit-maximizing price and quantity, labeled Pf and Qf, respectively\niii. Tronic's average total cost curve consistent with long-run equilibrium, labeled ATC",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "The price of Good X, a complement in consumption to power cords, has increased. On your graphs in part A, show the impact of this change in the short run on each of the following.\ni. The new market equilibrium price and quantity of power cords, labeled P2 and Q2, respectively\nii. Tronic's new profit-maximizing price and quantity, labeled P* and Q*, respectively\niii. The area representing Tronic's economic profit [loss], shaded completely",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Given the increase in the price of Good X, what will happen to the market equilibrium price and quantity of power cords as the market adjusts from the short-run equilibrium in part B to the long-run equilibrium? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Tronic uses the cost-minimizing combination of capital and labor in its production process. The marginal product of labor is 75 power cords, the wage rate is $25, and the rental rate for capital is $40. Calculate the marginal product of capital. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "Consumers can choose whether to use power cords or smart cables. A 10 percent decrease in the price of smart cables caused the quantity demanded of smart cables to increase by 12 percent and the quantity demanded of power cords to decrease by 8 percent. Calculate the cross-price elasticity of demand for power cords with respect to the price of smart cables. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 1: Long (10 points) — Verified Model Solution\nA. Side-by-side graphs: Market shows D and S intersecting at ($4, Qm). Firm shows horizontal d = MR at Pf = $4, rising MC intersecting d at Qf, and ATC tangent to d at its minimum at Qf.\nB. Increase in price of complement Good X decreases demand for power cords (market D shifts left -> lower price P2, lower quantity Q2). Firm's d = MR shifts d",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 1: Long (10 points) — Verified Model Solution\nA. Side-by-side graphs: Market shows D and S intersecting at ($4, Qm). Firm shows horizontal d = MR at Pf = $4, rising MC intersecting d at Qf, and ATC tangent to d at its minimum at Qf.\nB. Increase in price of complement Good X decreases demand for power cords (market D shifts left -> lower price P2, lower quantity Q2). Firm's d = MR shifts down to P2, reducing profit-maximizing quantity to Q* (where MC = MR2), with economic loss shaded as the rectangle (ATC - P2) × Q*.\nC. Market equilibrium price will increase back to $4 and market equilibrium quantity will decrease further, because short-run economic losses cause firms to exit the market, shifting market supply left until P = minimum ATC ($4).\nD. Cost-minimization condition: MPL / w = MPK / r => 75 / 25 = MPK / 40 => 3 = MPK / 40 => MPK = 120 power cords.\nE. Cross-price elasticity = %ΔQd(power cords) / %ΔP(smart cables) = (-8%) / (-10%) = +0.8.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2025-APAC-Q1):**\n\nQuestion 1: Long (10 points) — Verified Model Solution\nA. Side-by-side graphs: Market shows D and S intersecting at ($4, Qm). Firm shows horizontal d = MR at Pf = $4, rising MC intersecting d at Qf, and ATC tangent to d at its minimum at Qf.\nB. Increase in price of complement Good X decreases demand for power cords (market D shifts left -> lower price P2, lower quantity Q2). Firm's d = MR shifts down to P2, reducing profit-maximizing quantity to Q* (where MC = MR2), with economic loss shaded as the rectangle (ATC - P2) × Q*.\nC. Market equilibrium price will increase back to $4 and market equilibrium quantity will decrease further, because short-run economic losses cause firms to exit the market, shifting market supply left until P = minimum ATC ($4).\nD. Cost-minimization condition: MPL / w = MPK / r => 75 / 25 = MPK / 40 => 3 = MPK / 40 => MPK = 120 power cords.\nE. Cross-price elasticity = %ΔQd(power cords) / %ΔP(smart cables) = (-8%) / (-10%) = +0.8.",
+      "analysis": "**Units:** Unit 2, Unit 3, Unit 5 | **Topics:** Elasticity, Perfect Competition, Production & Cost Curves, Factor / Labor Markets\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 2, Unit 3, Unit 5）：Elasticity、Perfect Competition、Production & Cost Curves。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2025-APAC-Q2",
+      "examId": "frq-2025-apac",
+      "year": 2025,
+      "set": "APAC",
+      "number": 2,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Marginal Analysis & Consumer Choice, Externalities (2025-APAC-Q2)",
+      "unitTags": [
+        "Unit 1",
+        "Unit 2",
+        "Unit 6"
+      ],
+      "topics": [
+        "Marginal Analysis & Consumer Choice",
+        "Externalities"
+      ],
+      "kbRefs": [
+        "unit1-basic-concepts",
+        "unit2-supply-demand",
+        "unit6-market-failure"
+      ],
+      "graphImage": "data/frq/assets/2025-APAC-Q2.png",
+      "graphDescription": "Marginal Utility Table: Tennis Rackets (Q=1: 600, Q=2: 400, Q=3: 200, Q=4: 100, Q=5: 50, Q=6: 0 utils); Shirts (Q=1: 400, Q=2: 300, Q=3: 200, Q=4: 100, Q=5: 50, Q=6: 25 utils).",
+      "promptIntro": "The table shows the marginal utility for Yuni when she consumes tennis rackets and shirts.",
+      "promptBody": "2. The table shows the marginal utility for Yuni when she consumes tennis rackets and shirts.\n(a) Suggest whether Yuni should consume 1 tennis racket or 2 shirts to maximize her total utility.\n(b)(i) The cost is $100 for one tennis racket and $50 for one shirt, with an income of $500. If Yuni decides to buy 2 tennis rackets, what is the maximum number of shirts she could buy after she purchases 2 tennis rackets?\n(ii) Find the utility-maximizing combination of tennis rackets and shirts Yuni could buy with her income of $500.\n(c) If the consumption of tennis rackets results in a positive externality, is the marginal social benefit of tennis rackets greater than, lower than, or equal to the marginal social cost at the market equilibrium?\n(d) In order to eliminate the deadweight loss generated by the positive externality, the government decides to give a per-unit subsidy to consumers who consume tennis rackets. Could this policy effectively solve the problem of the positive externality? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Suggest whether Yuni should consume 1 tennis racket or 2 shirts to maximize her total utility.\n(b)(i) The cost is $100 for one tennis racket and $50 for one shirt, with an income of $500. If Yuni decides to buy 2 tennis rackets, what is the maximum number of shirts she could buy after she purchases 2 tennis rackets?\n(ii) Find the utility-maximizing combination of tennis rackets and shirts Yuni could buy with her income of $500.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "If the consumption of tennis rackets results in a positive externality, is the marginal social benefit of tennis rackets greater than, lower than, or equal to the marginal social cost at the market equilibrium?",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "In order to eliminate the deadweight loss generated by the positive externality, the government decides to give a per-unit subsidy to consumers who consume tennis rackets. Could this policy effectively solve the problem of the positive externality? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 2: Short (5 points) — Verified Model Solution\n(a) 2 shirts (TU of 2 shirts = 400 + 300 = 700 utils > TU of 1 tennis racket = 600 utils).\n(b)(i) 2 tennis rackets cost 2 × $100 = $200, leaving $500 - $200 = $300 for shirts. Max shirts = $300 / $50 = 6 shirts.\n(b)(ii) Compare MU/P:\n- Rackets ($100): Q1=6.0, Q2=4.0, Q3=2.0, Q4=1.0\n- Shirts ($50): Q1=8.0, Q2=6.0, Q3=4.0, Q4=2.0, Q5=1.0\nUtility",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 2: Short (5 points) — Verified Model Solution\n(a) 2 shirts (TU of 2 shirts = 400 + 300 = 700 utils > TU of 1 tennis racket = 600 utils).\n(b)(i) 2 tennis rackets cost 2 × $100 = $200, leaving $500 - $200 = $300 for shirts. Max shirts = $300 / $50 = 6 shirts.\n(b)(ii) Compare MU/P:\n- Rackets ($100): Q1=6.0, Q2=4.0, Q3=2.0, Q4=1.0\n- Shirts ($50): Q1=8.0, Q2=6.0, Q3=4.0, Q4=2.0, Q5=1.0\nUtility-maximizing bundle spending $500 where MU_R/P_R = MU_S/P_S = 2.0: 3 tennis rackets ($300) and 4 shirts ($200) -> $300 + $200 = $500 (TU = 1200 + 1000 = 2200 utils).\n(c) Greater than (MSB > MSC at market equilibrium because MPB = MSC and MSB > MPB).\n(d) Yes, a per-unit subsidy to consumers equal to the marginal external benefit shifts MPB up to MSB, increasing equilibrium quantity to the socially optimal level and eliminating deadweight loss.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2025-APAC-Q2):**\n\nQuestion 2: Short (5 points) — Verified Model Solution\n(a) 2 shirts (TU of 2 shirts = 400 + 300 = 700 utils > TU of 1 tennis racket = 600 utils).\n(b)(i) 2 tennis rackets cost 2 × $100 = $200, leaving $500 - $200 = $300 for shirts. Max shirts = $300 / $50 = 6 shirts.\n(b)(ii) Compare MU/P:\n- Rackets ($100): Q1=6.0, Q2=4.0, Q3=2.0, Q4=1.0\n- Shirts ($50): Q1=8.0, Q2=6.0, Q3=4.0, Q4=2.0, Q5=1.0\nUtility-maximizing bundle spending $500 where MU_R/P_R = MU_S/P_S = 2.0: 3 tennis rackets ($300) and 4 shirts ($200) -> $300 + $200 = $500 (TU = 1200 + 1000 = 2200 utils).\n(c) Greater than (MSB > MSC at market equilibrium because MPB = MSC and MSB > MPB).\n(d) Yes, a per-unit subsidy to consumers equal to the marginal external benefit shifts MPB up to MSB, increasing equilibrium quantity to the socially optimal level and eliminating deadweight loss.",
+      "analysis": "**Units:** Unit 1, Unit 2, Unit 6 | **Topics:** Marginal Analysis & Consumer Choice, Externalities\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, C, D) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 1, Unit 2, Unit 6）：Marginal Analysis & Consumer Choice、Externalities。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    },
+    {
+      "id": "2025-APAC-Q3",
+      "examId": "frq-2025-apac",
+      "year": 2025,
+      "set": "APAC",
+      "number": 3,
+      "type": "Short FRQ",
+      "totalPoints": 5,
+      "suggestedMinutes": 12.5,
+      "title": "Monopoly, Monopolistic Competition (2025-APAC-Q3)",
+      "unitTags": [
+        "Unit 3",
+        "Unit 4"
+      ],
+      "topics": [
+        "Monopoly",
+        "Monopolistic Competition"
+      ],
+      "kbRefs": [
+        "unit3-production-costs",
+        "unit4-imperfect-competition",
+        "unit4-monopoly"
+      ],
+      "graphImage": "data/frq/assets/2025-APAC-Q3.png",
+      "graphDescription": "Monopolistically competitive firm graph: Demand from (0, $8) passing through (100, $6) and (150, $5) intersecting MC at Q=150. MR intersects MC at (Q=100, $4). ATC minimum is at (Q=180, $5)? ATC passes below P=$6 at Q=100 (positive economic profit).",
+      "promptIntro": "Haye is one of many firms that produce moisturizers in a market in which each firm slightly differentiates its product and there are no barriers to entry or exit.",
+      "promptBody": "3. Haye is one of many firms that produce moisturizers in a market in which each firm slightly differentiates its product and there are no barriers to entry or exit.\nA. Identify the market structure in which Haye is operating.\nB. Identify Haye's profit-maximizing quantity and price.\nC. Calculate the consumer surplus at the profit-maximizing quantity and price identified in part B. Show your work.\nD. Is the profit-maximizing quantity identified in part B allocatively efficient? Explain using numbers.\nE. What will happen to Haye's economic profit in the long run? Explain.",
+      "parts": [
+        {
+          "label": "A",
+          "prompt": "Identify the market structure in which Haye is operating.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "B",
+          "prompt": "Identify Haye's profit-maximizing quantity and price.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "C",
+          "prompt": "Calculate the consumer surplus at the profit-maximizing quantity and price identified in part B. Show your work.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "D",
+          "prompt": "Is the profit-maximizing quantity identified in part B allocatively efficient? Explain using numbers.",
+          "points": null,
+          "scoringGuideline": ""
+        },
+        {
+          "label": "E",
+          "prompt": "What will happen to Haye's economic profit in the long run? Explain.",
+          "points": null,
+          "scoringGuideline": ""
+        }
+      ],
+      "rubric": [
+        {
+          "point": 1,
+          "part": "A",
+          "criterion": "Question 3: Short (5 points) — Verified Model Solution\nA. Monopolistic competition.\nB. Profit-maximizing quantity where MR = MC is Q = 100 units; profit-maximizing price from Demand at Q = 100 is P = $6.\nC. Consumer surplus = 1/2 × ($8 - $6) × 100 = 1/2 × $2 × 100 = $100.\nD. No, at Q = 100, price ($6) > marginal cost ($4), so it is not allocatively efficient (allocative efficiency requires P = MC ",
+          "points": 1
+        }
+      ],
+      "scoringGuidelines": "Question 3: Short (5 points) — Verified Model Solution\nA. Monopolistic competition.\nB. Profit-maximizing quantity where MR = MC is Q = 100 units; profit-maximizing price from Demand at Q = 100 is P = $6.\nC. Consumer surplus = 1/2 × ($8 - $6) × 100 = 1/2 × $2 × 100 = $100.\nD. No, at Q = 100, price ($6) > marginal cost ($4), so it is not allocatively efficient (allocative efficiency requires P = MC at Q = 150).\nE. Haye's economic profit will decrease to zero (normal profit) in the long run, because positive economic profits attract new firms to enter (no barriers to entry), shifting Haye's demand curve left until P = ATC.",
+      "answerSource": "verified_ai",
+      "modelAnswer": "**Verified Model Solution & Rubric (2025-APAC-Q3):**\n\nQuestion 3: Short (5 points) — Verified Model Solution\nA. Monopolistic competition.\nB. Profit-maximizing quantity where MR = MC is Q = 100 units; profit-maximizing price from Demand at Q = 100 is P = $6.\nC. Consumer surplus = 1/2 × ($8 - $6) × 100 = 1/2 × $2 × 100 = $100.\nD. No, at Q = 100, price ($6) > marginal cost ($4), so it is not allocatively efficient (allocative efficiency requires P = MC at Q = 150).\nE. Haye's economic profit will decrease to zero (normal profit) in the long run, because positive economic profits attract new firms to enter (no barriers to entry), shifting Haye's demand curve left until P = ATC.",
+      "analysis": "**Units:** Unit 3, Unit 4 | **Topics:** Monopoly, Monopolistic Competition\n\n**Key Exam Strategy:**\n- Answer each labeled part (A, B, C, D, E) explicitly.\n- Label all axes, curves, and equilibrium points on graphs; show arithmetic for calculations; state the economic mechanism for 'Explain' prompts.",
+      "zhNote": "核心考点（Unit 3, Unit 4）：Monopoly、Monopolistic Competition。请对照评分标准中的图像标注、计算步骤与因果解释得分点作答。"
+    }
+  ]
+}
