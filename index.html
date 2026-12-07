@@ -35,7 +35,7 @@
       <aside class="lobby-sidebar">
         <div class="sidebar-header">
           <h2>Exam Library</h2>
-          <input id="librarySearchInput" class="sidebar-search" type="search" placeholder="Search exams, years, or units..." />
+          <input id="librarySearchInput" name="exam_library_filter_q" class="sidebar-search" type="search" autocomplete="off" data-lpignore="true" data-1p-ignore="true" placeholder="Search exams, years, or units..." />
           <div class="filter-pills" id="libraryFilterPills">
             <button class="pill active" data-filter="all" type="button">All</button>
             <button class="pill" data-filter="full" type="button">Full-Length</button>
@@ -351,7 +351,7 @@
         <div class="ai-settings-grid">
           <div class="form-group" style="grid-column: 1 / -1;">
             <label for="aiSecretInput">访问口令 (Access Passcode)</label>
-            <input id="aiSecretInput" class="select-input" type="password" placeholder="输入访问口令（若未设置口令可留空）" />
+            <input id="aiSecretInput" name="ap_micro_passcode" class="select-input" type="password" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" placeholder="输入访问口令（若未设置口令可留空）" />
           </div>
         </div>
         <div class="ai-settings-actions">
