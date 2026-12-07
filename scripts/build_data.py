@@ -127,14 +127,6 @@ def normalize_mcq(item: dict[str, Any], idx: int, source: str, year: int | None 
     if isinstance(q_type, str):
         q_type = q_type.lower().replace(" ", "_")
 
-    raw_pitfalls = item.get("common_pitfalls") or item.get("commonMistakes") or []
-    if isinstance(raw_pitfalls, str):
-        pitfalls = [raw_pitfalls.strip()] if raw_pitfalls.strip() else []
-    elif isinstance(raw_pitfalls, list):
-        pitfalls = [str(x).strip() for x in raw_pitfalls if str(x).strip()]
-    else:
-        pitfalls = []
-
     return {
         "id": item.get("id") or f"{source}-mcq-{idx}",
         "number": item.get("number") or idx,
@@ -281,14 +273,6 @@ def make_exam_obj(
     badge_class: str = "badge-blue",
     year: int | None = None,
 ) -> dict[str, Any]:
-    raw_pitfalls = item.get("common_pitfalls") or item.get("commonMistakes") or []
-    if isinstance(raw_pitfalls, str):
-        pitfalls = [raw_pitfalls.strip()] if raw_pitfalls.strip() else []
-    elif isinstance(raw_pitfalls, list):
-        pitfalls = [str(x).strip() for x in raw_pitfalls if str(x).strip()]
-    else:
-        pitfalls = []
-
     return {
         "id": exam_id,
         "category": tags[0] if tags else "generated",

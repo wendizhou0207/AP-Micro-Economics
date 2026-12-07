@@ -54,20 +54,76 @@
     return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
   }
 
+  function renderMathIn(el) {
+    if (!el || typeof window.renderMathInElement !== 'function') return;
+    try {
+      window.renderMathInElement(el, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '$', right: '$', display: false },
+          { left: '\\(', right: '\\)', display: false },
+        ],
+        throwOnError: false,
+      });
+    } catch (_) {}
+  }
+
+  function renderStimulusImages(imgs, label) {
+    const list = Array.isArray(imgs) ? imgs.filter(Boolean) : (imgs ? [imgs] : []);
+    if (!list.length) return '';
+    return `<div class="stimulus-images">
+      ${list
+        .map(
+          (src) =>
+            `<img src="${esc(src)}" alt="${esc(label || 'Stimulus Figure')}" referrerpolicy="no-referrer" loading="lazy" style="max-width:100%;height:auto;border:1px solid var(--border);border-radius:8px;margin:10px 0;display:block;background:#fff;" onerror="this.dataset.err='1';this.style.display='none';" />`
+        )
+        .join('')}
+    </div>`;
+  }
+
   function renderMarkdown(md) {
     if (!md) return '';
-    const lines = String(md).split('\n');
+    // Protect math expressions from markdown regexes (*, _, `)
+    const mathTokens = [];
+    const protectMath = (raw) =>
+      String(raw)
+        .replace(/\$\$([\s\S]+?)\$\$/g, (m) => {
+          const id = `@@MATH_${mathTokens.length}@@`;
+          mathTokens.push(`<span class="math-tex">${esc(m)}</span>`);
+          return id;
+        })
+        .replace(/\\\[([\s\S]+?)\\\]/g, (m) => {
+          const id = `@@MATH_${mathTokens.length}@@`;
+          mathTokens.push(`<span class="math-tex">${esc(m)}</span>`);
+          return id;
+        })
+        .replace(/\\\(([\s\S]+?)\\\)/g, (m) => {
+          const id = `@@MATH_${mathTokens.length}@@`;
+          mathTokens.push(`<span class="math-tex">${esc(m)}</span>`);
+          return id;
+        })
+        .replace(/(^|[^\\])\$(?!\s)(?!\d+(?:,\d{3})*(?:\.\d+)?(?:\s|$))([^$\n]+?)(?<!\s)\$(?!\d)/g, (full, pre, inner) => {
+          const id = `@@MATH_${mathTokens.length}@@`;
+          mathTokens.push(`<span class="math-tex">${esc('$' + inner + '$')}</span>`);
+          return `${pre}${id}`;
+        });
+
+    const restoreMath = (htmlStr) =>
+      htmlStr.replace(/@@MATH_(\d+)@@/g, (_, idx) => mathTokens[Number(idx)] || '');
+
+    const lines = protectMath(md).split('\n');
     let html = '';
     let inList = false;
     let inTable = false;
 
     const inlineFmt = (txt) =>
-      esc(txt)
-        .replace(/\$\$([^$]+)\$\$/g, '<code class="math-inline">$1</code>')
-        .replace(/\$([^$]+)\$/g, '<code class="math-inline">$1</code>')
-        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*([^*]+)\*/g, '<em>$1</em>')
-        .replace(/`([^`]+)`/g, '<code>$1</code>');
+      restoreMath(
+        esc(txt)
+          .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+          .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+          .replace(/`([^`]+)`/g, '<code>$1</code>')
+      );
 
     for (let i = 0; i < lines.length; i++) {
       const line = lines[i].trimEnd();
@@ -412,7 +468,7 @@
         <span class="badge badge-gold">${esc(m.questionType || 'MCQ')}</span>
       </div>
       <div class="stimulus-text">${renderMarkdown(stimText)}</div>
-      ${(m.images || []).map((src) => `<img src="${esc(src)}" alt="Question Graph Stimulus" style="max-width:100%;border:1px solid var(--border);border-radius:8px;margin:10px 0;" />`).join('')}
+      ${renderStimulusImages(m.images, 'Question Graph Stimulus')}
       ${m.graphNote ? `<div class="zh-note-box"><strong>Graph / Visual Note:</strong> ${esc(m.graphNote)}</div>` : ''}
     `;
 
@@ -495,6 +551,8 @@
         renderMcqQuestion(m);
       });
     }
+    renderMathIn(left);
+    renderMathIn(right);
   }
 
   function renderFrqQuestion(f) {
@@ -508,7 +566,7 @@
         <span class="badge badge-blue">${esc(f.unitTag)}</span>
       </div>
       <h3>${esc(f.promptTitle || f.title)}</h3>
-      ${f.graphImage ? `<img src="${esc(f.graphImage)}" alt="Official FRQ Stimulus" style="max-width:100%;border:1px solid var(--border);border-radius:8px;margin:10px 0;" />` : ''}
+      ${renderStimulusImages(f.graphImage, 'Official FRQ Stimulus')}
       ${f.graphDescription ? `<div class="zh-note-box"><strong>Visual Stimulus:</strong> ${esc(f.graphDescription)}</div>` : ''}
       <div class="stimulus-text">
         ${renderMarkdown(f.promptIntro)}
@@ -561,6 +619,8 @@
     if ($('frqWorkspaceAiGradeBtn')) {
       $('frqWorkspaceAiGradeBtn').addEventListener('click', () => openAiGradeModal(f.id));
     }
+    renderMathIn(left);
+    renderMathIn(right);
   }
 
   // ==================== CHECK WORK & BREAK ====================
@@ -760,6 +820,7 @@
               ${(m.kbRefs || []).map((r) => `<button class="btn btn-outline btn-sm kb-jump-btn" data-file="${esc(r.file)}" type="button">📚 ${esc(r.concept || r.section || 'View KB')}</button>`).join('')}
             </div>
             <div style="margin-top:10px;">${renderMarkdown(m.stem)}</div>
+            ${renderStimulusImages(m.images, 'Question Graph Stimulus')}
             <div class="review-grid-2col">
               <div>
                 ${m.zhNote ? `<div class="zh-note-box"><strong>中文精析:</strong> ${esc(m.zhNote)}</div>` : ''}
@@ -793,6 +854,7 @@
     $('tabMcq').querySelectorAll('.kb-jump-btn').forEach((b) => {
       b.addEventListener('click', () => openKnowledgeBase(b.dataset.file));
     });
+    renderMathIn($('tabMcq'));
   }
 
   function renderFrqReviewTab() {
@@ -823,6 +885,7 @@
             </div>
           </div>
           <h3 style="margin-top:10px;">${esc(f.title)}</h3>
+          ${renderStimulusImages(f.graphImage, 'Official FRQ Stimulus')}
           <div class="review-grid-2col">
             <div>
               <h4>Your Response</h4>
@@ -858,6 +921,7 @@
     $('tabFrq').querySelectorAll('.frq-review-ai-btn').forEach((btn) => {
       btn.addEventListener('click', () => openAiGradeModal(btn.dataset.fid));
     });
+    renderMathIn($('tabFrq'));
   }
 
   function renderExportTab() {
@@ -1002,6 +1066,7 @@
           </div>`;
       } else {
         $('kbContent').innerHTML = renderMarkdown(KB.files[id] || 'No content found.');
+        renderMathIn($('kbContent'));
       }
     };
 
@@ -1223,6 +1288,7 @@
       parts.map((p) => `## Part (${p.part}) [${p.earned}/${p.max}] (${p.status})\n- Student: ${p.student_quote}\n- Rubric: ${p.rubric_rule}\n- Feedback: ${p.explanation_en}\n- 中文诊断: ${p.explanation_zh}\n- Expected: ${p.expected_answer}`).join('\n\n');
 
     $('aiReportActions').classList.remove('hidden');
+    renderMathIn($('aiInstantReport'));
   }
 
   // ==================== ANNOTATE & RESIZER ====================
