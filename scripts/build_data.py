@@ -148,7 +148,12 @@ def normalize_mcq(item: dict[str, Any], idx: int, source: str, year: int | None 
         "examTip": exp_obj.get("exam_tip", "") if isinstance(exp_obj, dict) else "",
         "zhNote": item.get("zhNote") or "",
         "kbRefs": kb_refs,
-        "graphType": item.get("graphType") or infer_graph_type(unit_num, q_type, stem),
+        "graphType": resolve_graph_type(
+            item,
+            " ".join(str(v) for v in explanations.values()) + " " + str(item.get("zhNote") or ""),
+            stem,
+        ),
+        "graphConfig": item.get("graphConfig") or None,
         "graphNote": item.get("graphDescription") or item.get("graph_description") or item.get("graphNote") or "",
         "images": item.get("images") or [],
         "answerSource": item.get("answerSource") or "",
@@ -211,43 +216,159 @@ def normalize_frq(item: dict[str, Any], idx: int, source: str, year: int | None 
         "chiefReaderNotes": item.get("chiefReaderNotes") or "",
         "graphImage": item.get("graphImage") or "",
         "graphDescription": item.get("graphDescription") or "",
-        "graphType": item.get("graphType") or infer_graph_type(unit_num, str(item.get("question_types") or ""), str(item.get("title") or "")),
+        "graphType": resolve_graph_type(
+            item,
+            f"{item.get('modelAnswer') or ''} {item.get('analysis') or ''} {item.get('zhNote') or ''} {' '.join(p.get('scoringGuidelines', '') for p in parts)}",
+            f"{item.get('title') or ''} {item.get('promptIntro') or ''} {item.get('promptBody') or ''}",
+        ),
+        "graphConfig": item.get("graphConfig") or None,
         "source": source,
         "year": year or item.get("year"),
     }
 
 
-def infer_graph_type(unit_num: int, q_type: str, text: str) -> str:
-    t = f"{q_type} {text}".lower()
-    if "ppc" in t or "production possibilities" in t:
-        return "ppc"
-    if "monopsony" in t:
-        return "monopsony"
-    if "externality" in t or "externalities" in t or "msb" in t or "msc" in t:
-        return "externality"
-    if "natural monopoly" in t or "monopoly" in t:
-        return "monopoly"
-    if "monopolistic competition" in t:
-        return "monopolistic_comp"
-    if "perfect" in t and "comp" in t:
-        return "perfect_comp"
-    if "factor" in t or "mrp" in t or "mrc" in t:
-        return "factor_market"
-    if "cost" in t or "atc" in t or "avc" in t or "marginal cost" in t:
-        return "cost_curves"
-    if "tax" in t or "ceiling" in t or "floor" in t or "surplus" in t or "supply" in t or "demand" in t:
-        return "supply_demand"
-    if unit_num == 1:
-        return "ppc"
-    if unit_num == 2:
-        return "supply_demand"
-    if unit_num == 3:
-        return "perfect_comp"
-    if unit_num == 4:
-        return "monopoly"
-    if unit_num == 5:
-        return "factor_market"
-    return "externality"
+VALID_GRAPH_TYPES = {
+    # Unit 1
+    "ppc_concave", "ppc_linear", "ppc_shift_out", "ppc_shift_biased", "ppc_shift_in",
+    # Unit 2
+    "sd_demand_shift_right", "sd_demand_shift_left", "sd_supply_shift_right", "sd_supply_shift_left",
+    "sd_double_shift", "price_ceiling", "price_floor", "excise_tax", "tax_incidence_elasticity",
+    "subsidy", "tariff_trade", "elasticity_tr", "cs_ps_equilibrium",
+    # Unit 3
+    "production_tp_mp_ap", "cost_curves_sr", "lratc_economies",
+    "pc_sr_profit", "pc_sr_loss", "pc_shutdown", "pc_lr_eq",
+    # Unit 4
+    "monopoly_profit", "monopoly_loss", "natural_monopoly", "price_discrimination",
+    "monopoly_tax_vs_lump", "monopolistic_comp_lr", "game_theory_matrix",
+    # Unit 5
+    "factor_market_comp", "minimum_wage", "monopsony_labor",
+    # Unit 6
+    "neg_externality", "pos_externality", "lorenz_curve",
+}
+
+
+def resolve_graph_type(item: dict[str, Any], solution_text: str, stem_text: str) -> str | None:
+    """Respect explicit graphType (including explicit null); otherwise infer strictly without blind fallbacks."""
+    if "graphType" in item:
+        gt = item.get("graphType")
+        if gt is None or gt == "":
+            return None
+        return gt if gt in VALID_GRAPH_TYPES else None
+    return infer_graph_type(stem_text, solution_text)
+
+
+def infer_graph_type(stem_text: str, solution_text: str) -> str | None:
+    """Strict, solution-aware graph matcher across the 38 models. Returns None if non-graphical."""
+    s = (stem_text or "").lower()
+    sol = (solution_text or "").lower()
+    t = f"{s} {sol}"
+
+    # Exclude pure non-graphical / arithmetic / classification questions unless a clear graph model is named
+    non_graph_signals = (
+        "comparative advantage", "absolute advantage", "terms of trade",
+        "marginal utility", "mu_x", "mu/p", "utility maximizing", "utility-maximizing",
+        "excludable", "rival in consumption", "nonrival", "nonexcludable", "free-rider", "free rider",
+        "tragedy of the commons", "common resource", "club good", "public good",
+        "explicit cost", "implicit cost", "accounting profit",
+        "cross-price elasticity", "income elasticity", "inferior good", "normal good",
+        "least-cost", "mp_l / p_l", "mpl/pl",
+    )
+    if any(k in t for k in non_graph_signals) and not any(
+        g in t for g in ("ppc", "production possibilities", "lorenz", "monopsony", "externality", "tariff", "ceiling", "floor", "payoff matrix", "nash equilibrium")
+    ):
+        return None
+
+    # Unit 6: Externalities & Lorenz
+    if "lorenz" in t or "gini" in t:
+        return "lorenz_curve"
+    if "positive externality" in t or "external benefit" in t or "msb > mpb" in t or "msb >" in t or "spillover benefit" in t or "正外部性" in t:
+        return "pos_externality"
+    if "negative externality" in t or "external cost" in t or "msc > mpc" in t or "msc >" in t or "pollution" in t and ("externality" in t or "msc" in t) or "负外部性" in t:
+        return "neg_externality"
+
+    # Unit 5: Factor Markets
+    if "monopsony" in t or "买方垄断" in t:
+        return "monopsony_labor"
+    if "minimum wage" in t or "最低工资" in t:
+        return "minimum_wage"
+    if any(k in t for k in ("mrp", "marginal revenue product", "mrc", "marginal factor cost", "factor market", "labor market", "要素市场")):
+        return "factor_market_comp"
+
+    # Unit 4: Imperfect Competition
+    if any(k in t for k in ("payoff matrix", "nash equilibrium", "dominant strategy", "prisoner's dilemma", "prisoners' dilemma", "game theory", "博弈", "纳什均衡")):
+        return "game_theory_matrix"
+    if "monopolistic competition" in t or "monopolistically competitive" in t or "excess capacity" in t or "垄断竞争" in t:
+        return "monopolistic_comp_lr"
+    if "price discrimination" in t or "perfectly price discriminating" in t or "价格歧视" in t:
+        return "price_discrimination"
+    if "natural monopoly" in t or "fair-return" in t or "fair return" in t or "socially optimal" in t and "monopoly" in t or "自然垄断" in t:
+        return "natural_monopoly"
+    if ("monopoly" in t or "monopolist" in t or "垄断" in t) and ("lump-sum" in t or "lump sum" in t or "per-unit tax" in t or "excise tax" in t):
+        return "monopoly_tax_vs_lump"
+    if ("monopoly" in t or "monopolist" in t or "垄断" in t) and ("loss" in sol or "atc > p" in sol or "亏损" in sol):
+        return "monopoly_loss"
+    if "monopoly" in t or "monopolist" in t or "mr = mc" in t and "p > mc" in t:
+        return "monopoly_profit"
+
+    # Unit 3: Production, Costs, Perfect Competition
+    if "economies of scale" in t or "diseconomies of scale" in t or "lratc" in t or "long-run average total cost" in t or "规模经济" in t:
+        return "lratc_economies"
+    if any(k in t for k in ("shut down", "shutdown", "p < avc", "below avc", "停产")):
+        return "pc_shutdown"
+    if ("perfectly competitive" in t or "perfect competition" in t or "price taker" in t or "完全竞争" in t):
+        if any(k in t for k in ("long-run equilibrium", "long run equilibrium", "zero economic profit", "normal profit", "entry", "exit", "长期均衡")):
+            return "pc_lr_eq"
+        if any(k in sol for k in ("economic loss", "incurring a loss", "atc > p", "亏损")):
+            return "pc_sr_loss"
+        if any(k in sol for k in ("economic profit", "p > atc", "超额利润", "正经济利润")):
+            return "pc_sr_profit"
+        return "pc_lr_eq"
+    if any(k in t for k in ("marginal product", "average product", "diminishing marginal returns", "total product", "边际产量")):
+        return "production_tp_mp_ap"
+    if any(k in t for k in ("average total cost", "average variable cost", "marginal cost curve", "atc", "avc", "mc intersects")):
+        return "cost_curves_sr"
+
+    # Unit 2: Supply, Demand, Elasticity, Controls, Taxes, Trade
+    if "tariff" in t or "world price" in t or "关税" in t:
+        return "tariff_trade"
+    if "price ceiling" in t or "rent control" in t or "最高限价" in t:
+        return "price_ceiling"
+    if "price floor" in t or "最低限价" in t:
+        return "price_floor"
+    if ("tax incidence" in t or "tax burden" in t or "税负" in t) and ("elastic" in t or "inelastic" in t):
+        return "tax_incidence_elasticity"
+    if "excise tax" in t or "per-unit tax" in t or "specific tax" in t or "从量税" in t:
+        return "excise_tax"
+    if "per-unit subsidy" in t or "subsidy" in t and ("supply" in t or "shift" in t or "补贴" in t):
+        return "subsidy"
+    if ("total revenue" in t or "total expenditure" in t) and ("elastic" in t or "inelastic" in t or "unit elastic" in t):
+        return "elasticity_tr"
+    if "indeterminate" in t or ("both demand and supply" in t) or ("demand increases and supply" in t) or ("demand decreases and supply" in t):
+        return "sd_double_shift"
+    if "demand shifts right" in t or "demand curve shifts to the right" in t or "increase in demand" in sol or "需求右移" in t:
+        return "sd_demand_shift_right"
+    if "demand shifts left" in t or "demand curve shifts to the left" in t or "decrease in demand" in sol or "需求左移" in t:
+        return "sd_demand_shift_left"
+    if "supply shifts right" in t or "supply curve shifts to the right" in t or "increase in supply" in sol or "供给右移" in t:
+        return "sd_supply_shift_right"
+    if "supply shifts left" in t or "supply curve shifts to the left" in t or "decrease in supply" in sol or "供给左移" in t:
+        return "sd_supply_shift_left"
+    if "consumer surplus" in t and "producer surplus" in t:
+        return "cs_ps_equilibrium"
+
+    # Unit 1: PPC
+    if "ppc" in t or "ppf" in t or "production possibilities" in t:
+        if any(k in t for k in ("one good", "only one", "pivots", "biased", "single good", "单边")):
+            return "ppc_shift_biased"
+        if any(k in t for k in ("inward", "leftward", "shrink", "contraction", "natural disaster", "内移")):
+            return "ppc_shift_in"
+        if any(k in t for k in ("outward", "economic growth", "rightward", "shift out", "外移")):
+            return "ppc_shift_out"
+        if any(k in t for k in ("constant opportunity cost", "straight line", "linear", "线性")):
+            return "ppc_linear"
+        return "ppc_concave"
+
+    return None
 
 
 def build_knowledge_base() -> dict[str, Any]:

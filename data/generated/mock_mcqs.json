@@ -64,7 +64,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Concave PPC & Productive Efficiency"
       }
-    ]
+    ],
+    "graphType": "ppc_concave",
+    "graphConfig": {
+      "title": "1.3 Production Possibilities Curve (PPC)",
+      "note": "Bowed-out PPC: Increasing OC; Point A (inside) -> Point B (on curve) reduces unemployment."
+    }
   },
   {
     "id": "gen-mcq-u1-02",
@@ -133,7 +138,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Output Opportunity Cost & Terms of Trade"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-03",
@@ -201,7 +207,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "Equimarginal Principle (MU/P)"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-04",
@@ -269,7 +276,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Explicit vs. Implicit Costs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-05",
@@ -336,7 +344,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Sunk Costs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-06",
@@ -404,7 +413,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Input Opportunity Cost (IOU)"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-07",
@@ -470,7 +480,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Capital Goods & Outward PPC Shift"
       }
-    ]
+    ],
+    "graphType": "ppc_shift_out",
+    "graphConfig": {
+      "title": "1.3 Production Possibilities Curve (Economic Growth)",
+      "note": "More capital goods today expand future productive capacity, shifting PPC outward."
+    }
   },
   {
     "id": "gen-mcq-u1-08",
@@ -540,7 +555,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "Discrete Utility Maximization & Budget Constraint"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-09",
@@ -608,7 +624,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "MB >= MC Rule"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-10",
@@ -674,7 +691,8 @@
         "section": "1.2 Resource Allocation & Economic Systems",
         "concept": "Market Price Signals"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-11",
@@ -739,7 +757,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Next Best Alternative"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-12",
@@ -804,7 +823,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Asymmetric PPC Pivot"
       }
-    ]
+    ],
+    "graphType": "ppc_shift_biased",
+    "graphConfig": {
+      "title": "1.3 PPC Shifts",
+      "note": "Sector-specific tech pivots PPC outward along the Civilian Goods axis only."
+    }
   },
   {
     "id": "gen-mcq-u1-13",
@@ -871,7 +895,8 @@
         "section": "1.4 Comparative Advantage & Terms of Trade",
         "concept": "Terms of Trade Bounds"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-14",
@@ -936,7 +961,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Impossibility of Dual Comparative Advantage"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-15",
@@ -1001,7 +1027,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Physical vs. Financial Capital"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-16",
@@ -1068,7 +1095,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Constant Opportunity Cost"
       }
-    ]
+    ],
+    "graphType": "ppc_linear",
+    "graphConfig": {
+      "title": "1.3 PPC Opportunity Cost Calculation",
+      "note": "Straight-line PPC has constant opportunity cost (2 Balls per Bat; 40 Balls for 20 Bats)."
+    }
   },
   {
     "id": "gen-mcq-u1-17",
@@ -1134,7 +1166,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "MU = ΔTU / ΔQ"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-18",
@@ -1201,7 +1234,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Marginal Cost vs. Fixed Cost"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-19",
@@ -1269,7 +1303,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Input Problem Bounds"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-20",
@@ -1335,7 +1370,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Productive vs. Allocative Efficiency on PPC"
       }
-    ]
+    ],
+    "graphType": "ppc_concave",
+    "graphConfig": {
+      "title": "1.3 PPC Efficiency & Allocative Efficiency",
+      "note": "All points on the PPC are productively efficient; only one (MB = MC) is allocatively efficient."
+    }
   },
   {
     "id": "gen-mcq-u1-21",
@@ -1401,7 +1441,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "Response to Price Increase"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-22",
@@ -1468,7 +1509,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Forgone Rent as Implicit Cost"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-23",
@@ -1533,7 +1575,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Cyclical Unemployment on PPC"
       }
-    ]
+    ],
+    "graphType": "ppc_concave",
+    "graphConfig": {
+      "title": "1.3 PPC & Unemployment",
+      "note": "Cyclical unemployment moves output deeper inside the PPC without shifting the frontier."
+    }
   },
   {
     "id": "gen-mcq-u1-24",
@@ -1600,7 +1647,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Discrete MB >= MC"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-25",
@@ -1667,7 +1715,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Post-Trade Consumption Bundle"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-26",
@@ -1734,7 +1783,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "Comparing MU/P Ratios"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-27",
@@ -1800,7 +1850,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Positive vs. Normative Statements"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-28",
@@ -1866,7 +1917,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Slope of PPC = OC of Horizontal Good"
       }
-    ]
+    ],
+    "graphType": "ppc_concave",
+    "graphConfig": {
+      "title": "1.3 PPC Slope & Opportunity Cost",
+      "note": "|Slope| = 3 means +1 Consumer Good costs 3 Capital Goods at Point A."
+    }
   },
   {
     "id": "gen-mcq-u1-29",
@@ -1933,7 +1989,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Identical Opportunity Costs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-30",
@@ -1999,7 +2056,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Ignoring Sunk Costs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-31",
@@ -2066,7 +2124,8 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 8: Discrete MB Bounds"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-32",
@@ -2134,7 +2193,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Input Problem (IOU) for Decks"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-33",
@@ -2199,7 +2259,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Increasing Opportunity Cost"
       }
-    ]
+    ],
+    "graphType": "ppc_concave",
+    "graphConfig": {
+      "title": "1.3 PPC Concave vs. Linear",
+      "note": "Bowed-out PPC indicates specialized resources and increasing opportunity cost."
+    }
   },
   {
     "id": "gen-mcq-u1-34",
@@ -2264,7 +2329,8 @@
         "section": "1.6 Consumer Choice & Utility Maximization",
         "concept": "Equimarginal Principle & New Budget"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-35",
@@ -2331,7 +2397,8 @@
         "section": "1.1 Scarcity & Opportunity Cost",
         "concept": "Economic Profit Calculation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-36",
@@ -2397,7 +2464,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Ignoring Fixed Daily Costs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-37",
@@ -2462,7 +2530,12 @@
         "section": "1.3 Production Possibilities Curve (PPC)",
         "concept": "Inward Shift from Resource Loss"
       }
-    ]
+    ],
+    "graphType": "ppc_shift_in",
+    "graphConfig": {
+      "title": "1.3 PPC & Resource Destruction",
+      "note": "Permanent destruction of factories and farmland shifts the entire PPC inward."
+    }
   },
   {
     "id": "gen-mcq-u1-38",
@@ -2527,7 +2600,8 @@
         "section": "1.2 Resource Allocation & Economic Systems",
         "concept": "Command Economy"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-39",
@@ -2594,7 +2668,8 @@
         "section": "1.4 Comparative Advantage & Gains from Trade",
         "concept": "Output OOO for Sugar"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u1-40",
@@ -2660,7 +2735,8 @@
         "section": "1.5 Cost-Benefit Analysis & Marginal Analysis",
         "concept": "Optimal Purchase & CS"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-01",
@@ -2728,7 +2804,12 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Midpoint Formula & Total Revenue Test"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "2.3 Price Elasticity of Demand",
+      "note": "Midpoint |PED| = 1.0 (unit elastic): TR stays constant at $48,000."
+    }
   },
   {
     "id": "gen-mcq-u2-02",
@@ -2794,7 +2875,8 @@
         "section": "2.5 Income & Cross-Price Elasticity",
         "concept": "XED and YED Signs"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-03",
@@ -2861,7 +2943,12 @@
         "section": "2.2 Market Equilibrium & Disequilibrium",
         "concept": "Double Shifts"
       }
-    ]
+    ],
+    "graphType": "sd_double_shift",
+    "graphConfig": {
+      "title": "2.7 Market Disequilibrium and Double Shifts",
+      "note": "S right (Q↑, P↓) + D right (Q↑, P↑) -> Q increases, P is indeterminate."
+    }
   },
   {
     "id": "gen-mcq-u2-04",
@@ -2928,7 +3015,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Per-Unit Tax Wedge, Revenue & DWL"
       }
-    ]
+    ],
+    "graphType": "excise_tax",
+    "graphConfig": {
+      "title": "2.8 Government Intervention (Excise Tax)",
+      "note": "$6 tax wedge: Pb=$24, Ps=$18, Q_tax=80, Tax Rev=$480, DWL=1/2×20×$6=$60."
+    }
   },
   {
     "id": "gen-mcq-u2-05",
@@ -2995,7 +3087,12 @@
         "section": "2.7 International Trade",
         "concept": "Tariff Revenue"
       }
-    ]
+    ],
+    "graphType": "tariff_trade",
+    "graphConfig": {
+      "title": "2.9 International Trade and Tariffs",
+      "note": "$10 tariff raises P from $30 to $40; imports = 55-35 = 20; Tariff Rev = $200."
+    }
   },
   {
     "id": "gen-mcq-u2-06",
@@ -3062,7 +3159,8 @@
         "section": "2.6 Government Intervention",
         "concept": "Binding vs. Non-Binding Price Floor"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-07",
@@ -3128,7 +3226,12 @@
         "section": "2.3 Consumer, Producer, and Total Surplus",
         "concept": "CS and PS Triangle Areas"
       }
-    ]
+    ],
+    "graphType": "cs_ps_equilibrium",
+    "graphConfig": {
+      "title": "2.6 Consumer & Producer Surplus",
+      "note": "CS = 1/2×30×($50-$26) = $360; PS = 1/2×30×($26-$10) = $240."
+    }
   },
   {
     "id": "gen-mcq-u2-08",
@@ -3195,7 +3298,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Tax Incidence & Relative Elasticity"
       }
-    ]
+    ],
+    "graphType": "tax_incidence_elasticity",
+    "graphConfig": {
+      "title": "2.8 Tax Incidence & Elasticity",
+      "note": "Demand is more inelastic than supply, so consumers bear the larger share of the $2 tax."
+    }
   },
   {
     "id": "gen-mcq-u2-09",
@@ -3261,7 +3369,12 @@
         "section": "2.1 Demand & Supply Basics",
         "concept": "Movement Along vs. Shift of Curve"
       }
-    ]
+    ],
+    "graphType": "sd_supply_shift_left",
+    "graphConfig": {
+      "title": "2.1 Movement vs. Shift of Demand",
+      "note": "Frost shifts Supply left -> P rises -> movement along Demand (Qd decreases)."
+    }
   },
   {
     "id": "gen-mcq-u2-10",
@@ -3327,7 +3440,12 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Total Revenue Test"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "2.4 Total Revenue & Linear Demand",
+      "note": "On the inelastic portion of linear D, raising P ($12->$14) increases Total Revenue."
+    }
   },
   {
     "id": "gen-mcq-u2-11",
@@ -3394,7 +3512,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Binding Price Ceiling"
       }
-    ]
+    ],
+    "graphType": "price_ceiling",
+    "graphConfig": {
+      "title": "2.8 Binding Price Ceiling",
+      "note": "Binding rent ceiling ($1,100 < $1,500) creates a shortage (Qd > Qs) and DWL."
+    }
   },
   {
     "id": "gen-mcq-u2-12",
@@ -3460,7 +3583,12 @@
         "section": "2.1 Demand & Supply Basics",
         "concept": "Complements in Consumption"
       }
-    ]
+    ],
+    "graphType": "sd_demand_shift_left",
+    "graphConfig": {
+      "title": "2.1 Determinants of Demand",
+      "note": "Higher price of complement peanut butter shifts jelly Demand left -> P↓, Q↓."
+    }
   },
   {
     "id": "gen-mcq-u2-13",
@@ -3526,7 +3654,8 @@
         "section": "2.5 Income & Cross-Price Elasticity",
         "concept": "YED Classification"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-14",
@@ -3593,7 +3722,8 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "PES & Time Horizon"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-15",
@@ -3659,7 +3789,8 @@
         "section": "2.7 International Trade",
         "concept": "Exporting Country Surplus"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-16",
@@ -3725,7 +3856,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Per-Unit Subsidy Cost & DWL"
       }
-    ]
+    ],
+    "graphType": "subsidy",
+    "graphConfig": {
+      "title": "2.8 Per-Unit Subsidy",
+      "note": "$4 per-unit subsidy raises Q from 100 to 120; Cost = $480; DWL = 1/2×20×$4 = $40."
+    }
   },
   {
     "id": "gen-mcq-u2-17",
@@ -3791,7 +3927,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Tax Incidence with Perfectly Inelastic Demand"
       }
-    ]
+    ],
+    "graphType": "tax_incidence_elasticity",
+    "graphConfig": {
+      "title": "2.4 Perfectly Inelastic Demand",
+      "note": "Perfectly inelastic (vertical) demand -> consumers bear 100% of $5 tax and DWL = $0."
+    }
   },
   {
     "id": "gen-mcq-u2-18",
@@ -3857,7 +3998,8 @@
         "section": "2.2 Market Equilibrium & Disequilibrium",
         "concept": "Surplus vs. Shortage Calculation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-19",
@@ -3924,7 +4066,12 @@
         "section": "2.2 Market Equilibrium & Disequilibrium",
         "concept": "S↑ and D↑ Double Shift"
       }
-    ]
+    ],
+    "graphType": "sd_double_shift",
+    "graphConfig": {
+      "title": "2.7 Double Shifts",
+      "note": "Lower cost (S right) + health study (D right) -> Q increases, P indeterminate."
+    }
   },
   {
     "id": "gen-mcq-u2-20",
@@ -3990,7 +4137,12 @@
         "section": "2.7 International Trade",
         "concept": "Tariff vs. Quota Revenue"
       }
-    ]
+    ],
+    "graphType": "tariff_trade",
+    "graphConfig": {
+      "title": "2.9 Tariffs vs. Quotas",
+      "note": "Equivalent tariff & quota share the same P, Q, and DWL triangles; middle rectangle goes to gov vs. license holders."
+    }
   },
   {
     "id": "gen-mcq-u2-21",
@@ -4055,7 +4207,12 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Unit Elastic Midpoint"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "2.3 Elasticity Along Linear Demand",
+      "note": "On P = 100 - 2Q, unit-elastic midpoint is at P = $50, Q = 25."
+    }
   },
   {
     "id": "gen-mcq-u2-22",
@@ -4121,7 +4278,8 @@
         "section": "2.5 Income & Cross-Price Elasticity",
         "concept": "XED Calculation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-23",
@@ -4186,7 +4344,12 @@
         "section": "2.1 Demand & Supply Basics",
         "concept": "Supply Shifters (ROTTEN)"
       }
-    ]
+    ],
+    "graphType": "sd_supply_shift_right",
+    "graphConfig": {
+      "title": "2.1 Determinants of Supply",
+      "note": "Per-unit production subsidy lowers costs and shifts solar panel Supply right."
+    }
   },
   {
     "id": "gen-mcq-u2-24",
@@ -4253,7 +4416,8 @@
         "section": "2.3 Consumer, Producer, and Total Surplus",
         "concept": "Discrete Consumer Surplus"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-25",
@@ -4321,7 +4485,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Change in Consumer Surplus from Tax"
       }
-    ]
+    ],
+    "graphType": "excise_tax",
+    "graphConfig": {
+      "title": "2.8 Tax Wedge & Surplus",
+      "note": "CS loss is the trapezoid between $15 and $17: $2×45 + 1/2×$2×15 = $105."
+    }
   },
   {
     "id": "gen-mcq-u2-26",
@@ -4386,7 +4555,8 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Determinants of PED"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-27",
@@ -4453,7 +4623,12 @@
         "section": "2.2 Market Equilibrium & Disequilibrium",
         "concept": "S↓ and D↓ Double Shift"
       }
-    ]
+    ],
+    "graphType": "sd_double_shift",
+    "graphConfig": {
+      "title": "2.2 Double Shift (Opposite Directions)",
+      "note": "Drought (S left) + anti-caffeine report (D left) -> Q decreases, P indeterminate."
+    }
   },
   {
     "id": "gen-mcq-u2-28",
@@ -4519,7 +4694,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Minimum Wage as Price Floor"
       }
-    ]
+    ],
+    "graphType": "minimum_wage",
+    "graphConfig": {
+      "title": "2.8 Binding Price Floor",
+      "note": "Binding $16 minimum wage above $12 equilibrium creates a labor surplus (unemployment)."
+    }
   },
   {
     "id": "gen-mcq-u2-29",
@@ -4584,7 +4764,8 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Perfectly Elastic Demand (PED = ∞)"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-30",
@@ -4651,7 +4832,12 @@
         "section": "2.7 International Trade",
         "concept": "Tariff Deadweight Loss Triangles"
       }
-    ]
+    ],
+    "graphType": "tariff_trade",
+    "graphConfig": {
+      "title": "2.9 Free Trade & Tariffs (DWL)",
+      "note": "Two tariff DWL triangles: 1/2×(30-20)×$4 ($20) + 1/2×(70-50)×$4 ($40) = $60."
+    }
   },
   {
     "id": "gen-mcq-u2-31",
@@ -4718,7 +4904,8 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 7: PED vs. Slope"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-32",
@@ -4784,7 +4971,8 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 9: Exports CS/TS"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-33",
@@ -4850,7 +5038,12 @@
         "section": "2.6 Government Intervention",
         "concept": "Tax Incidence with Horizontal Supply"
       }
-    ]
+    ],
+    "graphType": "tax_incidence_elasticity",
+    "graphConfig": {
+      "title": "2.8 Perfectly Elastic Supply & Tax",
+      "note": "Perfectly elastic (horizontal) supply -> consumers bear 100% of $3 tax (P rises $10->$13)."
+    }
   },
   {
     "id": "gen-mcq-u2-34",
@@ -4915,7 +5108,8 @@
         "section": "2.1 Demand & Supply Basics",
         "concept": "Summing Individual Demand Schedules"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-35",
@@ -4981,7 +5175,8 @@
         "section": "2.5 Income & Cross-Price Elasticity",
         "concept": "YED Calculation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-36",
@@ -5046,7 +5241,8 @@
         "section": "2.6 Government Intervention",
         "concept": "Non-Binding Price Ceiling"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u2-37",
@@ -5111,7 +5307,12 @@
         "section": "2.3 Consumer, Producer, and Total Surplus",
         "concept": "Efficiency of Competitive Equilibrium"
       }
-    ]
+    ],
+    "graphType": "cs_ps_equilibrium",
+    "graphConfig": {
+      "title": "2.6 Total Surplus Maximization",
+      "note": "Competitive equilibrium (MB = MC) maximizes Total Surplus = CS + PS."
+    }
   },
   {
     "id": "gen-mcq-u2-38",
@@ -5178,7 +5379,12 @@
         "section": "2.4 Price Elasticity of Demand (PED) & Supply (PES)",
         "concept": "Total Revenue Test"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "2.4 Total Revenue & Elastic Demand",
+      "note": "Lowering P ($20->$16) raised TR ($20k->$24k) -> Elastic demand."
+    }
   },
   {
     "id": "gen-mcq-u2-39",
@@ -5243,7 +5449,12 @@
         "section": "2.7 International Trade",
         "concept": "Winners & Losers from a Tariff"
       }
-    ]
+    ],
+    "graphType": "tariff_trade",
+    "graphConfig": {
+      "title": "2.9 Tariff Effects on Domestic Stakeholders",
+      "note": "Tariff raises domestic price from Pw to Pw+t, reducing domestic Consumer Surplus."
+    }
   },
   {
     "id": "gen-mcq-u2-40",
@@ -5310,7 +5521,12 @@
         "section": "2.2 Market Equilibrium & Disequilibrium",
         "concept": "S↓ and D↑ Double Shift"
       }
-    ]
+    ],
+    "graphType": "sd_double_shift",
+    "graphConfig": {
+      "title": "2.2 Double Shift (P Certain, Q Indeterminate)",
+      "note": "Higher construction costs (S left) + higher income (D right) -> P rises, Q indeterminate."
+    }
   },
   {
     "id": "gen-mcq-u3-01",
@@ -5377,7 +5593,12 @@
         "section": "3.1 The Production Function (Short Run vs. Long Run)",
         "concept": "Marginal Product & Diminishing Marginal Returns"
       }
-    ]
+    ],
+    "graphType": "production_tp_mp_ap",
+    "graphConfig": {
+      "title": "3.1 The Production Function",
+      "note": "MP_4 = 16, MP_5 = 9 < 16 -> diminishing marginal returns set in while TP still rises."
+    }
   },
   {
     "id": "gen-mcq-u3-02",
@@ -5444,7 +5665,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "ATC = AFC + AVC & Fixed Cost Shifts"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 Short-Run Production Costs",
+      "note": "ATC = AFC ($10) + AVC ($15) = $25; higher fixed rent shifts ATC up, leaves MC unchanged."
+    }
   },
   {
     "id": "gen-mcq-u3-03",
@@ -5511,7 +5737,12 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Short-Run Shut-Down Rule (P >= AVC)"
       }
-    ]
+    ],
+    "graphType": "pc_sr_loss",
+    "graphConfig": {
+      "title": "3.5 Profit Maximization & Shut-Down Rule",
+      "note": "P ($12) > AVC ($10) so operate in SR; loss = ($12-$15)×50 = -$150 < $250 fixed cost."
+    }
   },
   {
     "id": "gen-mcq-u3-04",
@@ -5579,7 +5810,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Long-Run Entry/Exit in Constant-Cost Industry"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Perfect Competition Long-Run Adjustment",
+      "note": "Constant-cost industry LR adjustment: entry shifts S right until P returns to ATC_min, profit = $0."
+    }
   },
   {
     "id": "gen-mcq-u3-05",
@@ -5646,7 +5882,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Economies of Scale (LRATC)"
       }
-    ]
+    ],
+    "graphType": "lratc_economies",
+    "graphConfig": {
+      "title": "3.3 Long-Run Production Costs",
+      "note": "2× all inputs -> 2.5× output lowers LRATC (economies of scale)."
+    }
   },
   {
     "id": "gen-mcq-u3-06",
@@ -5712,7 +5953,12 @@
         "section": "3.1 The Production Function (Short Run vs. Long Run)",
         "concept": "MP and AP Relationship"
       }
-    ]
+    ],
+    "graphType": "production_tp_mp_ap",
+    "graphConfig": {
+      "title": "3.1 Marginal & Average Product",
+      "note": "AP rising from 14 to 15 requires MP_6 > AP (MP_6 = 20 > 15)."
+    }
   },
   {
     "id": "gen-mcq-u3-07",
@@ -5778,7 +6024,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "MC Intersects AVC and ATC at Minimums"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 Cost Curve Intersections",
+      "note": "When AVC < MC < ATC, MC pulls AVC upward and ATC downward."
+    }
   },
   {
     "id": "gen-mcq-u3-08",
@@ -5845,7 +6096,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Increasing-Cost Industry Long-Run Supply"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Increasing-Cost Industry",
+      "note": "Increasing-cost industry: entry bids up input prices -> higher ATC_min -> new LR P > $20, profit = $0."
+    }
   },
   {
     "id": "gen-mcq-u3-09",
@@ -5912,7 +6168,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Variable vs. Fixed Cost Shifts"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.6 Per-Unit Tax vs. Lump-Sum Tax on a Competitive Firm",
+      "note": "Per-unit $2 tax shifts MC (and AVC, ATC) up by $2, lowering profit-maximizing Q."
+    }
   },
   {
     "id": "gen-mcq-u3-10",
@@ -5978,7 +6239,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Productive & Allocative Efficiency"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Efficiency in Perfect Competition",
+      "note": "LR perfect competition achieves P = ATC_min (productive) and P = MC (allocative)."
+    }
   },
   {
     "id": "gen-mcq-u3-11",
@@ -6044,7 +6310,8 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "TFC and MC from TC Table"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-12",
@@ -6110,7 +6377,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "ATC - AVC = AFC"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 Vertical Distance Between ATC and AVC",
+      "note": "Vertical gap ATC - AVC = AFC ($5 at Q=20, shrinking to $2.50 at Q=40)."
+    }
   },
   {
     "id": "gen-mcq-u3-13",
@@ -6177,7 +6449,8 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Discrete MR >= MC"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-14",
@@ -6243,7 +6516,12 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Firm's Short-Run Supply Curve"
       }
-    ]
+    ],
+    "graphType": "pc_shutdown",
+    "graphConfig": {
+      "title": "3.6 Short-Run Supply Curve",
+      "note": "Short-run firm supply curve is the rising MC curve strictly above AVC_min."
+    }
   },
   {
     "id": "gen-mcq-u3-15",
@@ -6308,7 +6586,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Long-Run Entry Mechanism"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Long-Run Adjustment from Profit",
+      "note": "SR profit -> entry -> Market S right -> P falls to ATC_min -> firm Q falls, profit = $0."
+    }
   },
   {
     "id": "gen-mcq-u3-16",
@@ -6374,7 +6657,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "MES & Diseconomies of Scale"
       }
-    ]
+    ],
+    "graphType": "lratc_economies",
+    "graphConfig": {
+      "title": "3.3 Minimum Efficient Scale & LRATC",
+      "note": "MES = 500 (lowest Q at min LRATC); rising LRATC above 2,000 = diseconomies of scale."
+    }
   },
   {
     "id": "gen-mcq-u3-17",
@@ -6439,7 +6727,12 @@
         "section": "3.1 The Production Function (Short Run vs. Long Run)",
         "concept": "Negative Marginal Product"
       }
-    ]
+    ],
+    "graphType": "production_tp_mp_ap",
+    "graphConfig": {
+      "title": "3.1 Production Stages & Negative MP",
+      "note": "MP_8 = 136 - 140 = -4 (negative marginal product)."
+    }
   },
   {
     "id": "gen-mcq-u3-18",
@@ -6506,7 +6799,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "MC = W / MP_L"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 MC and MP Relationship",
+      "note": "MC = W/MP_L: as MP_L rises from 5 to 10, MC falls from $4 to $2."
+    }
   },
   {
     "id": "gen-mcq-u3-19",
@@ -6571,7 +6869,12 @@
         "section": "3.3 Accounting vs. Economic Profit",
         "concept": "Zero Economic Profit = Normal Profit"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.5 Normal Profit",
+      "note": "Normal profit (P = ATC_min) covers all explicit and implicit costs."
+    }
   },
   {
     "id": "gen-mcq-u3-20",
@@ -6637,7 +6940,8 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Lump-Sum Subsidy Effect"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-21",
@@ -6702,7 +7006,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Decreasing-Cost Industry"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Decreasing-Cost Industry",
+      "note": "Decreasing-cost industry: entry lowers input prices -> lower ATC_min -> lower LR price."
+    }
   },
   {
     "id": "gen-mcq-u3-22",
@@ -6770,7 +7079,8 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "AFC, AVC, ATC Formulas"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-23",
@@ -6836,7 +7146,12 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Break-Even (ATC_min) vs. Shut-Down (AVC_min)"
       }
-    ]
+    ],
+    "graphType": "pc_shutdown",
+    "graphConfig": {
+      "title": "3.6 Break-Even vs. Shut-Down Price",
+      "note": "Break-even at P = ATC_min ($20); shut down in short run whenever P < AVC_min ($12)."
+    }
   },
   {
     "id": "gen-mcq-u3-24",
@@ -6901,7 +7216,12 @@
         "section": "3.1 The Production Function (Short Run vs. Long Run)",
         "concept": "Cause of Diminishing Marginal Returns"
       }
-    ]
+    ],
+    "graphType": "production_tp_mp_ap",
+    "graphConfig": {
+      "title": "3.1 Law of Diminishing Marginal Returns",
+      "note": "Fixed capital in the short run causes MP_L to eventually decline."
+    }
   },
   {
     "id": "gen-mcq-u3-25",
@@ -6968,7 +7288,12 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "TR, TC, Profit Calculation"
       }
-    ]
+    ],
+    "graphType": "pc_sr_profit",
+    "graphConfig": {
+      "title": "3.5 Profit Calculation from Graph",
+      "note": "P ($30) > ATC ($24) at Q=40 -> shaded economic profit = ($30-$24)×40 = $240."
+    }
   },
   {
     "id": "gen-mcq-u3-26",
@@ -7033,7 +7358,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Shape of Short-Run MC"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 Marginal Cost Curve Shape",
+      "note": "Short-run MC is U-shaped because MP rises initially then falls (diminishing returns)."
+    }
   },
   {
     "id": "gen-mcq-u3-27",
@@ -7099,7 +7429,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Variable Input Price Increase"
       }
-    ]
+    ],
+    "graphType": "sd_supply_shift_left",
+    "graphConfig": {
+      "title": "3.7 Market Supply Curve Shift vs. Firm Curve",
+      "note": "Higher wages shift each firm's MC up/left and market supply left."
+    }
   },
   {
     "id": "gen-mcq-u3-28",
@@ -7164,7 +7499,8 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Adjusting When MC > MR"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-29",
@@ -7231,7 +7567,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Constant Returns to Scale"
       }
-    ]
+    ],
+    "graphType": "lratc_economies",
+    "graphConfig": {
+      "title": "3.3 Constant Returns to Scale",
+      "note": "2× inputs -> 2× output gives flat LRATC (constant returns to scale)."
+    }
   },
   {
     "id": "gen-mcq-u3-30",
@@ -7297,7 +7638,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "P = MR = MC = ATC_min > AVC"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.7 Long-Run Equilibrium Properties",
+      "note": "In LR equilibrium, P = MR = MC = ATC_min = $15, while AVC < $15."
+    }
   },
   {
     "id": "gen-mcq-u3-31",
@@ -7363,7 +7709,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Short-Run Response to Demand Increase"
       }
-    ]
+    ],
+    "graphType": "pc_sr_profit",
+    "graphConfig": {
+      "title": "3.6 Perfect Competition Side-by-Side Graph",
+      "note": "Demand right -> higher market P -> firm d=MR shifts up -> higher Q and SR profit."
+    }
   },
   {
     "id": "gen-mcq-u3-32",
@@ -7430,7 +7781,12 @@
         "section": "3.4 Profit Maximization & Short-Run Shut-Down Rule",
         "concept": "Operating Loss < Fixed Cost"
       }
-    ]
+    ],
+    "graphType": "pc_sr_loss",
+    "graphConfig": {
+      "title": "3.5 Shut-Down Loss vs. Operating Loss",
+      "note": "Operating loss (-$300) < Shut-down TFC loss (-$500) since P ($9) > AVC ($7)."
+    }
   },
   {
     "id": "gen-mcq-u3-33",
@@ -7495,7 +7851,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "MC Intersects Minimums"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.2 Cost Curve Intersections (MC, AVC, ATC)",
+      "note": "MC must intersect both AVC and ATC at their exact minimum points."
+    }
   },
   {
     "id": "gen-mcq-u3-34",
@@ -7560,7 +7921,12 @@
         "section": "3.1 The Production Function (Short Run vs. Long Run)",
         "concept": "Identifying Onset of Diminishing Returns"
       }
-    ]
+    ],
+    "graphType": "production_tp_mp_ap",
+    "graphConfig": {
+      "title": "3.1 Diminishing Marginal Returns in Cost Table",
+      "note": "MP peaks at Worker 2 (15) and declines at Worker 3 (10)."
+    }
   },
   {
     "id": "gen-mcq-u3-35",
@@ -7625,7 +7991,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Break-Even Equilibrium"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.5 Profit-Maximization When P = ATC_min",
+      "note": "At P = ATC_min ($20), firm produces at MR = MC and earns zero economic profit."
+    }
   },
   {
     "id": "gen-mcq-u3-36",
@@ -7690,7 +8061,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Causes of Economies of Scale"
       }
-    ]
+    ],
+    "graphType": "lratc_economies",
+    "graphConfig": {
+      "title": "3.3 Economies vs. Diseconomies of Scale",
+      "note": "Specialization and larger efficient machinery lower LRATC (economies of scale)."
+    }
   },
   {
     "id": "gen-mcq-u3-37",
@@ -7756,7 +8132,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Long-Run Exit in Constant-Cost Industry"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.6 Perfect Competition Long-Run Entry/Exit",
+      "note": "Demand left -> SR loss -> exit -> S left -> P returns to $10 with fewer firms and lower Q."
+    }
   },
   {
     "id": "gen-mcq-u3-38",
@@ -7823,7 +8204,8 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "TC = TFC + Sum(MC)"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u3-39",
@@ -7888,7 +8270,12 @@
         "section": "3.5 The Perfect Competition Model",
         "concept": "Price-Taking Behavior"
       }
-    ]
+    ],
+    "graphType": "pc_lr_eq",
+    "graphConfig": {
+      "title": "3.4 Price Taker Demand Curve",
+      "note": "Side-by-side PC: market D slopes down, individual firm faces horizontal d = MR = P*."
+    }
   },
   {
     "id": "gen-mcq-u3-40",
@@ -7953,7 +8340,12 @@
         "section": "3.2 Short-Run & Long-Run Production Costs",
         "concept": "Per-Unit Subsidy Cost Shift"
       }
-    ]
+    ],
+    "graphType": "cost_curves_sr",
+    "graphConfig": {
+      "title": "3.6 Per-Unit Subsidy on Competitive Firm",
+      "note": "$3 per-unit subsidy shifts MC, AVC, and ATC downward by $3."
+    }
   },
   {
     "id": "gen-mcq-u4-01",
@@ -8021,7 +8413,12 @@
         "section": "4.2 Monopoly",
         "concept": "Monopoly Profit Maximization & DWL"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.2 Monopoly",
+      "note": "MR=MC at Qm=40, Pm=$60 on D; Qc=80; DWL = 1/2×40×$40 = $800."
+    }
   },
   {
     "id": "gen-mcq-u4-02",
@@ -8088,7 +8485,12 @@
         "section": "4.2 Monopoly",
         "concept": "Natural Monopoly Regulation (P = MC vs P = ATC)"
       }
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "4.2 Natural Monopoly Regulation",
+      "note": "P = MC lies below falling ATC -> economic loss requiring a lump-sum subsidy."
+    }
   },
   {
     "id": "gen-mcq-u4-03",
@@ -8155,7 +8557,12 @@
         "section": "4.3 Price Discrimination",
         "concept": "Perfect Price Discrimination"
       }
-    ]
+    ],
+    "graphType": "price_discrimination",
+    "graphConfig": {
+      "title": "4.3 Price Discrimination",
+      "note": "Perfect price discrimination makes MR = D -> Q = Qc, CS = $0, DWL = $0."
+    }
   },
   {
     "id": "gen-mcq-u4-04",
@@ -8222,7 +8629,12 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Long-Run Tangency & Excess Capacity"
       }
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "4.4 Monopolistic Competition",
+      "note": "LR monopolistic competition: D tangent to ATC (P = ATC), P > MC, Q < Q_ATC_min."
+    }
   },
   {
     "id": "gen-mcq-u4-05",
@@ -8289,7 +8701,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Dominant Strategy & Prisoner's Dilemma"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Oligopoly and Game Theory",
+      "note": "Prisoner's Dilemma: Low Price is dominant for both -> Nash equilibrium (Low, Low) = (30, 30)."
+    }
   },
   {
     "id": "gen-mcq-u4-06",
@@ -8356,7 +8773,12 @@
         "section": "4.1 Characteristics of Imperfectly Competitive Markets",
         "concept": "MR = 0 & Elastic Portion of Demand"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "4.2 Monopoly Revenue Maximization",
+      "note": "TR-max at MR=0 (Q=15); profit-max at MR=MC=$12 (Q=12) lies on elastic portion."
+    }
   },
   {
     "id": "gen-mcq-u4-07",
@@ -8423,7 +8845,12 @@
         "section": "4.2 Monopoly",
         "concept": "Fair-Return Regulation (P = ATC)"
       }
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "4.2 Fair-Return Regulation",
+      "note": "Fair-return regulation sets P = ATC (zero economic profit, no subsidy needed)."
+    }
   },
   {
     "id": "gen-mcq-u4-08",
@@ -8489,7 +8916,8 @@
         "section": "4.3 Price Discrimination",
         "concept": "Third-Degree Price Discrimination"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-09",
@@ -8556,7 +8984,12 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Long-Run Entry & Demand Shift"
       }
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "4.4 Monopolistic Competition Short-Run to Long-Run",
+      "note": "SR profit attracts entry, shifting firm's D left until tangent to ATC (zero profit)."
+    }
   },
   {
     "id": "gen-mcq-u4-10",
@@ -8622,7 +9055,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Iterated Best Responses"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Game Theory (Asymmetric Matrix)",
+      "note": "Firm A has dominant strategy Advertise; Firm B best-responds Advertise -> (Advertise, Advertise)."
+    }
   },
   {
     "id": "gen-mcq-u4-11",
@@ -8687,7 +9125,12 @@
         "section": "4.1 Characteristics of Imperfectly Competitive Markets",
         "concept": "Output Effect vs. Price Effect"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.1 Why MR < P for Imperfect Competitors",
+      "note": "Single-price monopolist must lower P on all units -> MR lies strictly below D."
+    }
   },
   {
     "id": "gen-mcq-u4-12",
@@ -8757,7 +9200,12 @@
         "section": "4.2 Monopoly",
         "concept": "Discrete Monopoly MR >= MC"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.2 Monopoly Table Profit Maximization",
+      "note": "Discrete MR >= MC ($9) up to Q=3, where Demand price P = $16."
+    }
   },
   {
     "id": "gen-mcq-u4-13",
@@ -8822,7 +9270,8 @@
         "section": "4.2 Monopoly",
         "concept": "Absence of Monopoly Supply Curve"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-14",
@@ -8888,7 +9337,12 @@
         "section": "4.2 Monopoly",
         "concept": "Lump-Sum Tax on Monopoly"
       }
-    ]
+    ],
+    "graphType": "monopoly_tax_vs_lump",
+    "graphConfig": {
+      "title": "4.2 Monopoly & Lump-Sum Tax",
+      "note": "$500 lump-sum fee shifts ATC up only; MC, Qm, and Pm stay unchanged, profit falls $500."
+    }
   },
   {
     "id": "gen-mcq-u4-15",
@@ -8953,7 +9407,12 @@
         "section": "4.2 Monopoly",
         "concept": "Natural Monopoly & Economies of Scale"
       }
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "4.2 Natural Monopoly Definition",
+      "note": "Falling LRATC (economies of scale) across entire market demand defines a natural monopoly."
+    }
   },
   {
     "id": "gen-mcq-u4-16",
@@ -9018,7 +9477,8 @@
         "section": "4.3 Price Discrimination",
         "concept": "Three Conditions for Price Discrimination"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-17",
@@ -9084,7 +9544,12 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Excess Capacity Calculation"
       }
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "4.4 Monopolistic Competition Excess Capacity",
+      "note": "Excess capacity = Q_ATC_min (200) - Q* (150) = 50 units; LR economic profit = $0."
+    }
   },
   {
     "id": "gen-mcq-u4-18",
@@ -9149,7 +9614,12 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Comparison with Perfect Competition"
       }
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "4.4 Monopolistic Competition vs. Perfect Competition",
+      "note": "Product differentiation creates P > MC and excess capacity even with zero LR profit."
+    }
   },
   {
     "id": "gen-mcq-u4-19",
@@ -9214,7 +9684,8 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Cartel Cheating Incentive"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-20",
@@ -9281,7 +9752,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Multiple Nash Equilibria"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Multiple Nash Equilibria (Coordination Game)",
+      "note": "Coordination game has two pure-strategy Nash equilibria: (X, X) and (Y, Y)."
+    }
   },
   {
     "id": "gen-mcq-u4-21",
@@ -9348,7 +9824,12 @@
         "section": "4.2 Monopoly",
         "concept": "Monopoly Consumer Surplus"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.2 Monopoly Deadweight Loss & Consumer Surplus",
+      "note": "Qm=40, Pm=$80, vertical intercept $120 -> CS = 1/2×40×($120-$80) = $800."
+    }
   },
   {
     "id": "gen-mcq-u4-22",
@@ -9413,7 +9894,8 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Mutual Interdependence & Barriers"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-23",
@@ -9479,7 +9961,12 @@
         "section": "4.2 Monopoly",
         "concept": "Allocative Inefficiency (P > MC)"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.2 Monopoly Lerner Index / Markup",
+      "note": "P ($25) > MC ($15) proves monopoly is allocatively inefficient."
+    }
   },
   {
     "id": "gen-mcq-u4-24",
@@ -9544,7 +10031,8 @@
         "section": "4.3 Price Discrimination",
         "concept": "Self-Selection Price Discrimination"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-25",
@@ -9611,7 +10099,12 @@
         "section": "4.2 Monopoly",
         "concept": "Three Points on Natural Monopoly Graph"
       }
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "4.2 Natural Monopoly Graph Reading",
+      "note": "Unregulated ($25, 50) -> Fair-return ($15, 80) -> Socially optimal ($10, 100)."
+    }
   },
   {
     "id": "gen-mcq-u4-26",
@@ -9676,7 +10169,8 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Role of Advertising & Differentiation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-27",
@@ -9743,7 +10237,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Subsidy Shifting Nash Equilibrium"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Game Theory (Payoff Subsidy Modification)",
+      "note": "+$20 subsidy on High shifts dominant strategies to High -> new Nash eq (High, High)."
+    }
   },
   {
     "id": "gen-mcq-u4-28",
@@ -9809,7 +10308,12 @@
         "section": "4.1 Characteristics of Imperfectly Competitive Markets",
         "concept": "Twice-the-Slope MR Rule"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.1 Linear Demand & MR Intercepts",
+      "note": "Linear MR shares P-intercept ($80) and has half the Q-intercept (20 vs. 40)."
+    }
   },
   {
     "id": "gen-mcq-u4-29",
@@ -9874,7 +10378,12 @@
         "section": "4.2 Monopoly",
         "concept": "Monopoly Short-Run Loss"
       }
-    ]
+    ],
+    "graphType": "monopoly_loss",
+    "graphConfig": {
+      "title": "4.2 Monopoly Economic Loss",
+      "note": "When ATC lies above Demand at Q*, the monopoly incurs a short-run economic loss."
+    }
   },
   {
     "id": "gen-mcq-u4-30",
@@ -9941,7 +10450,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "No Pure-Strategy Nash Equilibrium"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Nash Equilibrium Without Dominant Strategies",
+      "note": "No cell is a mutual best response -> zero pure-strategy Nash equilibria."
+    }
   },
   {
     "id": "gen-mcq-u4-31",
@@ -10007,7 +10521,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 1: Per-Unit Tax on Monopoly"
       }
-    ]
+    ],
+    "graphType": "monopoly_tax_vs_lump",
+    "graphConfig": {
+      "title": "4.2 Per-Unit Tax on Monopoly (Chief Reader Pitfall)",
+      "note": "Per-unit tax shifts MC up/left, reducing Qm EVEN FURTHER below Qc."
+    }
   },
   {
     "id": "gen-mcq-u4-32",
@@ -10073,7 +10592,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 2: MR=0 vs MR=MC"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "4.1 Revenue Max vs. Profit Max (Chief Reader Pitfall)",
+      "note": "Past TR-max (MR=0), MR < 0 and demand is inelastic (<10% Q rise for 10% P drop)."
+    }
   },
   {
     "id": "gen-mcq-u4-33",
@@ -10140,7 +10664,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 10: Natural Monopoly P=MC Loss"
       }
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "4.2 Natural Monopoly Regulation & Subsidy",
+      "note": "At P=MC=$10, Q=80, ATC=$16 -> TR=$800, loss=$480, needing $480 lump-sum subsidy."
+    }
   },
   {
     "id": "gen-mcq-u4-34",
@@ -10206,7 +10735,12 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Non-Dilemma Dominant Strategy Game"
       }
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "4.5 Game Theory (2x2 Matrix with Dominant Strategy)",
+      "note": "Both have dominant strategy Open Early -> (Early, Early) = (30, 30) is jointly optimal."
+    }
   },
   {
     "id": "gen-mcq-u4-35",
@@ -10272,7 +10806,12 @@
         "section": "4.3 Price Discrimination",
         "concept": "Perfect Price Discrimination Numbers"
       }
-    ]
+    ],
+    "graphType": "price_discrimination",
+    "graphConfig": {
+      "title": "4.3 Perfect Price Discrimination Graph",
+      "note": "MR = D -> Q = 80 (P=MC), CS = $0, DWL = $0."
+    }
   },
   {
     "id": "gen-mcq-u4-36",
@@ -10337,7 +10876,12 @@
         "section": "4.4 Monopolistic Competition",
         "concept": "Zero-Profit Tangency Condition"
       }
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "4.4 Monopolistic Competition Tangency",
+      "note": "Zero max profit requires D tangent to ATC at Q* (left of ATC_min)."
+    }
   },
   {
     "id": "gen-mcq-u4-37",
@@ -10403,7 +10947,12 @@
         "section": "4.2 Monopoly",
         "concept": "Profit Rectangle & DWL Triangle"
       }
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "4.2 Monopoly Profit & Deadweight Loss",
+      "note": "Profit = ($50-$35)×30 = $450; DWL = 1/2×(50-30)×($50-$20) = $300."
+    }
   },
   {
     "id": "gen-mcq-u4-38",
@@ -10468,7 +11017,8 @@
         "section": "4.5 Oligopoly & Game Theory",
         "concept": "Repeated Games & Retaliation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u4-39",
@@ -10534,7 +11084,12 @@
         "section": "4.2 Monopoly",
         "concept": "Price Ceiling Below MC"
       }
-    ]
+    ],
+    "graphType": "monopoly_loss",
+    "graphConfig": {
+      "title": "4.2 Monopoly Price Ceiling Below MC",
+      "note": "Price ceiling $15 < MC ($20) causes Q = 0 (shut-down) and a shortage."
+    }
   },
   {
     "id": "gen-mcq-u4-40",
@@ -10599,7 +11154,12 @@
         "section": "4.1 Characteristics of Imperfectly Competitive Markets",
         "concept": "Elasticity & Monopoly Profit"
       }
-    ]
+    ],
+    "graphType": "elasticity_tr",
+    "graphConfig": {
+      "title": "4.1 Why Monopolies Never Produce on Inelastic Demand",
+      "note": "On the inelastic portion MR < 0, so raising P raises TR and lowers TC."
+    }
   },
   {
     "id": "gen-mcq-u5-01",
@@ -10669,7 +11229,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "MRP_L = MP_L * P and Hiring Rule (MRP >= W)"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.3 Profit-Maximizing Hiring in Competitive Labor Markets",
+      "note": "Hire up to last worker with MRP >= W ($36): Worker 3 has MRP = $39 >= $36; Worker 4 = $30 < $36."
+    }
   },
   {
     "id": "gen-mcq-u5-02",
@@ -10736,7 +11301,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "MP_L / P_L = MP_K / P_K"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-03",
@@ -10803,7 +11369,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Monopsony Employment & Wage"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony",
+      "note": "MRC > S_L leads monopsony to hire fewer workers (Lm < Lc) at a lower wage (Wm < Wc)."
+    }
   },
   {
     "id": "gen-mcq-u5-04",
@@ -10870,7 +11441,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Derived Demand & Output Price Shifter"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Shifts in Factor Demand",
+      "note": "Higher yoga mat price raises MRP_L, shifting labor demand right and raising W*."
+    }
   },
   {
     "id": "gen-mcq-u5-05",
@@ -10937,7 +11513,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Minimum Wage in a Monopsony"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Minimum Wage in a Monopsony",
+      "note": "$15 minimum wage between Wm ($12) and Wc ($18) flattens MRC and raises L from 40 to 50."
+    }
   },
   {
     "id": "gen-mcq-u5-06",
@@ -11003,7 +11584,12 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "MRP_L = MP_L * MR"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.1 MRP in Imperfectly Competitive Output Markets",
+      "note": "Monopoly output market has MRP_L = MP_L × MR, falling faster than competitive MP_L × P."
+    }
   },
   {
     "id": "gen-mcq-u5-07",
@@ -11070,7 +11656,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Profit-Max Input Rule (MRP/P = 1)"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-08",
@@ -11136,7 +11723,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Shifters of Labor Supply"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Shifts in Labor Supply",
+      "note": "Stricter licensing shifts Labor Supply left -> higher wage, lower employment."
+    }
   },
   {
     "id": "gen-mcq-u5-09",
@@ -11202,7 +11794,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Related Inputs in Production"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Complementary vs. Substitute Inputs",
+      "note": "Cheaper substitute robots shift warehouse labor demand (MRP_L) left -> lower wage."
+    }
   },
   {
     "id": "gen-mcq-u5-10",
@@ -11269,7 +11866,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Monopsony Deadweight Loss"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony Deadweight Loss",
+      "note": "Monopsony DWL is the triangle between MRP and S_L from Lm to Lc."
+    }
   },
   {
     "id": "gen-mcq-u5-11",
@@ -11335,7 +11937,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Market vs. Firm Labor Supply"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Competitive Labor Market Graph",
+      "note": "Side-by-side: upward market S_L, horizontal firm labor supply (MRC = W*)."
+    }
   },
   {
     "id": "gen-mcq-u5-12",
@@ -11401,7 +12008,8 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "MRP from Total Product"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-13",
@@ -11466,7 +12074,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Productivity Shifter of MRP"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Derived Demand Shifter (Technology)",
+      "note": "Higher productivity (MP_L) shifts MRP_L right -> higher W* and higher L*."
+    }
   },
   {
     "id": "gen-mcq-u5-14",
@@ -11534,7 +12147,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Calculating Monopsony MRC"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony Calculation",
+      "note": "TRC(2)=$24, TRC(3)=$42 -> MRC_3 = $18 > Wage ($14)."
+    }
   },
   {
     "id": "gen-mcq-u5-15",
@@ -11601,7 +12219,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Comparing MP/P Ratios"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-16",
@@ -11666,7 +12285,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Wages in Alternative Occupations"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Labor Supply Shifter (Alternative Wages)",
+      "note": "Higher trucking wages draw workers out of warehouses -> Warehouse S_L left -> W↑, L↓."
+    }
   },
   {
     "id": "gen-mcq-u5-17",
@@ -11731,7 +12355,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Why MRC > S_L"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony vs. Competitive Market",
+      "note": "Raising wage for all existing workers makes MRC lie strictly above S_L."
+    }
   },
   {
     "id": "gen-mcq-u5-18",
@@ -11797,7 +12426,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Least-Cost vs. Profit-Maximization"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-19",
@@ -11862,7 +12492,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Complementary Inputs"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.1 Complementary Inputs in Production",
+      "note": "Cheaper complementary vans shift driver labor demand (MRP_L) right -> W↑."
+    }
   },
   {
     "id": "gen-mcq-u5-20",
@@ -11928,7 +12563,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Excessive Minimum Wage in Monopsony"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 High Minimum Wage in Monopsony",
+      "note": "Minimum wage set too high ($22 > Wc) reduces monopsony employment from 30 to 20."
+    }
   },
   {
     "id": "gen-mcq-u5-21",
@@ -11993,7 +12633,8 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "Marginal Productivity Theory of Income Distribution"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-22",
@@ -12060,7 +12701,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Double Shift in Labor Market"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Simultaneous Labor Demand & Supply Shift",
+      "note": "Labor D right + Labor S right -> employment rises, wage is indeterminate."
+    }
   },
   {
     "id": "gen-mcq-u5-23",
@@ -12126,7 +12772,8 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Stopping at MRP >= W"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-24",
@@ -12191,7 +12838,8 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "Definition of Derived Demand"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-25",
@@ -12257,7 +12905,8 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Income vs. Substitution Effect in Labor Supply"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-26",
@@ -12324,7 +12973,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Equal MP/P Ratios"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-27",
@@ -12390,7 +13040,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "W_M < MRC = MRP"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony Wage vs. MRP",
+      "note": "At Lm (where MRP = MRC), wage Wm on S_L satisfies Wm < MRC = MRP."
+    }
   },
   {
     "id": "gen-mcq-u5-28",
@@ -12455,7 +13110,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Hiring Subsidy Effect"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Competitive Labor Market Tax/Subsidy",
+      "note": "$5/hr hiring subsidy lowers net MRC (shifts labor demand right), raising employment."
+    }
   },
   {
     "id": "gen-mcq-u5-29",
@@ -12520,7 +13180,8 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "Perfectly Inelastic Factor Supply"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-30",
@@ -12585,7 +13246,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Why MRP_L Slopes Downward"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.3 Diminishing MRP",
+      "note": "Diminishing marginal returns (falling MP_L) makes competitive MRP_L slope downward."
+    }
   },
   {
     "id": "gen-mcq-u5-31",
@@ -12650,7 +13316,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 5: Derived Demand Chain"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Derived Demand Causal Chain (Chief Reader Pitfall)",
+      "note": "Consumer subsidy -> Product D↑ -> Product P↑ -> MRP_L shifts up/right."
+    }
   },
   {
     "id": "gen-mcq-u5-32",
@@ -12716,7 +13387,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 4: Monopsony MFC > W"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony Explanation (Chief Reader Pitfall)",
+      "note": "Monopsony has rising MFC > W vs. competitive constant MFC = W, reducing L hired."
+    }
   },
   {
     "id": "gen-mcq-u5-33",
@@ -12783,7 +13459,8 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "2022 S1 Q2c(i) Profit Change"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-34",
@@ -12849,7 +13526,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Monopsony L_M and W_M"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Monopsony Graph Reading (Wage & Employment)",
+      "note": "Lm = 50 at MRP = MRC ($28); Wm = $18 read DOWN on S_L at L = 50."
+    }
   },
   {
     "id": "gen-mcq-u5-35",
@@ -12915,7 +13597,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Checking Both Input Conditions"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-36",
@@ -12980,7 +13663,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Population/Immigration Shifter"
       }
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "5.2 Labor Supply Shifter (Immigration)",
+      "note": "Immigration shifts Labor Supply right -> lower W*, higher L*."
+    }
   },
   {
     "id": "gen-mcq-u5-37",
@@ -13047,7 +13735,8 @@
         "section": "5.1 Derived Demand & Factor Markets Overview",
         "concept": "MRP = ΔTR / ΔL"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u5-38",
@@ -13113,7 +13802,12 @@
         "section": "5.2 Perfectly Competitive Factor (Labor) Market",
         "concept": "Competitive Minimum Wage Unemployment"
       }
-    ]
+    ],
+    "graphType": "minimum_wage",
+    "graphConfig": {
+      "title": "5.2 Minimum Wage in Competitive Labor Market",
+      "note": "At $15 minimum wage, firms hire Qd = 400 and unemployment = Qs - Qd = 650 - 400 = 250."
+    }
   },
   {
     "id": "gen-mcq-u5-39",
@@ -13178,7 +13872,12 @@
         "section": "5.4 Monopsony (Single Buyer of Labor)",
         "concept": "Monopsony Minimum Wage Exception"
       }
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "5.4 Minimum Wage Raising Employment in Monopsony",
+      "note": "Minimum wage between Wm and Wc raises both wage and employment in monopsony."
+    }
   },
   {
     "id": "gen-mcq-u5-40",
@@ -13244,7 +13943,8 @@
         "section": "5.3 Least-Cost Combination of Inputs",
         "concept": "Input Substitution When P_K Rises"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-01",
@@ -13311,7 +14011,12 @@
         "section": "6.2 Externalities",
         "concept": "Negative Production Externality & Pigouvian Tax"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Externalities (Negative Production)",
+      "note": "MSC > MPC (MEC = $12); Qmkt (500) > Qsoc (350); fix with $12 per-unit tax."
+    }
   },
   {
     "id": "gen-mcq-u6-02",
@@ -13378,7 +14083,12 @@
         "section": "6.2 Externalities",
         "concept": "Positive Consumption Externality & DWL Direction"
       }
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "6.2 Externalities (Positive Consumption)",
+      "note": "MSB > MPB; Qmkt (10k) < Qsoc (14k); DWL triangle points right toward Qsoc = 14k."
+    }
   },
   {
     "id": "gen-mcq-u6-03",
@@ -13445,7 +14155,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Public Goods & Free-Rider Problem"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-04",
@@ -13513,7 +14224,12 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Tax Incidence Types & Lorenz Curve / Gini Coefficient"
       }
-    ]
+    ],
+    "graphType": "lorenz_curve",
+    "graphConfig": {
+      "title": "6.5 Income Inequality and Taxation",
+      "note": "Sales tax is regressive (10% -> 4%); Gini 0.34 -> 0.45 bows Lorenz curve away from 45° line."
+    }
   },
   {
     "id": "gen-mcq-u6-05",
@@ -13580,7 +14296,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Vertical Summation of MB for Public Goods"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-06",
@@ -13647,7 +14364,12 @@
         "section": "6.2 Externalities",
         "concept": "Positive Production Externality & Subsidy"
       }
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "6.2 Positive Production Externality",
+      "note": "Positive production externality (MSC < MPC) -> underproduction; fix with $10 per-unit subsidy."
+    }
   },
   {
     "id": "gen-mcq-u6-07",
@@ -13714,7 +14436,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Common Resources & Tragedy of the Commons"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-08",
@@ -13781,7 +14504,8 @@
         "section": "6.2 Externalities",
         "concept": "Coase Theorem"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-09",
@@ -13847,7 +14571,12 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Gini Coefficient Formula"
       }
-    ]
+    ],
+    "graphType": "lorenz_curve",
+    "graphConfig": {
+      "title": "6.5 Gini Coefficient Calculation",
+      "note": "Gini = Area A / (A + B) = 0.18 / 0.50 = 0.36."
+    }
   },
   {
     "id": "gen-mcq-u6-10",
@@ -13914,7 +14643,8 @@
         "section": "6.4 Government Intervention in Different Market Structures",
         "concept": "Per-Unit Subsidy on Monopoly"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-11",
@@ -13980,7 +14710,12 @@
         "section": "6.2 Externalities",
         "concept": "Negative Consumption Externality Graph"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Negative Consumption Externality",
+      "note": "Negative consumption externality (MSB < MPB) -> Qmkt > Qsoc (overconsumption)."
+    }
   },
   {
     "id": "gen-mcq-u6-12",
@@ -14045,7 +14780,12 @@
         "section": "6.2 Externalities",
         "concept": "Pigouvian Subsidy = MEB"
       }
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "6.2 Positive Consumption Externality Subsidy",
+      "note": "MEB = $3,000 -> $3,000 per-student subsidy expands enrollment from 5M to 7M."
+    }
   },
   {
     "id": "gen-mcq-u6-13",
@@ -14112,7 +14852,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Club Goods Matrix"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-14",
@@ -14178,7 +14919,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Horizontal vs. Vertical Summation"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-15",
@@ -14244,7 +14986,8 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Progressive Tax Rate"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-16",
@@ -14310,7 +15053,12 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Gini Coefficient Bounds (0 to 1)"
       }
-    ]
+    ],
+    "graphType": "lorenz_curve",
+    "graphConfig": {
+      "title": "6.5 Lorenz Curve & Gini Extremes",
+      "note": "One household earning 100% of income -> Gini = 1.0 (perfect inequality)."
+    }
   },
   {
     "id": "gen-mcq-u6-17",
@@ -14376,7 +15124,12 @@
         "section": "6.2 Externalities",
         "concept": "DWL Area = 1/2 × ΔQ × MEC"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Externality DWL Triangle",
+      "note": "DWL = 1/2 × (100 - 70) × $10 (MEC) = $150."
+    }
   },
   {
     "id": "gen-mcq-u6-18",
@@ -14441,7 +15194,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Solutions to Common Resource Overuse"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-19",
@@ -14506,7 +15260,8 @@
         "section": "6.2 Externalities",
         "concept": "High Transaction Costs Limit Coase Theorem"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-20",
@@ -14571,7 +15326,8 @@
         "section": "6.4 Government Intervention in Different Market Structures",
         "concept": "Antitrust Policy"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-21",
@@ -14639,7 +15395,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Vertical Sum of MB vs. MC"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-22",
@@ -14704,7 +15461,8 @@
         "section": "6.1 Socially Efficient and Inefficient Market Outcomes",
         "concept": "Definition of Market Failure"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-23",
@@ -14769,7 +15527,8 @@
         "section": "6.2 Externalities",
         "concept": "Cap-and-Trade Efficiency"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-24",
@@ -14834,7 +15593,12 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Lorenz Curve Shift Toward 45° Line"
       }
-    ]
+    ],
+    "graphType": "lorenz_curve",
+    "graphConfig": {
+      "title": "6.5 Lorenz Curve Comparison",
+      "note": "Lorenz curve moving closer to 45° line -> Gini falls, income inequality decreases."
+    }
   },
   {
     "id": "gen-mcq-u6-25",
@@ -14900,7 +15664,8 @@
         "section": "6.4 Government Intervention in Different Market Structures",
         "concept": "Monopoly + Negative Externality"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-26",
@@ -14965,7 +15730,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Free-Rider Problem"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-27",
@@ -15032,7 +15798,8 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Sales Tax Regressivity"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-28",
@@ -15097,7 +15864,12 @@
         "section": "6.2 Externalities",
         "concept": "Per-Unit Pigouvian Tax"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Externality Policy Selection",
+      "note": "$15 per-unit Pigouvian tax shifts MPC up to MSC, moving Q from 1,000 to 750."
+    }
   },
   {
     "id": "gen-mcq-u6-29",
@@ -15162,7 +15934,8 @@
         "section": "6.1 Socially Efficient and Inefficient Market Outcomes",
         "concept": "Overproduction Beyond Q_soc"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-30",
@@ -15227,7 +16000,8 @@
         "section": "6.1 Socially Efficient and Inefficient Market Outcomes",
         "concept": "Moral Hazard"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-31",
@@ -15293,7 +16067,12 @@
         "section": "2. Top 10 Chief Reader Pitfalls (With Real Exam Pass Rates)",
         "concept": "Pitfall 6: MEB Vertical Gap"
       }
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "6.2 Measuring MEB/MEC on Externality Graph (Chief Reader Pitfall)",
+      "note": "MEB = vertical distance MSB - MPB at Q=60 = $7 - $4 = $3 (NOT $7 - $5)."
+    }
   },
   {
     "id": "gen-mcq-u6-32",
@@ -15359,7 +16138,12 @@
         "section": "6.2 Externalities",
         "concept": "MSC > MPC Graph"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Identifying Externality Graph Curves",
+      "note": "MSC parallel above MPC -> negative production externality, Qmkt > Qsoc."
+    }
   },
   {
     "id": "gen-mcq-u6-33",
@@ -15424,7 +16208,12 @@
         "section": "6.2 Externalities",
         "concept": "DWL Triangle Tip Points to Q_soc"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.2 Externality DWL Triangle Orientation",
+      "note": "DWL sits between MSC and MSB from Qsoc to Qmkt, tip pointing left to Qsoc."
+    }
   },
   {
     "id": "gen-mcq-u6-34",
@@ -15491,7 +16280,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Congested Bridge = Common Resource"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-35",
@@ -15557,7 +16347,8 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Flat Dollar Tax = Regressive"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-36",
@@ -15622,7 +16413,12 @@
         "section": "6.2 Externalities",
         "concept": "Optimal Pigouvian Subsidy"
       }
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "6.2 Correcting Positive Externality With Subsidy",
+      "note": "Per-unit subsidy = MEB expands shots from 2M to 3M and eliminates DWL."
+    }
   },
   {
     "id": "gen-mcq-u6-37",
@@ -15687,7 +16483,8 @@
         "section": "6.3 Types of Goods (Rivalry & Excludability)",
         "concept": "Pure Public Good Definition"
       }
-    ]
+    ],
+    "graphType": null
   },
   {
     "id": "gen-mcq-u6-38",
@@ -15753,7 +16550,12 @@
         "section": "6.5 Income Inequality & Taxation",
         "concept": "Gini = A / (A + B)"
       }
-    ]
+    ],
+    "graphType": "lorenz_curve",
+    "graphConfig": {
+      "title": "6.5 Lorenz Curve Area & Gini Calculation",
+      "note": "Gini = A / (A + B) = 0.12 / (0.12 + 0.38) = 0.24."
+    }
   },
   {
     "id": "gen-mcq-u6-39",
@@ -15818,7 +16620,12 @@
         "section": "6.4 Government Intervention in Different Market Structures",
         "concept": "Why Lump-Sum Tax Fails to Fix Externalities"
       }
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "6.4 Lump-Sum vs. Per-Unit Tax on Externality",
+      "note": "Lump-sum tax raises FC/ATC only, leaving MPC and polluting output Qmkt unchanged."
+    }
   },
   {
     "id": "gen-mcq-u6-40",
@@ -15885,6 +16692,7 @@
         "section": "6.2 Externalities",
         "concept": "Coase Bargaining Range"
       }
-    ]
+    ],
+    "graphType": null
   }
 ]

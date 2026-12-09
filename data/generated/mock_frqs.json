@@ -85,7 +85,12 @@
       "Drawing ATC minimum not on the MC curve.",
       "Saying the firm should shut down because it has an economic loss (ignoring P > AVC).",
       "Shifting the firm's cost curves instead of the market supply curve in the long run."
-    ]
+    ],
+    "graphType": "pc_sr_loss",
+    "graphConfig": {
+      "title": "Perfect Competition: Short-Run Loss, Shut-Down Decision, and Long-Run Adjustment",
+      "note": "Perfect Competition: SR Loss ($6 > AVC=$5), TFC=$1,200, LR Exit -> P_LR = ATC_min"
+    }
   },
   {
     "id": "gen-frq-02",
@@ -169,7 +174,12 @@
     "common_pitfalls": [
       "Reading P_M from MR = MC ($20) instead of plugging Q_M into the Demand curve ($50).",
       "Forgetting the 1/2 factor when calculating the DWL triangle."
-    ]
+    ],
+    "graphType": "natural_monopoly",
+    "graphConfig": {
+      "title": "Monopoly & Natural Monopoly Regulation",
+      "note": "MetroPower Natural Monopoly: Unregulated (Q=60, P=$50) vs. Socially Optimal P=MC ($20, Q=120, Loss=$1,200)"
+    }
   },
   {
     "id": "gen-frq-03",
@@ -238,7 +248,12 @@
     "common_pitfalls": [
       "Saying a strategy is dominant without comparing payoffs across BOTH of the rival's possible actions.",
       "Applying the $40M fine to the wrong player or only one cell."
-    ]
+    ],
+    "graphType": "game_theory_matrix",
+    "graphConfig": {
+      "title": "Oligopoly & Game Theory Payoff Matrix",
+      "note": "TechStream vs. StreamMax: Dominant Strategy $10 -> Nash ($10,$10); $40M fine shifts Nash to ($15,$15)"
+    }
   },
   {
     "id": "gen-frq-04",
@@ -303,7 +318,12 @@
     "common_pitfalls": [
       "Reading W_M off the MRP = MRC intersection instead of going down to the Supply curve.",
       "Drawing MRC below S instead of above S."
-    ]
+    ],
+    "graphType": "monopsony_labor",
+    "graphConfig": {
+      "title": "Factor Markets: Monopsony vs. Competitive Labor Market",
+      "note": "TimberCorp Monopsony: MRC > S_L, L_M at MRP=MRC, W_M down on S_L vs. Competitive (L_C, W_C)"
+    }
   },
   {
     "id": "gen-frq-05",
@@ -368,7 +388,12 @@
     "common_pitfalls": [
       "Pointing the DWL triangle right toward Q_M instead of left toward Q_S.",
       "Forgetting to specify 'per-unit' tax."
-    ]
+    ],
+    "graphType": "neg_externality",
+    "graphConfig": {
+      "title": "Market Failure: Negative Production Externality & Pigouvian Tax",
+      "note": "Steel Pollution Externality: MSC > MPC, Q_M > Q_S, DWL tip pointing left to Q_S, Per-unit tax = MEC"
+    }
   },
   {
     "id": "gen-frq-06",
@@ -444,7 +469,12 @@
     "common_pitfalls": [
       "Drawing a bowed-out PPC when the prompt specifies constant opportunity costs.",
       "Using Input formula (IOU) on an Output table."
-    ]
+    ],
+    "graphType": "ppc_linear",
+    "graphConfig": {
+      "title": "Comparative Advantage, Terms of Trade & PPC",
+      "note": "Northland Linear PPC (50 Bikes to 200 Apples) with post-trade point T outside the PPC"
+    }
   },
   {
     "id": "gen-frq-07",
@@ -516,7 +546,12 @@
     "common_pitfalls": [
       "Drawing ATC_min at Q* instead of to the right of Q*.",
       "Forgetting to cite specific numbers ($18 > $12 and 200 < 260) when explaining inefficiency."
-    ]
+    ],
+    "graphType": "monopolistic_comp_lr",
+    "graphConfig": {
+      "title": "Monopolistic Competition: Short-Run Profit, Long-Run Equilibrium & Excess Capacity",
+      "note": "BeanCraft Monopolistic Competition: SR profit ($18 > $14) -> Entry shifts D left to LR tangency (P=ATC, excess capacity)"
+    }
   },
   {
     "id": "gen-frq-08",
@@ -594,7 +629,12 @@
     "common_pitfalls": [
       "Using pre-tax quantity (1,000) instead of post-tax quantity (800) for tax revenue.",
       "Subtracting the $0.50 tax from $2.00 instead of $2.40 to find seller price."
-    ]
+    ],
+    "graphType": "excise_tax",
+    "graphConfig": {
+      "title": "Supply, Demand, Excise Tax Incidence & Deadweight Loss",
+      "note": "Soda $0.50 Excise Tax: Pb=$2.40, Ps=$1.90, Q_tax=800, Tax Rev=$400, DWL=$50, Inelastic D"
+    }
   },
   {
     "id": "gen-frq-09",
@@ -670,7 +710,12 @@
     "common_pitfalls": [
       "Comparing MP (10) directly to wage ($36) instead of MRP ($40).",
       "Using AP instead of MP in the least-cost ratio."
-    ]
+    ],
+    "graphType": "factor_market_comp",
+    "graphConfig": {
+      "title": "Competitive Factor Markets: MRP Table & Least-Cost Input Rule",
+      "note": "BrightWidget Competitive Labor Market: MRP = MP × $4 vs. W = $36 -> Hire 3 workers; P=$6 -> 4 workers"
+    }
   },
   {
     "id": "gen-frq-10",
@@ -743,7 +788,12 @@
       "Floating D and MR away from the vertical axis, leaving CS unclosed.",
       "Claiming a per-unit tax moves a monopoly toward Q_soc.",
       "Confusing MR = MC (profit max) with MR = 0 (revenue max)."
-    ]
+    ],
+    "graphType": "monopoly_profit",
+    "graphConfig": {
+      "title": "Monopoly: Consumer Surplus, Per-Unit Tax vs. Price Ceiling & Revenue Maximization",
+      "note": "SolarGrid Monopoly: D/MR from axis, CS shaded, Per-unit tax worsens DWL, P_C at D=MC, TR-max at MR=0"
+    }
   },
   {
     "id": "gen-frq-11",
@@ -822,7 +872,12 @@
       "Subtracting P_soc ($8) - P_mkt ($6) = $2 instead of MSB - MPB ($8 - $5 = $3).",
       "Skipping 'market price rises' in the consumer subsidy -> MRP explanation.",
       "Writing 'monopsony pays lower wage' without explaining MFC > W."
-    ]
+    ],
+    "graphType": "pos_externality",
+    "graphConfig": {
+      "title": "Positive Consumption Externality, Derived Demand & Monopsony",
+      "note": "NutriBerry Positive Consumption Externality: MEB = $8 - $5 = $3 (vertical gap); Subsidy -> P↑ -> MRP_L right"
+    }
   },
   {
     "id": "gen-frq-12",
@@ -895,6 +950,7 @@
       "Calculating elasticity as ΔQ / ΔP = -4 / 2 = -2 (slope) instead of %ΔQ / %ΔP.",
       "Using one individual's quantity instead of market quantity.",
       "Drawing an upward-sloping supply curve when told supply is perfectly elastic."
-    ]
+    ],
+    "graphType": null
   }
 ]

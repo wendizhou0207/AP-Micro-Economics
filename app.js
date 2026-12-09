@@ -69,6 +69,16 @@
     } catch (_) {}
   }
 
+  function renderGraphCard(type, config) {
+    const graph = GRAPHS.render(type, config);
+    if (!graph) return '';
+    return `<div class="graph-card">
+      ${graph.title ? `<div class="graph-card-title">${esc(graph.title)}</div>` : ''}
+      ${graph.svg}
+      <div class="graph-caption">${esc(graph.caption)}</div>
+    </div>`;
+  }
+
   function renderStimulusImages(imgs, label) {
     const list = Array.isArray(imgs) ? imgs.filter(Boolean) : (imgs ? [imgs] : []);
     if (!list.length) return '';
@@ -505,14 +515,14 @@
       } else {
         const hasKey = !!m.answer;
         const isCorrect = hasKey && selected === m.answer;
-        const graph = GRAPHS.render(m.graphType);
+        const graphHtml = renderGraphCard(m.graphType, m.graphConfig);
         studyHtml = `<div class="study-check-box">
           <div style="margin-bottom:8px;">
             <span class="badge ${!hasKey ? 'badge-gold' : isCorrect ? 'badge-green' : 'badge-red'}">${!hasKey ? 'Answer Key Pending' : isCorrect ? 'Correct!' : `Incorrect · Answer: ${m.answer}`}</span>
           </div>
           ${m.zhNote ? `<div class="zh-note-box"><strong>中文精析:</strong> ${esc(m.zhNote)}</div>` : ''}
           ${hasKey && m.explanations && m.explanations[m.answer] ? `<p><strong>Explanation:</strong> ${esc(m.explanations[m.answer])}</p>` : ''}
-          <div class="graph-card">${graph.svg}<div class="graph-caption">${esc(graph.caption)}</div></div>
+          ${graphHtml}
         </div>`;
       }
     }
@@ -807,7 +817,7 @@
         .map((m) => {
           const ua = state.answers[m.id];
           const ok = ua === m.answer;
-          const graph = GRAPHS.render(m.graphType);
+          const graphHtml = renderGraphCard(m.graphType, m.graphConfig);
           return `
           <div class="review-card">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
@@ -821,7 +831,7 @@
             </div>
             <div style="margin-top:10px;">${renderMarkdown(m.stem)}</div>
             ${renderStimulusImages(m.images, 'Question Graph Stimulus')}
-            <div class="review-grid-2col">
+            <div class="${graphHtml ? 'review-grid-2col' : 'review-grid-1col'}">
               <div>
                 ${m.zhNote ? `<div class="zh-note-box"><strong>中文精析:</strong> ${esc(m.zhNote)}</div>` : ''}
                 ${(m.stepByStep || []).length ? `<ul>${m.stepByStep.map((st) => `<li>${esc(st)}</li>`).join('')}</ul>` : ''}
@@ -831,10 +841,7 @@
                     .join('')}
                 </div>
               </div>
-              <div class="graph-card">
-                ${graph.svg}
-                <div class="graph-caption">${esc(graph.caption)}</div>
-              </div>
+              ${graphHtml}
             </div>
           </div>`;
         })
@@ -867,7 +874,7 @@
     $('tabFrq').innerHTML = frqs
       .map((f) => {
         const resp = state.frqResponses[f.id] || {};
-        const graph = GRAPHS.render(f.graphType);
+        const graphHtml = renderGraphCard(f.graphType, f.graphConfig);
         const maxPts = f.points || 5;
         const curScore = Number(state.frqSelfScores[f.id] || 0);
         return `
@@ -898,7 +905,7 @@
               ${f.analysis ? `<p>${renderMarkdown(f.analysis)}</p>` : ''}
             </div>
             <div>
-              <div class="graph-card">${graph.svg}<div class="graph-caption">${esc(graph.caption)}</div></div>
+              ${graphHtml}
               ${(f.parts || []).length ? `<h4>Scoring Rubric</h4><ul>${f.parts.map((p) => `<li><strong>(${esc(p.part)}) [${p.points} pt]:</strong> ${esc(p.scoringGuidelines)}</li>`).join('')}</ul>` : ''}
               ${f.chiefReaderNotes ? `<div class="zh-note-box"><strong>Chief Reader Notes:</strong> ${esc(f.chiefReaderNotes)}</div>` : ''}
               ${(() => { const pf = Array.isArray(f.commonPitfalls) ? f.commonPitfalls : (f.commonPitfalls ? [f.commonPitfalls] : []); return pf.length ? `<h4>Common Pitfalls / Chief Reader Mistakes</h4><ul>${pf.map((cp) => `<li>${esc(cp)}</li>`).join('')}</ul>` : ''; })()}
@@ -1045,7 +1052,7 @@
         id: f,
         label: f.replace('knowledge_base/', '').replace('.md', '').replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()),
       })),
-      { id: '__graph_lab__', label: '📊 Interactive Graph Lab (All 9 SVG)' },
+      { id: '__graph_lab__', label: `📊 Interactive Graph Lab (All ${GRAPHS.catalog.length} SVG)` },
     ];
 
     const activeId = targetFile && KB.files[targetFile] ? targetFile : navItems[0]?.id || '__graph_lab__';
@@ -1053,17 +1060,28 @@
     const renderKbBody = (id) => {
       sidebar.querySelectorAll('.kb-nav-btn').forEach((b) => b.classList.toggle('active', b.dataset.id === id));
       if (id === '__graph_lab__') {
+        const grouped = {};
+        GRAPHS.catalog.forEach((g) => {
+          grouped[g.unit] = grouped[g.unit] || [];
+          grouped[g.unit].push(g);
+        });
         $('kbContent').innerHTML = `
-          <h2>Interactive Economic Graph Lab</h2>
-          <p class="muted">Essential AP Microeconomics diagrams for FRQ drawing &amp; MCQ analysis.</p>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;">
-            ${GRAPHS.catalog
-              .map((g) => {
-                const r = GRAPHS.render(g.id);
-                return `<div class="graph-card"><h4>${esc(g.unit)}: ${esc(g.title)}</h4>${r.svg}<div class="graph-caption">${esc(r.caption)}</div></div>`;
-              })
-              .join('')}
-          </div>`;
+          <h2>Interactive Economic Graph Lab (${GRAPHS.catalog.length} Models)</h2>
+          <p class="muted">Complete AP Microeconomics diagram library grouped by CED Units 1–6.</p>
+          ${Object.entries(grouped)
+            .map(
+              ([unit, list]) => `
+            <h3 style="margin-top:22px;border-bottom:1px solid var(--border);padding-bottom:6px;">${esc(unit)} (${list.length} diagrams)</h3>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:12px;">
+              ${list
+                .map((g) => {
+                  const r = GRAPHS.render(g.id);
+                  return r ? `<div class="graph-card"><div class="graph-card-title">${esc(g.title)}</div>${r.svg}<div class="graph-caption">${esc(r.caption)}</div></div>` : '';
+                })
+                .join('')}
+            </div>`
+            )
+            .join('')}`;
       } else {
         $('kbContent').innerHTML = renderMarkdown(KB.files[id] || 'No content found.');
         renderMathIn($('kbContent'));
